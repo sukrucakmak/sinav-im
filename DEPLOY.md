@@ -120,6 +120,41 @@ sshd -t && systemctl restart ssh
 
 Bundan sonra hep `deploy` kullanıcısıyla bağlanın.
 
+### fail2ban (SSH kaba kuvvet koruması)
+
+SSH portuna internetten saatte yüzlerce bot denemesi gelir. Parola girişi kapalı olduğu için içeri giremezler,
+ama fail2ban 10 dakikada 5 kez başarısız olan IP'yi 1 saat engeller (tekrar edenlerde süre katlanır, en fazla 1 hafta).
+
+```bash
+sudo apt-get install -y fail2ban
+sudo tee /etc/fail2ban/jail.d/sinavim.local >/dev/null <<EOF
+[DEFAULT]
+# Kendi bağlantınız asla engellenmez (IP'niz değişirse güncelleyin)
+ignoreip = 127.0.0.1/8 ::1 ${SSH_CLIENT%% *}
+bantime = 1h
+findtime = 10m
+maxretry = 5
+bantime.increment = true
+bantime.maxtime = 1w
+
+[sshd]
+enabled = true
+backend = systemd
+# Ubuntu 26.04 (OpenSSH 9.8+) girişleri sshd-session sürecinden loglar; Debian'ın varsayılan
+# "_COMM=sshd" eşleşmesi bunları kaçırır, bu yüzden yalnızca birime göre eşleştiriyoruz.
+journalmatch = _SYSTEMD_UNIT=ssh.service
+mode = aggressive
+EOF
+sudo systemctl enable --now fail2ban
+sudo systemctl restart fail2ban
+sudo fail2ban-client status sshd
+```
+
+Kendinizi yanlışlıkla engellerseniz (1 saat beklemek istemezseniz): başka bir ağdan (ör. telefonun mobil
+verisi) bağlanıp `sudo fail2ban-client set sshd unbanip <IP>` çalıştırın. Hiç bağlanamıyorsanız Hetzner
+panelinde **Rescue → Reset root password** ile root parolası alıp **Console**'dan root olarak girin
+(root'un SSH ile girişi kapalıdır, konsol girişi açıktır).
+
 ## 5. Docker kurulumu
 
 `deploy` olarak:

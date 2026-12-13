@@ -21,6 +21,8 @@ www.sinav.im {
 
 sinav.im {
 	import cloudflare_origin
+	# Erişim logu (JSON, docker compose logs caddy). client_ip = gerçek ziyaretçi IP'si (CF-Connecting-IP).
+	log
 	encode zstd gzip
 	reverse_proxy web:3000
 }
