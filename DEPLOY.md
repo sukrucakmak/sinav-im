@@ -1,4 +1,4 @@
-# sinav.im — Sunucu kurulumu (Hetzner CX23, Ubuntu 24.04)
+# sinav.im — Sunucu kurulumu (Hetzner CX23, Ubuntu 26.04 LTS)
 
 Bu rehber boş bir sunucudan `https://sinav.im` yayınına kadar olan adımları anlatır.
 `SUNUCU_IP` yazan yerlere Hetzner panelindeki IPv4 adresini yazın.
@@ -16,19 +16,24 @@ Hetzner panelinde **Firewalls → Create Firewall**. Gelen trafik (Inbound) içi
 
 > Docker, sunucudaki `ufw` kurallarını atlar. Bu yüzden asıl koruma Hetzner Cloud Firewall'dur.
 
-## 1. GoDaddy DNS
+## 1. DNS (Cloudflare)
 
-GoDaddy → Domain → **DNS** → kayıt ekleyin (varsa eski `A @` kaydını düzenleyin, "Parked" kaydını silin):
+Alan adı GoDaddy'de kayıtlı, ama nameserver'ları **Cloudflare**'da; kayıtlar Cloudflare panelinden yönetilir
+(Cloudflare → sinav.im → **DNS → Records**):
 
-| Tip | Ad | Değer | TTL |
+| Tip | Ad | Değer | Proxy |
 | --- | --- | --- | --- |
-| A | `@` | `SUNUCU_IP` | 600 |
-| A | `www` | `SUNUCU_IP` | 600 |
+| A | `@` | `SUNUCU_IP` | **DNS only** (gri bulut) |
+| CNAME | `www` | `sinav.im` | **DNS only** (gri bulut) |
 
-Yayılması birkaç dakika ile birkaç saat arası sürebilir. Kontrol (Windows):
+> Proxy'yi (turuncu bulut) açmayın: TLS'i sunucudaki Caddy yönetir. Proxy açıkken Let's Encrypt doğrulaması
+> Cloudflare'a gider ve sertifika alma/yenileme bozulur.
+
+Yayılması birkaç dakika sürebilir. Kontrol (Windows):
 
 ```powershell
-Resolve-DnsName sinav.im -Type A
+Resolve-DnsName sinav.im -Type A -Server 1.1.1.1 -DnsOnly
+Resolve-DnsName www.sinav.im -Server 1.1.1.1 -DnsOnly
 ```
 
 ## 2. İlk bağlantı (Windows'tan)
@@ -106,11 +111,17 @@ Bundan sonra hep `deploy` kullanıcısıyla bağlanın.
 
 `deploy` olarak:
 
+Ubuntu'nun kendi paketleri kullanılır (Docker'ın `get.docker.com` betiği yeni Ubuntu sürümlerini geç destekler):
+
 ```bash
-curl -fsSL https://get.docker.com | sudo sh
+sudo apt-get update
+sudo apt-get install -y docker.io docker-compose-v2 docker-buildx
+sudo systemctl enable --now docker
 sudo usermod -aG docker deploy
 exit   # grup üyeliğinin geçerli olması için çıkıp tekrar bağlanın
 ```
+
+`docker-buildx` gerekli: Dockerfile'lar BuildKit önbellek bağlamaları (`--mount=type=cache`) kullanıyor.
 
 Tekrar bağlandıktan sonra kontrol:
 
@@ -169,20 +180,34 @@ Düzelttikten sonra `docker compose --profile prod restart caddy`.
 
 Her gece 03:30'da sıkıştırılmış yedek alır, 14 günden eskileri siler:
 
+`deploy` olarak:
+
 ```bash
-mkdir -p /opt/sinavim-backups
+sudo install -d -o deploy -g deploy -m 700 /opt/sinavim-backups
 cat > /opt/sinavim-backups/backup.sh <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
 cd /opt/sinavim
 f=/opt/sinavim-backups/sinavim-$(date +%F-%H%M).sql.gz
-docker compose exec -T db pg_dump -U sinavim -d sinavim --clean --if-exists | gzip > "$f"
+docker compose exec -T db pg_dump -U sinavim -d sinavim --clean --if-exists | gzip > "$f.tmp"
+mv "$f.tmp" "$f"
 find /opt/sinavim-backups -name 'sinavim-*.sql.gz' -mtime +14 -delete
+echo "$(date '+%F %T') ok $f $(du -h "$f" | cut -f1)"
 EOF
-chmod +x /opt/sinavim-backups/backup.sh
-/opt/sinavim-backups/backup.sh && ls -lh /opt/sinavim-backups   # bir kez elle deneyin
-( crontab -l 2>/dev/null; echo '30 3 * * * /opt/sinavim-backups/backup.sh >> /opt/sinavim-backups/backup.log 2>&1' ) | crontab -
+chmod 700 /opt/sinavim-backups/backup.sh
+/opt/sinavim-backups/backup.sh   # bir kez elle deneyin
+echo '30 3 * * * /opt/sinavim-backups/backup.sh >> /opt/sinavim-backups/backup.log 2>&1' | crontab -
+crontab -l
 ```
+
+Yedeğin sağlam olduğunu kontrol etmek için:
+
+```bash
+f=$(ls -t /opt/sinavim-backups/*.sql.gz | head -1)
+gzip -t "$f" && gunzip -c "$f" | grep -c '^CREATE TABLE'
+```
+
+Çalışma geçmişi `/opt/sinavim-backups/backup.log` dosyasındadır.
 
 Yedekler aynı sunucuda durduğu için sunucu kaybolursa yedekler de gider. Ek güvence için Hetzner panelinden
 sunucu **Backups** seçeneğini açın ya da yedekleri ara sıra kendi bilgisayarınıza indirin:
