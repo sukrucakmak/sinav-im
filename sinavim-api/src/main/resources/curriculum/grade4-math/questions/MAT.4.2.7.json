@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.4.2.7-01",
+    "text": "Bir kitapçıda 1250 kitap vardı. Bunlardan 375'i satıldı, ardından 480 yeni kitap geldi. Kitapçıda kaç kitap oldu?",
+    "options": [
+      "1355",
+      "1145",
+      "2105",
+      "875"
+    ],
+    "answer": 0,
+    "explanation": "1250 − 375 = 875 kitap kalır. 875 + 480 = 1355 kitap olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.7-02",
+    "text": "Can her gün 45 sayfa kitap okuyor. Can 12 günde kaç sayfa okur?",
+    "options": [
+      "560",
+      "57",
+      "450",
+      "540"
+    ],
+    "answer": 3,
+    "explanation": "45 × 12 = 540 sayfa okur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.7-03",
+    "text": "Bir okuldaki 648 öğrenci, 24 sınıfa eşit sayıda yerleştiriliyor. Her sınıfta kaç öğrenci olur?",
+    "options": [
+      "28",
+      "26",
+      "27",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "648 ÷ 24 = 27 öğrenci olur. Kontrol: 24 × 27 = 648.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.7-04",
+    "text": "Zeynep tanesi 35 TL olan tişörtlerden 4 tane, tanesi 120 TL olan pantolonlardan 2 tane aldı. Kasaya 500 TL verdi. Zeynep kaç TL para üstü alır?",
+    "options": [
+      "380",
+      "120",
+      "345",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "Tişörtler: 35 × 4 = 140 TL, pantolonlar: 120 × 2 = 240 TL. Toplam 380 TL olur. 500 − 380 = 120 TL para üstü alır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.7-05",
+    "text": "Mert'in kumbarasında 1875 TL var. Mert kumbarasına her ay 250 TL eklerse 6 ay sonra kumbarasında kaç TL olur?",
+    "options": [
+      "2125",
+      "3375",
+      "1500",
+      "3125"
+    ],
+    "answer": 1,
+    "explanation": "6 ayda 250 × 6 = 1500 TL ekler. 1875 + 1500 = 3375 TL olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.7-06",
+    "text": "Bir çiftlikte 156 tavuk var. Ördek sayısı tavuk sayısının 3 katıdır. Çiftlikte toplam kaç tavuk ve ördek vardır?",
+    "options": [
+      "159",
+      "468",
+      "624",
+      "312"
+    ],
+    "answer": 2,
+    "explanation": "Ördek sayısı 156 × 3 = 468 olur. 156 + 468 = 624 hayvan vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.7-07",
+    "text": "Bir fırın her gün 875 ekmek üretiyor. Bir haftada üretilen ekmeklerden 5980 tanesi satıldı. Satılmayan kaç ekmek kaldı?",
+    "options": [
+      "155",
+      "6125",
+      "245",
+      "145"
+    ],
+    "answer": 3,
+    "explanation": "Bir hafta 7 gündür: 875 × 7 = 6125 ekmek üretilir. 6125 − 5980 = 145 ekmek kalır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.7-08",
+    "text": "Deniz ve 4 arkadaşı yemekte 1250 TL'lik hesabı eşit olarak paylaştı. Her biri kaç TL ödedi?",
+    "options": [
+      "250",
+      "125",
+      "500",
+      "200"
+    ],
+    "answer": 0,
+    "explanation": "Deniz ile birlikte 5 kişi vardır. 1250 ÷ 5 = 250 TL öder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.7-09",
+    "text": "Bir tiyatro salonunda 28 sıra ve her sırada 32 koltuk var. Bir gösteri için 675 bilet satıldı. Kaç koltuk boş kaldı?",
+    "options": [
+      "231",
+      "896",
+      "221",
+      "1571"
+    ],
+    "answer": 2,
+    "explanation": "Salonda 28 × 32 = 896 koltuk vardır. 896 − 675 = 221 koltuk boş kalır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.7-10",
+    "text": "Bir manav, her birinde 24 kg elma olan 45 kasa elma aldı. Elmaların 380 kg'ını sattı. Kalan elmaları 5 kg'lık poşetlere koydu. Kaç poşet elma oldu?",
+    "options": [
+      "700",
+      "140",
+      "216",
+      "1080"
+    ],
+    "answer": 1,
+    "explanation": "24 × 45 = 1080 kg elma vardır. 1080 − 380 = 700 kg kalır. 700 ÷ 5 = 140 poşet olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.7-11",
+    "text": "Üç katlı bir otoparkın her katında 85 araçlık yer var. Sabah otoparkta 178 araç vardı. Öğlen 46 araç çıktı, 95 araç girdi. Otoparkta kaç araçlık boş yer kaldı?",
+    "options": [
+      "28",
+      "227",
+      "120",
+      "38"
+    ],
+    "answer": 0,
+    "explanation": "Otoparkta 85 × 3 = 255 yer vardır. Araç sayısı 178 − 46 + 95 = 227 olur. 255 − 227 = 28 boş yer kalır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.7-12",
+    "text": "Bir fabrikada saatte 125 oyuncak üretiliyor. Fabrika günde 8 saat çalışıyor. Fabrika 5 günde kaç oyuncak üretir?",
+    "options": [
+      "625",
+      "1000",
+      "4000",
+      "5000"
+    ],
+    "answer": 3,
+    "explanation": "Bir günde 125 × 8 = 1000 oyuncak üretilir. 5 günde 1000 × 5 = 5000 oyuncak üretilir.",
+    "difficulty": 2
+  }
+]

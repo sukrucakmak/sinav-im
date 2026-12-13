@@ -1,0 +1,159 @@
+[
+  {
+    "id": "MAT.4.2.9-01",
+    "text": "6 × 4 = 30 − ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "6",
+      "24",
+      "54",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "6 × 4 = 24 eder. 30 − ? = 24 olmalı; 30 − 6 = 24 olduğundan ? = 6'dır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.9-02",
+    "text": "15 + 9 = ? + 10 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "24",
+      "14",
+      "34",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Sol taraf 15 + 9 = 24 eder. ? + 10 = 24 olmalı; 14 + 10 = 24 olduğundan ? = 14'tür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.9-03",
+    "text": "Şekildeki terazi dengededir. ? yerine hangi sayı gelmelidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 160\" width=\"360\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"180,110 165,150 195,150\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"60\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"80\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"280\" y1=\"110\" x2=\"280\" y2=\"80\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"30\" y=\"50\" width=\"100\" height=\"30\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"230\" y=\"50\" width=\"100\" height=\"30\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"80\" y=\"71\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">8 + 4</text><text x=\"280\" y=\"71\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">? + 7</text></svg>",
+    "options": [
+      "12",
+      "19",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Sol kefe 8 + 4 = 12 eder. Sağ kefe de 12 olmalı: ? + 7 = 12, yani ? = 5'tir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.9-04",
+    "text": "Eşittir (=) işareti neyi gösterir?",
+    "options": [
+      "Sağ tarafa yalnızca işlemin sonucunun yazılacağını",
+      "Sol taraftaki ifadenin daha büyük olduğunu",
+      "Her zaman bir toplama işlemi yapılacağını",
+      "İki yanındaki ifadelerin değerinin aynı olduğunu"
+    ],
+    "answer": 3,
+    "explanation": "Eşittir işareti bir terazinin dengesi gibidir: iki yanındaki ifadelerin değeri birbirine eşittir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.9-05",
+    "text": "48 ÷ 6 = 2 × ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "48 ÷ 6 = 8 eder. 2 × ? = 8 olmalı; 2 × 4 = 8 olduğundan ? = 4'tür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.9-06",
+    "text": "Aşağıdaki eşitliklerden hangisi doğrudur?",
+    "options": [
+      "36 ÷ 4 = 3 × 4",
+      "7 × 3 = 20 + 1",
+      "25 − 5 = 4 × 6",
+      "8 + 7 = 3 × 6"
+    ],
+    "answer": 1,
+    "explanation": "7 × 3 = 21 ve 20 + 1 = 21 eder; iki taraf eşittir. Diğerlerinde iki tarafın sonucu farklıdır (9 ile 12, 20 ile 24, 15 ile 18).",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.9-07",
+    "text": "100 − 35 = 50 + ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "65",
+      "25",
+      "15",
+      "115"
+    ],
+    "answer": 2,
+    "explanation": "100 − 35 = 65 eder. 50 + ? = 65 olmalı; 50 + 15 = 65 olduğundan ? = 15'tir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.9-08",
+    "text": "9 × ? = 72 ÷ 2 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "8",
+      "36",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "72 ÷ 2 = 36 eder. 9 × ? = 36 olmalı; 9 × 4 = 36 olduğundan ? = 4'tür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.9-09",
+    "text": "125 + 48 = 48 + ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "125",
+      "173",
+      "77",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "Toplamada sayıların yeri değişince sonuç değişmez. 125 + 48 = 48 + 125 olduğundan ? = 125'tir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.9-10",
+    "text": "? ÷ 3 = 20 − 12 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "8",
+      "24",
+      "11",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "20 − 12 = 8 eder. ? ÷ 3 = 8 olmalı; 24 ÷ 3 = 8 olduğundan ? = 24'tür.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.9-11",
+    "text": "Elif'in her birinde 8 kalem olan 3 paketi var. Can'ın 4 paketi var ve her paketinde eşit sayıda kalem bulunuyor. İkisinin kalem sayısı eşit olduğuna göre Can'ın her paketinde kaç kalem vardır?",
+    "options": [
+      "8",
+      "24",
+      "6",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Elif'in 3 × 8 = 24 kalemi var. 4 × ? = 24 olmalı; 4 × 6 = 24 olduğundan her pakette 6 kalem vardır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.9-12",
+    "text": "7 × 8 − 6 = ? × 5 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "50",
+      "14",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Sol taraf 7 × 8 = 56, 56 − 6 = 50 eder. ? × 5 = 50 olmalı; 10 × 5 = 50 olduğundan ? = 10'dur.",
+    "difficulty": 3
+  }
+]

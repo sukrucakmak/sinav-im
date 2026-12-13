@@ -1,0 +1,161 @@
+[
+  {
+    "id": "MAT.4.1.6-01",
+    "text": "Aşağıdakilerden hangisi bileşik kesirdir?",
+    "options": [
+      "7/5",
+      "3/8",
+      "5/9",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": "Payı paydasına eşit ya da paydasından büyük olan kesirler bileşik kesirdir. 7/5 kesrinde pay (7) paydadan (5) büyüktür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.6-02",
+    "text": "Aşağıdakilerden hangisi basit kesirdir?",
+    "options": [
+      "9/9",
+      "4/7",
+      "11/6",
+      "8/3"
+    ],
+    "answer": 1,
+    "explanation": "Payı paydasından küçük olan kesirler basit kesirdir. 4/7 kesrinde 4, 7'den küçüktür. 9/9 ise bileşik kesirdir çünkü pay paydaya eşittir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.6-03",
+    "text": "Şekildeki eş bütünler 4 eş parçaya bölünmüştür. Boyalı kısmı gösteren tam sayılı kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 100\" width=\"320\" height=\"100\"><rect x=\"10\" y=\"10\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"85\" y=\"10\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"160\" y=\"10\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"235\" y=\"10\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"56\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"85\" y=\"56\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"160\" y=\"56\" width=\"75\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"235\" y=\"56\" width=\"75\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "1 1/4",
+      "3/4",
+      "1 3/4",
+      "7/8"
+    ],
+    "answer": 2,
+    "explanation": "Birinci bütünün tamamı boyalıdır, bu 1 tam eder. İkinci bütünün 4 parçasından 3'ü boyalıdır. Boyalı kısım 1 3/4'tür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.6-04",
+    "text": "Şekildeki eş daireler 3 eş parçaya bölünmüştür. Boyalı kısmı gösteren bileşik kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 120\" width=\"240\" height=\"120\"><path d=\"M60 60 L60 10 A50 50 0 0 1 103.3 85 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L103.3 85 A50 50 0 0 1 16.7 85 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L16.7 85 A50 50 0 0 1 60 10 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M180 60 L180 10 A50 50 0 0 1 223.3 85 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M180 60 L223.3 85 A50 50 0 0 1 136.7 85 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M180 60 L136.7 85 A50 50 0 0 1 180 10 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "5/6",
+      "2/3",
+      "3/5",
+      "5/3"
+    ],
+    "answer": 3,
+    "explanation": "Her daire 3 eş parçaya bölündüğü için payda 3'tür. Toplam 5 parça boyalı olduğundan pay 5'tir: 5/3.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.6-05",
+    "text": "Şekilde 2 1/3 tam sayılı kesri modellenmiştir. Bu kesrin bileşik kesir olarak yazılışı hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 146\" width=\"320\" height=\"146\"><rect x=\"10\" y=\"10\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"110\" y=\"10\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"210\" y=\"10\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"56\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"110\" y=\"56\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"210\" y=\"56\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"102\" width=\"100\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"110\" y=\"102\" width=\"100\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"210\" y=\"102\" width=\"100\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "6/3",
+      "5/3",
+      "7/3",
+      "3/7"
+    ],
+    "answer": 2,
+    "explanation": "Her bütün 3 eş parçadır. 2 bütünde 6 parça, yanında 1 parça daha var: 6 + 1 = 7 parça. Kesir 7/3 olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.6-06",
+    "text": "11/4 bileşik kesrinin tam sayılı kesir olarak yazılışı hangisidir?",
+    "options": [
+      "2 1/4",
+      "3 3/4",
+      "3 1/4",
+      "2 3/4"
+    ],
+    "answer": 3,
+    "explanation": "4 parça 1 bütün eder. 11 parçadan 8'i 2 bütün yapar, geriye 3 parça kalır. 11/4 = 2 3/4.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.6-07",
+    "text": "Payı paydasından küçük olan kesirlere ne ad verilir?",
+    "options": [
+      "Basit kesir",
+      "Bileşik kesir",
+      "Tam sayılı kesir",
+      "Birim kesir"
+    ],
+    "answer": 0,
+    "explanation": "Payı paydasından küçük olan kesirler basit kesirdir. Bu kesirler 1 bütünden küçüktür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.6-08",
+    "text": "?/6 kesrinin bileşik kesir olması için ? yerine aşağıdakilerden hangisi yazılabilir?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Bileşik kesirde pay, paydaya eşit ya da paydadan büyüktür. Seçeneklerde 6'ya eşit ya da 6'dan büyük olan tek sayı 7'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.6-09",
+    "text": "Mert, her biri 4 eş dilime bölünmüş eş büyüklükteki pizzalardan toplam 9 dilim yedi. Mert'in yediği pizza miktarını gösteren tam sayılı kesir hangisidir?",
+    "options": [
+      "2 3/4",
+      "3 1/4",
+      "1 1/4",
+      "2 1/4"
+    ],
+    "answer": 3,
+    "explanation": "Her pizza 4 dilimdir. 9 dilimin 8'i 2 bütün pizza eder, geriye 1 dilim kalır. Mert 2 1/4 pizza yemiştir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.6-10",
+    "text": "Aşağıdakilerden hangisi 3 2/5 tam sayılı kesrine eşittir?",
+    "options": [
+      "17/5",
+      "32/5",
+      "13/5",
+      "11/5"
+    ],
+    "answer": 0,
+    "explanation": "Her bütün 5 parçadır. 3 bütünde 15 parça vardır, 2 parça daha eklenince 17 parça olur: 3 2/5 = 17/5.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.6-11",
+    "text": "Ali, 7/2 bileşik kesrini modelle göstermek istiyor. Her biri 2 eş parçaya bölünmüş eş bütünlerden en az kaç tane kullanmalıdır?",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "7/2 = 3 1/2 olduğu için 3 bütün tamamen, 1 bütünün de yarısı boyanır. Bu yüzden en az 3 + 1 = 4 bütün gerekir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.6-12",
+    "text": "Aşağıdaki kesirlerden hangisi bir doğal sayıya eşittir?",
+    "options": [
+      "7/4",
+      "9/4",
+      "8/4",
+      "6/4"
+    ],
+    "answer": 2,
+    "explanation": "4 parça 1 bütün eder. 8 parça tam 2 bütün yapar, hiç parça artmaz: 8/4 = 2.",
+    "difficulty": 2
+  }
+]

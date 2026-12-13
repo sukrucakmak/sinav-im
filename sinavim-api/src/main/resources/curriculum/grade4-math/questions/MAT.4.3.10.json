@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.4.3.10-01",
+    "text": "Kodda her ok, kalemin kareli kâğıtta o yönde 1 birim (bir kare kenarı) çizgi çizdiğini gösterir. Can, kalemi bir noktaya koyup \"→ → → ↑ ↑ ← ← ← ↓ ↓\" kodunu uyguluyor. Hangi şekil çizilir?",
+    "options": [
+      "Kenarı 3 birim olan kare",
+      "Kenarları 3 ve 2 birim olan dikdörtgen",
+      "Kenarları 3 ve 1 birim olan dikdörtgen",
+      "Kenarı 2 birim olan kare"
+    ],
+    "answer": 1,
+    "explanation": "Kalem 3 birim sağa, 2 birim yukarı, 3 birim sola ve 2 birim aşağı gidip başladığı yere döner. Kenarları 3 ve 2 birim olan bir dikdörtgen çizilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.10-02",
+    "text": "Kodda her ok, kalemin kareli kâğıtta o yönde 1 birim (bir kare kenarı) çizgi çizdiğini gösterir. Elif kenarı 2 birim olan bir kare çizmek istiyor. Hangi kodu kullanmalıdır?",
+    "options": [
+      "↑ → ↓ ←",
+      "↑ ↑ → ↓ ↓ ←",
+      "↑ ↑ → → ↓ ↓ ←",
+      "↑ ↑ → → ↓ ↓ ← ←"
+    ],
+    "answer": 3,
+    "explanation": "Karenin her kenarı 2 birim olduğu için her yönde 2 ok olmalıdır: ↑ ↑ → → ↓ ↓ ← ←. Bu kod kalemi başladığı yere geri getirir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.10-03",
+    "text": "Kalemli bir robot kareli kâğıtta yukarıya bakarak başlıyor. \"ileri\" komutu robotu baktığı yönde 1 birim (bir kare kenarı) ilerletir ve çizgi çizdirir; \"sağa dön\" ve \"sola dön\" komutları robotu bulunduğu yerde çeyrek dönüş kadar kendi sağına ya da soluna döndürür, robot dönerken ilerlemez. Robot \"3 ileri, sağa dön, 3 ileri, sağa dön, 3 ileri, sağa dön, 3 ileri\" kodunu uyguluyor. Çizilen şeklin çevre uzunluğu kaç birimdir?",
+    "options": [
+      "12 birim",
+      "9 birim",
+      "6 birim",
+      "16 birim"
+    ],
+    "answer": 0,
+    "explanation": "Robot kenarı 3 birim olan bir kare çizer. Karenin 4 kenarı olduğundan çevresi 3 + 3 + 3 + 3 = 12 birimdir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.10-04",
+    "text": "Kalemli bir robot kareli kâğıtta yukarıya bakarak başlıyor. \"ileri\" komutu robotu baktığı yönde 1 birim (bir kare kenarı) ilerletir ve çizgi çizdirir; \"sağa dön\" ve \"sola dön\" komutları robotu bulunduğu yerde çeyrek dönüş kadar kendi sağına ya da soluna döndürür, robot dönerken ilerlemez. Robot \"5 ileri, sağa dön, 2 ileri, sağa dön, 5 ileri, sağa dön, 2 ileri\" kodunu uyguluyor. Çizilen dikdörtgenin çevre uzunluğu kaç birimdir?",
+    "options": [
+      "7 birim",
+      "10 birim",
+      "14 birim",
+      "12 birim"
+    ],
+    "answer": 2,
+    "explanation": "Robot kenarları 5 ve 2 birim olan bir dikdörtgen çizer. Çevresi 5 + 2 + 5 + 2 = 14 birimdir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.10-05",
+    "text": "Kodda her ok, kalemin kareli kâğıtta o yönde 1 birim (bir kare kenarı) çizgi çizdiğini gösterir. Aşağıdaki kodlardan hangisi kapalı bir şekil çizmez (kalem başladığı noktaya geri dönmez)?",
+    "options": [
+      "→ → ↑ ← ← ↓",
+      "↑ ↑ → ↓ ↓ ←",
+      "→ ↑ ↑ ← ↓",
+      "→ → → ↑ ← ← ← ↓"
+    ],
+    "answer": 2,
+    "explanation": "\"→ ↑ ↑ ← ↓\" kodunda 2 yukarı ok varken yalnız 1 aşağı ok vardır. Kalem başladığı noktanın 1 birim yukarısında kalır, şekil kapanmaz.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.10-06",
+    "text": "Kalemli bir robot kareli kâğıtta yukarıya bakarak başlıyor. \"ileri\" komutu robotu baktığı yönde 1 birim (bir kare kenarı) ilerletir ve çizgi çizdirir; \"sağa dön\" ve \"sola dön\" komutları robotu bulunduğu yerde çeyrek dönüş kadar kendi sağına ya da soluna döndürür, robot dönerken ilerlemez. Robot \"2 ileri, sağa dön, 3 ileri, sola dön, 1 ileri\" kodunu uyguluyor. Robot, başladığı noktaya göre nerede durur?",
+    "options": [
+      "3 birim sağda, 3 birim yukarıda",
+      "3 birim sağda, 2 birim yukarıda",
+      "3 birim solda, 3 birim yukarıda",
+      "2 birim sağda, 4 birim yukarıda"
+    ],
+    "answer": 0,
+    "explanation": "Robot önce 2 birim yukarı gider. Sağa dönüp 3 birim sağa gider. Sola dönünce yine yukarı bakar ve 1 birim daha yukarı gider: 3 birim sağda, 2 + 1 = 3 birim yukarıda durur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.10-07",
+    "text": "Kodda her ok, kalemin kareli kâğıtta o yönde 1 birim (bir kare kenarı) çizgi çizdiğini gösterir. Şekildeki sarı şekil, kırmızı \"Başla\" noktasından başlanarak çizilmiştir. Bu şekli çizen kod hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 180\" width=\"260\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"180\" fill=\"#ffffff\"/><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"66\" y1=\"20\" x2=\"66\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"102\" y1=\"20\" x2=\"102\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"138\" y1=\"20\" x2=\"138\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"174\" y1=\"20\" x2=\"174\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"20\" x2=\"210\" y2=\"20\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"56\" x2=\"210\" y2=\"56\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"92\" x2=\"210\" y2=\"92\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"128\" x2=\"210\" y2=\"128\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"164\" x2=\"210\" y2=\"164\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><polygon points=\"66,128 174,128 174,92 102,92 102,56 66,56\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/><circle cx=\"66\" cy=\"128\" r=\"6\" fill=\"#c0392b\"/><text x=\"52\" y=\"146\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"middle\">Başla</text></svg>",
+    "options": [
+      "→ → → ↑ ↑ ← ← ← ↓ ↓",
+      "→ → → ↑ ← ↑ ← ← ↓ ↓",
+      "→ → ↑ ← ← ↓",
+      "→ → → ↑ ← ← ↑ ← ↓ ↓"
+    ],
+    "answer": 3,
+    "explanation": "Başla noktasından 3 birim sağa, 1 birim yukarı, 2 birim sola, 1 birim yukarı, 1 birim sola ve 2 birim aşağı gidilir: → → → ↑ ← ← ↑ ← ↓ ↓.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.10-08",
+    "text": "Kodda her ok, kalemin kareli kâğıtta o yönde 1 birim (bir kare kenarı) çizgi çizdiğini gösterir. Mert bir dikdörtgen çizmek için \"→ → ↑ ↑ ↑ ← ← ?\" kodunu yazdı. Dikdörtgenin tamamlanması için soru işaretinin yerine ne gelmelidir?",
+    "options": [
+      "↓ ↓",
+      "↓ ↓ ↓",
+      "↑ ↑ ↑",
+      "← ← ←"
+    ],
+    "answer": 1,
+    "explanation": "Kalem 3 birim yukarı çıkmıştır. Başladığı noktaya dönmesi için 3 birim aşağı inmesi gerekir: ↓ ↓ ↓.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.10-09",
+    "text": "Kalemli bir robot kareli kâğıtta yukarıya bakarak başlıyor. \"ileri\" komutu robotu baktığı yönde 1 birim (bir kare kenarı) ilerletir ve çizgi çizdirir; \"sağa dön\" ve \"sola dön\" komutları robotu bulunduğu yerde çeyrek dönüş kadar kendi sağına ya da soluna döndürür, robot dönerken ilerlemez. Robot hiç ilerlemeden art arda \"sağa dön, sağa dön, sağa dön\" komutlarını uyguluyor. Robot en sonunda hangi yöne bakar?",
+    "options": [
+      "Sola",
+      "Sağa",
+      "Aşağıya",
+      "Yukarıya"
+    ],
+    "answer": 0,
+    "explanation": "Yukarı bakan robot 1. dönüşte sağa, 2. dönüşte aşağıya, 3. dönüşte sola bakar.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.10-10",
+    "text": "Şekildeki R robotu C4 karesindedir. Robot her okta o yöndeki komşu kareye 1 kare gider. Robot \"↑ ↑ → → → ↓\" kodunu uygularsa hangi karede durur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 186\" width=\"220\" height=\"186\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"186\" fill=\"#ffffff\"/><rect x=\"88\" y=\"114\" width=\"30\" height=\"30\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"28\" y1=\"24\" x2=\"28\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"58\" y1=\"24\" x2=\"58\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"88\" y1=\"24\" x2=\"88\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"118\" y1=\"24\" x2=\"118\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"148\" y1=\"24\" x2=\"148\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"178\" y1=\"24\" x2=\"178\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"208\" y1=\"24\" x2=\"208\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"24\" x2=\"208\" y2=\"24\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"54\" x2=\"208\" y2=\"54\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"84\" x2=\"208\" y2=\"84\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"114\" x2=\"208\" y2=\"114\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"144\" x2=\"208\" y2=\"144\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"174\" x2=\"208\" y2=\"174\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"88\" y=\"114\" width=\"30\" height=\"30\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"103\" y=\"134\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">R</text><text x=\"43\" y=\"17\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"73\" y=\"17\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"103\" y=\"17\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"133\" y=\"17\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"163\" y=\"17\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">E</text><text x=\"193\" y=\"17\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">F</text><text x=\"16\" y=\"44\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"16\" y=\"74\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"16\" y=\"104\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"16\" y=\"134\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"16\" y=\"164\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5</text></svg>",
+    "options": [
+      "F2",
+      "E3",
+      "F3",
+      "F4"
+    ],
+    "answer": 2,
+    "explanation": "C4'ten 2 kare yukarı çıkınca C2, 3 kare sağa gidince F2, 1 kare aşağı inince F3 karesine gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.10-11",
+    "text": "Kalemli bir robot kareli kâğıtta yukarıya bakarak başlıyor. \"ileri\" komutu robotu baktığı yönde 1 birim (bir kare kenarı) ilerletir ve çizgi çizdirir; \"sağa dön\" ve \"sola dön\" komutları robotu bulunduğu yerde çeyrek dönüş kadar kendi sağına ya da soluna döndürür, robot dönerken ilerlemez. Robot \"3 ileri, sağa dön\" komutlarını art arda 4 kez tekrarlıyor. Robot hangi şekli çizer?",
+    "options": [
+      "Kenarı 4 birim olan kare",
+      "Kenarı 3 birim olan kare",
+      "Kenarları 3 ve 4 birim olan dikdörtgen",
+      "Kenarı 3 birim olan eşkenar üçgen"
+    ],
+    "answer": 1,
+    "explanation": "Robot her tekrarda 3 birim ilerleyip sağa döner. 4 tekrarda 4 eşit kenar çizip başladığı yere döner: kenarı 3 birim olan kare.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.10-12",
+    "text": "Kalemli bir robot kareli kâğıtta yukarıya bakarak başlıyor. \"ileri\" komutu robotu baktığı yönde 1 birim (bir kare kenarı) ilerletir ve çizgi çizdirir; \"sağa dön\" ve \"sola dön\" komutları robotu bulunduğu yerde çeyrek dönüş kadar kendi sağına ya da soluna döndürür, robot dönerken ilerlemez. Ege kenarı 2 birim olan bir kare çizmek için şu kodu yazdı: 1) 2 ileri, 2) sağa dön, 3) 2 ileri, 4) sola dön, 5) 2 ileri, 6) sağa dön, 7) 2 ileri. Kodda yalnız bir dönme komutu hatalıdır. Hatalı komut kaçıncı adımdadır?",
+    "options": [
+      "2. adım",
+      "6. adım",
+      "1. adım",
+      "4. adım"
+    ],
+    "answer": 3,
+    "explanation": "Kare çizerken robot hep aynı yöne dönmelidir. 4. adımda \"sola dön\" yazıldığı için robot yine yukarı gider; bu adım \"sağa dön\" olursa kare tamamlanır.",
+    "difficulty": 3
+  }
+]

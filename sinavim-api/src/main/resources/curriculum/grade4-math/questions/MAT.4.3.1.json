@@ -1,0 +1,165 @@
+[
+  {
+    "id": "MAT.4.3.1-01",
+    "text": "Şekilde bir geometrik cismin açınımı verilmiştir. Bütün yüzleri eş karelerden oluşan bu açınım hangi cisme aittir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"240\" height=\"190\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"190\" fill=\"#ffffff\"/><rect x=\"70\" y=\"20\" width=\"50\" height=\"50\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"20\" y=\"70\" width=\"50\" height=\"50\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"70\" width=\"50\" height=\"50\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"120\" y=\"70\" width=\"50\" height=\"50\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"170\" y=\"70\" width=\"50\" height=\"50\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"120\" width=\"50\" height=\"50\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Küp",
+      "Silindir",
+      "Küre",
+      "Üçgen prizma"
+    ],
+    "answer": 0,
+    "explanation": "Açınımda 6 tane eş kare var. Bütün yüzleri eş kare olan cisim küptür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.1-02",
+    "text": "Şekildeki açınım katlandığında hangi geometrik cisim oluşur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#ffffff\"/><rect x=\"37\" y=\"50\" width=\"126\" height=\"70\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"30\" r=\"20\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"140\" r=\"20\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Küre",
+      "Üçgen prizma",
+      "Silindir",
+      "Kare prizma"
+    ],
+    "answer": 2,
+    "explanation": "Açınımda 2 daire ve 1 dikdörtgen var. Dikdörtgen kıvrılıp yan yüzeyi, daireler alt ve üst yüzleri oluşturur; bu cisim silindirdir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.1-03",
+    "text": "Şekilde bir geometrik cismin açınımı verilmiştir. Bu açınım hangi cisme aittir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#ffffff\"/><rect x=\"25\" y=\"60\" width=\"50\" height=\"80\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"75\" y=\"60\" width=\"50\" height=\"80\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"125\" y=\"60\" width=\"50\" height=\"80\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"75,60 125,60 100,16.7\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"75,140 125,140 100,183.3\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Kare prizma",
+      "Küp",
+      "Silindir",
+      "Üçgen prizma"
+    ],
+    "answer": 3,
+    "explanation": "Açınımda 2 üçgen ve 3 dikdörtgen var. Alt ve üst yüzü üçgen olan cisim üçgen prizmadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.1-04",
+    "text": "Bir küpün açınımında kaç tane kare vardır?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Küpün 6 yüzü vardır ve her yüzü karedir. Bu yüzden açınımında 6 kare bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.1-05",
+    "text": "Üçgen prizmanın açınımında kaç üçgen ve kaç dikdörtgen bulunur?",
+    "options": [
+      "3 üçgen, 2 dikdörtgen",
+      "2 üçgen, 3 dikdörtgen",
+      "2 üçgen, 4 dikdörtgen",
+      "1 üçgen, 3 dikdörtgen"
+    ],
+    "answer": 1,
+    "explanation": "Üçgen prizmanın alt ve üst yüzü üçgendir (2 üçgen), yan yüzleri 3 dikdörtgendir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.1-06",
+    "text": "Şekildeki açınım katlanarak bir kutu yapılıyor. Bu kutu hangi geometrik cisim biçimindedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"300\" height=\"170\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"170\" fill=\"#ffffff\"/><rect x=\"15\" y=\"55\" width=\"45\" height=\"60\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"55\" width=\"90\" height=\"60\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"150\" y=\"55\" width=\"45\" height=\"60\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"195\" y=\"55\" width=\"90\" height=\"60\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"10\" width=\"90\" height=\"45\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"115\" width=\"90\" height=\"45\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Küp",
+      "Kare prizma",
+      "Dikdörtgen prizma",
+      "Üçgen prizma"
+    ],
+    "answer": 2,
+    "explanation": "Açınımda 6 dikdörtgen var ve hiçbiri kare değil; karşılıklı yüzler eş. Bu cisim dikdörtgen prizmadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.1-07",
+    "text": "Şekilde bir kare prizmanın açınımı verilmiştir. Bu açınımda kaç kare ve kaç dikdörtgen vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 190\" width=\"200\" height=\"190\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"190\" fill=\"#ffffff\"/><rect x=\"20\" y=\"55\" width=\"40\" height=\"70\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"55\" width=\"40\" height=\"70\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"100\" y=\"55\" width=\"40\" height=\"70\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"140\" y=\"55\" width=\"40\" height=\"70\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"15\" width=\"40\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"125\" width=\"40\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "4 kare, 2 dikdörtgen",
+      "6 kare",
+      "2 kare, 3 dikdörtgen",
+      "2 kare, 4 dikdörtgen"
+    ],
+    "answer": 3,
+    "explanation": "Açınımın alt ve üst yüzleri 2 kare, yan yüzleri ise 4 dikdörtgendir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.1-08",
+    "text": "Bir silindirin açınımında hangi şekiller bulunur?",
+    "options": [
+      "2 daire ve 1 dikdörtgen",
+      "1 daire ve 2 dikdörtgen",
+      "2 daire ve 2 dikdörtgen",
+      "2 üçgen ve 1 dikdörtgen"
+    ],
+    "answer": 0,
+    "explanation": "Silindirin alt ve üst yüzleri 2 dairedir. Yan yüzeyi açıldığında 1 dikdörtgen olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.1-09",
+    "text": "Mert bir üçgen prizmanın açınımını çizecek. Açınımda toplam kaç yüz çizmelidir?",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Üçgen prizmanın 2 üçgen ve 3 dikdörtgen yüzü vardır. 2 + 3 = 5 yüz çizmelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.1-10",
+    "text": "Aşağıdaki açınımlardan hangisi katlandığında bir küp oluşur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"210\" fill=\"#ffffff\"/><text x=\"14\" y=\"22\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">A)</text><rect x=\"45\" y=\"20\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"63\" y=\"20\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"81\" y=\"20\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"45\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"63\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"81\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"194\" y=\"22\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">B)</text><rect x=\"225\" y=\"20\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"225\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"243\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"261\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"279\" y=\"38\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"279\" y=\"56\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"14\" y=\"127\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">C)</text><rect x=\"81\" y=\"125\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"45\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"63\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"81\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"99\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"117\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"194\" y=\"127\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">D)</text><rect x=\"225\" y=\"125\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"243\" y=\"125\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"225\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"243\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"261\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"279\" y=\"143\" width=\"18\" height=\"18\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "B açınımında 4 kare yan yana, birer kare de üstte ve altta; katlanınca küp olur. A ve D'de dörtlü kare blok olduğu için, C'de ise 5 kare yan yana olduğu için yüzler üst üste biner.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.1-11",
+    "text": "Şekildeki küp açınımı katlanarak küp yapılıyor. 3 numaralı yüzün karşısına hangi numaralı yüz gelir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"240\" height=\"190\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"190\" fill=\"#ffffff\"/><rect x=\"70\" y=\"20\" width=\"50\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"20\" y=\"70\" width=\"50\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"70\" width=\"50\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"120\" y=\"70\" width=\"50\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"170\" y=\"70\" width=\"50\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"120\" width=\"50\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"95\" y=\"51\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"45\" y=\"101\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"95\" y=\"101\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"145\" y=\"101\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"195\" y=\"101\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"95\" y=\"151\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6</text></svg>",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "3 numaralı yüzün çevresindeki 1, 2, 4 ve 6 ona komşu olur. Sıradaki 4'ten sonra gelen 5 numaralı yüz katlanınca 3'ün karşısına gelir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.1-12",
+    "text": "Ayşe dikdörtgen prizma biçimindeki bir kutuyu açarak açınımını elde etti. Açınımda kaç dikdörtgen vardır ve bunlar kaç çift eş yüz oluşturur?",
+    "options": [
+      "6 dikdörtgen, 2 çift",
+      "4 dikdörtgen, 2 çift",
+      "8 dikdörtgen, 4 çift",
+      "6 dikdörtgen, 3 çift"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgen prizmanın 6 yüzü vardır. Alt-üst, ön-arka ve sağ-sol yüzleri eştir; bu da 3 çift eder.",
+    "difficulty": 3
+  }
+]

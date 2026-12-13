@@ -1,0 +1,165 @@
+[
+  {
+    "id": "MAT.4.3.6-01",
+    "text": "Şekildeki açı, yanında verilen birim açı kullanılarak ölçülmüştür. Açı kaç birim açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"300\" height=\"170\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"170\" fill=\"#ffffff\"/><path d=\"M 30 140 L 140 140 A 110 110 0 0 0 129.7 93.5 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 30 140 L 129.7 93.5 A 110 110 0 0 0 100.7 55.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 30 140 L 100.7 55.7 A 110 110 0 0 0 58.5 33.7 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"30\" y1=\"140\" x2=\"154\" y2=\"140\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"140\" x2=\"62.1\" y2=\"20.2\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"140\" r=\"3\" fill=\"#333333\"/><g><path d=\"M 210 140 L 270 140 A 60 60 0 0 0 264.4 114.6 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1\"/></g><text x=\"244\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"middle\">birim açı</text></svg>",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Açının içine birim açılar boşluk kalmadan yerleştirilmiş. Renkli dilimleri sayarız: 3 birim açı.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.6-02",
+    "text": "Deniz'in açık yelpazesi şekildeki gibi eş dilimlerden oluşuyor. Her dilim bir birim açı ise yelpazenin açısı kaç birim açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"260\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" fill=\"#ffffff\"/><path d=\"M 130 145 L 242.8 104 A 120 120 0 0 0 221.9 67.9 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 130 145 L 221.9 67.9 A 120 120 0 0 0 190 41.1 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 130 145 L 190 41.1 A 120 120 0 0 0 150.8 26.8 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 130 145 L 150.8 26.8 A 120 120 0 0 0 109.2 26.8 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 130 145 L 109.2 26.8 A 120 120 0 0 0 70 41.1 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 130 145 L 70 41.1 A 120 120 0 0 0 38.1 67.9 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 130 145 L 38.1 67.9 A 120 120 0 0 0 17.2 104 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"130\" y1=\"145\" x2=\"255.9\" y2=\"99.2\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"145\" x2=\"4.1\" y2=\"99.2\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"145\" r=\"3\" fill=\"#333333\"/></svg>",
+    "options": [
+      "14",
+      "8",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Yelpazedeki eş dilimleri tek tek sayarız. 7 dilim olduğu için açı 7 birim açıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.6-03",
+    "text": "A ve B açıları aynı birim açıyla ölçülmüştür. Buna göre hangisi doğrudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 160\" width=\"340\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"160\" fill=\"#ffffff\"/><path d=\"M 20 130 L 120 130 A 100 100 0 0 0 114 95.8 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 20 130 L 114 95.8 A 100 100 0 0 0 96.6 65.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 20 130 L 96.6 65.7 A 100 100 0 0 0 70 43.4 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 20 130 L 70 43.4 A 100 100 0 0 0 37.4 31.5 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"20\" y1=\"130\" x2=\"134\" y2=\"130\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"130\" x2=\"39.8\" y2=\"17.7\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"130\" r=\"3\" fill=\"#333333\"/><text x=\"70\" y=\"152\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><path d=\"M 200 130 L 300 130 A 100 100 0 0 0 294 95.8 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 200 130 L 294 95.8 A 100 100 0 0 0 276.6 65.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 200 130 L 276.6 65.7 A 100 100 0 0 0 250 43.4 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 200 130 L 250 43.4 A 100 100 0 0 0 217.4 31.5 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 200 130 L 217.4 31.5 A 100 100 0 0 0 182.6 31.5 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 200 130 L 182.6 31.5 A 100 100 0 0 0 150 43.4 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"200\" y1=\"130\" x2=\"314\" y2=\"130\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"130\" x2=\"143\" y2=\"31.3\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"130\" r=\"3\" fill=\"#333333\"/><text x=\"250\" y=\"152\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text></svg>",
+    "options": [
+      "B, A'dan 2 birim açı büyüktür.",
+      "A, B'den 2 birim açı büyüktür.",
+      "B, A'dan 1 birim açı büyüktür.",
+      "İki açı eşittir."
+    ],
+    "answer": 0,
+    "explanation": "A açısı 4, B açısı 6 birim açıdır. 6 − 4 = 2 olduğu için B, A'dan 2 birim açı büyüktür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.6-04",
+    "text": "Elif bir açıyı küçük kamalarla ölçüp 6 birim açı buldu. Büyük kama, 2 küçük kamanın yan yana konmasıyla oluşan açıya eşittir. Elif aynı açıyı büyük kamalarla ölçerse kaç birim açı bulur?",
+    "options": [
+      "12",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Her büyük kama 2 küçük kamanın yerini tutar. 6 küçük kamayı 2'şer gruplarsak 3 grup olur, yani 3 büyük kama.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.6-05",
+    "text": "Ali ve Deniz aynı açıyı farklı birim açılarla ölçtü. Ali 4 birim açı, Deniz 8 birim açı buldu. Buna göre hangisi doğrudur?",
+    "options": [
+      "Ali'nin birim açısı daha küçüktür.",
+      "Deniz yanlış ölçmüştür.",
+      "Deniz'in ölçtüğü açı daha büyüktür.",
+      "Deniz'in birim açısı daha küçüktür."
+    ],
+    "answer": 3,
+    "explanation": "İkisi de aynı açıyı ölçtü. Daha küçük birimle ölçen kişi daha fazla birim sayar. Deniz 8 bulduğu için onun birim açısı daha küçüktür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.6-06",
+    "text": "Sınıftaki öğrenciler aynı açıyı farklı birim açılarla ölçünce farklı sonuçlar buldu. Herkesin aynı sonucu bulması için ne yapılmalıdır?",
+    "options": [
+      "Herkes aynı birim açıyı kullanmalıdır.",
+      "Herkes kendi birim açısını kullanmalıdır.",
+      "Açı daha büyük çizilmelidir.",
+      "Bulunan sonuçlar toplanmalıdır."
+    ],
+    "answer": 0,
+    "explanation": "Farklı birimler farklı sonuç verir. Herkes aynı birim açıyı kullanırsa aynı sonuç bulunur; bu yüzden ortak (standart) bir birim gerekir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.6-07",
+    "text": "Bir kâğıdın köşesindeki dik açı, şekildeki gibi 3 birim açıyla tam olarak kaplanıyor. Buna göre yarım dönüşlük açı kaç birim açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 170\" width=\"200\" height=\"170\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"170\" fill=\"#ffffff\"/><path d=\"M 40 145 L 150 145 A 110 110 0 0 0 135.3 90 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 40 145 L 135.3 90 A 110 110 0 0 0 95 49.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 40 145 L 95 49.7 A 110 110 0 0 0 40 35 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"40\" y1=\"145\" x2=\"164\" y2=\"145\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"145\" x2=\"40\" y2=\"21\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"145\" r=\"3\" fill=\"#333333\"/><polyline points=\"54,145 54,131 40,131\" fill=\"none\" stroke=\"#333333\" stroke-width=\"1.5\"/></svg>",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Dik açı çeyrek dönüştür. Yarım dönüş iki çeyrek dönüş eder: 3 + 3 = 6 birim açı.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.6-08",
+    "text": "Şekildeki pizza 8 eş dilime bölünmüştür. Bir dilimin pizzanın ortasında oluşturduğu açı birim açı olarak alınırsa çeyrek dönüş kaç birim açı olur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#ffffff\"/><path d=\"M 100 100 L 180 100 A 80 80 0 0 0 156.6 43.4 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 156.6 43.4 A 80 80 0 0 0 100 20 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 100 20 A 80 80 0 0 0 43.4 43.4 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 43.4 43.4 A 80 80 0 0 0 20 100 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 20 100 A 80 80 0 0 0 43.4 156.6 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 43.4 156.6 A 80 80 0 0 0 100 180 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 100 180 A 80 80 0 0 0 156.6 156.6 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 100 100 L 156.6 156.6 A 80 80 0 0 0 180 100 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"100\" cy=\"100\" r=\"3\" fill=\"#333333\"/></svg>",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Pizzanın ortasındaki tam dönüş 8 birim açıdır. Yarım dönüş 4, çeyrek dönüş ise 2 birim açı eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.6-09",
+    "text": "Can bir açıyı ölçerken birim açıları üst üste bindirerek yerleştirdi ve açıyı 5 birim açı buldu. Birim açıları boşluk bırakmadan ve üst üste bindirmeden yerleştirseydi sonuç nasıl olurdu?",
+    "options": [
+      "5'ten fazla olurdu.",
+      "Yine 5 olurdu.",
+      "10 olurdu.",
+      "5'ten az olurdu."
+    ],
+    "answer": 3,
+    "explanation": "Üst üste binen birimler açının daha az bir kısmını kaplar, bu yüzden fazladan birim sayılır. Doğru yerleştirince daha az birim gerekir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.6-10",
+    "text": "Şekildeki açılar aynı birim açıyla ölçülmüştür. Hangi açı 4 birim açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 135\" width=\"350\" height=\"135\"><rect x=\"0\" y=\"0\" width=\"350\" height=\"135\" fill=\"#ffffff\"/><path d=\"M 12 100 L 70 100 A 58 58 0 0 0 66.5 80.2 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 12 100 L 66.5 80.2 A 58 58 0 0 0 56.4 62.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 12 100 L 56.4 62.7 A 58 58 0 0 0 41 49.8 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"12\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"100\" x2=\"48\" y2=\"37.6\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"100\" r=\"3\" fill=\"#333333\"/><text x=\"48\" y=\"125\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><path d=\"M 97 100 L 155 100 A 58 58 0 0 0 151.5 80.2 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 97 100 L 151.5 80.2 A 58 58 0 0 0 141.4 62.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 97 100 L 141.4 62.7 A 58 58 0 0 0 126 49.8 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 97 100 L 126 49.8 A 58 58 0 0 0 107.1 42.9 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 97 100 L 107.1 42.9 A 58 58 0 0 0 86.9 42.9 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"97\" y1=\"100\" x2=\"169\" y2=\"100\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"97\" y1=\"100\" x2=\"84.5\" y2=\"29.1\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"97\" cy=\"100\" r=\"3\" fill=\"#333333\"/><text x=\"133\" y=\"125\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><path d=\"M 182 100 L 240 100 A 58 58 0 0 0 236.5 80.2 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 182 100 L 236.5 80.2 A 58 58 0 0 0 226.4 62.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 182 100 L 226.4 62.7 A 58 58 0 0 0 211 49.8 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 182 100 L 211 49.8 A 58 58 0 0 0 192.1 42.9 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"182\" y1=\"100\" x2=\"254\" y2=\"100\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"182\" y1=\"100\" x2=\"194.5\" y2=\"29.1\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"182\" cy=\"100\" r=\"3\" fill=\"#333333\"/><text x=\"218\" y=\"125\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><path d=\"M 267 100 L 325 100 A 58 58 0 0 0 321.5 80.2 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M 267 100 L 321.5 80.2 A 58 58 0 0 0 311.4 62.7 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"267\" y1=\"100\" x2=\"339\" y2=\"100\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"267\" y1=\"100\" x2=\"322.2\" y2=\"53.7\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"267\" cy=\"100\" r=\"3\" fill=\"#333333\"/><text x=\"303\" y=\"125\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Her açıdaki dilimleri sayarız: A'da 3, B'de 5, C'de 4, D'de 2 dilim var. 4 birim açı olan C'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.6-11",
+    "text": "Mavi açı 2 birim açı, sarı açı 3 birim açıdır. Bu iki açı, birer kolları üst üste gelecek biçimde yan yana konuyor. Oluşan büyük açı kaç birim açıdır?",
+    "options": [
+      "6",
+      "1",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Yan yana konan açılar birleşir. 2 + 3 = 5 birim açı olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.6-12",
+    "text": "Zeynep bir açıyı olabildiğince az sayıda birim açıyla ölçmek istiyor. Şekildeki birim açılardan hangisini seçmelidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 130\" width=\"350\" height=\"130\"><rect x=\"0\" y=\"0\" width=\"350\" height=\"130\" fill=\"#ffffff\"/><path d=\"M 15 95 L 80 95 A 65 65 0 0 0 77.8 78.2 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"47\" y=\"120\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><path d=\"M 100 95 L 165 95 A 65 65 0 0 0 156.3 62.5 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"132\" y=\"120\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><path d=\"M 185 95 L 250 95 A 65 65 0 0 0 231 49 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"217\" y=\"120\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><path d=\"M 270 95 L 335 95 A 65 65 0 0 0 331.1 72.8 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"302\" y=\"120\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Birim açı ne kadar büyükse açıyı kaplamak için o kadar az birim gerekir. En büyük birim açı C'dir.",
+    "difficulty": 2
+  }
+]

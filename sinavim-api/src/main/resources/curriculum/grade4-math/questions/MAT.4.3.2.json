@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MAT.4.3.2-01",
+    "text": "Bir üçgenin kaç kenarı ve kaç köşesi vardır?",
+    "options": [
+      "3 kenar, 3 köşe",
+      "3 kenar, 4 köşe",
+      "4 kenar, 3 köşe",
+      "4 kenar, 4 köşe"
+    ],
+    "answer": 0,
+    "explanation": "Üçgenin 3 kenarı ve 3 köşesi vardır; adındaki \"üç\" de bunu anlatır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.2-02",
+    "text": "Şekildeki üçgen kenar uzunluklarına göre hangi tür üçgendir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" fill=\"#ffffff\"/><polygon points=\"120,160 240,160 180,56.1\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"229.1\" y=\"102\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><text x=\"130.9\" y=\"102\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><text x=\"180\" y=\"187\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text></svg>",
+    "options": [
+      "İkizkenar üçgen",
+      "Eşkenar üçgen",
+      "Çeşitkenar üçgen",
+      "Dikdörtgen"
+    ],
+    "answer": 1,
+    "explanation": "Üç kenarın üçü de 5 cm, yani bütün kenarlar eşit. Bu bir eşkenar üçgendir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.2-03",
+    "text": "Kenar uzunlukları 7 cm, 4 cm ve 7 cm olan bir üçgen, kenarlarına göre hangi tür üçgendir?",
+    "options": [
+      "Eşkenar üçgen",
+      "Çeşitkenar üçgen",
+      "Kare",
+      "İkizkenar üçgen"
+    ],
+    "answer": 3,
+    "explanation": "İki kenarı 7 cm ile eşit, üçüncü kenarı farklı. İki kenarı eşit olan üçgen ikizkenar üçgendir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.2-04",
+    "text": "Bir eşkenar üçgenin bir kenarı 9 cm'dir. Diğer iki kenarının uzunlukları kaçar santimetredir?",
+    "options": [
+      "9 cm ve 9 cm",
+      "9 cm ve 18 cm",
+      "3 cm ve 3 cm",
+      "4 cm ve 5 cm"
+    ],
+    "answer": 0,
+    "explanation": "Eşkenar üçgenin bütün kenarları eşittir. Diğer iki kenar da 9'ar cm'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.2-05",
+    "text": "Kenar uzunlukları aşağıdaki gibi olan üçgenlerden hangisi çeşitkenar üçgendir?",
+    "options": [
+      "6 cm, 6 cm, 6 cm",
+      "5 cm, 6 cm, 8 cm",
+      "4 cm, 7 cm, 7 cm",
+      "5 cm, 8 cm, 5 cm"
+    ],
+    "answer": 1,
+    "explanation": "Çeşitkenar üçgenin üç kenarı da birbirinden farklıdır. Yalnızca 5 cm, 6 cm, 8 cm'de bütün kenarlar farklıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.2-06",
+    "text": "Aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Her dikdörtgen bir karedir.",
+      "Dikdörtgenin bütün kenarları her zaman eşittir.",
+      "Her kare bir dikdörtgendir.",
+      "Karenin karşılıklı kenarları eşit değildir."
+    ],
+    "answer": 2,
+    "explanation": "Karenin 4 köşesi dik ve karşılıklı kenarları eşittir; bu yüzden her kare bir dikdörtgendir. Ama her dikdörtgenin 4 kenarı eşit olmadığı için her dikdörtgen kare değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.2-07",
+    "text": "4 karenin ve 3 üçgenin köşe sayılarının toplamı kaçtır?",
+    "options": [
+      "21",
+      "28",
+      "7",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "4 karede 4 × 4 = 16 köşe, 3 üçgende 3 × 3 = 9 köşe vardır. 16 + 9 = 25 eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.2-08",
+    "text": "Karenin dikdörtgenden farkı aşağıdakilerden hangisidir?",
+    "options": [
+      "Karenin bütün kenarları eşittir.",
+      "Karenin köşe sayısı daha fazladır.",
+      "Karenin kenar sayısı daha azdır.",
+      "Karenin köşeleri dik değildir."
+    ],
+    "answer": 0,
+    "explanation": "Kare ile dikdörtgenin 4 kenarı ve 4 dik köşesi vardır. Fark şudur: karenin 4 kenarı da eşittir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.2-09",
+    "text": "Şekildeki üçgenlerden hangisi ikizkenar üçgendir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 272\" width=\"360\" height=\"272\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"272\" fill=\"#ffffff\"/><text x=\"12\" y=\"22\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">A)</text><polygon points=\"62.5,105 127.5,105 78.1,28.6\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"118.8\" y=\"56.7\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">7 cm</text><text x=\"52\" y=\"59.6\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6 cm</text><text x=\"99.8\" y=\"131.5\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><text x=\"192\" y=\"22\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">B)</text><polygon points=\"249,105 301,105 229.5,29.5\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"273.9\" y=\"52\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">8 cm</text><text x=\"220.5\" y=\"60.8\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6 cm</text><text x=\"286.4\" y=\"128.8\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4 cm</text><text x=\"12\" y=\"152\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">C)</text><polygon points=\"75.5,235 114.5,235 95,159.5\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"118.2\" y=\"184.8\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6 cm</text><text x=\"71.8\" y=\"184.8\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6 cm</text><text x=\"95\" y=\"262\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3 cm</text><text x=\"192\" y=\"152\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"start\" font-weight=\"bold\">D)</text><polygon points=\"229.5,235 320.5,235 283.4,198.6\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"323.3\" y=\"216.4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4 cm</text><text x=\"235.3\" y=\"215.8\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><text x=\"270.1\" y=\"261.4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">7 cm</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "C üçgeninin iki kenarı 6 cm ile eşit, üçüncüsü 3 cm. İki kenarı eşit olduğu için C ikizkenar üçgendir; diğerlerinin bütün kenarları farklıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.2-10",
+    "text": "Şekildeki dikdörtgenin içine iki köşegen çizilmiştir. Şekilde toplam kaç üçgen vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"180\" fill=\"#ffffff\"/><rect x=\"60\" y=\"30\" width=\"200\" height=\"120\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"60\" y1=\"30\" x2=\"260\" y2=\"150\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"260\" y1=\"30\" x2=\"60\" y2=\"150\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Köşegenler 4 küçük üçgen oluşturur. Her köşegen dikdörtgeni 2 büyük üçgene de ayırır: 2 + 2 = 4 büyük üçgen. 4 + 4 = 8 üçgen eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.2-11",
+    "text": "Şekil bir kare ile bir üçgen birleştirilerek yapılmıştır. Şeklin dış sınırında kaç köşe vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 210\" width=\"300\" height=\"210\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"210\" fill=\"#ffffff\"/><rect x=\"100\" y=\"90\" width=\"100\" height=\"100\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"100,90 200,90 150,30\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Dış sınırda karenin alttaki 2 köşesi, kare ile üçgenin birleştiği 2 köşe ve üçgenin tepesi vardır: 2 + 2 + 1 = 5 köşe.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.2-12",
+    "text": "Mert 26 çubuğun hepsini kullanarak birbirinden ayrı 2 kare ve birkaç üçgen yaptı. Her kenar için bir çubuk kullandığına göre Mert kaç üçgen yaptı?",
+    "options": [
+      "8",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "2 kare için 2 × 4 = 8 çubuk gerekir. 26 − 8 = 18 çubuk kalır; her üçgen 3 çubuk ister: 18 ÷ 3 = 6 üçgen.",
+    "difficulty": 3
+  }
+]

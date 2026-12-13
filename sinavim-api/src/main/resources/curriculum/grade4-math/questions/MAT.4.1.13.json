@@ -1,0 +1,159 @@
+[
+  {
+    "id": "MAT.4.1.13-01",
+    "text": "3 m kaç santimetredir?",
+    "options": [
+      "30 cm",
+      "300 cm",
+      "3000 cm",
+      "3 cm"
+    ],
+    "answer": 1,
+    "explanation": "1 m = 100 cm olduğundan 3 m = 100 + 100 + 100 = 300 cm eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.13-02",
+    "text": "5 kg kaç gramdır?",
+    "options": [
+      "500 g",
+      "50 g",
+      "5000 g",
+      "50 000 g"
+    ],
+    "answer": 2,
+    "explanation": "1 kg = 1000 g olduğundan 5 kg = 5 tane 1000 g = 5000 g eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.13-03",
+    "text": "8 cm kaç milimetredir?",
+    "options": [
+      "80 mm",
+      "800 mm",
+      "8 mm",
+      "18 mm"
+    ],
+    "answer": 0,
+    "explanation": "1 cm = 10 mm olduğundan 8 cm = 8 tane 10 mm = 80 mm eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.13-04",
+    "text": "4000 kg kaç tondur?",
+    "options": [
+      "40 ton",
+      "400 ton",
+      "4000 ton",
+      "4 ton"
+    ],
+    "answer": 3,
+    "explanation": "1 ton = 1000 kg'dır. 4000 kg içinde 4 tane 1000 kg vardır, yani 4 ton eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.13-05",
+    "text": "2 km 350 m kaç metredir?",
+    "options": [
+      "2350 m",
+      "235 m",
+      "23 500 m",
+      "2035 m"
+    ],
+    "answer": 0,
+    "explanation": "2 km = 2000 m eder. 2000 m + 350 m = 2350 m olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.13-06",
+    "text": "6 m 8 cm kaç santimetredir?",
+    "options": [
+      "68 cm",
+      "680 cm",
+      "608 cm",
+      "6008 cm"
+    ],
+    "answer": 2,
+    "explanation": "6 m = 600 cm eder. 600 cm + 8 cm = 608 cm olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.13-07",
+    "text": "Bir kamyon 3 ton 250 kg yük taşıyor. Kamyonun taşıdığı yük kaç kilogramdır?",
+    "options": [
+      "3025 kg",
+      "3250 kg",
+      "32 500 kg",
+      "325 kg"
+    ],
+    "answer": 1,
+    "explanation": "3 ton = 3000 kg eder. 3000 kg + 250 kg = 3250 kg olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.13-08",
+    "text": "Şekilde kalemin boyu cetvelle ölçülmektedir. Kalemin boyu kaç milimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 130\" width=\"350\" height=\"130\"><rect x=\"20\" y=\"20\" width=\"222\" height=\"22\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"55\" width=\"330\" height=\"60\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"55\" x2=\"20\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"20\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">0</text><line x1=\"23\" y1=\"55\" x2=\"23\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"26\" y1=\"55\" x2=\"26\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"29\" y1=\"55\" x2=\"29\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"32\" y1=\"55\" x2=\"32\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"35\" y1=\"55\" x2=\"35\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"38\" y1=\"55\" x2=\"38\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"41\" y1=\"55\" x2=\"41\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"44\" y1=\"55\" x2=\"44\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"47\" y1=\"55\" x2=\"47\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"50\" y1=\"55\" x2=\"50\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"50\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">1</text><line x1=\"53\" y1=\"55\" x2=\"53\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"56\" y1=\"55\" x2=\"56\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"59\" y1=\"55\" x2=\"59\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"62\" y1=\"55\" x2=\"62\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"65\" y1=\"55\" x2=\"65\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"68\" y1=\"55\" x2=\"68\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"71\" y1=\"55\" x2=\"71\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"74\" y1=\"55\" x2=\"74\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"77\" y1=\"55\" x2=\"77\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"80\" y1=\"55\" x2=\"80\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"80\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">2</text><line x1=\"83\" y1=\"55\" x2=\"83\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"86\" y1=\"55\" x2=\"86\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"89\" y1=\"55\" x2=\"89\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"92\" y1=\"55\" x2=\"92\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"95\" y1=\"55\" x2=\"95\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"98\" y1=\"55\" x2=\"98\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"101\" y1=\"55\" x2=\"101\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"104\" y1=\"55\" x2=\"104\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"107\" y1=\"55\" x2=\"107\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"110\" y1=\"55\" x2=\"110\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"110\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">3</text><line x1=\"113\" y1=\"55\" x2=\"113\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"116\" y1=\"55\" x2=\"116\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"119\" y1=\"55\" x2=\"119\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"122\" y1=\"55\" x2=\"122\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"125\" y1=\"55\" x2=\"125\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"128\" y1=\"55\" x2=\"128\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"131\" y1=\"55\" x2=\"131\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"134\" y1=\"55\" x2=\"134\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"137\" y1=\"55\" x2=\"137\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"140\" y1=\"55\" x2=\"140\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"140\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">4</text><line x1=\"143\" y1=\"55\" x2=\"143\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"146\" y1=\"55\" x2=\"146\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"149\" y1=\"55\" x2=\"149\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"152\" y1=\"55\" x2=\"152\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"155\" y1=\"55\" x2=\"155\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"158\" y1=\"55\" x2=\"158\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"161\" y1=\"55\" x2=\"161\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"164\" y1=\"55\" x2=\"164\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"167\" y1=\"55\" x2=\"167\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"170\" y1=\"55\" x2=\"170\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"170\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">5</text><line x1=\"173\" y1=\"55\" x2=\"173\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"176\" y1=\"55\" x2=\"176\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"179\" y1=\"55\" x2=\"179\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"182\" y1=\"55\" x2=\"182\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"185\" y1=\"55\" x2=\"185\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"188\" y1=\"55\" x2=\"188\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"191\" y1=\"55\" x2=\"191\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"194\" y1=\"55\" x2=\"194\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"197\" y1=\"55\" x2=\"197\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"200\" y1=\"55\" x2=\"200\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"200\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">6</text><line x1=\"203\" y1=\"55\" x2=\"203\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"206\" y1=\"55\" x2=\"206\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"209\" y1=\"55\" x2=\"209\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"212\" y1=\"55\" x2=\"212\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"215\" y1=\"55\" x2=\"215\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"218\" y1=\"55\" x2=\"218\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"221\" y1=\"55\" x2=\"221\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"224\" y1=\"55\" x2=\"224\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"227\" y1=\"55\" x2=\"227\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"230\" y1=\"55\" x2=\"230\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"230\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">7</text><line x1=\"233\" y1=\"55\" x2=\"233\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"236\" y1=\"55\" x2=\"236\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"239\" y1=\"55\" x2=\"239\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"242\" y1=\"55\" x2=\"242\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"245\" y1=\"55\" x2=\"245\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"248\" y1=\"55\" x2=\"248\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"251\" y1=\"55\" x2=\"251\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"254\" y1=\"55\" x2=\"254\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"257\" y1=\"55\" x2=\"257\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"260\" y1=\"55\" x2=\"260\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"260\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">8</text><line x1=\"263\" y1=\"55\" x2=\"263\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"266\" y1=\"55\" x2=\"266\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"269\" y1=\"55\" x2=\"269\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"272\" y1=\"55\" x2=\"272\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"275\" y1=\"55\" x2=\"275\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"278\" y1=\"55\" x2=\"278\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"281\" y1=\"55\" x2=\"281\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"284\" y1=\"55\" x2=\"284\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"287\" y1=\"55\" x2=\"287\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"290\" y1=\"55\" x2=\"290\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"290\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">9</text><line x1=\"293\" y1=\"55\" x2=\"293\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"296\" y1=\"55\" x2=\"296\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"299\" y1=\"55\" x2=\"299\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"302\" y1=\"55\" x2=\"302\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"305\" y1=\"55\" x2=\"305\" y2=\"67\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"308\" y1=\"55\" x2=\"308\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"311\" y1=\"55\" x2=\"311\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"314\" y1=\"55\" x2=\"314\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"317\" y1=\"55\" x2=\"317\" y2=\"62\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"320\" y1=\"55\" x2=\"320\" y2=\"73\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"320\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">10</text><text x=\"175\" y=\"108\" font-family=\"sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#333333\">cm</text></svg>",
+    "options": [
+      "74 mm",
+      "7 mm",
+      "704 mm",
+      "740 mm"
+    ],
+    "answer": 0,
+    "explanation": "Kalem 7 cm'yi 4 mm geçiyor. 7 cm = 70 mm olduğundan 70 + 4 = 74 mm eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.13-09",
+    "text": "Aşağıdaki uzunluklardan hangisi en uzundur?",
+    "options": [
+      "1 km 50 m",
+      "1 km 5 m",
+      "1 km 450 m",
+      "1500 m"
+    ],
+    "answer": 3,
+    "explanation": "Hepsini metreye çeviririz: 1 km 50 m = 1050 m, 1 km 5 m = 1005 m, 1 km 450 m = 1450 m. En uzunu 1500 m'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.13-10",
+    "text": "Elif'in 2 kg 300 g elması ve 1 kg 900 g armudu vardır. Elif'in toplam kaç gram meyvesi vardır?",
+    "options": [
+      "3200 g",
+      "4200 g",
+      "4020 g",
+      "4100 g"
+    ],
+    "answer": 1,
+    "explanation": "2 kg 300 g = 2300 g, 1 kg 900 g = 1900 g eder. 2300 + 1900 = 4200 g olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.13-11",
+    "text": "5 m uzunluğundaki bir ipten 1 m 75 cm kesildi. Geriye kalan ip kaç santimetredir?",
+    "options": [
+      "425 cm",
+      "375 cm",
+      "325 cm",
+      "335 cm"
+    ],
+    "answer": 2,
+    "explanation": "5 m = 500 cm, 1 m 75 cm = 175 cm eder. 500 − 175 = 325 cm kalır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.13-12",
+    "text": "Can'ın evi ile okulu arası 1 km 200 m'dir. Can bir günde evden okula gidip okuldan eve dönüyor. Can bir günde kaç metre yol yürür?",
+    "options": [
+      "1400 m",
+      "2200 m",
+      "1200 m",
+      "2400 m"
+    ],
+    "answer": 3,
+    "explanation": "1 km 200 m = 1200 m eder. Gidiş ve dönüş için 1200 + 1200 = 2400 m yürür.",
+    "difficulty": 3
+  }
+]

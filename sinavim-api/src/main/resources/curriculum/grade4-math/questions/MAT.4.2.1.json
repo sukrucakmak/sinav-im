@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.4.2.1-01",
+    "text": "380 + 200 işleminin sonucunu zihinden bulunuz.",
+    "options": [
+      "680",
+      "5800",
+      "580",
+      "582"
+    ],
+    "answer": 2,
+    "explanation": "380'in yüzlüklerine 2 yüzlük ekleriz: 3 yüzlük + 2 yüzlük = 5 yüzlük. Sonuç 580 olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.1-02",
+    "text": "760 − 300 işleminin sonucunu zihinden bulunuz.",
+    "options": [
+      "460",
+      "1060",
+      "360",
+      "463"
+    ],
+    "answer": 0,
+    "explanation": "7 yüzlükten 3 yüzlük çıkarırız, 4 yüzlük kalır. Sonuç 460 olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.1-03",
+    "text": "Deniz 48 + 25 işlemini zihinden yapmak için önce 48'i 50'ye tamamlıyor. Deniz 48'e kaç eklemelidir?",
+    "options": [
+      "8",
+      "2",
+      "12",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "48'den 50'ye ulaşmak için 2 eklemek gerekir: 48 + 2 = 50.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.1-04",
+    "text": "99 sayısını 100'e tamamlayarak 99 + 46 işleminin sonucunu bulunuz.",
+    "options": [
+      "146",
+      "144",
+      "135",
+      "145"
+    ],
+    "answer": 3,
+    "explanation": "99 + 1 = 100 olur. 46'dan 1 aldığımız için 45 kalır. 100 + 45 = 145 olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.1-05",
+    "text": "Elif 67 + 28 işlemini zihinden 67 + 30 − 2 olarak hesaplıyor. Elif'in bulacağı sonuç kaçtır?",
+    "options": [
+      "95",
+      "99",
+      "97",
+      "85"
+    ],
+    "answer": 0,
+    "explanation": "67 + 30 = 97 olur. 28 yerine 30 eklediğimiz için 2 çıkarırız: 97 − 2 = 95.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.1-06",
+    "text": "Aşağıdakilerden hangisi 356 + 230 işlemini zihinden yapmanın doğru bir yoludur?",
+    "options": [
+      "356 + 200 + 3",
+      "356 + 20 + 30",
+      "300 + 200 + 56 + 3",
+      "356 + 200 + 30"
+    ],
+    "answer": 3,
+    "explanation": "230 sayısını 200 ve 30 olarak ayırırız. Önce 200, sonra 30 ekleriz: 356 + 200 + 30 = 586.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.1-07",
+    "text": "Mert 82 − 19 işlemini zihinden yapmak için önce 82'den 20 çıkardı. Doğru sonucu bulmak için bundan sonra ne yapmalıdır?",
+    "options": [
+      "1 eklemeli",
+      "1 çıkarmalı",
+      "19 eklemeli",
+      "2 eklemeli"
+    ],
+    "answer": 0,
+    "explanation": "19 yerine 20 çıkardığı için 1 fazla çıkarmıştır. Bu yüzden 1 eklemelidir: 82 − 20 + 1 = 63.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.1-08",
+    "text": "Ali'nin 450 TL'si vardı. 199 TL'ye bir ayakkabı aldı. Ali'nin kaç TL'si kaldı?",
+    "options": [
+      "249 TL",
+      "261 TL",
+      "251 TL",
+      "351 TL"
+    ],
+    "answer": 2,
+    "explanation": "199'u 200 olarak düşünürüz: 450 − 200 = 250. 1 fazla çıkardığımız için 1 ekleriz: 251 TL.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.1-09",
+    "text": "25 + 36 + 75 işleminin sonucunu zihinden bulunuz.",
+    "options": [
+      "126",
+      "136",
+      "146",
+      "236"
+    ],
+    "answer": 1,
+    "explanation": "Önce 25 ile 75'i toplarız, 100 eder. Sonra 100 + 36 = 136 olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.1-10",
+    "text": "Zeynep 500 − 268 işlemini 268'den 500'e doğru ileri sayarak yapıyor: 268'e önce 2, sonra 30, sonra 200 ekliyor. İşlemin sonucu kaçtır?",
+    "options": [
+      "242",
+      "332",
+      "238",
+      "232"
+    ],
+    "answer": 3,
+    "explanation": "268 + 2 = 270, 270 + 30 = 300, 300 + 200 = 500 olur. Eklenenlerin toplamı 2 + 30 + 200 = 232'dir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.1-11",
+    "text": "Aşağıdaki işlemlerden hangisinin sonucu 300'dür?",
+    "options": [
+      "178 + 132",
+      "146 + 154",
+      "255 + 55",
+      "199 + 111"
+    ],
+    "answer": 1,
+    "explanation": "146 + 4 = 150 ve 150 + 150 = 300 olur. Diğer işlemlerin hepsinin sonucu 310'dur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.1-12",
+    "text": "Efe 638 + 197 işlemini 638 + 200 − 3 olarak hesapladı. Aynı yolu kullanarak 524 − 298 işleminin sonucunu bulunuz.",
+    "options": [
+      "222",
+      "236",
+      "226",
+      "826"
+    ],
+    "answer": 2,
+    "explanation": "298 yerine 300 çıkarırız: 524 − 300 = 224. 2 fazla çıkardığımız için 2 ekleriz: 224 + 2 = 226.",
+    "difficulty": 3
+  }
+]

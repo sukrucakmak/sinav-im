@@ -71,9 +71,11 @@ useHead({ title: 'Yeni sınav — sinav.im' })
 
 const grades = [
   { grade: 3, active: true },
-  { grade: 4, active: false },
+  { grade: 4, active: true },
 ]
-const grade = ref(3)
+/** Seçilen sınıf hatırlanır; bir sonraki sınavda aynı sınıfla açılır. */
+const gradeCookie = useCookie<number>('sinavim_grade', { default: () => 3, maxAge: 60 * 60 * 24 * 365, sameSite: 'lax' })
+const grade = ref(grades.some(g => g.active && g.grade === Number(gradeCookie.value)) ? Number(gradeCookie.value) : 3)
 const count = ref(10)
 const fromId = ref<number | undefined>()
 const toId = ref<number | undefined>()
@@ -85,6 +87,12 @@ const { data: course, pending, error: fetchErr } = await useAsyncData(
   () => useApi()<CourseView>('/curriculum', { query: { grade: grade.value, subject: 'MATEMATIK' } }),
   { watch: [grade] },
 )
+// Sınıf değişince konu kimlikleri değişir: seçimi sıfırla.
+watch(grade, (g) => {
+  gradeCookie.value = g
+  fromId.value = undefined
+  toId.value = undefined
+})
 const courseError = computed(() => (fetchErr.value ? 'Konular yüklenemedi. Sayfayı yenileyin.' : ''))
 
 const allTopics = computed<TopicView[]>(() => course.value?.themes.flatMap(t => t.topics) ?? [])

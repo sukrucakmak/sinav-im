@@ -61,6 +61,17 @@ class ExamFlowIntegrationTest {
             }
         }
         assertThat(topics).isEqualTo(33);
+
+        JsonNode grade4 = call(get("/api/curriculum?grade=4"), null, null, status().isOk());
+        assertThat(grade4.get("themes").size()).isEqualTo(7);
+        int topics4 = 0;
+        for (JsonNode th : grade4.get("themes")) {
+            topics4 += th.get("topics").size();
+            for (JsonNode t : th.get("topics")) {
+                assertThat(t.get("questionCount").asLong()).as(t.get("code").asString()).isEqualTo(12);
+            }
+        }
+        assertThat(topics4).isEqualTo(34);
     }
 
     @Test
