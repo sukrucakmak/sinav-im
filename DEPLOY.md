@@ -15,6 +15,10 @@ Hetzner panelinde **Firewalls → Create Firewall**. Gelen trafik (Inbound) içi
 | UDP | 443 | Any (HTTP/3) |
 
 > Docker, sunucudaki `ufw` kurallarını atlar. Bu yüzden asıl koruma Hetzner Cloud Firewall'dur.
+>
+> İsteğe bağlı: site Cloudflare proxy arkasında olduğundan (1. adım), 80/443 kurallarında kaynağı "Any" yerine
+> Cloudflare IP aralıklarıyla (https://www.cloudflare.com/ips-v4 ve `/ips-v6`) sınırlarsanız sunucuya
+> Cloudflare'ı atlayarak doğrudan ulaşılamaz.
 
 ## 1. DNS (Cloudflare)
 
@@ -23,13 +27,22 @@ Alan adı GoDaddy'de kayıtlı, ama nameserver'ları **Cloudflare**'da; kayıtla
 
 | Tip | Ad | Değer | Proxy |
 | --- | --- | --- | --- |
-| A | `@` | `SUNUCU_IP` | **DNS only** (gri bulut) |
-| CNAME | `www` | `sinav.im` | **DNS only** (gri bulut) |
+| A | `@` | `SUNUCU_IP` | **Proxied** (turuncu bulut) |
+| A veya CNAME | `www` | `SUNUCU_IP` / `sinav.im` | **Proxied** (turuncu bulut) |
 
-> Proxy'yi (turuncu bulut) açmayın: TLS'i sunucudaki Caddy yönetir. Proxy açıkken Let's Encrypt doğrulaması
-> Cloudflare'a gider ve sertifika alma/yenileme bozulur.
+Site Cloudflare proxy arkasında çalışır; ziyaretçi Cloudflare'a, Cloudflare sunucuya bağlanır.
+Cloudflare panelinde ayrıca:
 
-Yayılması birkaç dakika sürebilir. Kontrol (Windows):
+1. **SSL/TLS → Overview**: şifreleme modu **Full (strict)**. ("Flexible" sonsuz yönlendirme döngüsü yapar.)
+2. **SSL/TLS → Edge Certificates**: Universal SSL **Active** olmalı. Zone yeni eklendiyse 24 saate kadar
+   sürebilir; o zamana kadar kayıtları gri bulutta tutarsanız ziyaretçiler `ERR_SSL_VERSION_OR_CIPHER_MISMATCH` görmez.
+3. **SSL/TLS → Origin Server → Create Certificate**: `sinav.im` ve `*.sinav.im` için 15 yıllık Origin sertifikası.
+   Sertifikayı `origin.pem`, anahtarı `origin.key` olarak kaydedin (8. adımda sunucuya konur).
+
+> Origin sertifikasına yalnızca Cloudflare güvenir. Bir kaydı gri buluta çevirirseniz o adreste tarayıcılar
+> sertifika hatası verir; ikisini de turuncu bulutta tutun.
+
+Yayılması birkaç dakika sürebilir. Kontrol (Windows; proxy açıkken Cloudflare adresleri görünür, sunucu IP'si değil):
 
 ```powershell
 Resolve-DnsName sinav.im -Type A -Server 1.1.1.1 -DnsOnly
@@ -156,7 +169,16 @@ Google ile giriş için Google Cloud Console'da OAuth istemcisinin **Authorized 
 
 ## 8. Yayına alma
 
-DNS kaydının sunucuyu gösterdiğinden emin olun (1. adım), sonra:
+Önce Cloudflare Origin sertifikasını sunucuya koyun (Windows'tan; dosya adlarını kendi kaydettiğiniz adlarla değiştirin):
+
+```powershell
+ssh -i $HOME\.ssh\hetzner_sinavim deploy@SUNUCU_IP "install -d -m 700 /opt/sinavim/certs"
+scp -i $HOME\.ssh\hetzner_sinavim $HOME\.ssh\sinavim.origin.pem deploy@SUNUCU_IP:/opt/sinavim/certs/origin.pem
+scp -i $HOME\.ssh\hetzner_sinavim $HOME\.ssh\sinavim.origin.key deploy@SUNUCU_IP:/opt/sinavim/certs/origin.key
+ssh -i $HOME\.ssh\hetzner_sinavim deploy@SUNUCU_IP "chmod 600 /opt/sinavim/certs/origin.key"
+```
+
+`certs/` klasörü `.gitignore`'da; repoya girmez. Sonra sunucuda:
 
 ```bash
 cd /opt/sinavim
@@ -168,13 +190,24 @@ docker compose --profile prod up -d --build
 ```bash
 docker compose --profile prod ps
 docker compose --profile prod logs -f api      # "Started ..." satırını bekleyin
-docker compose --profile prod logs -f caddy    # sertifika alındı mı
+docker compose --profile prod logs -f caddy    # hata var mı (OCSP stapling uyarısı normaldir)
 ```
 
 Tarayıcıda `https://sinav.im` açılmalı; `https://www.sinav.im` ana alan adına yönlenir.
 
-Caddy sertifikayı alamazsa genelde DNS henüz yayılmamıştır ya da 80/443 portları firewall'da kapalıdır.
-Düzelttikten sonra `docker compose --profile prod restart caddy`.
+Caddy, Let's Encrypt kullanmaz; `Caddyfile`'daki `tls /certs/origin.pem /certs/origin.key` ile Origin sertifikasını
+sunar. Gerçek ziyaretçi IP'sini Cloudflare'ın `CF-Connecting-IP` başlığından alır; bu başlığa yalnızca
+Cloudflare IP aralıklarından gelen isteklerde güvenir (`trusted_proxies`). Cloudflare listeyi değiştirirse
+(https://www.cloudflare.com/ips-v4, `/ips-v6`) `Caddyfile`'ı güncelleyin.
+
+Sorun giderme:
+
+| Belirti | Neden |
+| --- | --- |
+| `ERR_SSL_VERSION_OR_CIPHER_MISMATCH` | Cloudflare Universal SSL henüz aktif değil |
+| Cloudflare 526 hatası | SSL modu Full (strict), ama Caddy Origin sertifikasını sunmuyor (`certs/` eksik) |
+| Sonsuz yönlendirme | SSL modu "Flexible"; Full (strict) yapın |
+| Tarayıcı "güvenli değil" diyor | Kayıt gri bulutta; turuncu buluta çevirin |
 
 ## 9. Veritabanı yedeği
 

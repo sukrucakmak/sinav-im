@@ -1,6 +1,6 @@
 # sinav.im — tüm sistemi ayağa kaldırır:
 #   docker compose up -d --build            -> http://localhost:3000
-#   docker compose --profile prod up -d     -> https://sinav.im (Caddy + otomatik TLS)
+#   docker compose --profile prod up -d     -> https://sinav.im (Caddy + Cloudflare Origin sertifikası, certs/ gerekir)
 name: sinavim
 
 services:
@@ -59,6 +59,7 @@ services:
       - "443:443/udp"
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./certs:/certs:ro # Cloudflare Origin sertifikası (repoda değil, bkz. DEPLOY.md)
       - caddy_data:/data
       - caddy_config:/config
 

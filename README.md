@@ -15,7 +15,7 @@
 | --- | --- |
 | `sinavim-api/` | Java 25, Spring Boot 4.2 (Web MVC, Security + OAuth2 Resource Server/JWT, Data JPA, Flyway), PostgreSQL |
 | `sinavim-web/` | Nuxt 4.7, Vue 3.5, Nuxt UI 4 (Tailwind CSS 4) |
-| `docker-compose.yml` | PostgreSQL 19 + API + Web (+ `prod` profilinde Caddy ile sinav.im için otomatik HTTPS) |
+| `docker-compose.yml` | PostgreSQL 19 + API + Web (+ `prod` profilinde Caddy ile sinav.im için HTTPS, Cloudflare proxy arkasında) |
 
 ### Soru bankası
 
@@ -56,7 +56,7 @@ DNS'te `sinav.im` ve `www.sinav.im` A kayıtlarını sunucuya yönlendirip:
 docker compose --profile prod up -d --build
 ```
 
-Caddy, Let's Encrypt sertifikasını otomatik alır. Boş bir sunucudan adım adım kurulum için: [DEPLOY.md](DEPLOY.md).
+Site Cloudflare proxy arkasında çalışır; Caddy, `certs/` altındaki Cloudflare Origin sertifikasını sunar. Boş bir sunucudan adım adım kurulum için: [DEPLOY.md](DEPLOY.md).
 
 ## Google ile giriş
 
