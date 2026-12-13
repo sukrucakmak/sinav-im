@@ -5,7 +5,7 @@
       <div class="mx-auto my-5 size-36 rounded-full grid place-items-center text-5xl font-extrabold" :class="scoreClass">
         {{ result.score }}
       </div>
-      <p class="text-2xl font-extrabold">{{ message }}</p>
+      <p v-if="!readonly" class="text-2xl font-extrabold">{{ message }}</p>
       <div class="mt-6 grid grid-cols-3 gap-3">
         <div class="rounded-2xl bg-emerald-50 p-3">
           <div class="text-3xl font-extrabold text-emerald-600">{{ result.correct }}</div>
@@ -28,7 +28,7 @@
         Konu aralığı: {{ exam.fromTopic.code }}<template v-if="exam.fromTopic.id !== exam.toTopic.id"> → {{ exam.toTopic.code }}</template>
         · {{ formatDateTime(exam.startedAt) }}
       </p>
-      <div class="mt-6 flex flex-wrap justify-center gap-3">
+      <div v-if="!readonly" class="mt-6 flex flex-wrap justify-center gap-3">
         <UButton icon="i-lucide-rotate-ccw" :loading="retrying" @click="retry">Aynı konulardan yeni sınav</UButton>
         <UButton to="/sinav/yeni" variant="outline" icon="i-lucide-list-checks">Farklı konu seç</UButton>
       </div>
@@ -68,9 +68,16 @@
 <script setup lang="ts">
 import type { ExamView, QuestionView } from '~/utils/types'
 
-const props = defineProps<{ exam: ExamView }>()
+const props = defineProps<{ exam: ExamView, readonly?: boolean }>()
 
-const result = computed(() => props.exam.result ?? { correct: 0, wrong: 0, empty: 0, score: 0 })
+/** Bitmemiş sınavda (yönetici görünümü) sonuç o ana kadarki cevaplardan hesaplanır. */
+const result = computed(() => {
+  if (props.exam.result) return props.exam.result
+  const qs = props.exam.questions
+  const correct = qs.filter(q => q.correctIndex !== null && q.selectedIndex === q.correctIndex).length
+  const empty = qs.filter(q => q.selectedIndex === null).length
+  return { correct, wrong: qs.length - correct - empty, empty, score: Math.round((correct * 100) / Math.max(1, qs.length)) }
+})
 const totalMs = computed(() => props.exam.questions.reduce((s, q) => s + q.timeSpentMs, 0))
 const avgMs = computed(() => totalMs.value / Math.max(1, props.exam.questions.length))
 const scoreClass = computed(() => {

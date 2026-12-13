@@ -34,9 +34,9 @@ public final class AuthDtos {
     public record GoogleLoginRequest(@NotBlank String credential) {
     }
 
-    public record UserView(Long id, String username, String email, String displayName) {
+    public record UserView(Long id, String username, String email, String displayName, String role) {
         public static UserView of(User u) {
-            return new UserView(u.getId(), u.getUsername(), u.getEmail(), u.getDisplayName());
+            return new UserView(u.getId(), u.getUsername(), u.getEmail(), u.getDisplayName(), u.getRole());
         }
     }
 

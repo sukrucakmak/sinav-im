@@ -30,8 +30,11 @@ export function useAuth() {
     if (user.value) return user.value
     try {
       user.value = await useApi()<User>('/auth/me')
-    } catch {
-      clear()
+    } catch (e) {
+      // Yalnızca token geçersizse oturumu kapat; API geçici olarak erişilemezse çerezi koru.
+      const status = (e as { statusCode?: number, status?: number })?.statusCode ?? (e as { status?: number })?.status
+      if (status === 401 || status === 403) clear()
+      else user.value = null
     }
     return user.value
   }

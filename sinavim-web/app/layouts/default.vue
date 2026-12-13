@@ -14,6 +14,9 @@
             <UButton to="/sinavlarim" variant="ghost" icon="i-lucide-history">
               <span class="hidden sm:inline">Sınavlarım</span>
             </UButton>
+            <UButton v-if="user?.role === 'ADMIN'" to="/admin" variant="ghost" color="neutral" icon="i-lucide-shield-check">
+              <span class="hidden md:inline">Yönetim</span>
+            </UButton>
             <UDropdownMenu :items="menu">
               <UButton color="neutral" variant="soft" icon="i-lucide-user-round" :label="user?.displayName || user?.username" />
             </UDropdownMenu>
@@ -42,6 +45,7 @@ const menu = computed(() => [
   [
     { label: 'Yeni sınav', icon: 'i-lucide-play', to: '/sinav/yeni' },
     { label: 'Sınavlarım', icon: 'i-lucide-history', to: '/sinavlarim' },
+    ...(user.value?.role === 'ADMIN' ? [{ label: 'Yönetim paneli', icon: 'i-lucide-shield-check', to: '/admin' }] : []),
   ],
   [{ label: 'Çıkış yap', icon: 'i-lucide-log-out', onSelect: () => logout() }],
 ])

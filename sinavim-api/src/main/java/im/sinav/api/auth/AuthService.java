@@ -1,5 +1,6 @@
 package im.sinav.api.auth;
 
+import java.time.Instant;
 import java.util.Locale;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -11,6 +12,7 @@ import im.sinav.api.auth.AuthDtos.LoginRequest;
 import im.sinav.api.auth.AuthDtos.RegisterRequest;
 import im.sinav.api.auth.AuthDtos.UserView;
 import im.sinav.api.common.ApiException;
+import im.sinav.api.config.AppProperties;
 import im.sinav.api.user.User;
 import im.sinav.api.user.UserRepository;
 
@@ -21,9 +23,11 @@ public class AuthService {
     private final PasswordEncoder passwordEncoder;
     private final TokenService tokens;
     private final GoogleTokenVerifier google;
+    private final AppProperties props;
 
     public AuthService(UserRepository users, PasswordEncoder passwordEncoder, TokenService tokens,
-            GoogleTokenVerifier google) {
+            GoogleTokenVerifier google, AppProperties props) {
+        this.props = props;
         this.users = users;
         this.passwordEncoder = passwordEncoder;
         this.tokens = tokens;
@@ -47,7 +51,7 @@ public class AuthService {
         return respond(user);
     }
 
-    @Transactional(readOnly = true)
+    @Transactional
     public AuthResponse login(LoginRequest req) {
         User user = users.findByLogin(req.login().trim())
                 .filter(u -> u.getPasswordHash() != null)
@@ -84,6 +88,11 @@ public class AuthService {
     }
 
     private AuthResponse respond(User user) {
+        user.setLastLoginAt(Instant.now());
+        if (!user.isAdmin() && props.admin().matches(user.getUsername(), user.getEmail())) {
+            user.setRole(User.ROLE_ADMIN);
+        }
+        users.save(user);
         return new AuthResponse(tokens.issue(user), UserView.of(user));
     }
 

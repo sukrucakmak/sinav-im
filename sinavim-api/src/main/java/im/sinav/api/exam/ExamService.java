@@ -171,6 +171,20 @@ public class ExamService {
                 .toList();
     }
 
+    /** Yönetici görünümü: sınavın sahibinden bağımsız, doğru cevaplar her zaman görünür. */
+    @Transactional
+    public ExamView adminGet(Long examId) {
+        Exam exam = exams.findById(examId).orElseThrow(() -> ApiException.notFound("Sınav bulunamadı."));
+        finishIfExpired(exam);
+        return toView(exam, true);
+    }
+
+    @Transactional(readOnly = true)
+    public Long ownerOf(Long examId) {
+        return exams.findById(examId).map(e -> e.getUser().getId())
+                .orElseThrow(() -> ApiException.notFound("Sınav bulunamadı."));
+    }
+
     private void addTime(Exam exam, ExamQuestion eq, Long deltaMs) {
         if (deltaMs == null || deltaMs <= 0) {
             return;
@@ -201,7 +215,11 @@ public class ExamService {
     }
 
     private ExamView toView(Exam exam) {
-        boolean finished = exam.isFinished();
+        return toView(exam, false);
+    }
+
+    private ExamView toView(Exam exam, boolean revealAnswers) {
+        boolean finished = exam.isFinished() || revealAnswers;
         List<QuestionView> qs = exam.getQuestions().stream()
                 .map(eq -> {
                     Question q = eq.getQuestion();

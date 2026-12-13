@@ -36,3 +36,6 @@ sinavim:
     client-id: ${GOOGLE_CLIENT_ID:}
   exam:
     seconds-per-question: ${EXAM_SECONDS_PER_QUESTION:90}
+  admin:
+    # Virgülle ayrılmış kullanıcı adı / e-posta listesi. Bu hesaplar açılışta ve girişte yönetici yapılır.
+    users: ${ADMIN_USERS:}

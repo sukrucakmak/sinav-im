@@ -3,6 +3,7 @@ export interface User {
   username: string
   email: string
   displayName: string | null
+  role: 'USER' | 'ADMIN'
 }
 
 export interface AuthResponse {
@@ -87,4 +88,106 @@ export interface ExamSummary {
   startedAt: string
   finishedAt: string | null
   result: ResultView | null
+}
+
+// ---- Yönetim paneli ----
+
+export interface AdminTotals {
+  users: number
+  usersLast7d: number
+  usersLast30d: number
+  googleUsers: number
+  activeUsersLast7d: number
+  exams: number
+  finishedExams: number
+  examsLast7d: number
+  avgScore: number | null
+  answeredQuestions: number
+  avgMsPerQuestion: number
+}
+
+export interface DailyPoint {
+  date: string
+  signups: number
+  exams: number
+}
+
+export interface ScoreBucket {
+  label: string
+  from: number
+  to: number
+  count: number
+}
+
+export interface TopicStat {
+  code: string
+  title: string
+  theme: number
+  asked: number
+  correct: number
+  empty: number
+  avgMs: number
+}
+
+export interface AdminUserRow {
+  id: number
+  username: string
+  email: string
+  displayName: string | null
+  role: 'USER' | 'ADMIN'
+  hasPassword: boolean
+  hasGoogle: boolean
+  createdAt: string
+  lastLoginAt: string | null
+  examCount: number
+  finishedCount: number
+  avgScore: number | null
+  bestScore: number | null
+  lastExamAt: string | null
+  totalTimeMs: number
+}
+
+export interface AdminOverview {
+  totals: AdminTotals
+  daily: DailyPoint[]
+  scores: ScoreBucket[]
+  topics: TopicStat[]
+  recentUsers: AdminUserRow[]
+  topUsers: AdminUserRow[]
+}
+
+export interface Page<T> {
+  items: T[]
+  total: number
+  page: number
+  size: number
+}
+
+export interface AdminUserDetail {
+  user: AdminUserRow
+  exams: ExamSummary[]
+  topics: TopicStat[]
+}
+
+export interface AdminExamRow {
+  id: number
+  userId: number
+  username: string
+  grade: number
+  subject: string
+  fromTopicCode: string
+  toTopicCode: string
+  questionCount: number
+  startedAt: string
+  finishedAt: string | null
+  correct: number | null
+  wrong: number | null
+  empty: number | null
+  score: number | null
+  totalTimeMs: number
+}
+
+export interface AdminExamDetail {
+  user: { id: number, username: string, displayName: string | null }
+  exam: ExamView
 }

@@ -66,6 +66,18 @@ Site Cloudflare proxy arkasında çalışır; Caddy, `certs/` altındaki Cloudfl
 
 Akış: tarayıcıda Google Identity Services bir ID token üretir → `POST /api/auth/google` → API token'ı Google'ın anahtarlarıyla doğrular (issuer + audience) → kendi JWT'sini döner. Aynı e-postayla şifreli hesap varsa Google hesabı ona bağlanır.
 
+## Yönetim paneli
+
+`/admin` adresinde; yalnızca **ADMIN** rolündeki hesaplar görebilir.
+
+- **Genel bakış:** toplam/yeni/aktif üye, sınav sayıları, ortalama puan, son 30 günün günlük üye ve sınav grafikleri, puan dağılımı, konulara göre başarı, son katılanlar ve en çok sınava girenler
+- **Üyeler:** arama, sıralama (üyelik, son giriş, sınav sayısı, ortalama puan …), sayfalama; üye detayında giriş türü, tarihler, puan gelişimi, konu bazlı başarı ve tüm sınavları
+- **Sınavlar:** tüm sınavlar (tamamlanan / devam eden), her sınavın soru soru cevapları ve süreleri
+
+Yönetici yapmak için kullanıcı adını ya da e-postayı `.env` içinde `ADMIN_USERS` olarak verin (virgülle birden fazla) ve `docker compose up -d` ile API'yi yeniden başlatın. Hesap zaten varsa açılışta, yoksa kayıt/giriş anında yönetici olur. Yetki her istekte veritabanından kontrol edilir; rolü geri almak için `UPDATE app_user SET role = 'USER' WHERE username = '...';`.
+
+Süresi dolup yarım kalan sınavlar API tarafından dakikada bir otomatik bitirilir; istatistikler bu sayede tutarlı kalır.
+
 ## Docker'sız geliştirme
 
 ```bash
@@ -94,6 +106,11 @@ Testler (gömülü PostgreSQL ile uçtan uca akış): `cd sinavim-api && ./mvnw 
 | PUT | `/api/exams/{id}/answers` | `{position, selectedIndex\|null, timeSpentDeltaMs}` |
 | POST | `/api/exams/{id}/time` | `{position, timeSpentDeltaMs}` — soru değiştirirken süre kaydı |
 | POST | `/api/exams/{id}/finish` | Sınavı bitir, sonucu döner |
+| GET | `/api/admin/overview` | Yönetim: özet istatistikler (ADMIN) |
+| GET | `/api/admin/users?q&sort&dir&page&size` | Yönetim: üye listesi |
+| GET | `/api/admin/users/{id}` | Yönetim: üye detayı, sınavları, konu başarısı |
+| GET | `/api/admin/exams?q&status&page&size` | Yönetim: tüm sınavlar |
+| GET | `/api/admin/exams/{id}` | Yönetim: sınav detayı (cevaplar dahil) |
 
 ## Ortam değişkenleri
 
@@ -103,4 +120,5 @@ Testler (gömülü PostgreSQL ile uçtan uca akış): `cd sinavim-api && ./mvnw 
 | `JWT_SECRET` | geliştirme değeri | En az 32 karakter; **üretimde mutlaka değiştirin** |
 | `JWT_TTL` | `P7D` | Oturum süresi |
 | `GOOGLE_CLIENT_ID` | boş | Google ile giriş |
+| `ADMIN_USERS` | boş | Yönetici yapılacak kullanıcı adları / e-postalar (virgülle) |
 | `EXAM_SECONDS_PER_QUESTION` | `90` | Soru başına süre |

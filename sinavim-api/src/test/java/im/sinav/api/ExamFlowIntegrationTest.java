@@ -22,7 +22,7 @@ import org.springframework.web.context.WebApplicationContext;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
 
-@SpringBootTest
+@SpringBootTest(properties = "sinavim.admin.users=Yonetici, someone@example.com")
 @Import(EmbeddedPostgresConfig.class)
 class ExamFlowIntegrationTest {
 
@@ -117,5 +117,68 @@ class ExamFlowIntegrationTest {
                 java.util.Map.of("username", "can", "email", "can@example.com", "password", "gizli123"),
                 status().isOk()).get("token").asString();
         call(get("/api/exams/" + id), other, null, status().isNotFound());
+    }
+
+    @Test
+    void adminPanelIsRestrictedAndReportsStats() throws Exception {
+        call(get("/api/admin/overview"), null, null, status().isUnauthorized());
+
+        JsonNode adminReg = call(post("/api/auth/register"), null,
+                java.util.Map.of("username", "yonetici", "email", "yonetici@example.com", "password", "gizli123"),
+                status().isOk());
+        assertThat(adminReg.get("user").get("role").asString()).isEqualTo("ADMIN");
+        String admin = adminReg.get("token").asString();
+
+        JsonNode studentReg = call(post("/api/auth/register"), null,
+                java.util.Map.of("username", "zeynep_4b", "email", "zeynep@example.com", "password", "gizli123"),
+                status().isOk());
+        assertThat(studentReg.get("user").get("role").asString()).isEqualTo("USER");
+        String student = studentReg.get("token").asString();
+        call(get("/api/admin/overview"), student, null, status().isForbidden());
+        call(get("/api/admin/users"), student, null, status().isForbidden());
+
+        JsonNode course = call(get("/api/curriculum?grade=3"), null, null, status().isOk());
+        long topic = course.get("themes").get(0).get("topics").get(0).get("id").asLong();
+        long finishedId = call(post("/api/exams"), student,
+                java.util.Map.of("fromTopicId", topic, "toTopicId", topic, "questionCount", 10), status().isCreated())
+                .get("id").asLong();
+        call(put("/api/exams/" + finishedId + "/answers"), student,
+                java.util.Map.of("position", 1, "selectedIndex", 0, "timeSpentDeltaMs", 6000), status().isOk());
+        call(post("/api/exams/" + finishedId + "/finish"), student, null, status().isOk());
+        long openId = call(post("/api/exams"), student,
+                java.util.Map.of("fromTopicId", topic, "toTopicId", topic, "questionCount", 10), status().isCreated())
+                .get("id").asLong();
+
+        JsonNode overview = call(get("/api/admin/overview"), admin, null, status().isOk());
+        assertThat(overview.get("totals").get("users").asLong()).isGreaterThanOrEqualTo(2);
+        assertThat(overview.get("totals").get("finishedExams").asLong()).isGreaterThanOrEqualTo(1);
+        assertThat(overview.get("daily").size()).isEqualTo(30);
+        assertThat(overview.get("daily").get(29).get("exams").asLong()).isGreaterThanOrEqualTo(2);
+        assertThat(overview.get("scores").size()).isEqualTo(5);
+        assertThat(overview.get("topics").size()).isGreaterThanOrEqualTo(1);
+
+        JsonNode users = call(get("/api/admin/users?q=ZEYNEP"), admin, null, status().isOk());
+        assertThat(users.get("total").asLong()).isEqualTo(1);
+        JsonNode row = users.get("items").get(0);
+        assertThat(row.get("examCount").asLong()).isEqualTo(2);
+        assertThat(row.get("finishedCount").asLong()).isEqualTo(1);
+        assertThat(row.get("totalTimeMs").asLong()).isEqualTo(6000);
+        assertThat(row.get("hasPassword").asBoolean()).isTrue();
+        call(get("/api/admin/users?q=%25_&sort=avgScore&dir=asc&size=500"), admin, null, status().isOk());
+
+        long studentId = row.get("id").asLong();
+        JsonNode detail = call(get("/api/admin/users/" + studentId), admin, null, status().isOk());
+        assertThat(detail.get("exams").size()).isEqualTo(2);
+        assertThat(detail.get("topics").get(0).get("asked").asLong()).isEqualTo(10);
+        call(get("/api/admin/users/999999"), admin, null, status().isNotFound());
+
+        JsonNode exams = call(get("/api/admin/exams?q=zeynep&status=IN_PROGRESS"), admin, null, status().isOk());
+        assertThat(exams.get("total").asLong()).isEqualTo(1);
+        assertThat(exams.get("items").get(0).get("id").asLong()).isEqualTo(openId);
+
+        JsonNode examDetail = call(get("/api/admin/exams/" + openId), admin, null, status().isOk());
+        assertThat(examDetail.get("user").get("username").asString()).isEqualTo("zeynep_4b");
+        assertThat(examDetail.get("exam").get("status").asString()).isEqualTo("IN_PROGRESS");
+        assertThat(examDetail.get("exam").get("questions").get(0).get("correctIndex").isNull()).isFalse();
     }
 }

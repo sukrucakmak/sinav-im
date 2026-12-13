@@ -33,6 +33,7 @@ services:
       DB_PASSWORD: ${POSTGRES_PASSWORD:-sinavim}
       JWT_SECRET: ${JWT_SECRET:-dev-only-secret-change-me-please-0123456789}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      ADMIN_USERS: ${ADMIN_USERS:-}
     ports:
       - "127.0.0.1:8080:8080"
 
