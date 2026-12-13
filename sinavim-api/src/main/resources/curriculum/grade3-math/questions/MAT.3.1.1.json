@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.3.1.1-01",
+    "text": "\"Dört yüz yirmi beş\" sayısının rakamlarla yazılışı hangisidir?",
+    "options": [
+      "425",
+      "452",
+      "4025",
+      "245"
+    ],
+    "answer": 0,
+    "explanation": "Dört yüz = 400, yirmi = 20, beş = 5. 400 + 20 + 5 = 425.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.1-02",
+    "text": "608 sayısının okunuşu hangisidir?",
+    "options": [
+      "Altı yüz seksen",
+      "Altmış sekiz",
+      "Altı yüz sekiz",
+      "Sekiz yüz altı"
+    ],
+    "answer": 2,
+    "explanation": "608 sayısında 6 yüzlük, 0 onluk ve 8 birlik vardır; \"Altı yüz sekiz\" diye okunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.1-03",
+    "text": "Resimdeki onluk taban blokları hangi sayıyı gösterir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 211 70\" width=\"211\" height=\"70\"><rect x=\"0\" y=\"0\" width=\"211\" height=\"70\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"50\" height=\"50\" fill=\"#5b9bd5\" stroke=\"#1f4e79\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"15\" x2=\"60\" y2=\"15\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"10\" x2=\"20\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"20\" x2=\"60\" y2=\"20\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"25\" y1=\"10\" x2=\"25\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"25\" x2=\"60\" y2=\"25\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"30\" x2=\"60\" y2=\"30\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"35\" y1=\"10\" x2=\"35\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"35\" x2=\"60\" y2=\"35\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"40\" y1=\"10\" x2=\"40\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"40\" x2=\"60\" y2=\"40\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"10\" x2=\"45\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"45\" x2=\"60\" y2=\"45\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"50\" x2=\"60\" y2=\"50\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"55\" y1=\"10\" x2=\"55\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"55\" x2=\"60\" y2=\"55\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><rect x=\"66\" y=\"10\" width=\"50\" height=\"50\" fill=\"#5b9bd5\" stroke=\"#1f4e79\" stroke-width=\"1.5\"/><line x1=\"71\" y1=\"10\" x2=\"71\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"15\" x2=\"116\" y2=\"15\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"20\" x2=\"116\" y2=\"20\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"81\" y1=\"10\" x2=\"81\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"25\" x2=\"116\" y2=\"25\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"86\" y1=\"10\" x2=\"86\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"30\" x2=\"116\" y2=\"30\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"91\" y1=\"10\" x2=\"91\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"35\" x2=\"116\" y2=\"35\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"96\" y1=\"10\" x2=\"96\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"40\" x2=\"116\" y2=\"40\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"101\" y1=\"10\" x2=\"101\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"45\" x2=\"116\" y2=\"45\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"50\" x2=\"116\" y2=\"50\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"111\" y1=\"10\" x2=\"111\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"55\" x2=\"116\" y2=\"55\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><rect x=\"136\" y=\"10\" width=\"8\" height=\"50\" fill=\"#70ad47\" stroke=\"#385723\" stroke-width=\"1.2\"/><line x1=\"136\" y1=\"15\" x2=\"144\" y2=\"15\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"20\" x2=\"144\" y2=\"20\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"25\" x2=\"144\" y2=\"25\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"30\" x2=\"144\" y2=\"30\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"35\" x2=\"144\" y2=\"35\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"40\" x2=\"144\" y2=\"40\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"45\" x2=\"144\" y2=\"45\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"50\" x2=\"144\" y2=\"50\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"136\" y1=\"55\" x2=\"144\" y2=\"55\" stroke=\"#385723\" stroke-width=\"0.5\"/><rect x=\"149\" y=\"10\" width=\"8\" height=\"50\" fill=\"#70ad47\" stroke=\"#385723\" stroke-width=\"1.2\"/><line x1=\"149\" y1=\"15\" x2=\"157\" y2=\"15\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"20\" x2=\"157\" y2=\"20\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"25\" x2=\"157\" y2=\"25\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"30\" x2=\"157\" y2=\"30\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"35\" x2=\"157\" y2=\"35\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"40\" x2=\"157\" y2=\"40\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"45\" x2=\"157\" y2=\"45\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"50\" x2=\"157\" y2=\"50\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"149\" y1=\"55\" x2=\"157\" y2=\"55\" stroke=\"#385723\" stroke-width=\"0.5\"/><rect x=\"162\" y=\"10\" width=\"8\" height=\"50\" fill=\"#70ad47\" stroke=\"#385723\" stroke-width=\"1.2\"/><line x1=\"162\" y1=\"15\" x2=\"170\" y2=\"15\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"20\" x2=\"170\" y2=\"20\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"25\" x2=\"170\" y2=\"25\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"30\" x2=\"170\" y2=\"30\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"35\" x2=\"170\" y2=\"35\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"40\" x2=\"170\" y2=\"40\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"45\" x2=\"170\" y2=\"45\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"50\" x2=\"170\" y2=\"50\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"55\" x2=\"170\" y2=\"55\" stroke=\"#385723\" stroke-width=\"0.5\"/><rect x=\"189\" y=\"11\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"189\" y=\"21\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"189\" y=\"31\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"189\" y=\"41\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/></svg>",
+    "options": [
+      "324",
+      "234",
+      "243",
+      "2034"
+    ],
+    "answer": 1,
+    "explanation": "2 yüzlük, 3 onluk ve 4 birlik vardır. 200 + 30 + 4 = 234.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.1-04",
+    "text": "Ali 3 yüzlük ve 7 birlik blok kullandı, hiç onluk kullanmadı. Ali hangi sayıyı gösterdi?",
+    "options": [
+      "370",
+      "37",
+      "307",
+      "3007"
+    ],
+    "answer": 2,
+    "explanation": "3 yüzlük = 300, onluk yok, 7 birlik = 7. Sayı 307 olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.1-05",
+    "text": "\"Yedi yüz on\" sayısı rakamlarla nasıl yazılır?",
+    "options": [
+      "701",
+      "7010",
+      "170",
+      "710"
+    ],
+    "answer": 3,
+    "explanation": "Yedi yüz = 700, on = 10. 700 + 10 = 710.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.1-06",
+    "text": "Elif 5 yüzlük, 12 onluk ve 3 birlik blokla bir sayı oluşturdu. Elif hangi sayıyı oluşturdu?",
+    "options": [
+      "5123",
+      "623",
+      "523",
+      "633"
+    ],
+    "answer": 1,
+    "explanation": "12 onluk = 1 yüzlük + 2 onluk eder. Toplam 6 yüzlük, 2 onluk, 3 birlik: 623.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.1-07",
+    "text": "Okunuşu \"Dokuz yüz doksan\" olan sayı hangisidir?",
+    "options": [
+      "909",
+      "990",
+      "999",
+      "9090"
+    ],
+    "answer": 1,
+    "explanation": "Dokuz yüz = 900, doksan = 90. 900 + 90 = 990.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.1-08",
+    "text": "Resimdeki modelin gösterdiği sayı hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 309 70\" width=\"309\" height=\"70\"><rect x=\"0\" y=\"0\" width=\"309\" height=\"70\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"50\" height=\"50\" fill=\"#5b9bd5\" stroke=\"#1f4e79\" stroke-width=\"1.5\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"15\" x2=\"60\" y2=\"15\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"10\" x2=\"20\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"20\" x2=\"60\" y2=\"20\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"25\" y1=\"10\" x2=\"25\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"25\" x2=\"60\" y2=\"25\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"30\" x2=\"60\" y2=\"30\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"35\" y1=\"10\" x2=\"35\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"35\" x2=\"60\" y2=\"35\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"40\" y1=\"10\" x2=\"40\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"40\" x2=\"60\" y2=\"40\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"45\" y1=\"10\" x2=\"45\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"45\" x2=\"60\" y2=\"45\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"50\" x2=\"60\" y2=\"50\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"55\" y1=\"10\" x2=\"55\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"10\" y1=\"55\" x2=\"60\" y2=\"55\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><rect x=\"66\" y=\"10\" width=\"50\" height=\"50\" fill=\"#5b9bd5\" stroke=\"#1f4e79\" stroke-width=\"1.5\"/><line x1=\"71\" y1=\"10\" x2=\"71\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"15\" x2=\"116\" y2=\"15\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"20\" x2=\"116\" y2=\"20\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"81\" y1=\"10\" x2=\"81\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"25\" x2=\"116\" y2=\"25\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"86\" y1=\"10\" x2=\"86\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"30\" x2=\"116\" y2=\"30\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"91\" y1=\"10\" x2=\"91\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"35\" x2=\"116\" y2=\"35\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"96\" y1=\"10\" x2=\"96\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"40\" x2=\"116\" y2=\"40\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"101\" y1=\"10\" x2=\"101\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"45\" x2=\"116\" y2=\"45\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"50\" x2=\"116\" y2=\"50\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"111\" y1=\"10\" x2=\"111\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"66\" y1=\"55\" x2=\"116\" y2=\"55\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><rect x=\"122\" y=\"10\" width=\"50\" height=\"50\" fill=\"#5b9bd5\" stroke=\"#1f4e79\" stroke-width=\"1.5\"/><line x1=\"127\" y1=\"10\" x2=\"127\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"15\" x2=\"172\" y2=\"15\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"132\" y1=\"10\" x2=\"132\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"20\" x2=\"172\" y2=\"20\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"137\" y1=\"10\" x2=\"137\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"25\" x2=\"172\" y2=\"25\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"30\" x2=\"172\" y2=\"30\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"147\" y1=\"10\" x2=\"147\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"35\" x2=\"172\" y2=\"35\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"152\" y1=\"10\" x2=\"152\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"40\" x2=\"172\" y2=\"40\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"157\" y1=\"10\" x2=\"157\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"45\" x2=\"172\" y2=\"45\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"162\" y1=\"10\" x2=\"162\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"50\" x2=\"172\" y2=\"50\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"167\" y1=\"10\" x2=\"167\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"55\" x2=\"172\" y2=\"55\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><rect x=\"178\" y=\"10\" width=\"50\" height=\"50\" fill=\"#5b9bd5\" stroke=\"#1f4e79\" stroke-width=\"1.5\"/><line x1=\"183\" y1=\"10\" x2=\"183\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"15\" x2=\"228\" y2=\"15\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"188\" y1=\"10\" x2=\"188\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"20\" x2=\"228\" y2=\"20\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"193\" y1=\"10\" x2=\"193\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"25\" x2=\"228\" y2=\"25\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"198\" y1=\"10\" x2=\"198\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"30\" x2=\"228\" y2=\"30\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"203\" y1=\"10\" x2=\"203\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"35\" x2=\"228\" y2=\"35\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"208\" y1=\"10\" x2=\"208\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"40\" x2=\"228\" y2=\"40\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"213\" y1=\"10\" x2=\"213\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"45\" x2=\"228\" y2=\"45\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"50\" x2=\"228\" y2=\"50\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"223\" y1=\"10\" x2=\"223\" y2=\"60\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><line x1=\"178\" y1=\"55\" x2=\"228\" y2=\"55\" stroke=\"#1f4e79\" stroke-width=\"0.5\"/><rect x=\"248\" y=\"10\" width=\"8\" height=\"50\" fill=\"#70ad47\" stroke=\"#385723\" stroke-width=\"1.2\"/><line x1=\"248\" y1=\"15\" x2=\"256\" y2=\"15\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"20\" x2=\"256\" y2=\"20\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"25\" x2=\"256\" y2=\"25\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"30\" x2=\"256\" y2=\"30\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"35\" x2=\"256\" y2=\"35\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"40\" x2=\"256\" y2=\"40\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"45\" x2=\"256\" y2=\"45\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"50\" x2=\"256\" y2=\"50\" stroke=\"#385723\" stroke-width=\"0.5\"/><line x1=\"248\" y1=\"55\" x2=\"256\" y2=\"55\" stroke=\"#385723\" stroke-width=\"0.5\"/><rect x=\"275\" y=\"11\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"275\" y=\"21\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"275\" y=\"31\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"275\" y=\"41\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"275\" y=\"51\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/><rect x=\"287\" y=\"11\" width=\"8\" height=\"8\" fill=\"#ed7d31\" stroke=\"#843c0c\" stroke-width=\"1\"/></svg>",
+    "options": [
+      "416",
+      "461",
+      "614",
+      "4106"
+    ],
+    "answer": 0,
+    "explanation": "4 yüzlük, 1 onluk ve 6 birlik vardır. 400 + 10 + 6 = 416.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.1-09",
+    "text": "\"Üç yüz altmış\" sayısını hangi model gösterir?",
+    "options": [
+      "3 yüzlük ve 6 birlik",
+      "6 yüzlük ve 3 onluk",
+      "3 yüzlük ve 6 onluk",
+      "36 birlik"
+    ],
+    "answer": 2,
+    "explanation": "Üç yüz altmış = 360 = 3 yüzlük ve 6 onluk.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.1-10",
+    "text": "Can 850 sayısını bloklarla göstermek istiyor. Hangi blokları kullanmalıdır?",
+    "options": [
+      "8 yüzlük ve 5 birlik",
+      "5 yüzlük ve 8 onluk",
+      "85 yüzlük",
+      "8 yüzlük ve 5 onluk"
+    ],
+    "answer": 3,
+    "explanation": "850 = 800 + 50 olduğu için 8 yüzlük ve 5 onluk kullanılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.1-11",
+    "text": "Zeynep 2 yüzlük ve 15 birlik blok kullandı. Zeynep hangi sayıyı gösterdi?",
+    "options": [
+      "2015",
+      "217",
+      "350",
+      "215"
+    ],
+    "answer": 3,
+    "explanation": "2 yüzlük = 200, 15 birlik = 15. 200 + 15 = 215.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.1-12",
+    "text": "Hangi sayının okunuşu yanlış yazılmıştır?",
+    "options": [
+      "504: Beş yüz dört",
+      "742: Yedi yüz yirmi dört",
+      "380: Üç yüz seksen",
+      "916: Dokuz yüz on altı"
+    ],
+    "answer": 1,
+    "explanation": "742 sayısı \"Yedi yüz kırk iki\" diye okunur. \"Yedi yüz yirmi dört\" 724 sayısıdır.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MAT.3.3.4-01",
+    "text": "Şekildeki üçgenin çevre uzunluğu kaç santimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\" width=\"260\" height=\"170\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"170\" fill=\"#ffffff\"/><polygon points=\"60,30 60,120 180,120\" fill=\"#d6eaf8\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"30\" y=\"80\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3 cm</text><text x=\"120\" y=\"145\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4 cm</text><text x=\"150\" y=\"65\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text></svg>",
+    "options": [
+      "12 cm",
+      "9 cm",
+      "7 cm",
+      "15 cm"
+    ],
+    "answer": 0,
+    "explanation": "Çevre, kenar uzunluklarının toplamıdır. 3 + 4 + 5 = 12 cm eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.4-02",
+    "text": "Bir kenarı 5 cm olan karenin çevre uzunluğu kaç santimetredir?",
+    "options": [
+      "10 cm",
+      "15 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "answer": 2,
+    "explanation": "Karenin 4 kenarı eşittir. 5 + 5 + 5 + 5 = 20 cm eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.4-03",
+    "text": "Şekildeki dikdörtgenin çevre uzunluğu kaç santimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"50,30 230,30 230,110 50,110\" fill=\"#fdebd0\" stroke=\"#ca6f1e\" stroke-width=\"3\"/><text x=\"140\" y=\"135\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6 cm</text><text x=\"255\" y=\"75\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3 cm</text></svg>",
+    "options": [
+      "9 cm",
+      "18 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgenin karşılıklı kenarları eşittir. 6 + 3 + 6 + 3 = 18 cm eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.4-04",
+    "text": "Kareli kâğıttaki her küçük karenin bir kenarı 1 birimdir. Şekildeki boyalı dikdörtgenin çevre uzunluğu kaç birimdir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 160\" width=\"268\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"268\" height=\"160\" fill=\"#ffffff\"/><rect x=\"44\" y=\"44\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"80\" y=\"44\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"116\" y=\"44\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"152\" y=\"44\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"44\" y=\"80\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"80\" y=\"80\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"116\" y=\"80\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"152\" y=\"80\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><line x1=\"8\" y1=\"8\" x2=\"8\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"44\" y1=\"8\" x2=\"44\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"8\" x2=\"80\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"116\" y1=\"8\" x2=\"116\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"152\" y1=\"8\" x2=\"152\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"224\" y1=\"8\" x2=\"224\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"260\" y1=\"8\" x2=\"260\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"8\" x2=\"260\" y2=\"8\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"44\" x2=\"260\" y2=\"44\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"80\" x2=\"260\" y2=\"80\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"116\" x2=\"260\" y2=\"116\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"152\" x2=\"260\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"44\" y=\"44\" width=\"144\" height=\"72\" fill=\"none\" stroke=\"#1e8449\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "8 birim",
+      "6 birim",
+      "10 birim",
+      "12 birim"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgenin kenarları 4 ve 2 birimdir. 4 + 2 + 4 + 2 = 12 birim eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.4-05",
+    "text": "Sınıfın çevre uzunluğunu ölçmek için aşağıdaki birimlerden hangisi daha uygundur?",
+    "options": [
+      "Santimetre",
+      "Metre",
+      "Litre",
+      "Saat"
+    ],
+    "answer": 1,
+    "explanation": "Sınıf gibi büyük alanların çevresi metre ile ölçülür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.4-06",
+    "text": "Elif defterinin çevresini ataçla ölçtü. Uzun kenarların her biri 6 ataç, kısa kenarların her biri 4 ataç geldi. Defterin çevresi kaç ataçtır?",
+    "options": [
+      "10 ataç",
+      "16 ataç",
+      "20 ataç",
+      "24 ataç"
+    ],
+    "answer": 2,
+    "explanation": "Defterin 2 uzun ve 2 kısa kenarı vardır. 6 + 4 + 6 + 4 = 20 ataç eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.4-07",
+    "text": "Can bir resim çerçevesinin çevresini 30 cm olarak tahmin etti. Cetvelle ölçtüğünde 26 cm buldu. Can'ın tahmini ile ölçümü arasında kaç santimetre fark vardır?",
+    "options": [
+      "4 cm",
+      "6 cm",
+      "3 cm",
+      "56 cm"
+    ],
+    "answer": 0,
+    "explanation": "Tahmin ile ölçüm arasındaki fark 30 - 26 = 4 cm'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.4-08",
+    "text": "Bir şeklin çevre uzunluğu nedir?",
+    "options": [
+      "Şeklin köşe sayısı",
+      "Şeklin kenar uzunluklarının toplamı",
+      "Şeklin kenar sayısı",
+      "Şeklin en uzun kenarı"
+    ],
+    "answer": 1,
+    "explanation": "Bir şeklin bütün kenar uzunluklarının toplamına çevre uzunluğu denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.4-09",
+    "text": "Ali ve öğretmeni aynı masanın kenarını karışla ölçtü. Ali 8 karış, öğretmeni 5 karış buldu. Sonuçların farklı olmasının nedeni nedir?",
+    "options": [
+      "Masanın boyu değişti.",
+      "Öğretmen yanlış saydı.",
+      "Karışlarının uzunlukları farklıdır.",
+      "Ali yanlış saydı."
+    ],
+    "answer": 2,
+    "explanation": "Karış standart olmayan bir ölçme birimidir. Herkesin karışı farklı uzunlukta olduğu için sonuçlar farklı çıkar.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.4-10",
+    "text": "Çevre uzunluğu 16 cm olan bir karenin bir kenarı kaç santimetredir?",
+    "options": [
+      "8 cm",
+      "4 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "answer": 1,
+    "explanation": "Karenin 4 kenarı eşittir. 4 + 4 + 4 + 4 = 16 olduğu için bir kenarı 4 cm'dir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.4-11",
+    "text": "Zeynep'in dedesinin dikdörtgen şeklindeki bahçesinin uzun kenarı 8 m, kısa kenarı 5 m'dir. Bahçenin etrafı tel ile çevrilecektir. Kaç metre tel gerekir?",
+    "options": [
+      "13 m",
+      "21 m",
+      "26 m",
+      "40 m"
+    ],
+    "answer": 2,
+    "explanation": "Bahçenin çevresi 8 + 5 + 8 + 5 = 26 m'dir. Bu yüzden 26 m tel gerekir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.4-12",
+    "text": "Şekildeki üçgenin çevre uzunluğu 15 cm'dir. Soru işareti olan kenar kaç santimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\" width=\"260\" height=\"170\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"170\" fill=\"#ffffff\"/><polygon points=\"60,30 60,120 180,120\" fill=\"#d6eaf8\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"30\" y=\"80\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4 cm</text><text x=\"120\" y=\"145\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"150\" y=\"65\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6 cm</text></svg>",
+    "options": [
+      "5 cm",
+      "4 cm",
+      "6 cm",
+      "10 cm"
+    ],
+    "answer": 0,
+    "explanation": "Bilinen kenarların toplamı 4 + 6 = 10 cm'dir. 15 - 10 = 5 cm eder.",
+    "difficulty": 3
+  }
+]

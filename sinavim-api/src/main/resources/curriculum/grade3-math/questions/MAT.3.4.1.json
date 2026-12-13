@@ -1,0 +1,164 @@
+[
+  {
+    "id": "MAT.3.4.1-01",
+    "text": "Şekildeki çeteleye göre kaç öğrenci futbolu seçmiştir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 84\" width=\"340\" height=\"84\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"84\" fill=\"#ffffff\"/><text x=\"170\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">En Sevdiğimiz Spor</text><rect x=\"10\" y=\"34\" width=\"320\" height=\"40\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"120\" y1=\"34\" x2=\"120\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"18\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"start\">Futbol</text><line x1=\"138\" y1=\"42\" x2=\"138\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"146\" y1=\"42\" x2=\"146\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"42\" x2=\"154\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"162\" y1=\"42\" x2=\"162\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"134\" y1=\"63\" x2=\"166\" y2=\"45\" stroke=\"#c0392b\" stroke-width=\"2\"/><line x1=\"184\" y1=\"42\" x2=\"184\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"192\" y1=\"42\" x2=\"192\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Çetelede bir grup 5 eder, yanında 2 çizgi daha vardır. 5 + 2 = 7 öğrenci eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.4.1-02",
+    "text": "Bir sınıftaki öğrencilerin en sevdikleri meyveler sıklık tablosunda verilmiştir:\nElma: 6\nMuz: 4\nÇilek: 8\nPortakal: 3\nEn çok sevilen meyve hangisidir?",
+    "options": [
+      "Elma",
+      "Muz",
+      "Portakal",
+      "Çilek"
+    ],
+    "answer": 3,
+    "explanation": "En büyük sayı 8'dir ve çileğe aittir. En çok sevilen meyve çilektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.4.1-03",
+    "text": "Nokta grafiğine göre kaç öğrencinin en sevdiği renk mavidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 228\" width=\"280\" height=\"228\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"228\" fill=\"#ffffff\"/><text x=\"140\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">En Sevdiğimiz Renkler</text><line x1=\"12\" y1=\"178\" x2=\"268\" y2=\"178\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><line x1=\"44\" y1=\"178\" x2=\"44\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"44\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Kırmızı</text><circle cx=\"108\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"54\" r=\"8\" fill=\"#2e86de\"/><line x1=\"108\" y1=\"178\" x2=\"108\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"108\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Mavi</text><circle cx=\"172\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><line x1=\"172\" y1=\"178\" x2=\"172\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"172\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Yeşil</text><circle cx=\"236\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><line x1=\"236\" y1=\"178\" x2=\"236\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"236\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Sarı</text><text x=\"140\" y=\"220\" font-family=\"Arial, sans-serif\" font-size=\"12\" fill=\"#555555\" text-anchor=\"middle\">Her nokta bir öğrenciyi gösterir.</text></svg>",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Mavi renginin üzerinde 6 nokta vardır. Her nokta bir öğrenciyi gösterdiği için 6 öğrenci maviyi seçmiştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.4.1-04",
+    "text": "Nokta grafiğine göre ankete toplam kaç öğrenci katılmıştır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 228\" width=\"280\" height=\"228\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"228\" fill=\"#ffffff\"/><text x=\"140\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">En Sevdiğimiz Renkler</text><line x1=\"12\" y1=\"178\" x2=\"268\" y2=\"178\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><line x1=\"44\" y1=\"178\" x2=\"44\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"44\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Kırmızı</text><circle cx=\"108\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"54\" r=\"8\" fill=\"#2e86de\"/><line x1=\"108\" y1=\"178\" x2=\"108\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"108\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Mavi</text><circle cx=\"172\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><line x1=\"172\" y1=\"178\" x2=\"172\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"172\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Yeşil</text><circle cx=\"236\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><line x1=\"236\" y1=\"178\" x2=\"236\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"236\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Sarı</text><text x=\"140\" y=\"220\" font-family=\"Arial, sans-serif\" font-size=\"12\" fill=\"#555555\" text-anchor=\"middle\">Her nokta bir öğrenciyi gösterir.</text></svg>",
+    "options": [
+      "16",
+      "18",
+      "17",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Noktaların hepsi toplanır: 4 + 6 + 3 + 5 = 18 öğrenci eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.4.1-05",
+    "text": "Nokta grafiğine göre en çok seçilen renk ile en az seçilen renk arasında kaç öğrenci fark vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 228\" width=\"280\" height=\"228\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"228\" fill=\"#ffffff\"/><text x=\"140\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">En Sevdiğimiz Renkler</text><line x1=\"12\" y1=\"178\" x2=\"268\" y2=\"178\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><line x1=\"44\" y1=\"178\" x2=\"44\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"44\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Kırmızı</text><circle cx=\"108\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"54\" r=\"8\" fill=\"#2e86de\"/><line x1=\"108\" y1=\"178\" x2=\"108\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"108\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Mavi</text><circle cx=\"172\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><line x1=\"172\" y1=\"178\" x2=\"172\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"172\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Yeşil</text><circle cx=\"236\" cy=\"164\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><line x1=\"236\" y1=\"178\" x2=\"236\" y2=\"183\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"236\" y=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Sarı</text><text x=\"140\" y=\"220\" font-family=\"Arial, sans-serif\" font-size=\"12\" fill=\"#555555\" text-anchor=\"middle\">Her nokta bir öğrenciyi gösterir.</text></svg>",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "En çok seçilen mavi 6, en az seçilen yeşil 3 öğrencidir. 6 - 3 = 3 fark vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.4.1-06",
+    "text": "Elif sınıfında bir araştırma yapmak istiyor. Aşağıdakilerden hangisi veri toplamak için uygun bir araştırma sorusudur?",
+    "options": [
+      "3 ile 4'ün toplamı kaçtır?",
+      "Elmanın rengi nedir?",
+      "Sınıfımızdaki öğrenciler en çok hangi meyveyi seviyor?",
+      "Bugün günlerden ne?"
+    ],
+    "answer": 2,
+    "explanation": "Bu soruya cevap bulmak için sınıftaki herkese sorup veri toplamak gerekir. Diğer soruların tek bir cevabı vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.4.1-07",
+    "text": "Bir nokta grafiğinde her nokta neyi gösterir?",
+    "options": [
+      "Bir veriyi",
+      "Toplam sayıyı",
+      "En büyük sayıyı",
+      "Grafiğin başlığını"
+    ],
+    "answer": 0,
+    "explanation": "Nokta grafiğinde her nokta bir veriyi, örneğin bir öğrencinin cevabını gösterir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.4.1-08",
+    "text": "Şekildeki çeteleye göre en sevdiği hayvan kedi ya da kuş olan toplam kaç öğrenci vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 204\" width=\"340\" height=\"204\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"204\" fill=\"#ffffff\"/><text x=\"170\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">En Sevdiğimiz Hayvan</text><rect x=\"10\" y=\"34\" width=\"320\" height=\"160\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"120\" y1=\"34\" x2=\"120\" y2=\"194\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"18\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"start\">Kedi</text><line x1=\"138\" y1=\"42\" x2=\"138\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"146\" y1=\"42\" x2=\"146\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"42\" x2=\"154\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"162\" y1=\"42\" x2=\"162\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"134\" y1=\"63\" x2=\"166\" y2=\"45\" stroke=\"#c0392b\" stroke-width=\"2\"/><line x1=\"184\" y1=\"42\" x2=\"184\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"192\" y1=\"42\" x2=\"192\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"200\" y1=\"42\" x2=\"200\" y2=\"66\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"10\" y1=\"74\" x2=\"330\" y2=\"74\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"18\" y=\"100\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"start\">Köpek</text><line x1=\"138\" y1=\"82\" x2=\"138\" y2=\"106\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"146\" y1=\"82\" x2=\"146\" y2=\"106\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"82\" x2=\"154\" y2=\"106\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"162\" y1=\"82\" x2=\"162\" y2=\"106\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"10\" y1=\"114\" x2=\"330\" y2=\"114\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"18\" y=\"140\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"start\">Kuş</text><line x1=\"138\" y1=\"122\" x2=\"138\" y2=\"146\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"146\" y1=\"122\" x2=\"146\" y2=\"146\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"122\" x2=\"154\" y2=\"146\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"162\" y1=\"122\" x2=\"162\" y2=\"146\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"134\" y1=\"143\" x2=\"166\" y2=\"125\" stroke=\"#c0392b\" stroke-width=\"2\"/><line x1=\"10\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"18\" y=\"180\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"start\">Balık</text><line x1=\"138\" y1=\"162\" x2=\"138\" y2=\"186\" stroke=\"#222222\" stroke-width=\"2\"/><line x1=\"146\" y1=\"162\" x2=\"146\" y2=\"186\" stroke=\"#222222\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "12",
+      "13",
+      "10",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Kedi 5 + 3 = 8, kuş 5 öğrencidir. 8 + 5 = 13 öğrenci eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.4.1-09",
+    "text": "Zeynep sınıf arkadaşlarının en sevdiği sporu öğrenmek istiyor. Zeynep önce ne yapmalıdır?",
+    "options": [
+      "Önce grafiği çizmelidir.",
+      "Sonucu tahmin edip yazmalıdır.",
+      "Yalnızca kendi sevdiği sporu yazmalıdır.",
+      "Araştırma sorusunu belirleyip arkadaşlarına sormalıdır."
+    ],
+    "answer": 3,
+    "explanation": "Veri toplamak için önce araştırma sorusu belirlenir, sonra arkadaşlara sorulup cevaplar kaydedilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.4.1-10",
+    "text": "Nokta grafiğinde sınıf kütüphanesinden bir haftada okunan kitap sayıları gösterilmiştir. Aşağıdakilerden hangisi doğrudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 206\" width=\"344\" height=\"206\"><rect x=\"0\" y=\"0\" width=\"344\" height=\"206\" fill=\"#ffffff\"/><text x=\"172\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Okunan Kitap Sayısı</text><line x1=\"12\" y1=\"156\" x2=\"332\" y2=\"156\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"44\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><line x1=\"44\" y1=\"156\" x2=\"44\" y2=\"161\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"44\" y=\"178\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Pzt</text><circle cx=\"108\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"108\" cy=\"54\" r=\"8\" fill=\"#2e86de\"/><line x1=\"108\" y1=\"156\" x2=\"108\" y2=\"161\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"108\" y=\"178\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Salı</text><circle cx=\"172\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"172\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><line x1=\"172\" y1=\"156\" x2=\"172\" y2=\"161\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"172\" y=\"178\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Çrş</text><circle cx=\"236\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"236\" cy=\"54\" r=\"8\" fill=\"#2e86de\"/><line x1=\"236\" y1=\"156\" x2=\"236\" y2=\"161\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"236\" y=\"178\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Prş</text><circle cx=\"300\" cy=\"142\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"300\" cy=\"120\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"300\" cy=\"98\" r=\"8\" fill=\"#2e86de\"/><circle cx=\"300\" cy=\"76\" r=\"8\" fill=\"#2e86de\"/><line x1=\"300\" y1=\"156\" x2=\"300\" y2=\"161\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"300\" y=\"178\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\">Cuma</text><text x=\"172\" y=\"198\" font-family=\"Arial, sans-serif\" font-size=\"12\" fill=\"#555555\" text-anchor=\"middle\">Her nokta bir kitabı gösterir.</text></svg>",
+    "options": [
+      "En az kitap pazartesi okunmuştur.",
+      "Salı ve perşembe günleri aynı sayıda kitap okunmuştur.",
+      "Hafta boyunca toplam 20 kitap okunmuştur.",
+      "En çok kitap cuma günü okunmuştur."
+    ],
+    "answer": 1,
+    "explanation": "Salı ve perşembe günlerinin her birinde 5 nokta vardır. En az çarşamba okunmuştur ve toplam 3 + 5 + 2 + 5 + 4 = 19 kitaptır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.4.1-11",
+    "text": "Can, 12 öğrencinin seçtiği bir oyunu çeteleyle gösterecek. Çetelede kaç tane 5'li grup ve kaç tane tek çizgi olur?",
+    "options": [
+      "1 grup ve 7 çizgi",
+      "2 grup ve 2 çizgi",
+      "2 grup ve 1 çizgi",
+      "3 grup ve 2 çizgi"
+    ],
+    "answer": 1,
+    "explanation": "Her grup 5 sayıyı gösterir. 5 + 5 = 10, 12 - 10 = 2 eder. Yani 2 grup ve 2 tek çizgi olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.4.1-12",
+    "text": "20 öğrencinin en sevdiği spor sıklık tablosunda gösterilmiştir. Voleybol sayısı silinmiştir.\nFutbol: 7\nBasketbol: 5\nVoleybol: ?\nYüzme: 3\nVoleybolu kaç öğrenci seçmiştir?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Bilinen sayıların toplamı 7 + 5 + 3 = 15'tir. 20 - 15 = 5 öğrenci voleybolu seçmiştir.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MAT.3.2.4-01",
+    "text": "Aşağıdaki çarpma işleminin sonucu kaçtır?\n  123\n×   3\n-----",
+    "options": ["366", "369", "126", "396"],
+    "answer": 1,
+    "explanation": "Birler: 3 × 3 = 9. Onluklar: 2 × 3 = 6. Yüzlükler: 1 × 3 = 3. Sonuç 369'dur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.4-02",
+    "text": "56 ÷ 7 işleminin sonucu kaçtır?",
+    "options": ["7", "9", "8", "6"],
+    "answer": 2,
+    "explanation": "7 × 8 = 56 olduğu için 56 ÷ 7 = 8'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.4-03",
+    "text": "Aşağıdaki çarpma işleminin sonucu kaçtır?\n  214\n×   4\n-----",
+    "options": ["856", "846", "218", "8416"],
+    "answer": 0,
+    "explanation": "Birler: 4 × 4 = 16, 6 yazılır 1 elde. Onluklar: 1 × 4 = 4, 4 + 1 = 5. Yüzlükler: 2 × 4 = 8. Sonuç 856'dır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.4-04",
+    "text": "Bölen 6 olan bir bölme işleminde kalan en fazla kaç olabilir?",
+    "options": ["6", "7", "0", "5"],
+    "answer": 3,
+    "explanation": "Kalan her zaman bölenden küçüktür. Bölen 6 ise kalan en fazla 5 olabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.4-05",
+    "text": "Aşağıdaki çarpma işleminin sonucu kaçtır?\n  157\n×   6\n-----",
+    "options": ["642", "942", "932", "1042"],
+    "answer": 1,
+    "explanation": "7 × 6 = 42, 2 yazılır 4 elde. 5 × 6 = 30, 30 + 4 = 34, 4 yazılır 3 elde. 1 × 6 = 6, 6 + 3 = 9. Sonuç 942'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.4-06",
+    "text": "45 ÷ 7 işleminde bölüm ve kalan kaçtır?",
+    "options": ["Bölüm 7, kalan 4", "Bölüm 5, kalan 10", "Bölüm 6, kalan 3", "Bölüm 6, kalan 4"],
+    "answer": 2,
+    "explanation": "7 × 6 = 42 eder, 45 − 42 = 3 kalır. Kalan 3, bölen 7'den küçüktür. Bölüm 6, kalan 3'tür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.4-07",
+    "text": "Bir bölme işleminde bölen 8, bölüm 7, kalan 5'tir. Bölünen kaçtır?",
+    "options": ["56", "51", "20", "61"],
+    "answer": 3,
+    "explanation": "Bölünen = bölen × bölüm + kalan. 8 × 7 + 5 = 56 + 5 = 61.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.4-08",
+    "text": "Aşağıdaki bölme işlemlerinden hangisi kalansızdır?",
+    "options": ["75 ÷ 4", "58 ÷ 6", "84 ÷ 4", "39 ÷ 5"],
+    "answer": 2,
+    "explanation": "84 ÷ 4 = 21 ve kalan 0'dır. Diğer işlemlerde kalan vardır: 75 ÷ 4 işleminde 3, 58 ÷ 6 işleminde 4, 39 ÷ 5 işleminde 4 kalır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.4-09",
+    "text": "9 × 7 = 63 çarpma işlemine göre aşağıdaki bölme işlemlerinden hangisi doğrudur?",
+    "options": ["63 ÷ 7 = 9", "63 ÷ 9 = 8", "9 ÷ 7 = 63", "7 ÷ 63 = 9"],
+    "answer": 0,
+    "explanation": "Çarpım bir çarpana bölünürse diğer çarpan bulunur: 63 ÷ 7 = 9.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.4-10",
+    "text": "Aşağıdaki çarpma işleminde ■ yerine hangi rakam gelmelidir?\n  1■4\n×   5\n-----\n  720",
+    "options": ["2", "4", "3", "6"],
+    "answer": 1,
+    "explanation": "720 ÷ 5 = 144 olduğu için ■ yerine 4 gelir. Kontrol: 144 × 5 = 720.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.4-11",
+    "text": "Ali bir bölme işleminde bölümü 9, kalanı 7 buluyor. Bu işlemde bölen aşağıdakilerden hangisi olabilir?",
+    "options": ["8", "7", "5", "6"],
+    "answer": 0,
+    "explanation": "Kalan bölenden küçük olmalıdır. Kalan 7 olduğu için bölen 7'den büyük olmalıdır; seçeneklerde yalnızca 8 uygundur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.4-12",
+    "text": "Elif, 95 ÷ 8 işlemini yapıp bölümü 11, kalanı 7 buluyor. Elif işleminin doğru olduğunu kontrol etmek için hangi işlemi yapmalıdır?",
+    "options": ["8 × 7 + 11", "95 × 8 + 7", "11 × 7 + 8", "8 × 11 + 7"],
+    "answer": 3,
+    "explanation": "Bölünen = bölen × bölüm + kalan olmalıdır. 8 × 11 + 7 = 88 + 7 = 95 olduğu için işlem doğrudur.",
+    "difficulty": 3
+  }
+]

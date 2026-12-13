@@ -1,0 +1,161 @@
+[
+  {
+    "id": "MAT.3.3.8-01",
+    "text": "Kareli zeminde dikey bir simetri doğrusu vardır. \"3 sağa\" yönergesinin bu doğruya göre simetriği hangisidir?",
+    "options": [
+      "3 yukarı",
+      "3 sola",
+      "3 aşağı",
+      "3 sağa"
+    ],
+    "answer": 1,
+    "explanation": "Dikey simetri doğrusuna göre sağ ile sol yer değiştirir. \"3 sağa\" yönergesinin simetriği \"3 sola\" olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.8-02",
+    "text": "Kareli zeminde dikey bir simetri doğrusu vardır. \"2 yukarı\" yönergesinin bu doğruya göre simetriği hangisidir?",
+    "options": [
+      "2 aşağı",
+      "2 sola",
+      "2 yukarı",
+      "2 sağa"
+    ],
+    "answer": 2,
+    "explanation": "Dikey simetri doğrusuna göre yukarı ve aşağı yönleri değişmez. Simetriği yine \"2 yukarı\" olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.8-03",
+    "text": "Ali'nin yönergesi \"2 sağa, 1 yukarı, 2 sola\" şeklindedir. Bu yönergenin dikey simetri doğrusuna göre simetriği hangisidir?",
+    "options": [
+      "2 sağa, 1 aşağı, 2 sola",
+      "2 sola, 1 aşağı, 2 sağa",
+      "2 sağa, 1 yukarı, 2 sola",
+      "2 sola, 1 yukarı, 2 sağa"
+    ],
+    "answer": 3,
+    "explanation": "Dikey doğruya göre sağ ile sol yer değiştirir, yukarı aynı kalır: \"2 sola, 1 yukarı, 2 sağa\".",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.8-04",
+    "text": "Kareli zeminde yatay bir simetri doğrusu vardır. \"3 yukarı\" yönergesinin bu doğruya göre simetriği hangisidir?",
+    "options": [
+      "3 aşağı",
+      "3 yukarı",
+      "3 sola",
+      "3 sağa"
+    ],
+    "answer": 0,
+    "explanation": "Yatay simetri doğrusuna göre yukarı ile aşağı yer değiştirir. Simetriği \"3 aşağı\" olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.8-05",
+    "text": "Robot, yıldızlı olan B4 karesinden başlıyor ve \"3 sağa, 2 yukarı\" yönergesini uyguluyor. Robot hangi karede durur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 212\" width=\"252\" height=\"212\"><rect x=\"0\" y=\"0\" width=\"252\" height=\"212\" fill=\"#ffffff\"/><rect x=\"64\" y=\"132\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><line x1=\"28\" y1=\"24\" x2=\"28\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"64\" y1=\"24\" x2=\"64\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"100\" y1=\"24\" x2=\"100\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"136\" y1=\"24\" x2=\"136\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"208\" y1=\"24\" x2=\"208\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"24\" x2=\"244\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"24\" x2=\"244\" y2=\"24\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"60\" x2=\"244\" y2=\"60\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"168\" x2=\"244\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"204\" x2=\"244\" y2=\"204\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><text x=\"46\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"82\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"118\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"154\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"190\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">E</text><text x=\"226\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">F</text><text x=\"16\" y=\"47\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"16\" y=\"83\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"16\" y=\"119\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"16\" y=\"155\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"16\" y=\"191\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"82\" y=\"158\" font-family=\"Arial, sans-serif\" font-size=\"24\" fill=\"#d35400\" text-anchor=\"middle\">★</text></svg>",
+    "options": [
+      "E4",
+      "D2",
+      "E2",
+      "B2"
+    ],
+    "answer": 2,
+    "explanation": "B4'ten 3 sağa gidince E4'e gelir. 2 yukarı gidince E2'de durur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.8-06",
+    "text": "Can kareli kâğıtta \"3 sağa, 3 aşağı, 3 sola, 3 yukarı\" yönergesine göre çizgi çizdi. Hangi şekil oluşur?",
+    "options": [
+      "Üçgen",
+      "Dikdörtgen",
+      "Beşgen",
+      "Kare"
+    ],
+    "answer": 3,
+    "explanation": "Dört kenar da 3 birimdir ve başladığı noktaya döner. Kenarları eşit olan bu dörtgen bir karedir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.8-07",
+    "text": "Elif kareli kâğıtta \"4 sağa, 2 aşağı, 4 sola, 2 yukarı\" yönergesine göre çizgi çizdi. Hangi şekil oluşur?",
+    "options": [
+      "Dikdörtgen",
+      "Kare",
+      "Üçgen",
+      "Altıgen"
+    ],
+    "answer": 0,
+    "explanation": "Uzun kenarlar 4 birim, kısa kenarlar 2 birimdir. Bu şekil bir dikdörtgendir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.8-08",
+    "text": "Zeynep \"Başla\" noktasından \"2 sola, 3 aşağı, 2 sağa\" yönergesiyle şeklin sol yarısını çizdi. Sağ yarısını aynı noktadan başlayarak çizmek için hangi yönergeyi kullanmalıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 196\" width=\"232\" height=\"196\"><rect x=\"0\" y=\"0\" width=\"232\" height=\"196\" fill=\"#ffffff\"/><line x1=\"8\" y1=\"8\" x2=\"8\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"44\" y1=\"8\" x2=\"44\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"8\" x2=\"80\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"116\" y1=\"8\" x2=\"116\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"152\" y1=\"8\" x2=\"152\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"224\" y1=\"8\" x2=\"224\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"8\" x2=\"224\" y2=\"8\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"44\" x2=\"224\" y2=\"44\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"80\" x2=\"224\" y2=\"80\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"116\" x2=\"224\" y2=\"116\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"152\" x2=\"224\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"188\" x2=\"224\" y2=\"188\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><polyline points=\"116,44 44,44 44,152 116,152\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"4\"/><circle cx=\"116\" cy=\"44\" r=\"6\" fill=\"#27ae60\"/><text x=\"142\" y=\"34\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#27ae60\" text-anchor=\"middle\" font-weight=\"bold\">Başla</text><line x1=\"116\" y1=\"4\" x2=\"116\" y2=\"192\" stroke=\"#e53935\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/></svg>",
+    "options": [
+      "2 sola, 3 aşağı, 2 sağa",
+      "2 sağa, 3 yukarı, 2 sola",
+      "2 sağa, 3 aşağı, 2 sola",
+      "3 sağa, 2 aşağı, 3 sola"
+    ],
+    "answer": 2,
+    "explanation": "Dikey simetri doğrusuna göre sağ ile sol yer değiştirir, aşağı aynı kalır: \"2 sağa, 3 aşağı, 2 sola\".",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.8-09",
+    "text": "Elif'in yönergesi \"1 sola, 2 aşağı, 1 sola\" şeklindedir. Bu yönergenin dikey simetri doğrusuna göre simetriği hangisidir?",
+    "options": [
+      "1 sağa, 2 yukarı, 1 sağa",
+      "1 sağa, 2 aşağı, 1 sağa",
+      "1 sola, 2 aşağı, 1 sola",
+      "2 sağa, 1 aşağı, 2 sağa"
+    ],
+    "answer": 1,
+    "explanation": "Dikey doğruya göre sola yerine sağa yazılır, aşağı aynı kalır: \"1 sağa, 2 aşağı, 1 sağa\".",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.8-10",
+    "text": "Kareli zeminde C ve D sütunları arasında dikey bir simetri doğrusu vardır. Birinci robot C1'den \"2 sola, 2 aşağı\" yönergesiyle A3'e gitti. İkinci robot D1'den başlayarak bu yönergenin simetriğini uyguluyor. İkinci robot hangi karede durur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 176\" width=\"252\" height=\"176\"><rect x=\"0\" y=\"0\" width=\"252\" height=\"176\" fill=\"#ffffff\"/><rect x=\"100\" y=\"24\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"28\" y=\"96\" width=\"36\" height=\"36\" fill=\"#a9dfbf\"/><rect x=\"136\" y=\"24\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><line x1=\"28\" y1=\"24\" x2=\"28\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"64\" y1=\"24\" x2=\"64\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"100\" y1=\"24\" x2=\"100\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"136\" y1=\"24\" x2=\"136\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"172\" y1=\"24\" x2=\"172\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"208\" y1=\"24\" x2=\"208\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"24\" x2=\"244\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"24\" x2=\"244\" y2=\"24\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"60\" x2=\"244\" y2=\"60\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"96\" x2=\"244\" y2=\"96\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"28\" y1=\"168\" x2=\"244\" y2=\"168\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><text x=\"46\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"82\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"118\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"154\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text><text x=\"190\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">E</text><text x=\"226\" y=\"17\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">F</text><text x=\"16\" y=\"47\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"16\" y=\"83\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"16\" y=\"119\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"16\" y=\"155\" font-family=\"Arial, sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><line x1=\"136\" y1=\"20\" x2=\"136\" y2=\"172\" stroke=\"#e53935\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/></svg>",
+    "options": [
+      "F3",
+      "B3",
+      "F1",
+      "D3"
+    ],
+    "answer": 0,
+    "explanation": "Simetrik yönerge \"2 sağa, 2 aşağı\" olur. D1'den 2 sağa F1'e, 2 aşağı F3'e gider.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.8-11",
+    "text": "Ali dikey simetri doğrusu üzerindeki bir noktadan başlayarak \"2 sola, 3 aşağı, 2 sağa\" yönergesiyle şeklin yarısını çizdi. Sonra aynı noktadan bu yönergenin simetriğiyle diğer yarısını çizdi. Oluşan dikdörtgenin uzun kenarı kaç birimdir?",
+    "options": [
+      "2 birim",
+      "3 birim",
+      "4 birim",
+      "6 birim"
+    ],
+    "answer": 2,
+    "explanation": "Sola 2 ve sağa 2 birim çizildiği için yatay kenar 2 + 2 = 4 birimdir. Dikey kenar 3 birimdir, uzun kenar 4 birimdir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.8-12",
+    "text": "Kareli zeminde yatay bir simetri doğrusu vardır. \"2 sağa, 3 yukarı\" yönergesinin bu doğruya göre simetriği hangisidir?",
+    "options": [
+      "2 sola, 3 yukarı",
+      "2 sola, 3 aşağı",
+      "2 sağa, 3 yukarı",
+      "2 sağa, 3 aşağı"
+    ],
+    "answer": 3,
+    "explanation": "Yatay doğruya göre sağ ve sol değişmez, yukarı ile aşağı yer değiştirir: \"2 sağa, 3 aşağı\".",
+    "difficulty": 3
+  }
+]

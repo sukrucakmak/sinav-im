@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.3.1.16-01",
+    "text": "1 TL kaç kuruştur?",
+    "options": [
+      "10 kuruş",
+      "50 kuruş",
+      "100 kuruş",
+      "1000 kuruş"
+    ],
+    "answer": 2,
+    "explanation": "1 TL 100 kuruştur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.16-02",
+    "text": "2 tane 50 kuruş kaç TL eder?",
+    "options": [
+      "1 TL",
+      "2 TL",
+      "5 TL",
+      "50 TL"
+    ],
+    "answer": 0,
+    "explanation": "50 + 50 = 100 kuruş eder. 100 kuruş 1 TL'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.16-03",
+    "text": "Aşağıdakilerden hangisi kâğıt paradır?",
+    "options": [
+      "50 kuruş",
+      "1 TL",
+      "25 kuruş",
+      "20 TL"
+    ],
+    "answer": 3,
+    "explanation": "1 TL ve kuruşlar madenî paradır. 20 TL ise kâğıt paradır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.16-04",
+    "text": "Zeynep'in şekildeki paraları var. Zeynep'in toplam kaç TL'si vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\" width=\"340\" height=\"100\"><rect x=\"10\" y=\"20\" width=\"100\" height=\"60\" rx=\"6\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"60\" y=\"57\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">50 TL</text><rect x=\"120\" y=\"20\" width=\"100\" height=\"60\" rx=\"6\" fill=\"#e76f51\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"170\" y=\"57\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">10 TL</text><rect x=\"230\" y=\"20\" width=\"100\" height=\"60\" rx=\"6\" fill=\"#e76f51\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"280\" y=\"57\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">10 TL</text></svg>",
+    "options": [
+      "60 TL",
+      "70 TL",
+      "52 TL",
+      "50 TL"
+    ],
+    "answer": 1,
+    "explanation": "50 + 10 + 10 = 70 TL eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.16-05",
+    "text": "4 tane 25 kuruş kaç TL eder?",
+    "options": [
+      "1 TL",
+      "4 TL",
+      "25 TL",
+      "2 TL"
+    ],
+    "answer": 0,
+    "explanation": "25 + 25 + 25 + 25 = 100 kuruş eder. 100 kuruş 1 TL'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.16-06",
+    "text": "Can 20 TL'sini 5 TL'lik paralarla bozdurdu. Can kaç tane 5 TL almıştır?",
+    "options": [
+      "2 tane",
+      "5 tane",
+      "4 tane",
+      "10 tane"
+    ],
+    "answer": 2,
+    "explanation": "5 + 5 + 5 + 5 = 20 olduğu için 4 tane 5 TL alır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.16-07",
+    "text": "100 TL kaç tane 20 TL eder?",
+    "options": [
+      "2 tane",
+      "4 tane",
+      "10 tane",
+      "5 tane"
+    ],
+    "answer": 3,
+    "explanation": "20 + 20 + 20 + 20 + 20 = 100 olduğu için 100 TL, 5 tane 20 TL eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.16-08",
+    "text": "Ali 200 TL'lik kâğıt parasını aynı değerde 2 kâğıt paraya bozdurdu. Ali'nin aldığı paraların her biri kaç TL'dir?",
+    "options": [
+      "100 TL",
+      "50 TL",
+      "20 TL",
+      "10 TL"
+    ],
+    "answer": 0,
+    "explanation": "100 + 100 = 200 olduğu için her biri 100 TL'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.16-09",
+    "text": "Elif 10 TL ile 6 TL'lik bir defter aldı. Elif'e kaç TL para üstü verilir?",
+    "options": [
+      "16 TL",
+      "4 TL",
+      "6 TL",
+      "3 TL"
+    ],
+    "answer": 1,
+    "explanation": "10 - 6 = 4 TL para üstü verilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.16-10",
+    "text": "Can'ın kumbarasından şekildeki paralar çıktı. Can'ın toplam ne kadar parası vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 298 100\" width=\"298\" height=\"100\"><circle cx=\"42\" cy=\"50\" r=\"30\" fill=\"#e9c46a\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"42\" y=\"56\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">1 TL</text><circle cx=\"114\" cy=\"50\" r=\"30\" fill=\"#d9d9d9\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"114\" y=\"56\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">50 kr</text><circle cx=\"186\" cy=\"50\" r=\"30\" fill=\"#d9d9d9\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"186\" y=\"56\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">25 kr</text><circle cx=\"258\" cy=\"50\" r=\"30\" fill=\"#d9d9d9\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"258\" y=\"56\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">25 kr</text></svg>",
+    "options": [
+      "1 TL 75 kuruş",
+      "4 TL",
+      "2 TL",
+      "101 kuruş"
+    ],
+    "answer": 2,
+    "explanation": "1 TL + 50 kuruş + 25 kuruş + 25 kuruş = 1 TL + 100 kuruş = 2 TL eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.16-11",
+    "text": "Aşağıdakilerden hangisi 10 TL etmez?",
+    "options": [
+      "2 tane 5 TL",
+      "10 tane 1 TL",
+      "1 tane 5 TL ve 5 tane 1 TL",
+      "5 tane 5 TL"
+    ],
+    "answer": 3,
+    "explanation": "5 tane 5 TL, 5 + 5 + 5 + 5 + 5 = 25 TL eder. Diğerlerinin hepsi 10 TL eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.16-12",
+    "text": "1 TL 50 kuruş kaç kuruştur?",
+    "options": [
+      "150 kuruş",
+      "51 kuruş",
+      "105 kuruş",
+      "1050 kuruş"
+    ],
+    "answer": 0,
+    "explanation": "1 TL 100 kuruştur. 100 + 50 = 150 kuruş eder.",
+    "difficulty": 3
+  }
+]

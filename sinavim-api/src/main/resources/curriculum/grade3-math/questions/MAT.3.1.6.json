@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.1.6-01",
+    "text": "İki tek sayının toplamı için hangisi doğrudur?",
+    "options": [
+      "Her zaman tektir.",
+      "Her zaman çifttir.",
+      "Bazen tek, bazen çifttir.",
+      "Her zaman sıfırdır."
+    ],
+    "answer": 1,
+    "explanation": "Örneğin 3 + 5 = 8, 7 + 9 = 16. Tek + tek her zaman çift olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.6-02",
+    "text": "15 + 8 toplamı için hangisi doğrudur?",
+    "options": [
+      "Tektir, çünkü tek + çift = tek.",
+      "Çifttir, çünkü tek + çift = çift.",
+      "Tektir, çünkü tek + tek = tek.",
+      "Çifttir, çünkü çift + çift = çift."
+    ],
+    "answer": 0,
+    "explanation": "15 tek, 8 çifttir. Tek + çift = tek olur: 15 + 8 = 23.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.6-03",
+    "text": "Aşağıdaki toplamlardan hangisinin sonucu çift sayıdır?",
+    "options": [
+      "13 + 6",
+      "24 + 9",
+      "17 + 11",
+      "30 + 5"
+    ],
+    "answer": 2,
+    "explanation": "17 ve 11 tek sayıdır; tek + tek = çift. 17 + 11 = 28.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.6-04",
+    "text": "Aşağıdaki toplamlardan hangisinin sonucu tek sayıdır?",
+    "options": [
+      "14 + 22",
+      "9 + 7",
+      "25 + 13",
+      "16 + 5"
+    ],
+    "answer": 3,
+    "explanation": "16 çift, 5 tektir; çift + tek = tek. 16 + 5 = 21.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.6-05",
+    "text": "Elif şu toplamaları yaptı:\n2 + 4 = 6\n8 + 10 = 18\n12 + 6 = 18\nElif bu örneklerden hangi sonuca ulaşır?",
+    "options": [
+      "Çift + çift = tek",
+      "Çift + çift = çift",
+      "Tek + çift = çift",
+      "Tek + tek = tek"
+    ],
+    "answer": 1,
+    "explanation": "Tüm örneklerde iki çift sayı toplanmış ve sonuç çift çıkmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.6-06",
+    "text": "Can iki tek sayıyı topladı. Can'ın bulduğu sonuç hangisi olabilir?",
+    "options": [
+      "35",
+      "47",
+      "52",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "İki tek sayının toplamı her zaman çifttir. Seçeneklerde tek çift sayı 52'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.6-07",
+    "text": "Bir tek sayı ile bir çift sayı toplandı. Sonuç hangisi olabilir?",
+    "options": [
+      "73",
+      "40",
+      "64",
+      "98"
+    ],
+    "answer": 0,
+    "explanation": "Tek + çift = tek olur. Seçeneklerde tek sayı olan yalnızca 73'tür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.6-08",
+    "text": "Zeynep'in 7 kırmızı, Ali'nin 9 mavi bilyesi var. İkisinin bilyelerinin toplam sayısı için hangisi doğrudur?",
+    "options": [
+      "Tektir.",
+      "Çifttir.",
+      "Hem tek hem çifttir.",
+      "Bilinemez."
+    ],
+    "answer": 1,
+    "explanation": "7 ve 9 tek sayıdır; tek + tek = çift. 7 + 9 = 16.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.6-09",
+    "text": "□ + 6 işleminin sonucu tek sayıdır. □ yerine hangi sayı gelebilir?",
+    "options": [
+      "4",
+      "10",
+      "12",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "6 çifttir. Sonucun tek olması için □ tek olmalıdır: 7 + 6 = 13.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.6-10",
+    "text": "Ali: \"İki sayının toplamı 25 ise bu sayılardan biri tek, diğeri çifttir.\" diyor. Ali'nin sözü için hangisi doğrudur?",
+    "options": [
+      "Doğrudur, çünkü tek + çift = tek.",
+      "Yanlıştır, çünkü tek + tek = tek.",
+      "Yanlıştır, iki sayı da çift olabilir.",
+      "Doğrudur, çünkü çift + çift = tek."
+    ],
+    "answer": 0,
+    "explanation": "25 tektir. Tek + tek ve çift + çift sonucu çift olur; tek sonucu yalnızca tek + çift verir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.6-11",
+    "text": "Aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Tek + tek = çift",
+      "Çift + çift = çift",
+      "Tek + çift = tek",
+      "Çift + tek = çift"
+    ],
+    "answer": 3,
+    "explanation": "Çift + tek toplamı tek olur. Örneğin 4 + 3 = 7.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.6-12",
+    "text": "Toplamları çift sayı olan iki sayıdan biri 37'dir. Diğer sayı hangisi olabilir?",
+    "options": [
+      "20",
+      "42",
+      "51",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "37 tektir. Toplamın çift olması için diğer sayı da tek olmalıdır: 37 + 51 = 88.",
+    "difficulty": 3
+  }
+]

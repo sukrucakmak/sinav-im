@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.1.4-01",
+    "text": "Altışar ileriye sayılan örüntüde boş yere hangi sayı gelmelidir?\n6, 12, 18, __, 30",
+    "options": [
+      "20",
+      "22",
+      "24",
+      "26"
+    ],
+    "answer": 2,
+    "explanation": "Her sayı bir öncekinden 6 fazladır: 18 + 6 = 24.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.4-02",
+    "text": "Yedişer ileriye sayan Elif'in söylediği sayılardan sonra hangisi gelir?\n7, 14, 21, 28, __",
+    "options": [
+      "34",
+      "35",
+      "36",
+      "42"
+    ],
+    "answer": 1,
+    "explanation": "28 + 7 = 35.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.4-03",
+    "text": "Sekizer geriye sayılan örüntüde boş yere hangi sayı gelmelidir?\n80, 72, 64, __",
+    "options": [
+      "58",
+      "54",
+      "56",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "Her adımda 8 azalır: 64 - 8 = 56.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.4-04",
+    "text": "Dokuzar ileriye sayılan örüntüde sıradaki sayı hangisidir?\n9, 18, 27, 36, 45, __",
+    "options": [
+      "54",
+      "53",
+      "55",
+      "63"
+    ],
+    "answer": 0,
+    "explanation": "45 + 9 = 54.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.4-05",
+    "text": "Onar ileriye sayılan örüntüde sıradaki sayı hangisidir?\n340, 350, 360, __",
+    "options": [
+      "361",
+      "370",
+      "460",
+      "380"
+    ],
+    "answer": 1,
+    "explanation": "Onar sayarken onlar basamağı 1 artar: 360 + 10 = 370.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.4-06",
+    "text": "Yüzer geriye sayılan örüntüde sıradaki sayı hangisidir?\n900, 800, 700, __",
+    "options": [
+      "690",
+      "610",
+      "500",
+      "600"
+    ],
+    "answer": 3,
+    "explanation": "Yüzer geriye sayarken yüzler basamağı 1 azalır: 700 - 100 = 600.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.4-07",
+    "text": "Onar geriye sayılan örüntüde sıradaki sayı hangisidir?\n503, 493, 483, __",
+    "options": [
+      "473",
+      "463",
+      "482",
+      "383"
+    ],
+    "answer": 0,
+    "explanation": "Her adımda 10 azalır: 483 - 10 = 473.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.4-08",
+    "text": "Ali 60'tan başlayarak altışar geriye sayıyor: 60, 54, 48, ...\nAli'nin söylediği 5. sayı kaçtır?",
+    "options": [
+      "42",
+      "30",
+      "36",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "60, 54, 48, 42, 36. Beşinci sayı 36'dır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.4-09",
+    "text": "Can 150'den başlayarak yüzer ileriye sayıyor: 150, 250, 350, ...\nCan hangi sayıyı söylemez?",
+    "options": [
+      "450",
+      "500",
+      "650",
+      "850"
+    ],
+    "answer": 1,
+    "explanation": "Yüzer sayarken onlar ve birler basamağı değişmez; hep \"50\" ile biter. 500 bu örüntüde yoktur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.4-10",
+    "text": "Zeynep 90'dan başlayarak dokuzar geriye sayıyor: 90, 81, 72, ...\nZeynep'in söyleyeceği sayılardan hangisi 50 ile 60 arasındadır?",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "52"
+    ],
+    "answer": 0,
+    "explanation": "90, 81, 72, 63, 54 diye devam eder. 50 ile 60 arasındaki sayı 54'tür.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.4-11",
+    "text": "Elif 8'den başlayarak sekizer ileriye sayıyor: 8, 16, 24, ...\nElif'in söylediği 9. sayı kaçtır?",
+    "options": [
+      "64",
+      "81",
+      "80",
+      "72"
+    ],
+    "answer": 3,
+    "explanation": "8, 16, 24, 32, 40, 48, 56, 64, 72. Dokuzuncu sayı 72'dir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.4-12",
+    "text": "1000'den başlayarak yüzer geriye 7 adım sayan biri hangi sayıya ulaşır?",
+    "options": [
+      "400",
+      "200",
+      "930",
+      "300"
+    ],
+    "answer": 3,
+    "explanation": "900, 800, 700, 600, 500, 400, 300. Yedinci adımda 300'e ulaşılır.",
+    "difficulty": 3
+  }
+]

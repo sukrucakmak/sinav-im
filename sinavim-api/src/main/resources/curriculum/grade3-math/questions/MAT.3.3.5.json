@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.3.5-01",
+    "text": "1 litre kaç yarım litreye eşittir?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "1 litre, 2 yarım litreye eşittir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.5-02",
+    "text": "1 litre kaç çeyrek litreye eşittir?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "1 litre, 4 çeyrek litreye eşittir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.5-03",
+    "text": "Aşağıdakilerden hangisinin içine yaklaşık 1 litre su sığar?",
+    "options": [
+      "Bir kova",
+      "Bir çay kaşığı",
+      "Bir küvet",
+      "Bir süt kutusu"
+    ],
+    "answer": 3,
+    "explanation": "Marketteki büyük süt kutularına yaklaşık 1 litre süt sığar.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.5-04",
+    "text": "Bahçeyi sulamak için kullanılan bir kovaya yaklaşık ne kadar su sığar?",
+    "options": [
+      "Yarım litre",
+      "1 litre",
+      "10 litre",
+      "500 litre"
+    ],
+    "answer": 2,
+    "explanation": "Bir kova birçok şişe su alır. Yaklaşık 10 litre su sığar.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.5-05",
+    "text": "Elif bir sürahiye 2 yarım litre ve 2 çeyrek litre su koydu. Sürahide toplam ne kadar su vardır?",
+    "options": [
+      "1 litre",
+      "1 buçuk litre",
+      "2 litre",
+      "4 litre"
+    ],
+    "answer": 1,
+    "explanation": "2 yarım litre 1 litre eder, 2 çeyrek litre de yarım litre eder. Toplam 1 buçuk litredir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.5-06",
+    "text": "Ali'nin 3 litre suyu var. Bu suyu yarım litrelik şişelere dolduracak. Kaç şişe doldurur?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "1 litre 2 yarım litre eder. 3 litre ise 2 + 2 + 2 = 6 yarım litre eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.5-07",
+    "text": "Bir su bardağına yaklaşık ne kadar su sığar?",
+    "options": [
+      "Çeyrek litre",
+      "2 litre",
+      "5 litre",
+      "10 litre"
+    ],
+    "answer": 0,
+    "explanation": "Bir su bardağına yaklaşık çeyrek litre su sığar. 4 bardak su yaklaşık 1 litre eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.5-08",
+    "text": "Can 4 tane çeyrek litrelik meyve suyu aldı. Can toplam kaç litre meyve suyu almıştır?",
+    "options": [
+      "1 litre",
+      "2 litre",
+      "4 litre",
+      "Yarım litre"
+    ],
+    "answer": 0,
+    "explanation": "4 çeyrek litre 1 litreye eşittir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.5-09",
+    "text": "Aşağıdakilerden hangisinin içine 1 litreden fazla su sığar?",
+    "options": [
+      "Çay bardağı",
+      "Kahve fincanı",
+      "Su bardağı",
+      "Çamaşır kovası"
+    ],
+    "answer": 3,
+    "explanation": "Çay bardağı, kahve fincanı ve su bardağına 1 litreden az su sığar. Çamaşır kovasına ise birkaç litre su sığar.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.5-10",
+    "text": "Zeynep 1 litrelik dolu sürahiden önce yarım litre, sonra çeyrek litre su döktü. Sürahide ne kadar su kaldı?",
+    "options": [
+      "Yarım litre",
+      "Çeyrek litre",
+      "1 litre",
+      "Hiç kalmadı"
+    ],
+    "answer": 1,
+    "explanation": "1 litre 4 çeyrek litredir. Yarım litre 2 çeyrek litre eder. 2 + 1 = 3 çeyrek litre döküldü, geriye 1 çeyrek litre kaldı.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.5-11",
+    "text": "Annesi 2 litre ayran yaptı. Elif bu ayranı çeyrek litrelik bardaklara dolduracak. Kaç bardak doldurur?",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "1 litre 4 çeyrek litre eder. 2 litre ise 4 + 4 = 8 çeyrek litre eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.5-12",
+    "text": "Ali banyodaki küvete ne kadar su sığdığını tahmin ediyor. Aşağıdaki tahminlerden hangisi en uygundur?",
+    "options": [
+      "Çeyrek litre",
+      "Yarım litre",
+      "1 litre",
+      "100 litre"
+    ],
+    "answer": 3,
+    "explanation": "Küvet çok büyük bir kaptır. İçine yaklaşık 100 litre su sığar.",
+    "difficulty": 2
+  }
+]

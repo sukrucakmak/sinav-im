@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.3.1.8-01",
+    "text": "Bahçede 6 sıra lale var. Her sırada yaklaşık 10 lale bulunuyor. Bahçedeki lale sayısı için en iyi tahmin hangisidir?",
+    "options": [
+      "16",
+      "60",
+      "100",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Her sırada yaklaşık 10 lale olan 6 sıra: 10, 20, 30, 40, 50, 60. Yaklaşık 60 lale vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.8-02",
+    "text": "Resimdeki her sırada yaklaşık aynı sayıda boncuk var. Boncukların sayısı için en iyi tahmin hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 254 124\" width=\"254\" height=\"124\"><rect x=\"0\" y=\"0\" width=\"254\" height=\"124\" fill=\"#ffffff\"/><circle cx=\"22\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"50\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"78\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"106\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"134\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"190\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"218\" cy=\"20\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"22\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"50\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"78\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"106\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"134\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"190\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"218\" cy=\"46\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"22\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"50\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"78\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"106\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"134\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"190\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"218\" cy=\"72\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"22\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"50\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"78\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"106\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"134\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"190\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/><circle cx=\"218\" cy=\"98\" r=\"9\" fill=\"#8e44ad\" stroke=\"#4a235a\" stroke-width=\"1.2\"/></svg>",
+    "options": [
+      "60",
+      "10",
+      "30",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": "Bir sırada 8 boncuk, 4 sıra var. 8, 16, 24, 32 eder; en yakın tahmin 30'dur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.8-03",
+    "text": "Bir kavanozun yarısında yaklaşık 40 şeker var. Kavanoz tamamen dolu olsaydı yaklaşık kaç şeker olurdu?",
+    "options": [
+      "80",
+      "40",
+      "60",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "İki yarım bir bütün eder. 40 + 40 = 80, yani yaklaşık 80 şeker olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.8-04",
+    "text": "Kavanozdaki bilye sayısı 31'dir. Çocukların tahminleri şöyle:\nCan: 25, Elif: 40, Zeynep: 29, Ali: 20\nKimin tahmini gerçek sayıya en yakındır?",
+    "options": [
+      "Can",
+      "Elif",
+      "Zeynep",
+      "Ali"
+    ],
+    "answer": 2,
+    "explanation": "Zeynep'in tahmini 31'den sadece 2 eksiktir. Can 6, Elif 9, Ali 11 uzaktadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.8-05",
+    "text": "Okul bahçesinde öğrenciler 10'arlı gruplar hâlinde dizildi. Yaklaşık 7 grup var. Bahçedeki öğrenci sayısı yaklaşık kaçtır?",
+    "options": [
+      "70",
+      "17",
+      "700",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "7 tane 10'luk grup: 10, 20, 30, 40, 50, 60, 70. Yaklaşık 70 öğrenci vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.8-06",
+    "text": "Kitaplığın bir rafında yaklaşık 20 kitap var. Kitaplıkta aynı doluluktaki 4 raf bulunuyor. Toplam kitap sayısı için en iyi tahmin hangisidir?",
+    "options": [
+      "24",
+      "40",
+      "80",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "4 rafta 20'şer kitap: 20, 40, 60, 80. Yaklaşık 80 kitap vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.8-07",
+    "text": "Ali bir avuç fasulyenin yaklaşık 15 tane olduğunu buldu. 3 avuç fasulye yaklaşık kaç tanedir?",
+    "options": [
+      "18",
+      "30",
+      "60",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "15 + 15 + 15 = 45. Üç avuç yaklaşık 45 fasulyedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.8-08",
+    "text": "Beş kutu da yaklaşık aynı doluluktadır. İlk kutudaki kalemler görünüyor. Tüm kutulardaki kalem sayısı için en iyi tahmin hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 90\" width=\"350\" height=\"90\"><rect x=\"0\" y=\"0\" width=\"350\" height=\"90\" fill=\"#ffffff\"/><rect x=\"10\" y=\"15\" width=\"60\" height=\"60\" fill=\"#fdf2e9\" stroke=\"#784212\" stroke-width=\"2\"/><rect x=\"16\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"16,22 20,22 18,17\" fill=\"#f5cba7\"/><rect x=\"22.5\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"22.5,22 26.5,22 24.5,17\" fill=\"#f5cba7\"/><rect x=\"29\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"29,22 33,22 31,17\" fill=\"#f5cba7\"/><rect x=\"35.5\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"35.5,22 39.5,22 37.5,17\" fill=\"#f5cba7\"/><rect x=\"42\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"42,22 46,22 44,17\" fill=\"#f5cba7\"/><rect x=\"48.5\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"48.5,22 52.5,22 50.5,17\" fill=\"#f5cba7\"/><rect x=\"55\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"55,22 59,22 57,17\" fill=\"#f5cba7\"/><rect x=\"61.5\" y=\"22\" width=\"4\" height=\"40\" fill=\"#2e86c1\"/><polygon points=\"61.5,22 65.5,22 63.5,17\" fill=\"#f5cba7\"/><rect x=\"78\" y=\"15\" width=\"60\" height=\"60\" fill=\"#d5d8dc\" stroke=\"#784212\" stroke-width=\"2\"/><text x=\"108\" y=\"52\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#566573\">?</text><rect x=\"146\" y=\"15\" width=\"60\" height=\"60\" fill=\"#d5d8dc\" stroke=\"#784212\" stroke-width=\"2\"/><text x=\"176\" y=\"52\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#566573\">?</text><rect x=\"214\" y=\"15\" width=\"60\" height=\"60\" fill=\"#d5d8dc\" stroke=\"#784212\" stroke-width=\"2\"/><text x=\"244\" y=\"52\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#566573\">?</text><rect x=\"282\" y=\"15\" width=\"60\" height=\"60\" fill=\"#d5d8dc\" stroke=\"#784212\" stroke-width=\"2\"/><text x=\"312\" y=\"52\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#566573\">?</text></svg>",
+    "options": [
+      "13",
+      "40",
+      "80",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "İlk kutuda 8 kalem var. 5 kutu: 8, 16, 24, 32, 40. Yaklaşık 40 kalem vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.8-09",
+    "text": "Sepetteki elma sayısı 58'dir. Aşağıdaki tahminlerden hangisi gerçek sayıya en yakındır?",
+    "options": [
+      "45",
+      "70",
+      "50",
+      "80"
+    ],
+    "answer": 2,
+    "explanation": "50 ile 58 arasında 8 fark vardır. 70 ile 12, 45 ile 13, 80 ile 22 fark vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.8-10",
+    "text": "Elif ağaçtaki elmaları saydıktan sonra tahmininin gerçek sayıdan 5 fazla olduğunu gördü. Elif'in tahmini 47 ise ağaçta kaç elma vardır?",
+    "options": [
+      "52",
+      "42",
+      "47",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "Tahmin gerçek sayıdan 5 fazla olduğuna göre gerçek sayı 47 - 5 = 42'dir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.8-11",
+    "text": "Bir tarlada 10 sıra karpuz var. Her sırada yaklaşık 9 karpuz bulunuyor. Tarladaki karpuz sayısı için en iyi tahmin hangisidir?",
+    "options": [
+      "90",
+      "19",
+      "50",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "10 sıranın her birinde yaklaşık 9 karpuz: 9, 18, 27, ..., 90. Yaklaşık 90 karpuz vardır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.8-12",
+    "text": "Kutuda 64 boncuk var. Can 60, Zeynep 70 tahmin etti. Hangisi doğrudur?",
+    "options": [
+      "Can'ın tahmini gerçek sayıya daha yakındır.",
+      "Zeynep'in tahmini gerçek sayıya daha yakındır.",
+      "İki tahmin de gerçek sayıya eşit uzaklıktadır.",
+      "İki tahmin de gerçek sayıya eşittir."
+    ],
+    "answer": 0,
+    "explanation": "Can'ın tahmini 64'ten 4 eksik, Zeynep'inki 6 fazladır. Can daha yakındır.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MAT.3.2.3-01",
+    "text": "34 × 10 işleminin sonucu kaçtır?",
+    "options": ["44", "304", "340", "3400"],
+    "answer": 2,
+    "explanation": "Bir sayı 10 ile çarpılırken sayının sağına bir sıfır yazılır: 34 × 10 = 340.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.3-02",
+    "text": "7 × 100 işleminin sonucu kaçtır?",
+    "options": ["70", "700", "107", "7000"],
+    "answer": 1,
+    "explanation": "Bir sayı 100 ile çarpılırken sayının sağına iki sıfır yazılır: 7 × 100 = 700.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.3-03",
+    "text": "8 × 5 = 40 işleminde 40 sayısına ne ad verilir?",
+    "options": ["Çarpım", "Çarpan", "Bölüm", "Toplam"],
+    "answer": 0,
+    "explanation": "Çarpma işleminde çarpılan sayılara çarpan, sonuca çarpım denir. 40 çarpımdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.3-04",
+    "text": "35 ÷ 7 = 5 işleminde bölen hangi sayıdır?",
+    "options": ["35", "5", "12", "7"],
+    "answer": 3,
+    "explanation": "Bölme işleminde 35 bölünen, 7 bölen, 5 bölümdür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.3-05",
+    "text": "Deniz, 16 × 5 işlemini zihinden yapmak için önce 16 × 10 işlemini yapıyor, sonra bulduğu sonucun yarısını alıyor. Deniz hangi sonucu bulur?",
+    "options": ["160", "80", "21", "32"],
+    "answer": 1,
+    "explanation": "16 × 10 = 160 olur. 5, 10'un yarısı olduğu için 160'ın yarısı alınır: 80.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.3-06",
+    "text": "48 × 5 işleminin sonucu kaçtır? (İpucu: Önce 10 ile çarpıp sonra yarısını alabilirsiniz.)",
+    "options": ["240", "480", "200", "245"],
+    "answer": 0,
+    "explanation": "48 × 10 = 480 olur. 480'in yarısı 240'tır. Yani 48 × 5 = 240.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.3-07",
+    "text": "Bir bölme işleminde bölünen 47, bölen 6'dır. Bu işlemde bölüm ve kalan kaçtır?",
+    "options": ["Bölüm 8, kalan 1", "Bölüm 6, kalan 11", "Bölüm 7, kalan 5", "Bölüm 7, kalan 6"],
+    "answer": 2,
+    "explanation": "6 × 7 = 42 eder ve 47 − 42 = 5 kalır. Kalan 5, bölen 6'dan küçüktür. Bölüm 7, kalan 5'tir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.3-08",
+    "text": "29 × 3 işleminin sonucunu, 29'u en yakın onluğa yuvarlayarak tahmin ediniz.",
+    "options": ["60", "90", "120", "900"],
+    "answer": 1,
+    "explanation": "29 sayısı 30'a yuvarlanır. 30 × 3 = 90 olarak tahmin edilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.3-09",
+    "text": "Aşağıdaki işlemlerden hangisinin sonucu 20 × 10 işleminin sonucuna eşittir?",
+    "options": ["20 × 100", "2 × 10", "200 × 10", "2 × 100"],
+    "answer": 3,
+    "explanation": "20 × 10 = 200 ve 2 × 100 = 200'dür. İki işlemin sonucu eşittir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.3-10",
+    "text": "Bir okulun 3. sınıflarında 4 şube var ve her şubede 28 öğrenci bulunuyor. Selin öğrenci sayısını, 28'i en yakın onluğa yuvarlayarak tahmin ediyor. Selin'in tahmini ile gerçek öğrenci sayısı arasındaki fark kaçtır?",
+    "options": ["2", "12", "8", "112"],
+    "answer": 2,
+    "explanation": "Tahmin: 30 × 4 = 120. Gerçek sayı: 28 × 4 = 112. Aradaki fark 120 − 112 = 8'dir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.3-11",
+    "text": "Can, 6 × 50 işlemini zihinden şöyle yapıyor: Önce 6 × 5 = 30 buluyor, sonra 30'u 10 ile çarpıyor. Aynı yolla 8 × 50 işleminin sonucu kaçtır?",
+    "options": ["40", "4000", "58", "400"],
+    "answer": 3,
+    "explanation": "8 × 5 = 40 olur. 40 × 10 = 400 bulunur. Yani 8 × 50 = 400.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.3-12",
+    "text": "Aşağıdaki işlemlerden hangisinin sonucu 400'den büyüktür?",
+    "options": ["61 × 7", "98 × 4", "52 × 7", "79 × 5"],
+    "answer": 0,
+    "explanation": "61 × 7 = 427 olup 400'den büyüktür. Diğerleri: 98 × 4 = 392, 52 × 7 = 364, 79 × 5 = 395.",
+    "difficulty": 3
+  }
+]

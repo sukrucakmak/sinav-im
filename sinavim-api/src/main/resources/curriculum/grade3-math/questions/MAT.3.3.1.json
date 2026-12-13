@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.3.3.1-01",
+    "text": "Şekildeki küpün kaç köşesi vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 190\" width=\"230\" height=\"190\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"190\" fill=\"#ffffff\"/><polygon points=\"40,70 140,70 140,170 40,170\" fill=\"#d6eaf8\" stroke=\"#1f5fa8\" stroke-width=\"2\"/><polygon points=\"40,70 85,25 185,25 140,70\" fill=\"#aed6f1\" stroke=\"#1f5fa8\" stroke-width=\"2\"/><polygon points=\"140,70 185,25 185,125 140,170\" fill=\"#85c1e9\" stroke=\"#1f5fa8\" stroke-width=\"2\"/><line x1=\"85\" y1=\"125\" x2=\"85\" y2=\"25\" stroke=\"#1f5fa8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"85\" y1=\"125\" x2=\"185\" y2=\"125\" stroke=\"#1f5fa8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"85\" y1=\"125\" x2=\"40\" y2=\"170\" stroke=\"#1f5fa8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/></svg>",
+    "options": [
+      "6",
+      "4",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Küpün 4 köşesi üstte, 4 köşesi altta olmak üzere toplam 8 köşesi vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.1-02",
+    "text": "Bir kare prizmanın köşe, yüz ve ayrıt sayılarının toplamı kaçtır?",
+    "options": [
+      "24",
+      "26",
+      "20",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "Kare prizmanın 8 köşesi, 6 yüzü ve 12 ayrıtı vardır. 8 + 6 + 12 = 26 eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.1-03",
+    "text": "Şekildeki üçgen prizmanın kaç ayrıtı vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 180\" width=\"250\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"80,75 170,45 220,130 130,160\" fill=\"#f9e79f\" stroke=\"#b9770e\" stroke-width=\"2\"/><polygon points=\"30,160 130,160 80,75\" fill=\"#f7dc6f\" stroke=\"#b9770e\" stroke-width=\"2\"/><line x1=\"30\" y1=\"160\" x2=\"120\" y2=\"130\" stroke=\"#b9770e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"130\" x2=\"220\" y2=\"130\" stroke=\"#b9770e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"130\" x2=\"170\" y2=\"45\" stroke=\"#b9770e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/></svg>",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Üçgen prizmanın altta 3, üstte 3 ve yanlarda 3 ayrıtı vardır. 3 + 3 + 3 = 9 ayrıt eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.1-04",
+    "text": "Aşağıdaki cisimlerden hangisinin köşesi ve ayrıtı yoktur?",
+    "options": [
+      "Küp",
+      "Üçgen prizma",
+      "Küre",
+      "Dikdörtgen prizma"
+    ],
+    "answer": 2,
+    "explanation": "Küre tamamen eğri bir yüzeyden oluşur. Bu yüzden köşesi ve ayrıtı yoktur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.1-05",
+    "text": "Bir silindirin kaç düz yüzü vardır?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Silindirin altında ve üstünde birer tane olmak üzere 2 düz yüzü, ayrıca 1 eğri yüzü vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.1-06",
+    "text": "Bir dikdörtgen prizmanın kaç ayrıtı vardır?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgen prizmanın altta 4, üstte 4, yanlarda 4 ayrıtı vardır. Toplam 12 ayrıt eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.1-07",
+    "text": "Bir üçgen prizmanın kaç yüzü vardır?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Üçgen prizmanın 2 üçgen yüzü ve 3 dikdörtgen yüzü vardır. 2 + 3 = 5 yüz eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.1-08",
+    "text": "Elif'in elindeki cismin 6 köşesi ve 5 yüzü vardır. Elif'in elindeki cisim hangisidir?",
+    "options": [
+      "Küp",
+      "Silindir",
+      "Üçgen prizma",
+      "Kare prizma"
+    ],
+    "answer": 2,
+    "explanation": "Üçgen prizmanın 6 köşesi ve 5 yüzü vardır. Küp ve kare prizmanın 8 köşesi, 6 yüzü vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.1-09",
+    "text": "Kibrit kutusu hangi geometrik cisme benzer?",
+    "options": [
+      "Küre",
+      "Dikdörtgen prizma",
+      "Silindir",
+      "Üçgen prizma"
+    ],
+    "answer": 1,
+    "explanation": "Kibrit kutusunun yüzleri dikdörtgendir. Bu yüzden dikdörtgen prizmaya benzer.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.1-10",
+    "text": "Bir küpün köşe sayısı, bir üçgen prizmanın köşe sayısından kaç fazladır?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Küpün 8, üçgen prizmanın 6 köşesi vardır. 8 - 6 = 2 fazladır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.1-11",
+    "text": "Aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Kürenin köşesi yoktur.",
+      "Silindirin 1 eğri yüzü vardır.",
+      "Kare prizmanın 6 yüzü vardır.",
+      "Üçgen prizmanın 8 köşesi vardır."
+    ],
+    "answer": 3,
+    "explanation": "Üçgen prizmanın 8 değil, 6 köşesi vardır. Diğer ifadeler doğrudur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.1-12",
+    "text": "Ali, küp şeklindeki bir kutunun bütün ayrıtlarına renkli bant yapıştıracak. Ali kaç ayrıta bant yapıştırır?",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Küpün 12 ayrıtı vardır. Ali 12 ayrıta bant yapıştırır.",
+    "difficulty": 2
+  }
+]

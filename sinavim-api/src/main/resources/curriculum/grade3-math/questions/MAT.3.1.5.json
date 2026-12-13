@@ -1,0 +1,159 @@
+[
+  {
+    "id": "MAT.3.1.5-01",
+    "text": "Aşağıdaki sayılardan hangisi çift sayıdır?",
+    "options": [
+      "37",
+      "45",
+      "58",
+      "91"
+    ],
+    "answer": 2,
+    "explanation": "Birler basamağı 0, 2, 4, 6 veya 8 olan sayılar çifttir. 58'in birler basamağı 8'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.5-02",
+    "text": "Aşağıdaki sayılardan hangisi tek sayıdır?",
+    "options": [
+      "519",
+      "124",
+      "306",
+      "780"
+    ],
+    "answer": 0,
+    "explanation": "Birler basamağı 1, 3, 5, 7 veya 9 olan sayılar tektir. 519'un birler basamağı 9'dur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.5-03",
+    "text": "476 sayısı için hangisi doğrudur?",
+    "options": [
+      "Tektir, çünkü birler basamağı 7'dir.",
+      "Çifttir, çünkü birler basamağı 6'dır.",
+      "Çifttir, çünkü yüzler basamağı 4'tür.",
+      "Tektir, çünkü onlar basamağı 7'dir."
+    ],
+    "answer": 1,
+    "explanation": "Bir sayının tek ya da çift olduğuna birler basamağına bakarak karar veririz. 476'nın birler basamağı 6, yani çifttir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.5-04",
+    "text": "Resimdeki toplar ikişerli eşlendi. Topların sayısı ve tek mi çift mi olduğu hangisinde doğru verilmiştir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 70\" width=\"300\" height=\"70\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"70\" fill=\"#ffffff\"/><circle cx=\"25\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"51\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"87\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"113\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"149\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"211\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"237\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/><circle cx=\"273\" cy=\"35\" r=\"11\" fill=\"#f39c12\" stroke=\"#7e5109\" stroke-width=\"1.5\"/></svg>",
+    "options": [
+      "9 top var, tektir.",
+      "9 top var, çifttir.",
+      "10 top var, çifttir.",
+      "8 top var, tektir."
+    ],
+    "answer": 0,
+    "explanation": "9 top vardır. İkişerli eşleyince bir top eşsiz kalır, bu yüzden 9 tek sayıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.5-05",
+    "text": "30 ile 40 arasında kaç tane tek sayı vardır?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "31, 33, 35, 37, 39 olmak üzere 5 tek sayı vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.5-06",
+    "text": "Hangi grupta yalnızca çift sayılar vardır?",
+    "options": [
+      "12, 25, 40",
+      "14, 22, 33",
+      "41, 63, 85",
+      "36, 58, 70"
+    ],
+    "answer": 3,
+    "explanation": "36, 58 ve 70 sayılarının birler basamağı 6, 8 ve 0'dır; hepsi çifttir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.5-07",
+    "text": "Öğretmen sınıftaki 23 öğrenciyi ikişerli eşleştirdi. Ne olur?",
+    "options": [
+      "Herkesin bir eşi olur.",
+      "Bir öğrenci eşsiz kalır.",
+      "İki öğrenci eşsiz kalır.",
+      "Üç öğrenci eşsiz kalır."
+    ],
+    "answer": 1,
+    "explanation": "23 tek sayıdır. Tek sayıda nesne ikişerli eşlenince bir tane artar.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.5-08",
+    "text": "Üç basamaklı en küçük çift sayı hangisidir?",
+    "options": [
+      "101",
+      "102",
+      "100",
+      "110"
+    ],
+    "answer": 2,
+    "explanation": "Üç basamaklı en küçük sayı 100'dür ve birler basamağı 0 olduğu için çifttir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.5-09",
+    "text": "85'ten sonra gelen ilk çift sayı hangisidir?",
+    "options": [
+      "87",
+      "84",
+      "86",
+      "88"
+    ],
+    "answer": 2,
+    "explanation": "85 tektir; ondan hemen sonra gelen 86 çift sayıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.5-10",
+    "text": "4, 7 ve 2 rakamlarını birer kez kullanarak yazılabilecek en büyük tek sayı hangisidir?",
+    "options": [
+      "427",
+      "742",
+      "724",
+      "247"
+    ],
+    "answer": 0,
+    "explanation": "Tek olması için birler basamağına 7 gelmelidir. Kalan 4 ve 2 ile en büyük sayı 427 olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.5-11",
+    "text": "Ali'nin yaşı tek sayıdır. Ali 7 yaşından büyük, 10 yaşından küçüktür. Ali kaç yaşındadır?",
+    "options": [
+      "8",
+      "11",
+      "10",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "7'den büyük, 10'dan küçük sayılar 8 ve 9'dur. Bunlardan tek olan 9'dur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.5-12",
+    "text": "Aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Birler basamağı 0 olan sayılar tektir.",
+      "Çift sayıda nesne ikişerli gruplanınca artan kalmaz.",
+      "Tek sayıda nesne ikişerli gruplanınca 2 tane artar.",
+      "135 çift sayıdır."
+    ],
+    "answer": 1,
+    "explanation": "Çift sayıda nesne ikişerli gruplanınca hiç artmaz. Tek sayıda nesnede ise 1 tane artar.",
+    "difficulty": 3
+  }
+]

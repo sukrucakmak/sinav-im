@@ -1,0 +1,161 @@
+[
+  {
+    "id": "MAT.3.1.7-01",
+    "text": "Örüntüde sıradaki sayı hangisidir?\n5, 10, 15, 20, __",
+    "options": [
+      "21",
+      "25",
+      "30",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Örüntü 5'er artmaktadır: 20 + 5 = 25.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.7-02",
+    "text": "Şekil örüntüsünde soru işaretli yere hangi şekil gelmelidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 60\" width=\"340\" height=\"60\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"60\" fill=\"#ffffff\"/><circle cx=\"30\" cy=\"30\" r=\"18\" fill=\"#e74c3c\" stroke=\"#922b21\" stroke-width=\"2\"/><rect x=\"69\" y=\"13\" width=\"34\" height=\"34\" fill=\"#3498db\" stroke=\"#1b4f72\" stroke-width=\"2\"/><polygon points=\"142,11 161,47 123,47\" fill=\"#2ecc71\" stroke=\"#196f3d\" stroke-width=\"2\"/><circle cx=\"198\" cy=\"30\" r=\"18\" fill=\"#e74c3c\" stroke=\"#922b21\" stroke-width=\"2\"/><rect x=\"237\" y=\"13\" width=\"34\" height=\"34\" fill=\"#3498db\" stroke=\"#1b4f72\" stroke-width=\"2\"/><rect x=\"292\" y=\"12\" width=\"36\" height=\"36\" fill=\"#ffffff\" stroke=\"#555555\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"310\" y=\"38\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#555555\">?</text></svg>",
+    "options": [
+      "Daire",
+      "Kare",
+      "Üçgen",
+      "Yıldız"
+    ],
+    "answer": 2,
+    "explanation": "Örüntü daire, kare, üçgen şeklinde tekrar ediyor. Kareden sonra üçgen gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.7-03",
+    "text": "Örüntüde sıradaki sayı hangisidir?\n3, 7, 11, 15, 19, __",
+    "options": [
+      "23",
+      "22",
+      "24",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "Örüntü 4'er artmaktadır: 19 + 4 = 23.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.7-04",
+    "text": "Örüntüde boş bırakılan yere hangi sayı gelmelidir?\n40, 35, __, 25, 20",
+    "options": [
+      "32",
+      "28",
+      "30",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Örüntü 5'er azalmaktadır: 35 - 5 = 30.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.7-05",
+    "text": "Kare örüntüsü bu şekilde devam ederse 4. adımda kaç kare olur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 80\" width=\"340\" height=\"80\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"80\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"15\" y=\"32\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><text x=\"25\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000000\">1. adım</text><rect x=\"85\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"85\" y=\"32\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"107\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"107\" y=\"32\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><text x=\"106\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000000\">2. adım</text><rect x=\"185\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"185\" y=\"32\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"207\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"207\" y=\"32\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"229\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><rect x=\"229\" y=\"32\" width=\"20\" height=\"20\" fill=\"#f4b183\" stroke=\"#843c0c\" stroke-width=\"1.5\"/><text x=\"217\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000000\">3. adım</text></svg>",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Her adımda 2 kare eklenir: 2, 4, 6, 8. Dördüncü adımda 8 kare olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.7-06",
+    "text": "12, 22, 32, 42 örüntüsünün kuralı nedir?",
+    "options": [
+      "2'şer artan",
+      "10'ar azalan",
+      "12'şer artan",
+      "10'ar artan"
+    ],
+    "answer": 3,
+    "explanation": "Her sayı bir öncekinden 10 fazladır: 12 + 10 = 22, 22 + 10 = 32.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.7-07",
+    "text": "Elif boncukları şöyle diziyor:\nkırmızı, mavi, mavi, kırmızı, mavi, __\nBoş yere hangi renk boncuk gelmelidir?",
+    "options": [
+      "Kırmızı",
+      "Mavi",
+      "Sarı",
+      "Yeşil"
+    ],
+    "answer": 1,
+    "explanation": "Örüntü \"kırmızı, mavi, mavi\" şeklinde tekrar ediyor. Kırmızı, maviden sonra yine mavi gelir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.7-08",
+    "text": "Örüntüde boş bırakılan yere hangi sayı gelmelidir?\n9, 18, __, 36, 45",
+    "options": [
+      "26",
+      "28",
+      "27",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "Örüntü 9'ar artmaktadır: 18 + 9 = 27.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.7-09",
+    "text": "İlk terimi 4 olan ve 7'şer artan bir örüntünün 4. terimi kaçtır?",
+    "options": [
+      "25",
+      "28",
+      "21",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": "4, 11, 18, 25. Dördüncü terim 25'tir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.7-10",
+    "text": "Üçgen örüntüsü bu şekilde devam ederse 5. adımda kaç üçgen olur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 75\" width=\"350\" height=\"75\"><rect x=\"0\" y=\"0\" width=\"350\" height=\"75\" fill=\"#ffffff\"/><polygon points=\"26,12 37,42 15,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><text x=\"26\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000000\">1. adım</text><polygon points=\"81,12 92,42 70,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><polygon points=\"105,12 116,42 94,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><polygon points=\"129,12 140,42 118,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><text x=\"105\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000000\">2. adım</text><polygon points=\"196,12 207,42 185,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><polygon points=\"220,12 231,42 209,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><polygon points=\"244,12 255,42 233,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><polygon points=\"268,12 279,42 257,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><polygon points=\"292,12 303,42 281,42\" fill=\"#ffd966\" stroke=\"#7f6000\" stroke-width=\"1.5\"/><text x=\"244\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000000\">3. adım</text></svg>",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "Her adımda 2 üçgen eklenir: 1, 3, 5, 7, 9. Beşinci adımda 9 üçgen olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.7-11",
+    "text": "50, 46, 42, 38, ... örüntüsünün 6. terimi kaçtır?",
+    "options": [
+      "34",
+      "32",
+      "30",
+      "26"
+    ],
+    "answer": 2,
+    "explanation": "Örüntü 4'er azalır: 50, 46, 42, 38, 34, 30. Altıncı terim 30'dur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.7-12",
+    "text": "Bir örüntüde her terim bir öncekinden 5 fazladır. Örüntünün 4. terimi 27 ise 1. terimi kaçtır?",
+    "options": [
+      "22",
+      "17",
+      "7",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Geriye doğru 5'er azaltırız: 27, 22, 17, 12. Birinci terim 12'dir.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.3.3.6-01",
+    "text": "Bir karenin kaç simetri doğrusu vardır?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Karenin 1 dikey, 1 yatay ve 2 köşegen boyunca olmak üzere 4 simetri doğrusu vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.6-02",
+    "text": "Kare olmayan bir dikdörtgenin kaç simetri doğrusu vardır?",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Dikdörtgenin 1 dikey ve 1 yatay olmak üzere 2 simetri doğrusu vardır. Köşegenleri simetri doğrusu değildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.6-03",
+    "text": "Şekildeki dikdörtgenin üzerine a, b, c ve d doğruları çizilmiştir. Bu doğrulardan hangileri dikdörtgenin simetri doğrusudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"300\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"200\" fill=\"#ffffff\"/><polygon points=\"40,50 260,50 260,160 40,160\" fill=\"#e8daef\" stroke=\"#6c3483\" stroke-width=\"3\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"180\" stroke=\"#e53935\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"20\" y1=\"105\" x2=\"280\" y2=\"105\" stroke=\"#1e8449\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"40\" y1=\"50\" x2=\"260\" y2=\"160\" stroke=\"#2e86de\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"260\" y1=\"50\" x2=\"40\" y2=\"160\" stroke=\"#d35400\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"150\" y=\"22\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#e53935\" text-anchor=\"middle\" font-weight=\"bold\">a</text><text x=\"290\" y=\"110\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#1e8449\" text-anchor=\"middle\" font-weight=\"bold\">b</text><text x=\"272\" y=\"176\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#2e86de\" text-anchor=\"middle\" font-weight=\"bold\">c</text><text x=\"28\" y=\"178\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#d35400\" text-anchor=\"middle\" font-weight=\"bold\">d</text></svg>",
+    "options": [
+      "a ve c",
+      "c ve d",
+      "b ve d",
+      "a ve b"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgen a ve b doğrularından katlanınca parçalar üst üste gelir. Köşegen olan c ve d simetri doğrusu değildir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.6-04",
+    "text": "Bir dairenin kaç simetri doğrusu vardır?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "Sayılamayacak kadar çok"
+    ],
+    "answer": 3,
+    "explanation": "Dairenin merkezinden geçen her doğru bir simetri doğrusudur. Bu yüzden sayılamayacak kadar çok simetri doğrusu vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.6-05",
+    "text": "Aşağıdaki harflerden hangisinin birden fazla simetri doğrusu vardır?",
+    "options": [
+      "A",
+      "H",
+      "B",
+      "E"
+    ],
+    "answer": 1,
+    "explanation": "H harfinin hem dikey hem yatay simetri doğrusu vardır. A'nın yalnız dikey, B ve E'nin yalnız yatay simetri doğrusu vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.6-06",
+    "text": "Bir şekil simetri doğrusu boyunca ikiye ayrıldığında oluşan iki parça için ne söylenebilir?",
+    "options": [
+      "Biri diğerinden büyüktür.",
+      "Parçalar eştir.",
+      "Parçaların şekli farklıdır.",
+      "Parçalardan biri kare olur."
+    ],
+    "answer": 1,
+    "explanation": "Simetri doğrusu şekli iki eş parçaya ayırır. Katlandığında parçalar tam üst üste gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.6-07",
+    "text": "Aşağıdaki şekillerden hangisinin yalnızca 2 simetri doğrusu vardır?",
+    "options": [
+      "Kare",
+      "Daire",
+      "Dikdörtgen",
+      "Kalp"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin 2, karenin 4 simetri doğrusu vardır. Dairenin çok sayıda, kalbin ise 1 simetri doğrusu vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.6-08",
+    "text": "Şekildeki karenin üzerine a, b, c ve d doğruları çizilmiştir. Bu doğrulardan hangileri karenin simetri doğrusudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 220\" width=\"240\" height=\"220\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"220\" fill=\"#ffffff\"/><polygon points=\"50,40 190,40 190,180 50,180\" fill=\"#fdebd0\" stroke=\"#ca6f1e\" stroke-width=\"3\"/><line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"198\" stroke=\"#e53935\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"32\" y1=\"110\" x2=\"208\" y2=\"110\" stroke=\"#1e8449\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"50\" y1=\"40\" x2=\"190\" y2=\"180\" stroke=\"#2e86de\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"190\" y1=\"40\" x2=\"50\" y2=\"180\" stroke=\"#8e44ad\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"120\" y=\"16\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#e53935\" text-anchor=\"middle\" font-weight=\"bold\">a</text><text x=\"222\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#1e8449\" text-anchor=\"middle\" font-weight=\"bold\">b</text><text x=\"204\" y=\"198\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#2e86de\" text-anchor=\"middle\" font-weight=\"bold\">c</text><text x=\"36\" y=\"198\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#8e44ad\" text-anchor=\"middle\" font-weight=\"bold\">d</text></svg>",
+    "options": [
+      "Yalnız a ve b",
+      "Yalnız c ve d",
+      "Yalnız a",
+      "a, b, c ve d'nin hepsi"
+    ],
+    "answer": 3,
+    "explanation": "Kare bu doğruların hepsinden katlandığında parçalar üst üste gelir. Karenin 4 simetri doğrusu vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.6-09",
+    "text": "Bir karenin ve kare olmayan bir dikdörtgenin simetri doğrusu sayılarının toplamı kaçtır?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Karenin 4, dikdörtgenin 2 simetri doğrusu vardır. 4 + 2 = 6 eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.6-10",
+    "text": "Elif kare şeklindeki bir kâğıdı köşegeni boyunca katlayıp kesti. Oluşan iki parça hangi şekle sahiptir?",
+    "options": [
+      "Kare",
+      "Dikdörtgen",
+      "Üçgen",
+      "Beşgen"
+    ],
+    "answer": 2,
+    "explanation": "Karenin köşegeni bir simetri doğrusudur ve kareyi iki eş üçgene ayırır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.6-11",
+    "text": "Aşağıdakilerden hangisinin birden fazla simetri doğrusu vardır?",
+    "options": [
+      "Kare şeklindeki bir pencere",
+      "Bir makas",
+      "Bir ayakkabı",
+      "Bir anahtar"
+    ],
+    "answer": 0,
+    "explanation": "Kare şeklindeki pencerenin 4 simetri doğrusu vardır. Diğer nesnelerin birden fazla simetri doğrusu yoktur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.6-12",
+    "text": "Can kare olmayan dikdörtgen bir kâğıdı köşegeni boyunca katladı. Kâğıdın iki parçası tam olarak üst üste gelir mi?",
+    "options": [
+      "Evet, çünkü köşegen simetri doğrusudur.",
+      "Hayır, çünkü dikdörtgenin köşegeni simetri doğrusu değildir.",
+      "Evet, çünkü dikdörtgenin 4 simetri doğrusu vardır.",
+      "Hayır, çünkü dikdörtgenin hiç simetri doğrusu yoktur."
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgenin köşegeni simetri doğrusu değildir, bu yüzden parçalar tam üst üste gelmez. Dikdörtgenin yalnızca dikey ve yatay 2 simetri doğrusu vardır.",
+    "difficulty": 3
+  }
+]

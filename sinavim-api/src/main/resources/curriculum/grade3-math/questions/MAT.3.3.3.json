@@ -1,0 +1,163 @@
+[
+  {
+    "id": "MAT.3.3.3-01",
+    "text": "Kâğıda düz bir çizgi çizmek için aşağıdaki araçlardan hangisi kullanılır?",
+    "options": [
+      "Silgi",
+      "Cetvel",
+      "Makas",
+      "Yapıştırıcı"
+    ],
+    "answer": 1,
+    "explanation": "Düz çizgileri cetvel yardımıyla çizeriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.3-02",
+    "text": "Elif noktalı kâğıtta noktaları birleştirerek şekildeki şekli çizdi. Elif'in çizdiği şeklin adı nedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#ffffff\"/><polygon points=\"60,60 140,60 140,140 60,140\" fill=\"#fde2c4\" stroke=\"#d35400\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"180\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"180\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"180\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"180\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"180\" r=\"4\" fill=\"#555555\"/></svg>",
+    "options": [
+      "Üçgen",
+      "Beşgen",
+      "Kare",
+      "Altıgen"
+    ],
+    "answer": 2,
+    "explanation": "Şeklin 4 kenarı vardır ve kenarları eşit uzunluktadır. Bu şekil karedir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.3-03",
+    "text": "Ali kareli kâğıda 3 birim uzunluğunda ve 2 birim genişliğinde bir dikdörtgen çizdi. Dikdörtgenin içinde kaç küçük kare vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 232 160\" width=\"232\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"232\" height=\"160\" fill=\"#ffffff\"/><rect x=\"44\" y=\"44\" width=\"36\" height=\"36\" fill=\"#aed6f1\"/><rect x=\"80\" y=\"44\" width=\"36\" height=\"36\" fill=\"#aed6f1\"/><rect x=\"116\" y=\"44\" width=\"36\" height=\"36\" fill=\"#aed6f1\"/><rect x=\"44\" y=\"80\" width=\"36\" height=\"36\" fill=\"#aed6f1\"/><rect x=\"80\" y=\"80\" width=\"36\" height=\"36\" fill=\"#aed6f1\"/><rect x=\"116\" y=\"80\" width=\"36\" height=\"36\" fill=\"#aed6f1\"/><line x1=\"8\" y1=\"8\" x2=\"8\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"44\" y1=\"8\" x2=\"44\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"8\" x2=\"80\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"116\" y1=\"8\" x2=\"116\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"152\" y1=\"8\" x2=\"152\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"224\" y1=\"8\" x2=\"224\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"8\" x2=\"224\" y2=\"8\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"44\" x2=\"224\" y2=\"44\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"80\" x2=\"224\" y2=\"80\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"116\" x2=\"224\" y2=\"116\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"152\" x2=\"224\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/></svg>",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgenin her sırasında 3 kare, 2 sıra vardır. 3 + 3 = 6 kare eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.3-04",
+    "text": "Can noktalı kâğıtta şekildeki gibi bir şekil çizdi. Can'ın çizdiği şeklin adı nedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"200\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"20,140 180,140 60,20\" fill=\"#fde2c4\" stroke=\"#d35400\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"140\" r=\"4\" fill=\"#555555\"/></svg>",
+    "options": [
+      "Dikdörtgen",
+      "Kare",
+      "Beşgen",
+      "Üçgen"
+    ],
+    "answer": 3,
+    "explanation": "Şeklin 3 kenarı ve 3 köşesi vardır. Bu şekil üçgendir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.3-05",
+    "text": "Zeynep kareli kâğıda bir kenarı 3 birim olan bir kare çizdi. Çizdiği karenin içinde kaç küçük kare vardır?",
+    "options": [
+      "9",
+      "6",
+      "12",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Karenin 3 sırası vardır ve her sırada 3 küçük kare bulunur. 3 + 3 + 3 = 9 kare eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.3-06",
+    "text": "Ali noktalı kâğıtta şekildeki gibi bir şekil çizdi. Ali'nin çizdiği şeklin adı nedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"200\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"100,20 180,60 140,140 60,140 20,60\" fill=\"#fde2c4\" stroke=\"#d35400\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"20\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"60\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"100\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"140\" cy=\"140\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"20\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"60\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"100\" r=\"4\" fill=\"#555555\"/><circle cx=\"180\" cy=\"140\" r=\"4\" fill=\"#555555\"/></svg>",
+    "options": [
+      "Dörtgen",
+      "Altıgen",
+      "Beşgen",
+      "Sekizgen"
+    ],
+    "answer": 2,
+    "explanation": "Şeklin 5 kenarı ve 5 köşesi vardır. Bu yüzden şekil bir beşgendir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.3-07",
+    "text": "Kâğıda dikdörtgen çizerken köşelerin tam dik olmasını sağlamak için hangi araç kullanılır?",
+    "options": [
+      "Silgi",
+      "Boya kalemi",
+      "Makas",
+      "Gönye"
+    ],
+    "answer": 3,
+    "explanation": "Gönye, köşeleri dik çizmemize yardım eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.3-08",
+    "text": "Elif bilgisayardaki çizim programında kareli zemine şekildeki dikdörtgeni çizdi. Dikdörtgenin kenar uzunlukları kaç birimdir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 160\" width=\"268\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"268\" height=\"160\" fill=\"#ffffff\"/><rect x=\"44\" y=\"44\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"80\" y=\"44\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"116\" y=\"44\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"152\" y=\"44\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"44\" y=\"80\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"80\" y=\"80\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"116\" y=\"80\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><rect x=\"152\" y=\"80\" width=\"36\" height=\"36\" fill=\"#f9e79f\"/><line x1=\"8\" y1=\"8\" x2=\"8\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"44\" y1=\"8\" x2=\"44\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"80\" y1=\"8\" x2=\"80\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"116\" y1=\"8\" x2=\"116\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"152\" y1=\"8\" x2=\"152\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"224\" y1=\"8\" x2=\"224\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"260\" y1=\"8\" x2=\"260\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"8\" x2=\"260\" y2=\"8\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"44\" x2=\"260\" y2=\"44\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"80\" x2=\"260\" y2=\"80\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"116\" x2=\"260\" y2=\"116\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"8\" y1=\"152\" x2=\"260\" y2=\"152\" stroke=\"#b0b0b0\" stroke-width=\"1\"/></svg>",
+    "options": [
+      "3 birim ve 2 birim",
+      "4 birim ve 3 birim",
+      "4 birim ve 2 birim",
+      "6 birim ve 2 birim"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin uzun kenarı 4 kare, kısa kenarı 2 kare uzunluğundadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.3-09",
+    "text": "Can altıgen şeklindeki bir şablonun kenarlarını kalemle izleyerek kâğıda bir şekil çizdi. Can'ın çizdiği şeklin kaç köşesi vardır?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Altıgen şablonuyla çizilen şekil de altıgendir. Altıgenin 6 köşesi vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.3-10",
+    "text": "Ali kareli kâğıda 12 küçük kare içeren bir dikdörtgen çizdi. Dikdörtgenin bir kenarı 3 birim ise diğer kenarı kaç birimdir?",
+    "options": [
+      "3 birim",
+      "5 birim",
+      "6 birim",
+      "4 birim"
+    ],
+    "answer": 3,
+    "explanation": "Her sırada 3 kare varsa 3 + 3 + 3 + 3 = 12 eder. Yani 4 sıra vardır, diğer kenar 4 birimdir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.3-11",
+    "text": "Zeynep kareli kâğıtta bir kare çiziyor. Önce 4 birim sağa, sonra 4 birim aşağı çizdi. Şimdi kaç birim sola çizmelidir?",
+    "options": [
+      "2 birim",
+      "3 birim",
+      "4 birim",
+      "8 birim"
+    ],
+    "answer": 2,
+    "explanation": "Karenin bütün kenarları eşittir. Bu yüzden 4 birim sola çizmelidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.3-12",
+    "text": "Kareli kâğıda her biri 2 birim × 2 birim olan 3 kare yan yana, aralarında boşluk olmadan çiziliyor. Üç kare birlikte hangi şekli oluşturur?",
+    "options": [
+      "Üçgen",
+      "Dikdörtgen",
+      "Beşgen",
+      "Altıgen"
+    ],
+    "answer": 1,
+    "explanation": "Yan yana duran 3 kare 6 birim uzunluğunda, 2 birim genişliğinde bir dikdörtgen oluşturur.",
+    "difficulty": 3
+  }
+]

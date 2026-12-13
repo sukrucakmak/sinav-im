@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MAT.3.2.1-01",
+    "text": "48 + 31 işleminin sonucunu, sayıları en yakın onluğa yuvarlayarak tahmin ediniz.",
+    "options": ["70", "80", "90", "100"],
+    "answer": 1,
+    "explanation": "48 sayısı 50'ye, 31 sayısı 30'a yuvarlanır. 50 + 30 = 80 olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.1-02",
+    "text": "362 sayısı en yakın yüzlüğe yuvarlanırsa hangi sayı elde edilir?",
+    "options": ["300", "360", "400", "370"],
+    "answer": 2,
+    "explanation": "362 sayısının onlar basamağındaki rakam 6'dır. 6, 5'ten büyük olduğu için sayı 400'e yuvarlanır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.1-03",
+    "text": "Bir toplama işleminde toplananlar 25 ve 34'tür. Toplam kaçtır?",
+    "options": ["59", "9", "69", "49"],
+    "answer": 0,
+    "explanation": "Toplananlar toplanarak toplam bulunur: 25 + 34 = 59.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.1-04",
+    "text": "Bir çıkarma işleminde eksilen 85, çıkan 23'tür. Fark kaçtır?",
+    "options": ["108", "52", "62", "72"],
+    "answer": 2,
+    "explanation": "Fark, eksilenden çıkan çıkarılarak bulunur: 85 − 23 = 62.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.1-05",
+    "text": "Ali, 46 + 29 işlemini zihinden şöyle yapıyor: Önce 46'ya 30 ekliyor, sonra bulduğu sayıdan 1 çıkarıyor. Ali hangi sonucu bulur?",
+    "options": ["76", "75", "74", "65"],
+    "answer": 1,
+    "explanation": "46 + 30 = 76 olur. 29, 30'dan 1 eksik olduğu için 76 − 1 = 75 bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.1-06",
+    "text": "Elif, 93 − 38 işlemini zihinden yapmak için 93'ten önce 40 çıkarıyor. Doğru sonucu bulmak için sonra ne yapmalıdır?",
+    "options": ["2 eklemeli", "2 çıkarmalı", "8 eklemeli", "8 çıkarmalı"],
+    "answer": 0,
+    "explanation": "38 yerine 40 çıkarınca 2 fazla çıkarılmış olur. Bu yüzden 2 eklenir: 93 − 40 = 53, 53 + 2 = 55.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.1-07",
+    "text": "412 + 279 işleminin sonucunu, sayıları en yakın yüzlüğe yuvarlayarak tahmin ediniz.",
+    "options": ["600", "800", "690", "700"],
+    "answer": 3,
+    "explanation": "412 sayısı 400'e, 279 sayısı 300'e yuvarlanır. 400 + 300 = 700 olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.1-08",
+    "text": "Can'ın 78 TL'si var. 42 TL'ye bir kitap alıyor. Can kalan parasını, sayıları en yakın onluğa yuvarlayarak tahmin ederse hangi sonucu bulur?",
+    "options": ["30 TL", "120 TL", "50 TL", "40 TL"],
+    "answer": 3,
+    "explanation": "78 sayısı 80'e, 42 sayısı 40'a yuvarlanır. 80 − 40 = 40 TL olarak tahmin edilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.1-09",
+    "text": "Zeynep, 587 − 213 işleminin sonucunu sayıları en yakın yüzlüğe yuvarlayarak tahmin ediyor. Zeynep'in tahmini ile gerçek sonuç arasındaki fark kaçtır?",
+    "options": ["13", "74", "26", "36"],
+    "answer": 2,
+    "explanation": "Tahmin: 600 − 200 = 400. Gerçek sonuç: 587 − 213 = 374. Aradaki fark 400 − 374 = 26'dır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.1-10",
+    "text": "Aşağıdaki işlemlerden hangisinin sonucu 100'e en yakındır?",
+    "options": ["38 + 41", "67 + 45", "91 + 28", "52 + 49"],
+    "answer": 3,
+    "explanation": "52 + 49 işleminde 50 + 50 = 100 diye tahmin edilir; gerçek sonuç 101'dir. Diğerlerinin sonuçları 79, 112 ve 119'dur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.1-11",
+    "text": "Mert, 250 + 340 işlemini zihinden yaparken önce yüzlükleri, sonra onlukları topluyor. Mert hangi sonucu bulur?",
+    "options": ["690", "590", "580", "509"],
+    "answer": 1,
+    "explanation": "Yüzlükler: 200 + 300 = 500. Onluklar: 50 + 40 = 90. Sonuç 500 + 90 = 590'dır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.1-12",
+    "text": "Okul kütüphanesinde 289 hikâye kitabı ve 315 masal kitabı vardır. Ayşe toplam kitap sayısını sayıları en yakın yüzlüğe yuvarlayarak tahmin ediyor. Gerçek toplam, Ayşe'nin tahmininden kaç fazla ya da kaç eksiktir?",
+    "options": ["4 eksik", "14 fazla", "4 fazla", "96 eksik"],
+    "answer": 2,
+    "explanation": "Tahmin: 300 + 300 = 600. Gerçek toplam: 289 + 315 = 604. Gerçek toplam tahminden 4 fazladır.",
+    "difficulty": 3
+  }
+]

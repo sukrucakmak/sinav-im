@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.1.13-01",
+    "text": "1 hafta kaç gündür?",
+    "options": [
+      "5 gün",
+      "7 gün",
+      "10 gün",
+      "12 gün"
+    ],
+    "answer": 1,
+    "explanation": "1 hafta 7 gündür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.13-02",
+    "text": "1 yıl kaç aydır?",
+    "options": [
+      "10 ay",
+      "7 ay",
+      "24 ay",
+      "12 ay"
+    ],
+    "answer": 3,
+    "explanation": "1 yıl 12 aydır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.13-03",
+    "text": "1 yıl kaç gündür?",
+    "options": [
+      "100 gün",
+      "300 gün",
+      "365 gün",
+      "52 gün"
+    ],
+    "answer": 2,
+    "explanation": "1 yıl 365 gündür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.13-04",
+    "text": "Romen rakamıyla yazılmış XIV sayısı kaçtır?",
+    "options": [
+      "14",
+      "16",
+      "4",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "X = 10, IV = 4 olduğu için XIV = 10 + 4 = 14'tür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.13-05",
+    "text": "2 gün kaç saattir?",
+    "options": [
+      "48 saat",
+      "24 saat",
+      "36 saat",
+      "120 saat"
+    ],
+    "answer": 0,
+    "explanation": "1 gün 24 saattir. 2 gün 24 + 24 = 48 saattir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.13-06",
+    "text": "3 hafta kaç gündür?",
+    "options": [
+      "10 gün",
+      "14 gün",
+      "21 gün",
+      "28 gün"
+    ],
+    "answer": 2,
+    "explanation": "1 hafta 7 gündür. 3 hafta 7 + 7 + 7 = 21 gündür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.13-07",
+    "text": "2 dakika kaç saniyedir?",
+    "options": [
+      "60 saniye",
+      "120 saniye",
+      "100 saniye",
+      "200 saniye"
+    ],
+    "answer": 1,
+    "explanation": "1 dakika 60 saniyedir. 2 dakika 60 + 60 = 120 saniyedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.13-08",
+    "text": "Elif 14 gün tatil yaptı. Elif kaç hafta tatil yapmıştır?",
+    "options": [
+      "2 hafta",
+      "1 hafta",
+      "3 hafta",
+      "7 hafta"
+    ],
+    "answer": 0,
+    "explanation": "1 hafta 7 gündür. 7 + 7 = 14 olduğu için 14 gün 2 haftadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.13-09",
+    "text": "19 sayısının Romen rakamıyla yazılışı hangisidir?",
+    "options": [
+      "XVIIII",
+      "IXX",
+      "XXI",
+      "XIX"
+    ],
+    "answer": 3,
+    "explanation": "19 = 10 + 9'dur. X = 10, IX = 9 olduğu için 19 = XIX yazılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.13-10",
+    "text": "Ali 1 saat 15 dakika kitap okudu. Ali kaç dakika kitap okumuştur?",
+    "options": [
+      "115 dakika",
+      "65 dakika",
+      "60 dakika",
+      "75 dakika"
+    ],
+    "answer": 3,
+    "explanation": "1 saat 60 dakikadır. 60 + 15 = 75 dakika eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.13-11",
+    "text": "Aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "1 gün = 24 saat",
+      "1 yıl = 10 ay",
+      "1 saat = 60 dakika",
+      "1 hafta = 7 gün"
+    ],
+    "answer": 1,
+    "explanation": "1 yıl 10 ay değil, 12 aydır. Diğer eşitlikler doğrudur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.13-12",
+    "text": "Romen rakamıyla yazılmış XXIV sayısı kaçtır?",
+    "options": [
+      "26",
+      "16",
+      "24",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "XX = 20, IV = 4 olduğu için XXIV = 20 + 4 = 24'tür.",
+    "difficulty": 3
+  }
+]

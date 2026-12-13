@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MAT.3.2.2-01",
+    "text": "Aşağıdaki toplama işleminin sonucu kaçtır?\n  256\n+ 137\n-----",
+    "options": ["393", "383", "3813", "293"],
+    "answer": 0,
+    "explanation": "Birler: 6 + 7 = 13, 3 yazılır 1 elde onluklara aktarılır. Onluklar: 5 + 3 + 1 = 9. Yüzlükler: 2 + 1 = 3. Sonuç 393'tür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.2-02",
+    "text": "Aşağıdaki çıkarma işleminin sonucu kaçtır?\n  482\n− 165\n-----",
+    "options": ["327", "317", "323", "383"],
+    "answer": 1,
+    "explanation": "Birlerde 2'den 5 çıkmaz, 1 onluk bozulur: 12 − 5 = 7. Onluklarda 7 − 6 = 1. Yüzlüklerde 4 − 1 = 3. Sonuç 317'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.2-03",
+    "text": "345 + 228 = 573 işleminin sağlaması aşağıdakilerden hangisidir?",
+    "options": ["573 + 345 = 918", "345 − 228 = 117", "573 − 228 = 345", "573 + 228 = 801"],
+    "answer": 2,
+    "explanation": "Toplama işleminin sağlaması çıkarma ile yapılır. Toplamdan toplananlardan biri çıkarılınca diğer toplanan bulunur: 573 − 228 = 345.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.2-04",
+    "text": "? + 245 = 630 işleminde ? yerine hangi sayı gelmelidir?",
+    "options": ["875", "395", "485", "385"],
+    "answer": 3,
+    "explanation": "Verilmeyen toplananı bulmak için toplamdan verilen toplanan çıkarılır: 630 − 245 = 385.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.2-05",
+    "text": "726 − ? = 358 işleminde ? yerine hangi sayı gelmelidir?",
+    "options": ["368", "1084", "378", "432"],
+    "answer": 0,
+    "explanation": "Verilmeyen çıkanı bulmak için eksilenden fark çıkarılır: 726 − 358 = 368.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.2-06",
+    "text": "Ece, 503 − 247 işlemini yaparken birler basamağında 3'ten 7'yi çıkaramıyor. Onlar basamağında 0 olduğu için önce ne yapmalıdır?",
+    "options": ["Yüzler basamağından 1 yüzlüğü bozmalı", "Birlerde 7'den 3'ü çıkarmalı", "Onlar basamağındaki 0'dan 1 onluk almalı", "İşlemi yapmaktan vazgeçmeli"],
+    "answer": 0,
+    "explanation": "Onlar basamağı 0 olduğu için önce 1 yüzlük bozulur ve 10 onluk elde edilir. Sonra bu onluklardan biri bozularak birlere verilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.2-07",
+    "text": "503 − 247 işleminin sonucu kaçtır?",
+    "options": ["344", "356", "256", "266"],
+    "answer": 2,
+    "explanation": "1 yüzlük bozulur. Birler: 13 − 7 = 6. Onluklar: 9 − 4 = 5. Yüzlükler: 4 − 2 = 2. Sonuç 256'dır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.2-08",
+    "text": "124 + 235 + 310 işleminin sonucu kaçtır?",
+    "options": ["659", "669", "679", "569"],
+    "answer": 1,
+    "explanation": "Birler: 4 + 5 + 0 = 9. Onluklar: 2 + 3 + 1 = 6. Yüzlükler: 1 + 2 + 3 = 6. Sonuç 669'dur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.2-09",
+    "text": "Aşağıdaki toplama işleminde ■ yerine hangi rakam gelmelidir?\n  4■7\n+ 285\n-----\n  762",
+    "options": ["6", "8", "7", "5"],
+    "answer": 2,
+    "explanation": "Verilmeyen toplanan 762 − 285 = 477'dir. Bu yüzden ■ yerine 7 gelir. Sağlama: 477 + 285 = 762.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.2-10",
+    "text": "Bir çıkarma işleminde eksilen 900, fark 467'dir. Çıkan kaçtır?",
+    "options": ["1367", "433", "533", "443"],
+    "answer": 1,
+    "explanation": "Çıkan, eksilenden fark çıkarılarak bulunur: 900 − 467 = 433. Sağlama: 467 + 433 = 900.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.2-11",
+    "text": "168 + 375 işleminde birler basamağındaki rakamlar toplandığında onlar basamağına kaç onluk elde olarak aktarılır?",
+    "options": ["3", "13", "1", "0"],
+    "answer": 2,
+    "explanation": "Birler: 8 + 5 = 13 eder. 3 birler basamağına yazılır, 1 onluk elde olarak onlar basamağına aktarılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.2-12",
+    "text": "Bir sayıdan 186 çıkarıldığında 395 kalıyor. Bu sayı kaçtır?",
+    "options": ["209", "571", "481", "581"],
+    "answer": 3,
+    "explanation": "Eksileni bulmak için fark ile çıkan toplanır: 395 + 186 = 581. Sağlama: 581 − 186 = 395.",
+    "difficulty": 3
+  }
+]

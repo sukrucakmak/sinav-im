@@ -1,0 +1,104 @@
+[
+  {
+    "id": "MAT.3.2.8-01",
+    "text": "25 + 15 = ? + 30 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": ["40", "10", "70", "15"],
+    "answer": 1,
+    "explanation": "Eşitliğin sol tarafı 25 + 15 = 40'tır. Sağ taraf da 40 olmalıdır: 10 + 30 = 40. Bu yüzden ? = 10.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.8-02",
+    "text": "Bir eşitlikte kullanılan \"=\" işareti ne anlama gelir?",
+    "options": ["Sağ taraf daha büyüktür.", "Sol taraf daha büyüktür.", "İşaretin iki yanı aynı değerdedir.", "Yalnızca sonucu yaz demektir, başka anlamı yoktur."],
+    "answer": 2,
+    "explanation": "Eşittir işareti, iki yanındaki ifadelerin aynı değere sahip olduğunu gösterir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.8-03",
+    "text": "Aşağıdaki eşitliklerden hangisi doğrudur?",
+    "options": ["8 + 7 = 16", "12 − 4 = 9", "5 × 3 = 8", "6 + 6 = 2 × 6"],
+    "answer": 3,
+    "explanation": "6 + 6 = 12 ve 2 × 6 = 12 olduğu için iki taraf eşittir. Diğerlerinde iki tarafın değerleri farklıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.8-04",
+    "text": "4 × 6 = 3 × ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": ["8", "7", "24", "6"],
+    "answer": 0,
+    "explanation": "4 × 6 = 24'tür. 3 × 8 = 24 olduğu için ? = 8.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.8-05",
+    "text": "Aşağıdaki işlemlerden hangisinin sonucu 9 × 4 işleminin sonucuna eşittir?",
+    "options": ["7 × 5", "6 × 6", "8 × 4", "9 + 4"],
+    "answer": 1,
+    "explanation": "9 × 4 = 36 ve 6 × 6 = 36'dır. Diğerlerinin sonuçları 35, 32 ve 13'tür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.8-06",
+    "text": "Şekildeki terazi dengededir. ? yerine hangi sayı gelmelidir?",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 210' width='340' height='210'><rect x='120' y='190' width='100' height='12' rx='3' fill='#8d6e63' stroke='#5d4037' stroke-width='2'/><rect x='166' y='66' width='8' height='124' fill='#8d6e63' stroke='#5d4037' stroke-width='1'/><rect x='60' y='60' width='220' height='8' rx='3' fill='#5d4037' stroke='#3e2723' stroke-width='1'/><circle cx='170' cy='64' r='8' fill='#ffb300' stroke='#5d4037' stroke-width='2'/><line x1='70' y1='68' x2='12' y2='115' stroke='#555555' stroke-width='2'/><line x1='70' y1='68' x2='128' y2='115' stroke='#555555' stroke-width='2'/><line x1='270' y1='68' x2='212' y2='115' stroke='#555555' stroke-width='2'/><line x1='270' y1='68' x2='328' y2='115' stroke='#555555' stroke-width='2'/><path d='M10,115 L130,115 L115,152 L25,152 Z' fill='#bbdefb' stroke='#1565c0' stroke-width='2'/><path d='M210,115 L330,115 L315,152 L225,152 Z' fill='#bbdefb' stroke='#1565c0' stroke-width='2'/><text x='70' y='141' font-family='Arial' font-size='20' font-weight='bold' text-anchor='middle' fill='#0d47a1'>35 + 20</text><text x='270' y='141' font-family='Arial' font-size='20' font-weight='bold' text-anchor='middle' fill='#0d47a1'>? + 15</text></svg>",
+    "options": ["55", "70", "40", "35"],
+    "answer": 2,
+    "explanation": "Sol kefe: 35 + 20 = 55. Terazi dengede olduğu için sağ kefe de 55 olmalıdır: 40 + 15 = 55. Bu yüzden ? = 40.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.8-07",
+    "text": "60 − 25 = 50 − ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": ["35", "25", "85", "15"],
+    "answer": 3,
+    "explanation": "60 − 25 = 35'tir. 50 − 15 = 35 olduğu için ? = 15.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.8-08",
+    "text": "Ali defterine \"18 + 6 = 24 + 5 = 29\" yazıyor. Ali'nin yazdığı ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Doğrudur, çünkü en sondaki sonuç 29'dur.",
+      "Yanlıştır, çünkü 18 + 6 ile 24 + 5 aynı değerde değildir.",
+      "Doğrudur, çünkü 18 + 6 = 24'tür.",
+      "Yanlıştır, çünkü 18 + 6 = 25'tir."
+    ],
+    "answer": 1,
+    "explanation": "Eşittir işaretinin iki yanı aynı değerde olmalıdır. 18 + 6 = 24, 24 + 5 = 29 olduğu için \"18 + 6 = 24 + 5\" yazmak yanlıştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.8-09",
+    "text": "36 ÷ 4 = ? + 2 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": ["7", "9", "11", "32"],
+    "answer": 0,
+    "explanation": "36 ÷ 4 = 9'dur. 7 + 2 = 9 olduğu için ? = 7.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.8-10",
+    "text": "□ + 125 = 100 + 175 eşitliğinde □ yerine hangi sayı gelmelidir?",
+    "options": ["275", "150", "400", "50"],
+    "answer": 1,
+    "explanation": "Sağ taraf 100 + 175 = 275'tir. 150 + 125 = 275 olduğu için □ = 150.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.8-11",
+    "text": "Aşağıdaki eşitliklerden hangisi doğrudur?",
+    "options": ["6 × 7 = 40 + 3", "3 × 9 = 30 − 2", "5 × 8 = 4 × 10", "48 ÷ 6 = 2 × 5"],
+    "answer": 2,
+    "explanation": "5 × 8 = 40 ve 4 × 10 = 40 olduğu için eşitlik doğrudur. Diğerlerinde iki taraf eşit değildir: 42 ile 43, 27 ile 28, 8 ile 10.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.8-12",
+    "text": "7 × 5 = 5 × ? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": ["5", "35", "12", "7"],
+    "answer": 3,
+    "explanation": "Çarpanların yeri değiştiğinde çarpım değişmez. 7 × 5 = 35 ve 5 × 7 = 35 olduğu için ? = 7.",
+    "difficulty": 2
+  }
+]

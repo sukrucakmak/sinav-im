@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.3.3.2-01",
+    "text": "Şekildeki geometrik şeklin adı nedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 180\" width=\"200\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"100.0,20.0 171.3,71.8 144.1,155.7 55.9,155.7 28.7,71.8\" fill=\"#fadbd8\" stroke=\"#c0392b\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "Altıgen",
+      "Beşgen",
+      "Dörtgen",
+      "Sekizgen"
+    ],
+    "answer": 1,
+    "explanation": "Şeklin 5 kenarı ve 5 köşesi vardır. 5 kenarlı şekillere beşgen denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.2-02",
+    "text": "Bir altıgenin kaç kenarı vardır?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Altıgen, 6 kenarı ve 6 köşesi olan şekildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.2-03",
+    "text": "Bir sekizgenin kaç köşesi vardır?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Sekizgenin 8 kenarı ve 8 köşesi vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.2-04",
+    "text": "Aşağıdaki şekillerden hangisinin 4 kenarı vardır?",
+    "options": [
+      "Üçgen",
+      "Beşgen",
+      "Altıgen",
+      "Dikdörtgen"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgen bir dörtgendir, 4 kenarı ve 4 köşesi vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.3.2-05",
+    "text": "Bir karenin kaç köşegeni vardır?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Karenin karşılıklı köşelerini birleştiren 2 köşegeni vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.2-06",
+    "text": "Bir üçgenin kaç köşegeni vardır?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "Hiç yoktur"
+    ],
+    "answer": 3,
+    "explanation": "Üçgenin her köşesi diğer iki köşeyle kenarla birleşir. Bu yüzden üçgenin köşegeni yoktur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.2-07",
+    "text": "Zeynep defterine 3 tane üçgen çizdi. Zeynep'in çizdiği üçgenlerin toplam kaç kenarı vardır?",
+    "options": [
+      "6",
+      "9",
+      "3",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Her üçgenin 3 kenarı vardır. 3 + 3 + 3 = 9 kenar eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.2-08",
+    "text": "Şekildeki numaralı şekillerden kaç tanesinin kenar sayısı 4'ten fazladır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"350\" height=\"240\"><rect x=\"0\" y=\"0\" width=\"350\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"60.0,22.0 94.6,82.0 25.4,82.0\" fill=\"#d5f5e3\" stroke=\"#1e8449\" stroke-width=\"2\"/><polygon points=\"140,30 200,30 200,90 140,90\" fill=\"#d5f5e3\" stroke=\"#1e8449\" stroke-width=\"2\"/><polygon points=\"290.0,24.0 326.1,50.3 312.3,92.7 267.7,92.7 253.9,50.3\" fill=\"#d5f5e3\" stroke=\"#1e8449\" stroke-width=\"2\"/><polygon points=\"100.0,170.0 80.0,204.6 40.0,204.6 20.0,170.0 40.0,135.4 80.0,135.4\" fill=\"#d5f5e3\" stroke=\"#1e8449\" stroke-width=\"2\"/><polygon points=\"212.0,185.3 190.3,207.0 159.7,207.0 138.0,185.3 138.0,154.7 159.7,133.0 190.3,133.0 212.0,154.7\" fill=\"#d5f5e3\" stroke=\"#1e8449\" stroke-width=\"2\"/><polygon points=\"245,145 335,145 335,195 245,195\" fill=\"#d5f5e3\" stroke=\"#1e8449\" stroke-width=\"2\"/><text x=\"60\" y=\"118\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">1</text><text x=\"170\" y=\"118\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"290\" y=\"118\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"60\" y=\"230\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"175\" y=\"230\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"290\" y=\"230\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6</text></svg>",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "3 numaralı beşgen, 4 numaralı altıgen ve 5 numaralı sekizgenin kenar sayısı 4'ten fazladır. Toplam 3 şekildir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.2-09",
+    "text": "Bir altıgen ile bir beşgenin kenar sayılarının toplamı kaçtır?",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "Altıgenin 6, beşgenin 5 kenarı vardır. 6 + 5 = 11 eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.2-10",
+    "text": "Trafikteki \"DUR\" levhası hangi geometrik şekle benzer?",
+    "options": [
+      "Sekizgen",
+      "Altıgen",
+      "Beşgen",
+      "Üçgen"
+    ],
+    "answer": 0,
+    "explanation": "\"DUR\" levhasının 8 kenarı vardır. Bu yüzden sekizgene benzer.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.3.2-11",
+    "text": "Can, kenar sayısı 4'ten fazla ve 7'den az olan bir şekil çizdi. Can aşağıdakilerden hangisini çizmiş olabilir?",
+    "options": [
+      "Üçgen",
+      "Dikdörtgen",
+      "Altıgen",
+      "Sekizgen"
+    ],
+    "answer": 2,
+    "explanation": "Altıgenin 6 kenarı vardır. 6 sayısı 4'ten büyük, 7'den küçüktür.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.3.2-12",
+    "text": "Aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Üçgenin 1 köşegeni vardır.",
+      "Dikdörtgenin 2 köşegeni vardır.",
+      "Karenin 4 köşegeni vardır.",
+      "Beşgenin 4 kenarı vardır."
+    ],
+    "answer": 1,
+    "explanation": "Dikdörtgenin karşılıklı köşelerini birleştiren 2 köşegeni vardır. Diğer ifadeler yanlıştır.",
+    "difficulty": 3
+  }
+]

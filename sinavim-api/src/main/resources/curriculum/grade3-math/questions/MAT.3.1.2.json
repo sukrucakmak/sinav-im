@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.1.2-01",
+    "text": "572 sayısının çözümlenmiş hâli hangisidir?",
+    "options": [
+      "5 + 7 + 2",
+      "500 + 70 + 2",
+      "50 + 70 + 2",
+      "500 + 7 + 2"
+    ],
+    "answer": 1,
+    "explanation": "572 sayısında 5 yüzlük, 7 onluk, 2 birlik vardır: 500 + 70 + 2.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.2-02",
+    "text": "638 sayısındaki 3 rakamının basamak değeri kaçtır?",
+    "options": [
+      "300",
+      "3",
+      "30",
+      "38"
+    ],
+    "answer": 2,
+    "explanation": "3 rakamı onlar basamağındadır. Basamak değeri 3 onluk yani 30'dur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.2-03",
+    "text": "914 sayısının yüzler basamağındaki rakam hangisidir?",
+    "options": [
+      "9",
+      "1",
+      "4",
+      "900"
+    ],
+    "answer": 0,
+    "explanation": "914 sayısında yüzler basamağında 9 rakamı vardır. (Basamak değeri 900'dür.)",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.2-04",
+    "text": "400 + 6 toplamı hangi sayıya eşittir?",
+    "options": [
+      "460",
+      "46",
+      "4006",
+      "406"
+    ],
+    "answer": 3,
+    "explanation": "4 yüzlük, 0 onluk ve 6 birlik 406 sayısını oluşturur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.2-05",
+    "text": "700 + 20 + 9 hangi sayının çözümlenmiş hâlidir?",
+    "options": [
+      "729",
+      "792",
+      "927",
+      "7209"
+    ],
+    "answer": 0,
+    "explanation": "7 yüzlük, 2 onluk ve 9 birlik 729 sayısını oluşturur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.2-06",
+    "text": "555 sayısında yüzler basamağındaki 5 ile birler basamağındaki 5'in basamak değerleri arasındaki fark kaçtır?",
+    "options": [
+      "0",
+      "495",
+      "500",
+      "450"
+    ],
+    "answer": 1,
+    "explanation": "Yüzler basamağındaki 5'in değeri 500, birler basamağındakinin değeri 5'tir. 500 - 5 = 495.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.2-07",
+    "text": "Hangi sayının onlar basamağında 0 rakamı vardır?",
+    "options": [
+      "350",
+      "530",
+      "305",
+      "553"
+    ],
+    "answer": 2,
+    "explanation": "305 sayısında 3 yüzlük, 0 onluk ve 5 birlik vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.2-08",
+    "text": "Hangi sayıda 8 rakamının basamak değeri 80'dir?",
+    "options": [
+      "318",
+      "831",
+      "183",
+      "813"
+    ],
+    "answer": 2,
+    "explanation": "183 sayısında 8 rakamı onlar basamağındadır, basamak değeri 80'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.2-09",
+    "text": "Bir sayının yüzler basamağında 6, onlar basamağında 0, birler basamağında 3 vardır. Bu sayı hangisidir?",
+    "options": [
+      "630",
+      "603",
+      "63",
+      "306"
+    ],
+    "answer": 1,
+    "explanation": "6 yüzlük + 0 onluk + 3 birlik = 603.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.2-10",
+    "text": "200 + 140 + 5 işleminin sonucu hangi sayıdır?",
+    "options": [
+      "245",
+      "2145",
+      "355",
+      "345"
+    ],
+    "answer": 3,
+    "explanation": "140 = 100 + 40 olduğundan 200 + 100 + 40 + 5 = 345.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.2-11",
+    "text": "847 = 800 + ? + 7 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "400",
+      "4",
+      "47",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "847 sayısının onlar basamağında 4 vardır; basamak değeri 40'tır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.2-12",
+    "text": "Üç basamaklı bir sayının yüzler basamağında 5 var. Onlar basamağındaki rakam yüzler basamağındakinden 2 fazla, birler basamağındaki rakam ise onlar basamağındakinden 4 eksik. Bu sayı hangisidir?",
+    "options": [
+      "537",
+      "573",
+      "375",
+      "593"
+    ],
+    "answer": 1,
+    "explanation": "Yüzler 5, onlar 5 + 2 = 7, birler 7 - 4 = 3. Sayı 573'tür.",
+    "difficulty": 3
+  }
+]

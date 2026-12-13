@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.1.15-01",
+    "text": "1 metre kaç santimetredir?",
+    "options": [
+      "10 santimetre",
+      "50 santimetre",
+      "100 santimetre",
+      "1000 santimetre"
+    ],
+    "answer": 2,
+    "explanation": "1 metre 100 santimetredir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.15-02",
+    "text": "1 kilogram kaç gramdır?",
+    "options": [
+      "1000 gram",
+      "10 gram",
+      "100 gram",
+      "500 gram"
+    ],
+    "answer": 0,
+    "explanation": "1 kilogram 1000 gramdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.15-03",
+    "text": "Bir kurşun kalemin uzunluğunu ölçmek için en uygun birim hangisidir?",
+    "options": [
+      "Metre",
+      "Santimetre",
+      "Kilometre",
+      "Kilogram"
+    ],
+    "answer": 1,
+    "explanation": "Kurşun kalem kısa bir nesnedir, uzunluğu santimetreyle ölçülür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.15-04",
+    "text": "Bir elmanın kütlesini ölçmek için en uygun birim hangisidir?",
+    "options": [
+      "Ton",
+      "Kilometre",
+      "Metre",
+      "Gram"
+    ],
+    "answer": 3,
+    "explanation": "Elma hafif bir nesnedir, kütlesi gramla ölçülür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.15-05",
+    "text": "İki şehir arasındaki uzaklığı ölçmek için en uygun birim hangisidir?",
+    "options": [
+      "Santimetre",
+      "Metre",
+      "Kilometre",
+      "Gram"
+    ],
+    "answer": 2,
+    "explanation": "Şehirler arası uzaklıklar çok uzundur, kilometreyle ölçülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.15-06",
+    "text": "Bir filin kütlesini ölçmek için en uygun birim hangisidir?",
+    "options": [
+      "Ton",
+      "Gram",
+      "Santimetre",
+      "Metre"
+    ],
+    "answer": 0,
+    "explanation": "Fil çok ağır bir hayvandır, kütlesi tonla ölçülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.15-07",
+    "text": "3 metre kaç santimetredir?",
+    "options": [
+      "30 santimetre",
+      "300 santimetre",
+      "3000 santimetre",
+      "103 santimetre"
+    ],
+    "answer": 1,
+    "explanation": "1 metre 100 santimetredir. 3 metre 100 + 100 + 100 = 300 santimetredir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.15-08",
+    "text": "2 kilogram kaç gramdır?",
+    "options": [
+      "200 gram",
+      "20 gram",
+      "1002 gram",
+      "2000 gram"
+    ],
+    "answer": 3,
+    "explanation": "1 kilogram 1000 gramdır. 2 kilogram 1000 + 1000 = 2000 gramdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.15-09",
+    "text": "Okul bahçesinin uzunluğunu ölçmek için en uygun birim hangisidir?",
+    "options": [
+      "Metre",
+      "Santimetre",
+      "Kilogram",
+      "Ton"
+    ],
+    "answer": 0,
+    "explanation": "Okul bahçesi bir kalemden çok uzun, şehirler arası yoldan çok kısadır. Metreyle ölçülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.15-10",
+    "text": "Ali'nin boyu 1 metre 25 santimetredir. Ali'nin boyu kaç santimetredir?",
+    "options": [
+      "26 santimetre",
+      "1025 santimetre",
+      "125 santimetre",
+      "115 santimetre"
+    ],
+    "answer": 2,
+    "explanation": "1 metre 100 santimetredir. 100 + 25 = 125 santimetre eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.15-11",
+    "text": "Elif markette 500 gram peynir ve 500 gram zeytin aldı. Elif toplam kaç kilogram ürün almıştır?",
+    "options": [
+      "10 kilogram",
+      "1 kilogram",
+      "2 kilogram",
+      "1000 kilogram"
+    ],
+    "answer": 1,
+    "explanation": "500 + 500 = 1000 gram eder. 1000 gram 1 kilogramdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.15-12",
+    "text": "Aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "1 metre = 100 santimetre",
+      "1 kilogram = 1000 gram",
+      "200 santimetre = 2 metre",
+      "1 kilogram = 100 gram"
+    ],
+    "answer": 3,
+    "explanation": "1 kilogram 100 gram değil, 1000 gramdır. Diğer eşitlikler doğrudur.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "grade": 3,
+  "subject": "MATEMATIK",
+  "subjectTitle": "Matematik",
+  "source": "https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/4",
+  "themes": [
+    {
+      "order": 1,
+      "title": "Sayılar ve Nicelikler (1)",
+      "topics": [
+        { "code": "MAT.3.1.1", "title": "1000'e kadar olan sayıların temsilleri, okunuşu ve yazılışı" },
+        { "code": "MAT.3.1.2", "title": "1000'e kadar olan sayıları çözümleme (basamak ve basamak değeri)" },
+        { "code": "MAT.3.1.3", "title": "Sayıları sıralama ve en yakın onluğa/yüzlüğe yuvarlama" },
+        { "code": "MAT.3.1.4", "title": "İleriye ve geriye doğru ritmik sayma" },
+        { "code": "MAT.3.1.5", "title": "Tek ve çift sayılar" },
+        { "code": "MAT.3.1.6", "title": "Tek ve çift sayıların toplamları" },
+        { "code": "MAT.3.1.7", "title": "Sayı ve şekil örüntüleri" },
+        { "code": "MAT.3.1.8", "title": "100'e kadar nesne sayısını tahmin etme" }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Sayılar ve Nicelikler (2)",
+      "topics": [
+        { "code": "MAT.3.1.9", "title": "Bütün, yarım ve çeyrek" },
+        { "code": "MAT.3.1.10", "title": "Birim kesirler" },
+        { "code": "MAT.3.1.11", "title": "Kesrin payı ve paydası" },
+        { "code": "MAT.3.1.12", "title": "Analog ve dijital saatleri okuma ve yazma" },
+        { "code": "MAT.3.1.13", "title": "Zaman ölçü birimleri" },
+        { "code": "MAT.3.1.14", "title": "Olayların oluş sürelerini tahmin etme" },
+        { "code": "MAT.3.1.15", "title": "Uzunluk ve kütle ölçü birimleri" },
+        { "code": "MAT.3.1.16", "title": "Madenî ve kâğıt paralarımız" }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "İşlemlerden Cebirsel Düşünmeye",
+      "topics": [
+        { "code": "MAT.3.2.1", "title": "Toplama ve çıkarmada tahmin ve zihinden işlem" },
+        { "code": "MAT.3.2.2", "title": "Toplama ve çıkarma işlemleri" },
+        { "code": "MAT.3.2.3", "title": "Çarpma ve bölmede tahmin ve zihinden işlem" },
+        { "code": "MAT.3.2.4", "title": "Çarpma ve bölme işlemleri" },
+        { "code": "MAT.3.2.5", "title": "Dört işlem yönergelerini takip etme" },
+        { "code": "MAT.3.2.6", "title": "Dört işlem gerektiren günlük yaşam problemleri" },
+        { "code": "MAT.3.2.7", "title": "Problem kurma" },
+        { "code": "MAT.3.2.8", "title": "Dört işlemde eşitliğin anlamı" }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Nesnelerin Geometrisi (1)",
+      "topics": [
+        { "code": "MAT.3.3.1", "title": "Geometrik cisimlerin köşe, yüz ve ayrıtları" },
+        { "code": "MAT.3.3.2", "title": "Geometrik şekilleri kenar sayılarına göre sınıflandırma" },
+        { "code": "MAT.3.3.3", "title": "Geometrik şekil ve cisimleri çizme" },
+        { "code": "MAT.3.3.4", "title": "Çevre uzunluğunu tahmin etme ve ölçme" },
+        { "code": "MAT.3.3.5", "title": "Sıvı ölçü birimleri ve sıvı miktarını tahmin etme" }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Nesnelerin Geometrisi (2)",
+      "topics": [
+        { "code": "MAT.3.3.6", "title": "Birden fazla simetri doğrusu olan şekiller" },
+        { "code": "MAT.3.3.7", "title": "Bir parçası verilen simetrik şekli tamamlama" },
+        { "code": "MAT.3.3.8", "title": "Yönergelerle simetri oluşturma (kodlama)" }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Veriye Dayalı Araştırma",
+      "topics": [
+        { "code": "MAT.3.4.1", "title": "Çetele, sıklık tablosu ve nokta grafiği ile veri analizi" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MAT.3.1.9-01",
+    "text": "Şekilde daire 2 eş parçaya bölünmüş ve bir parçası boyanmıştır. Boyalı kısım bütünün ne kadarıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><path d=\"M100 100 L100 20 A80 80 0 0 1 100 180 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L100 180 A80 80 0 0 1 100 20 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Yarım (1/2)",
+      "Çeyrek (1/4)",
+      "Bütün (1)",
+      "Üç çeyrek (3/4)"
+    ],
+    "answer": 0,
+    "explanation": "Daire 2 eş parçaya bölünmüş, 1 parçası boyalı. Bu, bütünün yarısıdır ve 1/2 ile gösterilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.9-02",
+    "text": "Şekildeki kare 4 eş parçaya bölünmüş ve bir parçası boyanmıştır. Boyalı kısım nasıl gösterilir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 140\" width=\"140\" height=\"140\"><rect x=\"10\" y=\"10\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"10\" width=\"60\" height=\"60\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"70\" width=\"60\" height=\"60\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"70\" width=\"60\" height=\"60\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "1/2",
+      "1",
+      "1/4",
+      "4/1"
+    ],
+    "answer": 2,
+    "explanation": "Bütün 4 eş parçaya bölünmüş, 1 parça boyalı. Bu bir çeyrektir: 1/4.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.9-03",
+    "text": "Kaç yarım bir bütün eder?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "2 yarım bir araya gelince 1 bütün olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.9-04",
+    "text": "Kaç çeyrek bir bütün eder?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "4 çeyrek bir araya gelince 1 bütün olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.9-05",
+    "text": "2 çeyrek kaç yarım eder?",
+    "options": [
+      "1 yarım",
+      "2 yarım",
+      "4 yarım",
+      "1 bütün"
+    ],
+    "answer": 0,
+    "explanation": "2 çeyrek bir araya gelince bütünün yarısı olur, yani 2 çeyrek = 1 yarım.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.9-06",
+    "text": "Şekildeki dairenin boyalı kısmı ne kadardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><path d=\"M100 100 L100 20 A80 80 0 0 1 180 100 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L180 100 A80 80 0 0 1 100 180 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L100 180 A80 80 0 0 1 20 100 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L20 100 A80 80 0 0 1 100 20 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "1 çeyrek",
+      "1 yarım",
+      "1 bütün",
+      "3 çeyrek"
+    ],
+    "answer": 1,
+    "explanation": "Daire 4 eş parçaya bölünmüş, 2 parçası boyalı. 2 çeyrek = 1 yarım eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.9-07",
+    "text": "Şekilde dairenin tüm parçaları boyanmıştır. Boyalı kısım ne kadardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><path d=\"M100 100 L100 20 A80 80 0 0 1 180 100 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L180 100 A80 80 0 0 1 100 180 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L100 180 A80 80 0 0 1 20 100 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L20 100 A80 80 0 0 1 100 20 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "1 yarım",
+      "1 çeyrek",
+      "3 çeyrek",
+      "1 bütün"
+    ],
+    "answer": 3,
+    "explanation": "Dairenin 4 parçasının hepsi boyalı. 4 çeyrek = 1 bütün eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.9-08",
+    "text": "Ali bir elmayı 4 eş parçaya böldü ve 1 parçasını Can'a verdi. Can'a verilen parça elmanın ne kadarıdır?",
+    "options": [
+      "Yarısı",
+      "Bütünü",
+      "Çeyreği",
+      "Üçte biri"
+    ],
+    "answer": 2,
+    "explanation": "Elma 4 eş parçaya bölündüğünde her parça bir çeyrektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.9-09",
+    "text": "Zeynep'in 2 tane yarım ekmeği var. Zeynep'in toplam kaç ekmeği vardır?",
+    "options": [
+      "1 bütün ekmek",
+      "2 bütün ekmek",
+      "1 çeyrek ekmek",
+      "4 bütün ekmek"
+    ],
+    "answer": 0,
+    "explanation": "2 yarım = 1 bütün olduğu için Zeynep'in 1 bütün ekmeği vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.9-10",
+    "text": "Aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "2 yarım = 1 bütün",
+      "4 çeyrek = 1 bütün",
+      "2 çeyrek = 1 yarım",
+      "2 çeyrek = 1 bütün"
+    ],
+    "answer": 3,
+    "explanation": "2 çeyrek 1 bütün değil, 1 yarım eder. Bir bütün için 4 çeyrek gerekir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.9-11",
+    "text": "Can bir pizzanın 3 çeyreğini yedi. Bütün pizzayı yemiş olması için kaç çeyrek daha yemesi gerekirdi?",
+    "options": [
+      "1 çeyrek",
+      "2 çeyrek",
+      "3 çeyrek",
+      "4 çeyrek"
+    ],
+    "answer": 0,
+    "explanation": "4 çeyrek 1 bütün eder. 4 çeyrekten 3 çeyrek yenmiş, 1 çeyrek kalmıştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.9-12",
+    "text": "Elif'in 1 bütün ve 1 yarım keki var. Elif'in kekleri toplam kaç yarım eder?",
+    "options": [
+      "2 yarım",
+      "4 yarım",
+      "3 yarım",
+      "1 yarım"
+    ],
+    "answer": 2,
+    "explanation": "1 bütün = 2 yarımdır. 2 yarım ve 1 yarım toplam 3 yarım eder.",
+    "difficulty": 3
+  }
+]

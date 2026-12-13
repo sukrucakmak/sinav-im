@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MAT.3.1.11-01",
+    "text": "Şekildeki bütünün boyalı kısmını gösteren kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 100\" width=\"320\" height=\"100\"><rect x=\"10\" y=\"10\" width=\"60\" height=\"80\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"10\" width=\"60\" height=\"80\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"60\" height=\"80\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"190\" y=\"10\" width=\"60\" height=\"80\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"250\" y=\"10\" width=\"60\" height=\"80\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "2/5",
+      "3/5",
+      "5/3",
+      "3/2"
+    ],
+    "answer": 1,
+    "explanation": "Bütün 5 eş parçaya bölünmüş (payda 5), 3 parçası boyanmış (pay 3): 3/5.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.11-02",
+    "text": "4/7 kesrinin paydası kaçtır?",
+    "options": [
+      "7",
+      "4",
+      "3",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "Kesir çizgisinin altındaki sayı paydadır. 4/7 kesrinin paydası 7'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.11-03",
+    "text": "2/9 kesrinin payı kaçtır?",
+    "options": [
+      "9",
+      "7",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Kesir çizgisinin üstündeki sayı paydır. 2/9 kesrinin payı 2'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.11-04",
+    "text": "Bir kesirde kesir çizgisinin üstündeki sayıya ne ad verilir?",
+    "options": [
+      "Pay",
+      "Payda",
+      "Bütün",
+      "Birim"
+    ],
+    "answer": 0,
+    "explanation": "Kesir çizgisinin üstündeki sayı pay, altındaki sayı paydadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.11-05",
+    "text": "Şekildeki dairenin boyalı kısmını gösteren kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><path d=\"M100 100 L100 20 A80 80 0 0 1 156.57 43.43 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L156.57 43.43 A80 80 0 0 1 180 100 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L180 100 A80 80 0 0 1 156.57 156.57 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L156.57 156.57 A80 80 0 0 1 100 180 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L100 180 A80 80 0 0 1 43.43 156.57 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L43.43 156.57 A80 80 0 0 1 20 100 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L20 100 A80 80 0 0 1 43.43 43.43 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 100 L43.43 43.43 A80 80 0 0 1 100 20 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "3/8",
+      "8/5",
+      "5/8",
+      "5/3"
+    ],
+    "answer": 2,
+    "explanation": "Daire 8 eş parçaya bölünmüş (payda 8), 5 parçası boyalı (pay 5): 5/8.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.11-06",
+    "text": "Bir kesirde payda neyi gösterir?",
+    "options": [
+      "Kaç parçanın boyandığını",
+      "Kaç parçanın boyanmadığını",
+      "Parçaların ne kadar büyük olduğunu",
+      "Bütünün kaç eş parçaya bölündüğünü"
+    ],
+    "answer": 3,
+    "explanation": "Payda, bütünün kaç eş parçaya bölündüğünü gösterir. Pay ise alınan ya da boyanan parça sayısıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.11-07",
+    "text": "Elif bir pizzayı 6 eş dilime ayırdı ve 4 dilimini yedi. Elif pizzanın ne kadarını yemiştir?",
+    "options": [
+      "6/4",
+      "4/6",
+      "2/6",
+      "4/10"
+    ],
+    "answer": 1,
+    "explanation": "Pizza 6 eş parçaya bölündüğü için payda 6, yenen 4 dilim için pay 4'tür: 4/6.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.11-08",
+    "text": "Payı 3, paydası 10 olan kesir hangisidir?",
+    "options": [
+      "3/10",
+      "10/3",
+      "3/13",
+      "1/3"
+    ],
+    "answer": 0,
+    "explanation": "Pay kesir çizgisinin üstüne, payda altına yazılır: 3/10.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.11-09",
+    "text": "Şekildeki bütünün boyanmamış kısmını gösteren kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 100\" width=\"320\" height=\"100\"><rect x=\"10\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"52.86\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"95.71\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"138.57\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"181.43\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"224.29\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"267.14\" y=\"10\" width=\"42.86\" height=\"80\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "3/7",
+      "7/4",
+      "4/7",
+      "4/3"
+    ],
+    "answer": 2,
+    "explanation": "Bütün 7 eş parçaya bölünmüş, 3 parçası boyalı. Boyanmamış 4 parça vardır: 4/7.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.11-10",
+    "text": "Şekildeki karenin boyalı kısmını gösteren kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"10\" y=\"10\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"10\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"70\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"70\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"70\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"130\" width=\"60\" height=\"60\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"130\" width=\"60\" height=\"60\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"130\" width=\"60\" height=\"60\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "2/9",
+      "9/7",
+      "7/2",
+      "7/9"
+    ],
+    "answer": 3,
+    "explanation": "Kare 9 eş parçaya bölünmüş (payda 9), 7 parçası boyalı (pay 7): 7/9.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.11-11",
+    "text": "Can 8 eş parçalı bir çikolatanın 3 parçasını, kardeşi de 2 parçasını yedi. Çikolatanın geriye kalan kısmı hangi kesirle gösterilir?",
+    "options": [
+      "5/8",
+      "3/8",
+      "2/8",
+      "8/3"
+    ],
+    "answer": 1,
+    "explanation": "8 parçadan 3 + 2 = 5 parça yendi, 8 - 5 = 3 parça kaldı. Kalan kısım 3/8'dir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.11-12",
+    "text": "Bir kesrin paydası 7'dir. Payı ise paydasından 2 eksiktir. Bu kesir hangisidir?",
+    "options": [
+      "5/7",
+      "7/5",
+      "2/7",
+      "9/7"
+    ],
+    "answer": 0,
+    "explanation": "Payda 7, pay 7 - 2 = 5'tir. Kesir 5/7 olur.",
+    "difficulty": 3
+  }
+]

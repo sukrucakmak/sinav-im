@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.3.1.14-01",
+    "text": "Dişlerimizi fırçalamak yaklaşık ne kadar sürer?",
+    "options": [
+      "2 saniye",
+      "2 dakika",
+      "2 saat",
+      "2 gün"
+    ],
+    "answer": 1,
+    "explanation": "Dişlerimizi yaklaşık 2 dakika fırçalarız. 2 saniye çok kısa, 2 saat ise çok uzundur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.14-02",
+    "text": "Aşağıdakilerden hangisi en uzun sürer?",
+    "options": [
+      "Göz kırpmak",
+      "Ayakkabı bağlamak",
+      "Ellerimizi yıkamak",
+      "Bir film izlemek"
+    ],
+    "answer": 3,
+    "explanation": "Bir film izlemek yaklaşık 1-2 saat sürer. Diğerleri saniyeler ya da birkaç dakika sürer.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.14-03",
+    "text": "Aşağıdakilerden hangisi en kısa sürer?",
+    "options": [
+      "Göz kırpmak",
+      "Kahvaltı yapmak",
+      "Bir ders dinlemek",
+      "Parkta oyun oynamak"
+    ],
+    "answer": 0,
+    "explanation": "Göz kırpmak bir saniyeden bile kısa sürer. Diğerleri dakikalarca sürer.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.14-04",
+    "text": "Bir çocuğun gece uykusu yaklaşık ne kadar sürer?",
+    "options": [
+      "9 saniye",
+      "9 dakika",
+      "9 saat",
+      "9 gün"
+    ],
+    "answer": 2,
+    "explanation": "Çocuklar gece yaklaşık 9-10 saat uyur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.1.14-05",
+    "text": "Bir futbol maçının süresini ölçmek için en uygun birim hangisidir?",
+    "options": [
+      "Saniye",
+      "Dakika",
+      "Ay",
+      "Yıl"
+    ],
+    "answer": 1,
+    "explanation": "Bir futbol maçı 90 dakika sürer. Bu süre dakikayla ölçülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.14-06",
+    "text": "Okulda bir ders yaklaşık ne kadar sürer?",
+    "options": [
+      "40 dakika",
+      "40 saniye",
+      "40 saat",
+      "40 gün"
+    ],
+    "answer": 0,
+    "explanation": "Okulda bir ders yaklaşık 40 dakika sürer.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.14-07",
+    "text": "Yaz tatili yaklaşık ne kadar sürer?",
+    "options": [
+      "3 saat",
+      "3 gün",
+      "3 ay",
+      "3 yıl"
+    ],
+    "answer": 2,
+    "explanation": "Okulların yaz tatili yaklaşık 3 ay sürer.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.14-08",
+    "text": "Bir bardak su içmek yaklaşık ne kadar sürer?",
+    "options": [
+      "10 saniye",
+      "10 dakika",
+      "10 saat",
+      "10 gün"
+    ],
+    "answer": 0,
+    "explanation": "Bir bardak suyu birkaç saniyede, yaklaşık 10 saniyede içeriz.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.14-09",
+    "text": "Aşağıdakilerden hangisinin süresini saatle ölçmek en uygundur?",
+    "options": [
+      "Göz kırpmak",
+      "Ayakkabı bağlamak",
+      "Bir yılın geçmesi",
+      "Otobüsle başka bir şehre gitmek"
+    ],
+    "answer": 3,
+    "explanation": "Şehirler arası otobüs yolculuğu saatler sürer. Göz kırpmak ve ayakkabı bağlamak saniyelerle, bir yıl ise aylarla ölçülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.1.14-10",
+    "text": "Bahçeye ekilen bir domates fidesinin büyüyüp domates vermesi yaklaşık ne kadar sürer?",
+    "options": [
+      "Birkaç saniye",
+      "Birkaç dakika",
+      "Birkaç saat",
+      "Birkaç ay"
+    ],
+    "answer": 3,
+    "explanation": "Bitkiler yavaş büyür. Domates fidesinin meyve vermesi birkaç ay sürer.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.14-11",
+    "text": "Aşağıdakilerden hangisinde olaylar kısa sürenden uzun sürene doğru sıralanmıştır?",
+    "options": [
+      "Kahvaltı yapmak, el çırpmak, okulda bir gün geçirmek",
+      "El çırpmak, kahvaltı yapmak, okulda bir gün geçirmek",
+      "Okulda bir gün geçirmek, kahvaltı yapmak, el çırpmak",
+      "El çırpmak, okulda bir gün geçirmek, kahvaltı yapmak"
+    ],
+    "answer": 1,
+    "explanation": "El çırpmak saniyeler, kahvaltı yapmak dakikalar, okulda bir gün geçirmek ise saatler sürer.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.1.14-12",
+    "text": "Can, \"Okuldan eve yürüyerek 15 ... sürede geldim.\" dedi. Boşluğa hangi birim gelmelidir?",
+    "options": [
+      "saniye",
+      "gün",
+      "dakika",
+      "ay"
+    ],
+    "answer": 2,
+    "explanation": "Okuldan eve yürümek dakikalar sürer. 15 saniye çok kısa, 15 gün ve 15 ay çok uzundur.",
+    "difficulty": 3
+  }
+]

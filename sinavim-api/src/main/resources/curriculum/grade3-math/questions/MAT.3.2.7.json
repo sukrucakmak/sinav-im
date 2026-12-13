@@ -1,0 +1,143 @@
+[
+  {
+    "id": "MAT.3.2.7-01",
+    "text": "Aşağıdaki problemlerden hangisi 25 + 18 işlemiyle çözülür?",
+    "options": [
+      "Ali'nin 25 bilyesi vardı. 18 bilyesini kaybetti. Kaç bilyesi kaldı?",
+      "Ali'nin 25 bilyesi vardı. 18 bilye daha aldı. Kaç bilyesi oldu?",
+      "Ali 25 bilyeyi 5 arkadaşına eşit paylaştırdı. Her birine kaç bilye düştü?",
+      "Ali'nin 18 kutusu var. Her kutuda 25 bilye var. Kaç bilyesi var?"
+    ],
+    "answer": 1,
+    "explanation": "Bilye sayısı artıyor, bu yüzden toplama yapılır: 25 + 18. Diğer problemler çıkarma, bölme ve çarpma ile çözülür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.7-02",
+    "text": "Elif'in 60 TL'si vardı. 24 TL'ye bir defter aldı. Elif'in kaç TL'si kaldı? Bu problem hangi işlemle çözülür?",
+    "options": ["60 + 24", "24 − 60", "60 − 24", "60 × 24"],
+    "answer": 2,
+    "explanation": "Elif para harcadığı için parası azalır. Eksilen 60, çıkan 24'tür: 60 − 24.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.7-03",
+    "text": "Aşağıdaki problemlerden hangisi 32 ÷ 4 işlemiyle çözülür?",
+    "options": [
+      "4 kutunun her birinde 32 kalem var. Toplam kaç kalem var?",
+      "Zeynep'in 32 kalemi vardı. 4 kalem daha aldı. Kaç kalemi oldu?",
+      "Zeynep'in 32 kalemi vardı. 4 kalemini kaybetti. Kaç kalemi kaldı?",
+      "Zeynep 32 kalemi 4 kutuya eşit olarak yerleştirdi. Her kutuda kaç kalem var?"
+    ],
+    "answer": 3,
+    "explanation": "32 kalem 4 kutuya eşit olarak paylaştırıldığı için bölme yapılır: 32 ÷ 4.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.7-04",
+    "text": "Bir manavda 7 kasa portakal var. Her kasada 8 portakal bulunuyor. Bu bilgilere göre aşağıdaki sorulardan hangisinin cevabı bulunabilir?",
+    "options": [
+      "Manavda toplam kaç portakal vardır?",
+      "Manav kaç yaşındadır?",
+      "Portakalın kilosu kaç TL'dir?",
+      "Manavda kaç kasa elma vardır?"
+    ],
+    "answer": 0,
+    "explanation": "Kasa sayısı ve her kasadaki portakal sayısı verildiği için toplam portakal sayısı 7 × 8 ile bulunabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.7-05",
+    "text": "Can kırtasiyeden 3 paket kalem aldı. Can toplam kaç TL ödedi? Bu problemin çözülebilmesi için hangi bilgiye ihtiyaç vardır?",
+    "options": ["Can'ın yaşı", "Paket sayısı", "Bir paket kalemin fiyatı", "Kalemlerin rengi"],
+    "answer": 2,
+    "explanation": "Toplam ödenen parayı bulmak için bir paketin fiyatını bilmek gerekir. Paket sayısı (3) zaten verilmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.7-06",
+    "text": "Aşağıdaki problemlerden hangisi 6 × 9 işlemiyle çözülür?",
+    "options": [
+      "Zeynep 54 sayfalık kitabını 6 günde eşit olarak okudu. Her gün kaç sayfa okudu?",
+      "Zeynep her gün 6 sayfa kitap okuyor. 9 günde kaç sayfa okur?",
+      "Zeynep 9 sayfa okudu, sonra 6 sayfa daha okudu. Toplam kaç sayfa okudu?",
+      "Zeynep'in kitabı 9 sayfadır. 6 sayfasını okudu. Kaç sayfası kaldı?"
+    ],
+    "answer": 1,
+    "explanation": "Her gün aynı sayıda sayfa okunduğu için tekrarlı toplama yani çarpma yapılır: 6 × 9.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.7-07",
+    "text": "Okul bahçesinde 145 öğrenci vardı. Bir süre sonra 38 öğrenci sınıfa girdi, 26 öğrenci de bahçeye çıktı. Bahçedeki öğrenci sayısını bulmak için hangi işlem yapılmalıdır?",
+    "options": ["145 + 38 − 26", "145 − 38 − 26", "145 + 38 + 26", "145 − 38 + 26"],
+    "answer": 3,
+    "explanation": "Sınıfa giren 38 öğrenci çıkarılır, bahçeye çıkan 26 öğrenci eklenir: 145 − 38 + 26.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.7-08",
+    "text": "Bir sınıfta 12 kız ve 15 erkek öğrenci vardır. Bu bilgilere göre aşağıdaki sorulardan hangisinin cevabı bulunamaz?",
+    "options": [
+      "Sınıfta toplam kaç öğrenci vardır?",
+      "Erkek öğrenciler kız öğrencilerden kaç fazladır?",
+      "Sınıfta kaç sıra vardır?",
+      "Kız öğrenciler erkek öğrencilerden kaç azdır?"
+    ],
+    "answer": 2,
+    "explanation": "Sıra sayısı hakkında bilgi verilmemiştir. Diğer soruların cevapları verilen sayılarla bulunabilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.7-09",
+    "text": "Aşağıdaki problemlerden hangisi 100 − 35 işlemiyle çözülür?",
+    "options": [
+      "Ece'nin 100 TL'si vardı. 35 TL'ye bir oyuncak aldı. Kaç TL'si kaldı?",
+      "Ece'nin 35 TL'si vardı. Babası ona 100 TL verdi. Kaç TL'si oldu?",
+      "Ece'nin kumbarasında 100 TL vardı. Kumbaraya 35 TL daha attı. Kumbarada kaç TL oldu?",
+      "Ece'nin 100 TL'si, kardeşinin 35 TL'si var. İkisinin toplam kaç TL'si var?"
+    ],
+    "answer": 0,
+    "explanation": "Ece 100 TL'sinden 35 TL harcadığı için parası azalır: 100 − 35. Diğer problemler toplama ile çözülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.7-10",
+    "text": "Bir problem şöyle çözülmüştür:\n4 × 15 = 60\n60 + 20 = 80\nBu çözüme uygun problem aşağıdakilerden hangisidir?",
+    "options": [
+      "Ali tanesi 15 TL olan kitaplardan 4 tane aldı. 20 TL indirim yapıldı. Kaç TL ödedi?",
+      "Ali tanesi 15 TL olan kitaplardan 4 tane ve 20 TL'lik bir kalem aldı. Toplam kaç TL ödedi?",
+      "Ali tanesi 20 TL olan kitaplardan 4 tane ve 15 TL'lik bir kalem aldı. Toplam kaç TL ödedi?",
+      "Ali'nin 80 TL'si vardı. Tanesi 15 TL olan kitaplardan 4 tane aldı. Kaç TL'si kaldı?"
+    ],
+    "answer": 1,
+    "explanation": "4 kitabın fiyatı 4 × 15 = 60 TL, kalemle birlikte 60 + 20 = 80 TL olur. Bu çözüm ikinci probleme uygundur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.7-11",
+    "text": "Bir kitapçıda tanesi 8 TL olan defterlerden 9 tane satıldı. Bu bilgilere göre 8 × 9 işlemi ile hangi sorunun cevabı bulunur?",
+    "options": [
+      "Kitapçıda kaç defter kaldı?",
+      "Bir defter kaç TL'dir?",
+      "Kaç defter satıldı?",
+      "Satılan defterler için toplam kaç TL alındı?"
+    ],
+    "answer": 3,
+    "explanation": "9 defterin her biri 8 TL olduğu için 8 × 9 işlemi satılan defterlerin toplam fiyatını verir. Kalan defter sayısı için bilgi yoktur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.7-12",
+    "text": "Aşağıdakilerden hangisi 48 ÷ 6 = 8 işlemine uygun bir problem DEĞİLDİR?",
+    "options": [
+      "48 öğrenci 6 kişilik masalara oturdu. Kaç masa doldu?",
+      "6 kutunun her birinde 48 kalem var. Toplam kaç kalem var?",
+      "48 elma 6 tabağa eşit olarak konuldu. Her tabakta kaç elma var?",
+      "48 TL ile tanesi 6 TL olan silgilerden kaç tane alınabilir?"
+    ],
+    "answer": 1,
+    "explanation": "6 kutunun her birinde 48 kalem varsa toplam kalem sayısı çarpma ile (6 × 48) bulunur. Diğer problemler 48 ÷ 6 ile çözülür.",
+    "difficulty": 3
+  }
+]

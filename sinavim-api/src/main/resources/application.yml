@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: sinavim-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/sinavim}
+    username: ${DB_USER:sinavim}
+    password: ${DB_PASSWORD:sinavim}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+sinavim:
+  jwt:
+    # En az 32 karakter olmalı. Üretimde mutlaka JWT_SECRET ortam değişkeni ile değiştirin.
+    secret: ${JWT_SECRET:dev-only-secret-change-me-please-0123456789}
+    ttl: ${JWT_TTL:P7D}
+  google:
+    # Google Cloud Console > OAuth 2.0 Client ID (Web). Boşsa Google ile giriş kapalıdır.
+    client-id: ${GOOGLE_CLIENT_ID:}
+  exam:
+    seconds-per-question: ${EXAM_SECONDS_PER_QUESTION:90}

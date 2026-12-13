@@ -1,0 +1,8 @@
+www.sinav.im {
+	redir https://sinav.im{uri} permanent
+}
+
+sinav.im {
+	encode zstd gzip
+	reverse_proxy web:3000
+}

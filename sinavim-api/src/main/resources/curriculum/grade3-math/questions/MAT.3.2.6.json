@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MAT.3.2.6-01",
+    "text": "Elif'in 245 TL'si var. Annesi ona 130 TL daha veriyor. Elif'in kaç TL'si olur?",
+    "options": ["115 TL", "365 TL", "375 TL", "385 TL"],
+    "answer": 2,
+    "explanation": "Paralar toplanır: 245 + 130 = 375 TL.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.6-02",
+    "text": "Bir manavda 6 kasa elma var. Her kasada 9 elma olduğuna göre manavda toplam kaç elma vardır?",
+    "options": ["15", "54", "45", "63"],
+    "answer": 1,
+    "explanation": "6 kasada 9'ar elma vardır: 6 × 9 = 54 elma.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.6-03",
+    "text": "Can 48 cevizi 6 arkadaşına eşit olarak paylaştırıyor. Her arkadaşı kaç ceviz alır?",
+    "options": ["8", "42", "7", "54"],
+    "answer": 0,
+    "explanation": "Eşit paylaştırma bölme ile yapılır: 48 ÷ 6 = 8 ceviz.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.6-04",
+    "text": "Okul kütüphanesinde 520 kitap vardı. Öğrenciler bu kitapların 185 tanesini ödünç aldı. Kütüphanede kaç kitap kaldı?",
+    "options": ["345", "705", "445", "335"],
+    "answer": 3,
+    "explanation": "Ödünç alınan kitaplar çıkarılır: 520 − 185 = 335 kitap.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.3.2.6-05",
+    "text": "Bir öğretmen, tanesi 125 TL olan hikâye kitaplarından 3 tane alıyor. Öğretmen toplam kaç TL öder?",
+    "options": ["128 TL", "375 TL", "365 TL", "355 TL"],
+    "answer": 1,
+    "explanation": "3 kitabın fiyatı: 125 × 3 = 375 TL.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.6-06",
+    "text": "Ali'nin 500 TL'si var. 175 TL'ye bir ayakkabı ve 140 TL'ye bir pantolon alıyor. Ali'nin kaç TL'si kalır?",
+    "options": ["185 TL", "315 TL", "195 TL", "325 TL"],
+    "answer": 0,
+    "explanation": "Harcanan para: 175 + 140 = 315 TL. Kalan para: 500 − 315 = 185 TL.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.6-07",
+    "text": "Bir sınıfta 27 öğrenci var. Öğretmen öğrencileri 4 kişilik gruplara ayırıyor. Kaç grup oluşur ve kaç öğrenci gruba giremez?",
+    "options": ["7 grup, 1 öğrenci", "5 grup, 7 öğrenci", "6 grup, 3 öğrenci", "6 grup, 1 öğrenci"],
+    "answer": 2,
+    "explanation": "27 ÷ 4 işleminde bölüm 6, kalan 3'tür. 6 grup oluşur, 3 öğrenci gruba giremez.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.6-08",
+    "text": "Bir çiftlikte 236 tavuk vardır. Ördeklerin sayısı tavukların sayısından 158 azdır. Çiftlikte kaç ördek vardır?",
+    "options": ["394", "88", "122", "78"],
+    "answer": 3,
+    "explanation": "Ördek sayısı tavuk sayısından 158 az olduğu için çıkarma yapılır: 236 − 158 = 78 ördek.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.6-09",
+    "text": "Marketteki bir rafta 8 sıra su şişesi var ve her sırada 7 şişe bulunuyor. Bu şişelerden 19 tanesi satıldı. Rafta kaç şişe kaldı?",
+    "options": ["56", "47", "37", "75"],
+    "answer": 2,
+    "explanation": "Raftaki şişeler: 8 × 7 = 56. Kalan şişeler: 56 − 19 = 37.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.3.2.6-10",
+    "text": "Mert her gün 9 sayfa kitap okuyor. 7 gün okuduktan sonra kitabın bitmesine 37 sayfa kalıyor. Kitap kaç sayfadır?",
+    "options": ["100", "90", "63", "110"],
+    "answer": 0,
+    "explanation": "7 günde okunan: 9 × 7 = 63 sayfa. Kitabın tamamı: 63 + 37 = 100 sayfa.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.6-11",
+    "text": "Okul gezisi için 3 otobüs kiralanıyor. Her otobüse 45 öğrenci biniyor. Geziye ayrıca 18 öğretmen katılıyor. Geziye toplam kaç kişi katılmıştır?",
+    "options": ["135", "189", "66", "153"],
+    "answer": 3,
+    "explanation": "Öğrenci sayısı: 45 × 3 = 135. Toplam kişi: 135 + 18 = 153.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.3.2.6-12",
+    "text": "Ayşe 84 boncuğu 7 kolyeye eşit olarak diziyor. Her kolyedeki boncukların 5 tanesi kırmızıdır. Her kolyede kırmızı olmayan kaç boncuk vardır?",
+    "options": ["12", "7", "17", "79"],
+    "answer": 1,
+    "explanation": "Her kolyedeki boncuk: 84 ÷ 7 = 12. Kırmızı olmayanlar: 12 − 5 = 7.",
+    "difficulty": 3
+  }
+]
