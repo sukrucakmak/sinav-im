@@ -1,0 +1,161 @@
+[
+  {
+    "id": "MAT.4.1.9-01",
+    "text": "Şekildeki eş şeritler 7 eş parçaya bölünmüştür. Üstteki şeridin 3/7'ü, alttaki şeridin 5/7'i boyalıdır. Buna göre hangisi doğrudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 106\" width=\"340\" height=\"106\"><rect x=\"10\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"51.43\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"92.86\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"134.29\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"175.71\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"217.14\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"258.57\" y=\"10\" width=\"41.43\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"51.43\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"92.86\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"134.29\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"175.71\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"217.14\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"258.57\" y=\"60\" width=\"41.43\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "3/7 < 5/7",
+      "3/7 > 5/7",
+      "3/7 = 5/7",
+      "5/7 < 3/7"
+    ],
+    "answer": 0,
+    "explanation": "Paydalar eşit olduğunda payı büyük olan kesir daha büyüktür. Altta daha çok parça boyalıdır: 3/7 < 5/7.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.9-02",
+    "text": "Aşağıdaki kesirlerden en büyüğü hangisidir?",
+    "options": [
+      "4/9",
+      "7/9",
+      "2/9",
+      "5/9"
+    ],
+    "answer": 1,
+    "explanation": "Paydaları eşit kesirlerde payı en büyük olan kesir en büyüktür. Payların en büyüğü 7 olduğu için cevap 7/9'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.9-03",
+    "text": "Aşağıdaki kesirlerden en küçüğü hangisidir?",
+    "options": [
+      "11/15",
+      "8/15",
+      "6/15",
+      "13/15"
+    ],
+    "answer": 2,
+    "explanation": "Paydaları eşit kesirlerde payı en küçük olan kesir en küçüktür. Payların en küçüğü 6 olduğu için cevap 6/15'dır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.9-04",
+    "text": "5/12, 1/12, 11/12 ve 7/12 kesirlerinin küçükten büyüğe doğru sıralanışı hangisidir?",
+    "options": [
+      "11/12 < 7/12 < 5/12 < 1/12",
+      "1/12 < 7/12 < 5/12 < 11/12",
+      "5/12 < 1/12 < 11/12 < 7/12",
+      "1/12 < 5/12 < 7/12 < 11/12"
+    ],
+    "answer": 3,
+    "explanation": "Paydalar eşit olduğu için payları sıralarız: 1 < 5 < 7 < 11. Buna göre 1/12 < 5/12 < 7/12 < 11/12.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.9-05",
+    "text": "Ayşe bir kitabın 5/8'ini, Can aynı kitabın 3/8'ünü okudu. Kitabın daha büyük kısmını kim okumuştur?",
+    "options": [
+      "Can",
+      "İkisi eşit okumuştur.",
+      "Ayşe",
+      "Bilinemez."
+    ],
+    "answer": 2,
+    "explanation": "Paydalar eşittir, payı büyük olan kesir daha büyüktür. 5/8 > 3/8 olduğu için Ayşe daha çok okumuştur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.9-06",
+    "text": "?/10 > 7/10 ifadesinde ? yerine aşağıdakilerden hangisi yazılabilir?",
+    "options": [
+      "7",
+      "6",
+      "3",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Paydalar eşit olduğu için pay 7'den büyük olmalıdır. Seçeneklerde 7'den büyük olan sayı 9'dur: 9/10 > 7/10.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.9-07",
+    "text": "Şekildeki eş daireler 6 eş parçaya bölünmüştür. Boyalı kısmı en büyük olan daire hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 122\" width=\"350\" height=\"122\"><path d=\"M46 46 L46 10 A36 36 0 0 1 77.18 28 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M46 46 L77.18 28 A36 36 0 0 1 77.18 64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M46 46 L77.18 64 A36 36 0 0 1 46 82 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M46 46 L46 82 A36 36 0 0 1 14.82 64 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M46 46 L14.82 64 A36 36 0 0 1 14.82 28 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M46 46 L14.82 28 A36 36 0 0 1 46 10 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"46\" y=\"110\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#333333\">A</text><path d=\"M132 46 L132 10 A36 36 0 0 1 163.18 28 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M132 46 L163.18 28 A36 36 0 0 1 163.18 64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M132 46 L163.18 64 A36 36 0 0 1 132 82 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M132 46 L132 82 A36 36 0 0 1 100.82 64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M132 46 L100.82 64 A36 36 0 0 1 100.82 28 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M132 46 L100.82 28 A36 36 0 0 1 132 10 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"132\" y=\"110\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#333333\">B</text><path d=\"M218 46 L218 10 A36 36 0 0 1 249.18 28 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M218 46 L249.18 28 A36 36 0 0 1 249.18 64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M218 46 L249.18 64 A36 36 0 0 1 218 82 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M218 46 L218 82 A36 36 0 0 1 186.82 64 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M218 46 L186.82 64 A36 36 0 0 1 186.82 28 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M218 46 L186.82 28 A36 36 0 0 1 218 10 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"218\" y=\"110\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#333333\">C</text><path d=\"M304 46 L304 10 A36 36 0 0 1 335.18 28 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M304 46 L335.18 28 A36 36 0 0 1 335.18 64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M304 46 L335.18 64 A36 36 0 0 1 304 82 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M304 46 L304 82 A36 36 0 0 1 272.82 64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M304 46 L272.82 64 A36 36 0 0 1 272.82 28 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M304 46 L272.82 28 A36 36 0 0 1 304 10 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"304\" y=\"110\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#333333\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Boyalı kısımlar A: 2/6, B: 5/6, C: 3/6, D: 4/6'tür. Paydalar eşit, payı en büyük olan 5/6 olduğu için B dairesi.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.9-08",
+    "text": "Bir bahçenin 3/11'üne domates, 5/11'ine biber, 2/11'sine patlıcan ekildi. En çok ve en az alana ekilen sebzeler sırasıyla hangileridir?",
+    "options": [
+      "Domates, patlıcan",
+      "Biber, patlıcan",
+      "Patlıcan, biber",
+      "Biber, domates"
+    ],
+    "answer": 1,
+    "explanation": "Paydalar eşit olduğu için paylar karşılaştırılır: 5 > 3 > 2. En çok biber (5/11), en az patlıcan (2/11) ekilmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.9-09",
+    "text": "4/13 < ?/13 < 8/13 ifadesinde ? yerine kaç farklı doğal sayı yazılabilir?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Pay 4'ten büyük, 8'den küçük olmalıdır. Bu sayılar 5, 6 ve 7'dir; yani 3 farklı sayı yazılabilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.9-10",
+    "text": "Paydaları eşit iki kesirden payı büyük olan kesir için ne söylenebilir?",
+    "options": [
+      "Daha büyüktür.",
+      "Daha küçüktür.",
+      "Diğerine eşittir.",
+      "Karşılaştırılamaz."
+    ],
+    "answer": 0,
+    "explanation": "Paydalar eşitse parçalar aynı büyüklüktedir. Daha çok parça alan, yani payı büyük olan kesir daha büyüktür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.9-11",
+    "text": "Elif, Mert ve Deniz eş büyüklükteki çikolatalarının sırasıyla 7/16'sini, 9/16'unu ve 5/16'ini yedi. Çocukların yedikleri çikolata miktarına göre çoktan aza sıralanışı hangisidir?",
+    "options": [
+      "Deniz, Elif, Mert",
+      "Mert, Elif, Deniz",
+      "Elif, Mert, Deniz",
+      "Mert, Deniz, Elif"
+    ],
+    "answer": 1,
+    "explanation": "Paydalar eşit olduğu için payları sıralarız: 9 > 7 > 5. Çoktan aza: Mert (9/16), Elif (7/16), Deniz (5/16).",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.9-12",
+    "text": "Şekildeki şerit 9 eş parçaya bölünmüştür. Boyalı kısmı gösteren kesirden büyük ve 8/9'den küçük olan kesirlerden en büyüğü hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 54\" width=\"320\" height=\"54\"><rect x=\"10\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"43.33\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"76.67\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"110\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"143.33\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"176.67\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"210\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"243.33\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"276.67\" y=\"10\" width=\"33.33\" height=\"34\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "8/9",
+      "5/9",
+      "7/9",
+      "3/9"
+    ],
+    "answer": 2,
+    "explanation": "Boyalı kısım 4/9'tür. 4/9'ten büyük, 8/9'den küçük kesirler 5/9, 6/9 ve 7/9'dir. Bunların en büyüğü 7/9'dir.",
+    "difficulty": 3
+  }
+]

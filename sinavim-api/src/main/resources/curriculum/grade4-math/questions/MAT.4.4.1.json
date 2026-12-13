@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.4.4.1-01",
+    "text": "Bir torbada yalnızca 5 kırmızı bilye vardır. Torbadan bakmadan bir bilye çekiliyor. \"Kırmızı bilye çekmek\" olayı için hangisi doğrudur?",
+    "options": [
+      "Olabilir, çünkü torbada 5 bilye vardır.",
+      "Kesindir, çünkü torbadaki bütün bilyeler kırmızıdır.",
+      "İmkânsızdır, çünkü torbada mavi bilye yoktur.",
+      "Olabilir, çünkü bilye bakmadan çekilir."
+    ],
+    "answer": 1,
+    "explanation": "Torbadaki bilyelerin hepsi kırmızı olduğu için hangi bilye çekilirse çekilsin kırmızı olur. Bu olay kesindir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.4.1-02",
+    "text": "Bir torbada 3 kırmızı ve 2 mavi bilye vardır. Torbadan bakmadan bir bilye çekiliyor. Aşağıdakilerden hangisi imkânsızdır?",
+    "options": [
+      "Kırmızı bilye çekmek",
+      "Mavi bilye çekmek",
+      "Kırmızı ya da mavi bilye çekmek",
+      "Yeşil bilye çekmek"
+    ],
+    "answer": 3,
+    "explanation": "Torbada hiç yeşil bilye yoktur, bu yüzden yeşil bilye çekmek imkânsızdır. Kırmızı bilye çekmek de mavi bilye çekmek de olabilir; kırmızı ya da mavi bilye çekmek ise kesindir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.4.1-03",
+    "text": "Yüzlerinde 1, 2, 3, 4, 5 ve 6 sayıları yazan bir zar atılıyor. Aşağıdakilerden hangisi kesindir?",
+    "options": [
+      "Üst yüze 7'den küçük bir sayı gelmesi",
+      "Üst yüze 6 gelmesi",
+      "Üst yüze çift sayı gelmesi",
+      "Üst yüze 0 gelmesi"
+    ],
+    "answer": 0,
+    "explanation": "Zardaki sayıların hepsi 7'den küçüktür, bu yüzden hangi sayı gelirse gelsin 7'den küçük olur. 6 ya da çift sayı gelmesi olabilir, 0 gelmesi ise imkânsızdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.4.1-04",
+    "text": "Şekildeki çark çevriliyor. Okun hangi renkte durması imkânsızdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"200\" fill=\"#ffffff\"/><path d=\"M 110 105 L 110.0 25.0 A 80 80 0 0 1 190.0 105.0 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"143.9\" y=\"76.1\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Sarı</text><path d=\"M 110 105 L 190.0 105.0 A 80 80 0 0 1 110.0 185.0 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"143.9\" y=\"143.9\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Mavi</text><path d=\"M 110 105 L 110.0 185.0 A 80 80 0 0 1 30.0 105.0 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"76.1\" y=\"143.9\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Sarı</text><path d=\"M 110 105 L 30.0 105.0 A 80 80 0 0 1 110.0 25.0 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"76.1\" y=\"76.1\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Kırmızı</text><polygon points=\"104,105 116,105 110,55\" fill=\"#333333\"/><circle cx=\"110\" cy=\"105\" r=\"6\" fill=\"#333333\"/><text x=\"110\" y=\"16\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Renk çarkı</text></svg>",
+    "options": [
+      "Sarı",
+      "Mavi",
+      "Yeşil",
+      "Kırmızı"
+    ],
+    "answer": 2,
+    "explanation": "Çarkta sarı, mavi ve kırmızı bölmeler vardır ama yeşil bölme yoktur. Okun yeşilde durması imkânsızdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.4.1-05",
+    "text": "Şekildeki çark çevriliyor. \"Okun 4 yazan bölmede durması\" ve \"Okun tek sayı yazan bölmede durması\" olayları sırasıyla nasıl olaylardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"200\" fill=\"#ffffff\"/><path d=\"M 110 105 L 110.0 25.0 A 80 80 0 0 1 179.3 65.0 Z\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"134.0\" y=\"68.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><path d=\"M 110 105 L 179.3 65.0 A 80 80 0 0 1 179.3 145.0 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"158.0\" y=\"110.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><path d=\"M 110 105 L 179.3 145.0 A 80 80 0 0 1 110.0 185.0 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"134.0\" y=\"151.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">6</text><path d=\"M 110 105 L 110.0 185.0 A 80 80 0 0 1 40.7 145.0 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"86.0\" y=\"151.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">8</text><path d=\"M 110 105 L 40.7 145.0 A 80 80 0 0 1 40.7 65.0 Z\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"110.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">2</text><path d=\"M 110 105 L 40.7 65.0 A 80 80 0 0 1 110.0 25.0 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"86.0\" y=\"68.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4</text><polygon points=\"104,105 116,105 110,55\" fill=\"#333333\"/><circle cx=\"110\" cy=\"105\" r=\"6\" fill=\"#333333\"/><text x=\"110\" y=\"16\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">Sayı çarkı</text></svg>",
+    "options": [
+      "Kesin – İmkânsız",
+      "Olabilir – Olabilir",
+      "Olabilir – İmkânsız",
+      "İmkânsız – Kesin"
+    ],
+    "answer": 2,
+    "explanation": "Çarkta 4 yazan bölmeler vardır ama başka sayılar da vardır, bu yüzden 4'te durması olabilir. Çarktaki 2, 4, 6, 8 sayılarının hiçbiri tek olmadığı için tek sayıda durması imkânsızdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.4.1-06",
+    "text": "Zeynep'in torbasında yalnızca 4 sarı top vardır. Zeynep torbaya ne eklerse torbadan bakmadan çekilen topun sarı olması \"kesin\" olmaktan çıkıp \"olabilir\" olur?",
+    "options": [
+      "1 yeşil top",
+      "2 sarı top",
+      "4 sarı top",
+      "Hiçbir top eklememeli"
+    ],
+    "answer": 0,
+    "explanation": "Torbada yalnız sarı top varken sarı top çekmek kesindir. Başka renkte bir top eklenirse sarı dışında bir top da çekilebilir; sarı çekmek \"olabilir\" olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.4.1-07",
+    "text": "Bir torbada 4 yeşil ve 1 sarı top vardır. Torbadan bakmadan bir top çekiliyor. Aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Yeşil top çekmek olabilir.",
+      "Sarı top çekmek olabilir.",
+      "Mor top çekmek imkânsızdır.",
+      "Yeşil top çekmek kesindir."
+    ],
+    "answer": 3,
+    "explanation": "Torbada sarı top da olduğu için çekilen topun yeşil olması kesin değildir, yalnızca olabilir. Bu yüzden \"Yeşil top çekmek kesindir.\" ifadesi yanlıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.4.1-08",
+    "text": "Bugün pazartesi. \"Yarın salı olacak.\" olayı için hangisi doğrudur?",
+    "options": [
+      "Olabilir, çünkü yarın başka bir gün de olabilir.",
+      "Kesindir, çünkü pazartesiden sonra her zaman salı gelir.",
+      "İmkânsızdır, çünkü bugün salı değildir.",
+      "Olabilir, çünkü haftada 7 gün vardır."
+    ],
+    "answer": 1,
+    "explanation": "Günler her hafta aynı sırayla gelir ve pazartesiden sonra hep salı gelir. Bu olay kesindir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.4.1-09",
+    "text": "Yüzlerinde 1'den 6'ya kadar sayılar yazan bir zar atılacak. Çocuklar şunları söylüyor:\nCan: \"6 gelmesi kesindir.\"\nElif: \"6 gelmesi olabilir.\"\nMert: \"6 gelmesi imkânsızdır.\"\nDeniz: \"7 gelmesi olabilir.\"\nHangi çocuk doğru söylemiştir?",
+    "options": [
+      "Elif",
+      "Can",
+      "Mert",
+      "Deniz"
+    ],
+    "answer": 0,
+    "explanation": "Zarda 6 vardır ama başka sayılar da vardır; 6 gelebilir ama gelmeyebilir de. Bu yüzden \"olabilir\" diyen Elif doğru söylemiştir. Zarda 7 olmadığından Deniz yanılıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.4.1-10",
+    "text": "Bir kutuda 1'den 9'a kadar numaralanmış 9 kart vardır. Kutudan bakmadan bir kart çekiliyor. Aşağıdakilerden hangisi kesindir?",
+    "options": [
+      "5 numaralı kartı çekmek",
+      "Çift sayılı bir kart çekmek",
+      "Tek basamaklı bir sayı çekmek",
+      "10 numaralı kartı çekmek"
+    ],
+    "answer": 2,
+    "explanation": "Kutudaki 1'den 9'a kadar olan sayıların hepsi tek basamaklıdır, bu yüzden bu olay kesindir. 5 ya da çift sayı çekmek olabilir, 10 çekmek imkânsızdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.4.1-11",
+    "text": "Bir koro takımında 8 kız öğrenci vardır, hiç erkek öğrenci yoktur. Takımdan bir öğrenci rastgele seçiliyor. \"Seçilenin kız olması\" ve \"Seçilenin erkek olması\" olayları sırasıyla nasıl olaylardır?",
+    "options": [
+      "Olabilir – İmkânsız",
+      "Kesin – İmkânsız",
+      "Olabilir – Olabilir",
+      "İmkânsız – Kesin"
+    ],
+    "answer": 1,
+    "explanation": "Takımdaki herkes kız olduğu için seçilenin kız olması kesindir. Takımda hiç erkek olmadığından seçilenin erkek olması imkânsızdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.4.1-12",
+    "text": "Ali bir torbadan bakmadan bir bilye çekecek. Torbada hangi bilyeler olursa \"kırmızı bilye çekmek\" kesin olur?",
+    "options": [
+      "3 kırmızı, 1 mavi bilye",
+      "2 kırmızı, 2 mavi bilye",
+      "4 mavi bilye",
+      "4 kırmızı bilye"
+    ],
+    "answer": 3,
+    "explanation": "Kırmızı bilye çekmenin kesin olması için torbadaki bütün bilyeler kırmızı olmalıdır. Bu yalnızca 4 kırmızı bilyenin olduğu torbada olur.",
+    "difficulty": 3
+  }
+]

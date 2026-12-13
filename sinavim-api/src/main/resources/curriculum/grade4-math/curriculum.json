@@ -1,0 +1,84 @@
+{
+  "grade": 4,
+  "subject": "MATEMATIK",
+  "subjectTitle": "Matematik",
+  "source": "https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/5",
+  "themes": [
+    {
+      "order": 1,
+      "title": "Sayılar ve Nicelikler (1)",
+      "topics": [
+        { "code": "MAT.4.1.1", "title": "En fazla altı basamaklı sayıların temsilleri, okunuşu ve yazılışı" },
+        { "code": "MAT.4.1.2", "title": "Altı basamaklı sayıları çözümleme (basamak, bölük, basamak ve sayı değeri)" },
+        { "code": "MAT.4.1.3", "title": "Sayıları sıralama ve en yakın onluğa/yüzlüğe/binliğe yuvarlama" },
+        { "code": "MAT.4.1.4", "title": "Yüzer ve biner ileriye/geriye ritmik sayma" },
+        { "code": "MAT.4.1.5", "title": "Artan ve azalan sayı örüntüleri, şekil örüntüleri" }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Sayılar ve Nicelikler (2)",
+      "topics": [
+        { "code": "MAT.4.1.6", "title": "Basit, bileşik ve tam sayılı kesirler" },
+        { "code": "MAT.4.1.7", "title": "Denk kesirler" },
+        { "code": "MAT.4.1.8", "title": "Birim kesirleri karşılaştırma" },
+        { "code": "MAT.4.1.9", "title": "Paydaları eşit kesirleri karşılaştırma" },
+        { "code": "MAT.4.1.10", "title": "Bir çokluğun basit kesir kadarı ve kesri verilen çokluğun tamamı" },
+        { "code": "MAT.4.1.11", "title": "Paydaları eşit kesirlerle toplama ve çıkarma" },
+        { "code": "MAT.4.1.12", "title": "Paydaları eşit kesirlerle toplama ve çıkarma problemleri" },
+        { "code": "MAT.4.1.13", "title": "Uzunluk ve kütle birimlerinin dönüşümleri" }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "İşlemlerden Cebirsel Düşünmeye",
+      "topics": [
+        { "code": "MAT.4.2.1", "title": "Zihinden toplama ve çıkarma" },
+        { "code": "MAT.4.2.2", "title": "En çok dört basamaklı sayılarla toplama ve çıkarma" },
+        { "code": "MAT.4.2.3", "title": "Çarpma ve bölme işlemlerinin sonucunu tahmin etme" },
+        { "code": "MAT.4.2.4", "title": "Zihinden çarpma ve bölme, 10, 100 ve 1000 ile kısa yollar" },
+        { "code": "MAT.4.2.5", "title": "Kalanlı ve kalansız çarpma ve bölme işlemleri" },
+        { "code": "MAT.4.2.6", "title": "Dört işlem içeren yönergeler" },
+        { "code": "MAT.4.2.7", "title": "Dört işlem gerektiren problemler" },
+        { "code": "MAT.4.2.8", "title": "Dört işlem gerektiren problem durumları (sıvı ölçme dâhil)" },
+        { "code": "MAT.4.2.9", "title": "Dört işlem bağlamında eşitlik" }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Nesnelerin Geometrisi (1)",
+      "topics": [
+        { "code": "MAT.4.3.1", "title": "Geometrik cisimlerin açınımları" },
+        { "code": "MAT.4.3.2", "title": "Üçgen, kare ve dikdörtgenin kenar ve köşeleri, üçgen çeşitleri" },
+        { "code": "MAT.4.3.3", "title": "Üçgen, kare ve dikdörtgenin çevre uzunluğu" },
+        { "code": "MAT.4.3.4", "title": "Standart olmayan birimlerle alan tahmini" }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Nesnelerin Geometrisi (2)",
+      "topics": [
+        { "code": "MAT.4.3.5", "title": "Açı ve dönme miktarı" },
+        { "code": "MAT.4.3.6", "title": "Standart olmayan birimlerle açı ölçme" },
+        { "code": "MAT.4.3.7", "title": "Dik, dar ve geniş açılar" }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Nesnelerin Geometrisi (3)",
+      "topics": [
+        { "code": "MAT.4.3.8", "title": "Doğruya göre simetri" },
+        { "code": "MAT.4.3.9", "title": "Bir şeklin doğruya göre simetriği" },
+        { "code": "MAT.4.3.10", "title": "Geometrik şekillerle kodlama" }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Olayların Olasılığı ve Veriye Dayalı Araştırma",
+      "topics": [
+        { "code": "MAT.4.4.1", "title": "Olayların olasılığı: imkânsız, olabilir, kesin" },
+        { "code": "MAT.4.4.2", "title": "Veri toplama ve analiz (çetele, sıklık tablosu, nesne/şekil/nokta grafiği)" }
+      ]
+    }
+  ]
+}

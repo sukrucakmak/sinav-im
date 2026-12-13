@@ -1,0 +1,167 @@
+[
+  {
+    "id": "MAT.4.3.7-01",
+    "text": "Şekildeki açı, dik açıyla karşılaştırıldığında hangisi doğrudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 150\" width=\"220\" height=\"150\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"150\" fill=\"#ffffff\"/><path d=\"M 40 125 L 66 125 A 26 26 0 0 0 56.7 105.1 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"40\" y1=\"125\" x2=\"190\" y2=\"125\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"125\" x2=\"136.4\" y2=\"10.1\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"125\" r=\"3\" fill=\"#333333\"/></svg>",
+    "options": [
+      "Dik açıdan küçüktür, dar açıdır.",
+      "Dik açıya eşittir, dik açıdır.",
+      "Dik açıdan büyüktür, geniş açıdır.",
+      "Yarım dönüşe eşittir."
+    ],
+    "answer": 0,
+    "explanation": "Açının kolları bir kâğıt köşesinden (dik açıdan) daha az açılmıştır. Dik açıdan küçük açılar dar açıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.7-02",
+    "text": "Şekildeki açının türü nedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"260\" height=\"150\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" fill=\"#ffffff\"/><path d=\"M 150 125 L 176 125 A 26 26 0 0 0 133.3 105.1 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"150\" y1=\"125\" x2=\"250\" y2=\"125\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"125\" x2=\"85.7\" y2=\"48.4\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"125\" r=\"3\" fill=\"#333333\"/></svg>",
+    "options": [
+      "Dar açı",
+      "Dik açı",
+      "Geniş açı",
+      "Tam dönüş"
+    ],
+    "answer": 2,
+    "explanation": "Açının kolları dik açıdan daha fazla açılmıştır. Dik açıdan büyük açılar geniş açıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.7-03",
+    "text": "Elif kâğıdının köşesini şekildeki açının üzerine koydu ve kâğıdın kenarlarının açının kollarıyla tam çakıştığını gördü. Bu açının türü nedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"200\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"50,135 65.5,130.9 61.4,115.4 45.9,119.5\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"135\" x2=\"156.3\" y2=\"106.5\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"135\" x2=\"21.5\" y2=\"28.7\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"135\" r=\"3\" fill=\"#333333\"/></svg>",
+    "options": [
+      "Geniş açı",
+      "Dar açı",
+      "Tam dönüş",
+      "Dik açı"
+    ],
+    "answer": 3,
+    "explanation": "Kâğıdın köşesi dik açıdır. Açının kolları kâğıdın kenarlarıyla tam çakıştığı için bu açı dik açıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.7-04",
+    "text": "Şekildeki açılardan hangisi geniş açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 331 125\" width=\"331\" height=\"125\"><rect x=\"0\" y=\"0\" width=\"331\" height=\"125\" fill=\"#ffffff\"/><path d=\"M 12 80 L 30 80 A 18 18 0 0 0 25.8 68.4 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"12\" y1=\"80\" x2=\"66\" y2=\"80\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"80\" x2=\"53.4\" y2=\"45.3\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"80\" r=\"3\" fill=\"#333333\"/><text x=\"39\" y=\"108\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><polygon points=\"86,80 102,80 102,64 86,64\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><line x1=\"86\" y1=\"80\" x2=\"140\" y2=\"80\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"86\" y1=\"80\" x2=\"86\" y2=\"26\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"86\" cy=\"80\" r=\"3\" fill=\"#333333\"/><text x=\"113\" y=\"108\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><path d=\"M 191 80 L 209 80 A 18 18 0 0 0 180.7 65.3 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"191\" y1=\"80\" x2=\"245\" y2=\"80\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"191\" y1=\"80\" x2=\"160\" y2=\"35.8\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"191\" cy=\"80\" r=\"3\" fill=\"#333333\"/><text x=\"202.5\" y=\"108\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><path d=\"M 265 80 L 283 80 A 18 18 0 0 0 271.2 63.1 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"265\" y1=\"80\" x2=\"319\" y2=\"80\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"265\" y1=\"80\" x2=\"283.5\" y2=\"29.3\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"265\" cy=\"80\" r=\"3\" fill=\"#333333\"/><text x=\"292\" y=\"108\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "B dik açıdır. A ve D dik açıdan küçük, yani dar açıdır. C dik açıdan büyük olduğu için geniş açıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.7-05",
+    "text": "Şekildeki saat 3.00'ü gösteriyor. Akrep ile yelkovan arasındaki açı ne tür bir açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#ffffff\"/><circle cx=\"100\" cy=\"100\" r=\"85\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"134.5\" y=\"45.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">1</text><text x=\"159.8\" y=\"70.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">2</text><text x=\"169\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">3</text><text x=\"159.8\" y=\"139.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">4</text><text x=\"134.5\" y=\"164.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">5</text><text x=\"100\" y=\"174\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">6</text><text x=\"65.5\" y=\"164.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">7</text><text x=\"40.2\" y=\"139.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">8</text><text x=\"31\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">9</text><text x=\"40.2\" y=\"70.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">10</text><text x=\"65.5\" y=\"45.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">11</text><text x=\"100\" y=\"36\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">12</text><line x1=\"100\" y1=\"100\" x2=\"142\" y2=\"100\" stroke=\"#333333\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"100\" x2=\"100\" y2=\"44\" stroke=\"#333333\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#333333\"/></svg>",
+    "options": [
+      "Dar açı",
+      "Dik açı",
+      "Geniş açı",
+      "Yarım dönüş"
+    ],
+    "answer": 1,
+    "explanation": "Yelkovan 12'de, akrep 3'tedir. 12 ile 3 arası çeyrek dönüştür, bu da dik açıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.7-06",
+    "text": "Şekildeki saat 2.00'yi gösteriyor. Akrep ile yelkovan arasındaki açı ne tür bir açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#ffffff\"/><circle cx=\"100\" cy=\"100\" r=\"85\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"134.5\" y=\"45.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">1</text><text x=\"159.8\" y=\"70.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">2</text><text x=\"169\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">3</text><text x=\"159.8\" y=\"139.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">4</text><text x=\"134.5\" y=\"164.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">5</text><text x=\"100\" y=\"174\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">6</text><text x=\"65.5\" y=\"164.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">7</text><text x=\"40.2\" y=\"139.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">8</text><text x=\"31\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">9</text><text x=\"40.2\" y=\"70.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">10</text><text x=\"65.5\" y=\"45.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">11</text><text x=\"100\" y=\"36\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\">12</text><line x1=\"100\" y1=\"100\" x2=\"136.4\" y2=\"79\" stroke=\"#333333\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"100\" x2=\"100\" y2=\"44\" stroke=\"#333333\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#333333\"/></svg>",
+    "options": [
+      "Dar açı",
+      "Dik açı",
+      "Geniş açı",
+      "Tam dönüş"
+    ],
+    "answer": 0,
+    "explanation": "Yelkovan 12'de, akrep 2'dedir. 12'den 2'ye olan açıklık, 12'den 3'e olan dik açıdan küçüktür; bu yüzden dar açıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.7-07",
+    "text": "Saat aşağıdakilerden hangisini gösterdiğinde akrep ile yelkovan arasında geniş açı oluşur?",
+    "options": [
+      "Saat 1.00",
+      "Saat 3.00",
+      "Saat 5.00",
+      "Saat 2.00"
+    ],
+    "answer": 2,
+    "explanation": "Saat 5.00'te yelkovan 12'de, akrep 5'tedir. Bu açıklık, 12'den 3'e olan dik açıdan büyüktür; yani geniş açıdır. 1.00 ve 2.00'de dar, 3.00'te dik açı oluşur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.7-08",
+    "text": "Şekildeki ev çiziminin beş köşesinde oluşan iç açılardan kaç tanesi dik açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"40,160 200,160 200,80 120,30 40,80\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"100\" y=\"110\" width=\"40\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Alttaki iki köşede duvarlar zeminle dik açı yapar. Çatının olduğu üç köşedeki açılar dik açıdan büyüktür, yani geniş açıdır. Bu yüzden 2 dik açı vardır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.7-09",
+    "text": "Şekildeki ABCD dörtgeninin hangi köşesindeki açı geniş açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 175\" width=\"280\" height=\"175\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"40,40 180,40 240,140 40,140\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/><text x=\"28\" y=\"36\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"188\" y=\"32\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"254\" y=\"152\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"28\" y=\"160\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "A ve D köşelerindeki açılar dik açıdır. C köşesindeki açı dik açıdan küçük (dar), B köşesindeki açı ise dik açıdan büyüktür; bu yüzden geniş açıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.7-10",
+    "text": "Şekildeki dört açıdan kaç tanesi dar açıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 95\" width=\"325\" height=\"95\"><rect x=\"0\" y=\"0\" width=\"325\" height=\"95\" fill=\"#ffffff\"/><path d=\"M 12 75 L 30 75 A 18 18 0 0 0 27.6 66 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"12\" y1=\"75\" x2=\"66\" y2=\"75\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"12\" y1=\"75\" x2=\"58.8\" y2=\"48\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"75\" r=\"3\" fill=\"#333333\"/><path d=\"M 106.5 75 L 124.5 75 A 18 18 0 0 0 100.3 58.1 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"106.5\" y1=\"75\" x2=\"160.5\" y2=\"75\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"106.5\" y1=\"75\" x2=\"88\" y2=\"24.3\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"106.5\" cy=\"75\" r=\"3\" fill=\"#333333\"/><path d=\"M 182.5 75 L 200.5 75 A 18 18 0 0 0 190.1 58.7 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"182.5\" y1=\"75\" x2=\"236.5\" y2=\"75\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"182.5\" y1=\"75\" x2=\"205.3\" y2=\"26.1\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"182.5\" cy=\"75\" r=\"3\" fill=\"#333333\"/><path d=\"M 258.5 75 L 276.5 75 A 18 18 0 0 0 271.2 62.3 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"258.5\" y1=\"75\" x2=\"312.5\" y2=\"75\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"258.5\" y1=\"75\" x2=\"296.7\" y2=\"36.8\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"258.5\" cy=\"75\" r=\"3\" fill=\"#333333\"/></svg>",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Açıları dik açıyla karşılaştırırız. İkinci açı dik açıdan büyüktür (geniş), diğer üç açı dik açıdan küçüktür. Yani 3 dar açı vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.7-11",
+    "text": "Mert gönyenin dik köşesini bir açının köşesine yerleştirdi. Açının bir kolu gönyenin bir kenarıyla çakıştı, diğer kolu ise gönyenin öbür kenarının da ötesine geçerek dışarıda kaldı. Bu açı ne tür bir açıdır?",
+    "options": [
+      "Dar açı",
+      "Geniş açı",
+      "Dik açı",
+      "Yarım dönüş"
+    ],
+    "answer": 1,
+    "explanation": "Açının kolu gönyenin dışında kaldığına göre açı, gönyenin dik köşesinden daha fazla açılmıştır. Dik açıdan büyük açı geniş açıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.7-12",
+    "text": "Zeynep odasının kapısını kapalı konumdan başlayarak çeyrek dönüşten daha az açtı. Kapı ile kapalı konumu arasında oluşan açı ne tür bir açıdır?",
+    "options": [
+      "Geniş açı",
+      "Dik açı",
+      "Tam dönüş",
+      "Dar açı"
+    ],
+    "answer": 3,
+    "explanation": "Çeyrek dönüş dik açı oluşturur. Kapı bundan daha az açıldığı için oluşan açı dik açıdan küçüktür, yani dar açıdır.",
+    "difficulty": 2
+  }
+]

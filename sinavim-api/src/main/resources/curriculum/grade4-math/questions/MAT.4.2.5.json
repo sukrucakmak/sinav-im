@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MAT.4.2.5-01",
+    "text": "234 × 6 işleminin sonucu kaçtır?",
+    "options": [
+      "1384",
+      "1244",
+      "1404",
+      "1424"
+    ],
+    "answer": 2,
+    "explanation": "234 × 6 işleminde 4 × 6 = 24, 3 × 6 = 18, 2 × 6 = 12 eldelerle birlikte yazılır ve 1404 bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.5-02",
+    "text": "156 × 24 işleminin sonucu kaçtır?",
+    "options": [
+      "3844",
+      "936",
+      "3644",
+      "3744"
+    ],
+    "answer": 3,
+    "explanation": "156 × 4 = 624 ve 156 × 20 = 3120 olur. 624 + 3120 = 3744 bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.5-03",
+    "text": "852 ÷ 4 işleminin sonucu kaçtır?",
+    "options": [
+      "213",
+      "203",
+      "223",
+      "212"
+    ],
+    "answer": 0,
+    "explanation": "8 ÷ 4 = 2, 5 ÷ 4 = 1 kalan 1, 12 ÷ 4 = 3 olur. Bölüm 213'tür. Sağlama: 213 × 4 = 852.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.5-04",
+    "text": "475 ÷ 6 bölme işleminde bölüm ve kalan aşağıdakilerden hangisidir?",
+    "options": [
+      "Bölüm 78, kalan 7",
+      "Bölüm 79, kalan 1",
+      "Bölüm 79, kalan 5",
+      "Bölüm 80, kalan 5"
+    ],
+    "answer": 1,
+    "explanation": "6 × 79 = 474 olur. 475 − 474 = 1 kaldığı için bölüm 79, kalan 1'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.5-05",
+    "text": "Bir bölme işleminde bölen 8, bölüm 47 ve kalan 5'tir. Bölünen kaçtır?",
+    "options": [
+      "391",
+      "376",
+      "371",
+      "381"
+    ],
+    "answer": 3,
+    "explanation": "Bölünen = bölen × bölüm + kalan. 8 × 47 = 376, 376 + 5 = 381 bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.5-06",
+    "text": "912 ÷ 24 işleminin sonucu kaçtır?",
+    "options": [
+      "39",
+      "37",
+      "38",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "24 × 38 = 912 olduğu için 912 ÷ 24 = 38'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.5-07",
+    "text": "Böleni 9 olan bir bölme işleminde kalan en çok kaç olabilir?",
+    "options": [
+      "9",
+      "8",
+      "1",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Kalan her zaman bölenden küçük olmalıdır. 9'dan küçük en büyük sayı 8'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.5-08",
+    "text": "45 × 18 = 810 olduğuna göre 810 ÷ 18 işleminin sonucu kaçtır?",
+    "options": [
+      "45",
+      "18",
+      "792",
+      "828"
+    ],
+    "answer": 0,
+    "explanation": "Çarpma ile bölme ters işlemdir. 45 × 18 = 810 ise 810 ÷ 18 = 45 olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.5-09",
+    "text": "Elif'in 300 boncuğu var. Her bilekliğe 7 boncuk takarak bileklik yapıyor. Elif en çok kaç bileklik yapar ve kaç boncuğu artar?",
+    "options": [
+      "43 bileklik yapar, 1 boncuğu artar",
+      "42 bileklik yapar, 4 boncuğu artar",
+      "42 bileklik yapar, 6 boncuğu artar",
+      "41 bileklik yapar, 13 boncuğu artar"
+    ],
+    "answer": 2,
+    "explanation": "300 ÷ 7 işleminde bölüm 42, kalan 6'dır. 42 × 7 = 294, 300 − 294 = 6 boncuk artar.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.5-10",
+    "text": "Bir bölme işleminde bölen 15, bölüm 23'tür. Kalan, olabilecek en büyük sayıdır. Bölünen kaçtır?",
+    "options": [
+      "374",
+      "345",
+      "360",
+      "359"
+    ],
+    "answer": 3,
+    "explanation": "Kalan en çok 14 olabilir. Bölünen = 15 × 23 + 14 = 345 + 14 = 359 bulunur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.5-11",
+    "text": "Bir okulun 750 öğrencisi geziye gidecek. Her otobüse en fazla 46 öğrenci biniyor. Tüm öğrencilerin gidebilmesi için en az kaç otobüs gerekir?",
+    "options": [
+      "17",
+      "16",
+      "14",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "750 ÷ 46 işleminde bölüm 16, kalan 14'tür. Artan 14 öğrenci için bir otobüs daha gerekir: 16 + 1 = 17.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.5-12",
+    "text": "Bir çiftlikte toplanan 864 yumurta 12'li kolilere konuluyor. Sonra bu koliler, her kasaya 6 koli olacak şekilde kasalara yerleştiriliyor. Kaç kasa dolar?",
+    "options": [
+      "72",
+      "12",
+      "144",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "864 ÷ 12 = 72 koli olur. 72 ÷ 6 = 12 kasa dolar.",
+    "difficulty": 3
+  }
+]

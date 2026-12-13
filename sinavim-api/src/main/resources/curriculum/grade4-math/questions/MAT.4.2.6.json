@@ -1,0 +1,159 @@
+[
+  {
+    "id": "MAT.4.2.6-01",
+    "text": "Yönergeyi takip ediniz:\n1. 7 sayısını yaz.\n2. Bu sayıyı 4 ile çarp.\n3. Bulduğun sonuca 12 ekle.\nSonuç kaçtır?",
+    "options": [
+      "76",
+      "23",
+      "28",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "7 × 4 = 28 olur. 28 + 12 = 40 bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.6-02",
+    "text": "\"Bir sayıyı 3 ile çarp, 15 ekle, sonucu 4'e böl.\" yönergesi 11 sayısına uygulanırsa sonuç kaç olur?",
+    "options": [
+      "48",
+      "12",
+      "18",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "11 × 3 = 33, 33 + 15 = 48, 48 ÷ 4 = 12 bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.6-03",
+    "text": "\"48'i 6'ya böl, bulduğun sayıya 9 ekle.\" yönergesini gösteren işlem aşağıdakilerden hangisidir?",
+    "options": [
+      "48 ÷ 6 + 9",
+      "48 × 6 + 9",
+      "48 ÷ 9 + 6",
+      "48 − 6 + 9"
+    ],
+    "answer": 0,
+    "explanation": "Önce 48 ÷ 6 yapılır, sonra 9 eklenir: 48 ÷ 6 + 9. Sonuç 8 + 9 = 17 olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.2.6-04",
+    "text": "25 × 4 − 30 işlemini gösteren yönerge aşağıdakilerden hangisidir?",
+    "options": [
+      "25 ile 4'ü topla, sonuçtan 30 çıkar.",
+      "25'ten 4 çıkar, sonucu 30 ile çarp.",
+      "25 ile 4'ü çarp, sonuçtan 30 çıkar.",
+      "30'dan 25 çıkar, sonucu 4 ile çarp."
+    ],
+    "answer": 2,
+    "explanation": "İşlemde önce 25 ile 4 çarpılır, sonra sonuçtan 30 çıkarılır. Sonuç 100 − 30 = 70 olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.6-05",
+    "text": "Elif aklından bir sayı tuttu. Bu sayıya 18 ekledi, bulduğu sonucu 5'e böldü ve 12 buldu. Elif'in tuttuğu sayı kaçtır?",
+    "options": [
+      "30",
+      "78",
+      "42",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Sondan başa doğru ters işlem yaparız: 12 × 5 = 60, 60 − 18 = 42 bulunur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.6-06",
+    "text": "Yönergeyi takip ediniz:\n1. 120 sayısını yaz.\n2. Bu sayıyı 8'e böl.\n3. Bulduğun sonucu 6 ile çarp.\n4. Çıkan sayıdan 25 çıkar.\nSonuç kaçtır?",
+    "options": [
+      "115",
+      "90",
+      "15",
+      "65"
+    ],
+    "answer": 3,
+    "explanation": "120 ÷ 8 = 15, 15 × 6 = 90, 90 − 25 = 65 bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.6-07",
+    "text": "Şekildeki işlem makinesinde 9 sayısı önce birinci kutudaki, sonra ikinci kutudaki işlemden geçiyor. Makineden hangi sayı çıkar?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"360\" height=\"100\"><text x=\"22\" y=\"59\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">9</text><line x1=\"38\" y1=\"50\" x2=\"56\" y2=\"50\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"56,44 66,50 56,56\" fill=\"#333333\"/><rect x=\"68\" y=\"22\" width=\"80\" height=\"56\" rx=\"10\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"108\" y=\"58\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">× 5</text><line x1=\"150\" y1=\"50\" x2=\"174\" y2=\"50\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"174,44 184,50 174,56\" fill=\"#333333\"/><rect x=\"186\" y=\"22\" width=\"80\" height=\"56\" rx=\"10\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"226\" y=\"58\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">− 8</text><line x1=\"268\" y1=\"50\" x2=\"292\" y2=\"50\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"292,44 302,50 292,56\" fill=\"#333333\"/><text x=\"328\" y=\"60\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">?</text></svg>",
+    "options": [
+      "37",
+      "45",
+      "29",
+      "53"
+    ],
+    "answer": 0,
+    "explanation": "Önce 9 × 5 = 45 olur. Sonra 45 − 8 = 37 bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.6-08",
+    "text": "Bir oyunda Can'ın puanı şu yönergeyle hesaplanıyor: \"Topladığın altın sayısını 100'e böl, 75 ekle, sonucu 4 ile çarp.\" Can 3000 altın topladıysa puanı kaçtır?",
+    "options": [
+      "105",
+      "420",
+      "195",
+      "12 300"
+    ],
+    "answer": 1,
+    "explanation": "3000 ÷ 100 = 30, 30 + 75 = 105, 105 × 4 = 420 puan bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.6-09",
+    "text": "Yönerge:\n1. 36 sayısını yaz.\n2. Bu sayıyı 4 ile çarp.\n3. Sonuçtan 24 çıkar.\n4. Bulduğun sayıyı 10'a böl.\nCan'ın işlemleri:\n2. adım: 36 × 4 = 144\n3. adım: 144 − 24 = 110\n4. adım: 110 ÷ 10 = 11\nCan hangi adımda hata yapmıştır ve doğru sonuç kaçtır?",
+    "options": [
+      "4. adımda hata yapmıştır, doğru sonuç 11",
+      "3. adımda hata yapmıştır, doğru sonuç 11",
+      "2. adımda hata yapmıştır, doğru sonuç 12",
+      "3. adımda hata yapmıştır, doğru sonuç 12"
+    ],
+    "answer": 3,
+    "explanation": "144 − 24 = 120 olmalıydı, Can 3. adımda hata yapmıştır. Doğrusu 120 ÷ 10 = 12 olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.6-10",
+    "text": "10 sayısına aşağıdaki yönergelerden hangisi uygulanırsa en büyük sonuç elde edilir?",
+    "options": [
+      "3 ile çarp, 15 ekle.",
+      "5 ile çarp, 20 çıkar.",
+      "20 ekle, 2'ye böl.",
+      "100 ile çarp, 25'e böl."
+    ],
+    "answer": 0,
+    "explanation": "Sonuçlar: 30 + 15 = 45, 50 − 20 = 30, 30 ÷ 2 = 15, 1000 ÷ 25 = 40. En büyük sonuç 45'tir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.2.6-11",
+    "text": "Yönerge:\n1. 9 sayısını yaz.\n2. Bu sayıyı 7 ile çarp.\n3. ?\n4. Bulduğun sayıyı 5'e böl.\nSonuç 14 olduğuna göre 3. adımda hangi yönerge yazmalıdır?",
+    "options": [
+      "6 ekle.",
+      "7 çıkar.",
+      "7 ekle.",
+      "14 ekle."
+    ],
+    "answer": 2,
+    "explanation": "9 × 7 = 63 olur. Sonuç 14 ise 4. adımdan önce 14 × 5 = 70 olmalıdır. 63'ten 70'e ulaşmak için 7 eklenir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.2.6-12",
+    "text": "\"Bir sayıyı 4'e böl, 30 ekle, sonucu 2 ile çarp.\" yönergesi 48 sayısına uygulanırsa sonuç kaç olur?",
+    "options": [
+      "42",
+      "84",
+      "54",
+      "156"
+    ],
+    "answer": 1,
+    "explanation": "48 ÷ 4 = 12, 12 + 30 = 42, 42 × 2 = 84 bulunur.",
+    "difficulty": 1
+  }
+]

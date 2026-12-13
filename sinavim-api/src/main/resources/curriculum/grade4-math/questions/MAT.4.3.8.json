@@ -1,0 +1,160 @@
+[
+  {
+    "id": "MAT.4.3.8-01",
+    "text": "Aşağıdaki harflerden hangisinin dikey simetri doğrusu vardır?",
+    "options": [
+      "F",
+      "A",
+      "G",
+      "J"
+    ],
+    "answer": 1,
+    "explanation": "A harfini ortasından dikey bir çizgiyle katlarsan iki yarısı tam üst üste gelir. F, G ve J harflerinde bu olmaz.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.8-02",
+    "text": "Bir karenin kaç tane simetri doğrusu vardır?",
+    "options": [
+      "2",
+      "1",
+      "8",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Karenin 1 dikey, 1 yatay ve 2 köşegen olmak üzere 4 simetri doğrusu vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.8-03",
+    "text": "Aşağıdaki şekillerin her birinde kesikli bir çizgi çizilmiştir. Hangi şekilde çizilen kesikli çizgi bir simetri doğrusudur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"340\" height=\"120\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"120\" fill=\"#ffffff\"/><polygon points=\"12,95 72,95 12,25\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"42\" y1=\"15\" x2=\"42\" y2=\"103\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><polygon points=\"97,95 157,95 127,25\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"127\" y1=\"15\" x2=\"127\" y2=\"103\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><rect x=\"182\" y=\"40\" width=\"60\" height=\"45\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"182\" y1=\"40\" x2=\"242\" y2=\"85\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><polygon points=\"265,85 310,85 329,40 284,40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"297\" y1=\"30\" x2=\"297\" y2=\"95\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"42\" y=\"117\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"127\" y=\"117\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"212\" y=\"117\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><text x=\"297\" y=\"117\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "B şeklindeki üçgeni kesikli çizgiden katlarsan iki yarısı tam üst üste gelir. Diğer şekillerde iki parça üst üste gelmez.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.8-04",
+    "text": "Kenar uzunlukları 6 cm ve 4 cm olan bir dikdörtgenin kaç tane simetri doğrusu vardır?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin 1 dikey ve 1 yatay olmak üzere 2 simetri doğrusu vardır. Kare olmayan dikdörtgende köşegenler simetri doğrusu değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.8-05",
+    "text": "Bir eşkenar üçgenin kaç tane simetri doğrusu vardır?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Eşkenar üçgenin her köşesinden karşı kenarın ortasına giden bir simetri doğrusu vardır. 3 köşe olduğu için 3 simetri doğrusu olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.8-06",
+    "text": "Aşağıdaki harflerden hangisinin yatay simetri doğrusu vardır?",
+    "options": [
+      "E",
+      "A",
+      "M",
+      "T"
+    ],
+    "answer": 0,
+    "explanation": "E harfini ortasından yatay bir çizgiyle katlarsan üst ve alt yarısı üst üste gelir. A, M ve T harflerinin ise yalnız dikey simetri doğrusu vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.8-07",
+    "text": "Ayşe aynanın karşısında durup sağ elini kaldırıyor. Aynadaki görüntüsü hangi elini kaldırıyormuş gibi görünür?",
+    "options": [
+      "Sağ elini",
+      "Sağ ayağını",
+      "Sol ayağını",
+      "Sol elini"
+    ],
+    "answer": 3,
+    "explanation": "Aynada sağ ile sol yer değiştirir. Bu yüzden Ayşe sağ elini kaldırınca görüntüsü sol elini kaldırıyormuş gibi görünür.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.8-08",
+    "text": "Aşağıdaki kareli şekillerin her birinde kırmızı kesikli çizgi bir simetri doğrusu olarak çizilmiştir. Hangi şekil bu doğruya göre simetriktir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\" width=\"340\" height=\"100\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"100\" fill=\"#ffffff\"/><rect x=\"10\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"26\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"26\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"26\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"42\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"58\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"58\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"58\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"10\" y1=\"14\" x2=\"10\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"26\" y1=\"14\" x2=\"26\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"42\" y1=\"14\" x2=\"42\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"58\" y1=\"14\" x2=\"58\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"74\" y1=\"14\" x2=\"74\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"14\" x2=\"74\" y2=\"14\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"30\" x2=\"74\" y2=\"30\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"46\" x2=\"74\" y2=\"46\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"74\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"10\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"26\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"26\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"26\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"42\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"58\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"58\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"58\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"42\" y1=\"8\" x2=\"42\" y2=\"68\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"42\" y=\"94\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">A</text><rect x=\"95\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"111\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"111\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"111\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"143\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"127\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"127\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"127\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"95\" y1=\"14\" x2=\"95\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"111\" y1=\"14\" x2=\"111\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"127\" y1=\"14\" x2=\"127\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"143\" y1=\"14\" x2=\"143\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"159\" y1=\"14\" x2=\"159\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"95\" y1=\"14\" x2=\"159\" y2=\"14\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"95\" y1=\"30\" x2=\"159\" y2=\"30\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"95\" y1=\"46\" x2=\"159\" y2=\"46\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"95\" y1=\"62\" x2=\"159\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"95\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"111\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"111\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"111\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"143\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"127\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"127\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"127\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"127\" y1=\"8\" x2=\"127\" y2=\"68\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"127\" y=\"94\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"180\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"196\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"196\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"196\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"228\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"212\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"212\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"212\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"180\" y1=\"14\" x2=\"180\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"196\" y1=\"14\" x2=\"196\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"212\" y1=\"14\" x2=\"212\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"228\" y1=\"14\" x2=\"228\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"14\" x2=\"244\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"180\" y1=\"14\" x2=\"244\" y2=\"14\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"180\" y1=\"30\" x2=\"244\" y2=\"30\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"180\" y1=\"46\" x2=\"244\" y2=\"46\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"180\" y1=\"62\" x2=\"244\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"180\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"196\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"196\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"196\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"228\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"212\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"212\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"212\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"212\" y1=\"8\" x2=\"212\" y2=\"68\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"212\" y=\"94\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">C</text><rect x=\"265\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"281\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"281\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"281\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"297\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"297\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"297\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"265\" y1=\"14\" x2=\"265\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"281\" y1=\"14\" x2=\"281\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"297\" y1=\"14\" x2=\"297\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"313\" y1=\"14\" x2=\"313\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"329\" y1=\"14\" x2=\"329\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"265\" y1=\"14\" x2=\"329\" y2=\"14\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"265\" y1=\"30\" x2=\"329\" y2=\"30\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"265\" y1=\"46\" x2=\"329\" y2=\"46\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"265\" y1=\"62\" x2=\"329\" y2=\"62\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"265\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"281\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"281\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"281\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"297\" y=\"14\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"297\" y=\"30\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"297\" y=\"46\" width=\"16\" height=\"16\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"297\" y1=\"8\" x2=\"297\" y2=\"68\" stroke=\"#c0392b\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"297\" y=\"94\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">D</text></svg>",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "B şeklinde doğrunun solundaki her boyalı karenin, doğruya aynı uzaklıkta sağda bir eşi vardır. Kâğıdı doğrudan katlarsan iki yarı tam üst üste gelir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.8-09",
+    "text": "Aşağıdaki harflerden hangisinin hem yatay hem de dikey simetri doğrusu vardır?",
+    "options": [
+      "H",
+      "A",
+      "E",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "H harfi hem dikey hem de yatay çizgiyle katlandığında yarıları üst üste gelir. A harfinin yalnız dikey, E ve D harflerinin yalnız yatay simetri doğrusu vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.8-10",
+    "text": "Bir karenin, kare olmayan bir dikdörtgenin ve bir eşkenar üçgenin simetri doğrusu sayılarının toplamı kaçtır?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Karenin 4, dikdörtgenin 2, eşkenar üçgenin 3 simetri doğrusu vardır. 4 + 2 + 3 = 9 eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.8-11",
+    "text": "Aşağıdaki büyük harflerle yazılmış kelimelerden hangisinin dikey simetri doğrusu vardır?",
+    "options": [
+      "ANA",
+      "ATA",
+      "ADA",
+      "ELA"
+    ],
+    "answer": 1,
+    "explanation": "ATA kelimesindeki A ve T harflerinin dikey simetri doğrusu vardır ve kelime ortadaki T harfinden ikiye ayrılınca iki yanı ayna gibi aynı olur. ANA ve ADA kelimelerindeki N ve D harflerinin dikey simetri doğrusu yoktur.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.8-12",
+    "text": "Bir şekil, simetri doğrusu boyunca katlanıyor. Oluşan iki parça için hangisi doğrudur?",
+    "options": [
+      "Biri diğerinden büyük olur.",
+      "Hiçbir yerde üst üste gelmez.",
+      "Yalnızca köşeleri üst üste gelir.",
+      "Tam olarak üst üste gelir."
+    ],
+    "answer": 3,
+    "explanation": "Simetri doğrusu şekli birbirinin aynısı olan iki parçaya ayırır. Bu yüzden katlayınca parçalar tam olarak üst üste gelir.",
+    "difficulty": 1
+  }
+]

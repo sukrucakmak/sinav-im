@@ -1,0 +1,163 @@
+[
+  {
+    "id": "MAT.4.3.3-01",
+    "text": "Bir kenarı 6 cm olan eşkenar üçgenin çevre uzunluğu kaç santimetredir?",
+    "options": [
+      "18 cm",
+      "12 cm",
+      "24 cm",
+      "36 cm"
+    ],
+    "answer": 0,
+    "explanation": "Eşkenar üçgenin 3 kenarı eşittir. 6 + 6 + 6 = 18 cm eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.3-02",
+    "text": "Bir kenarı 7 cm olan karenin çevre uzunluğu kaç santimetredir?",
+    "options": [
+      "21 cm",
+      "28 cm",
+      "14 cm",
+      "49 cm"
+    ],
+    "answer": 1,
+    "explanation": "Karenin 4 kenarı eşittir. 7 + 7 + 7 + 7 = 28 cm eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.3-03",
+    "text": "Şekildeki dikdörtgenin çevre uzunluğu kaç santimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"300\" height=\"170\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"170\" fill=\"#ffffff\"/><rect x=\"50\" y=\"30\" width=\"180\" height=\"80\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"140\" y=\"135\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">9 cm</text><text x=\"255\" y=\"75\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">4 cm</text></svg>",
+    "options": [
+      "13 cm",
+      "36 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "answer": 2,
+    "explanation": "Dikdörtgenin karşılıklı kenarları eşittir. 9 + 4 + 9 + 4 = 26 cm eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.3-04",
+    "text": "Kareli kâğıttaki her küçük karenin bir kenarı 1 birimdir. Boyalı dikdörtgenin çevre uzunluğu kaç birimdir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"240\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"180\" fill=\"#ffffff\"/><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"75\" y1=\"15\" x2=\"75\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"105\" y1=\"15\" x2=\"105\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"135\" y1=\"15\" x2=\"135\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"195\" y1=\"15\" x2=\"195\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"225\" y1=\"15\" x2=\"225\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"15\" y1=\"15\" x2=\"225\" y2=\"15\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"15\" y1=\"45\" x2=\"225\" y2=\"45\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"15\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"15\" y1=\"105\" x2=\"225\" y2=\"105\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"15\" y1=\"135\" x2=\"225\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"15\" y1=\"165\" x2=\"225\" y2=\"165\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"45\" y=\"45\" width=\"150\" height=\"90\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "8 birim",
+      "15 birim",
+      "14 birim",
+      "16 birim"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgenin kenarları 5 ve 3 birimdir. 5 + 3 + 5 + 3 = 16 birim eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.3.3-05",
+    "text": "Bir üçgenin çevre uzunluğu 24 cm'dir. Kenarlarından ikisi 7 cm ve 9 cm olduğuna göre üçüncü kenarı kaç santimetredir?",
+    "options": [
+      "8 cm",
+      "16 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "answer": 0,
+    "explanation": "Bilinen iki kenarın toplamı 7 + 9 = 16 cm eder. 24 − 16 = 8 cm üçüncü kenardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.3-06",
+    "text": "Çevre uzunluğu 36 cm olan bir karenin bir kenarı kaç santimetredir?",
+    "options": [
+      "6 cm",
+      "9 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "answer": 1,
+    "explanation": "Karenin 4 kenarı eşittir. 36 ÷ 4 = 9 cm eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.3-07",
+    "text": "Bir dikdörtgenin çevre uzunluğu 30 cm'dir. Uzun kenarı 10 cm olduğuna göre kısa kenarı kaç santimetredir?",
+    "options": [
+      "20 cm",
+      "10 cm",
+      "5 cm",
+      "15 cm"
+    ],
+    "answer": 2,
+    "explanation": "İki uzun kenar 10 + 10 = 20 cm eder. 30 − 20 = 10 cm iki kısa kenarın toplamıdır; 10 ÷ 2 = 5 cm.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.3-08",
+    "text": "Şekildeki ikizkenar üçgenin eş kenarları küçük çizgilerle işaretlenmiştir. Bu üçgenin çevre uzunluğu kaç santimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"280\" height=\"190\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"190\" fill=\"#ffffff\"/><polygon points=\"100,160 180,160 140,38.4\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"104.5\" y=\"88.5\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">8 cm</text><text x=\"140\" y=\"187\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><line x1=\"153.4\" y1=\"101.4\" x2=\"166.6\" y2=\"97\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"126.6\" y1=\"101.4\" x2=\"113.4\" y2=\"97\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "13 cm",
+      "18 cm",
+      "24 cm",
+      "21 cm"
+    ],
+    "answer": 3,
+    "explanation": "İşaretli iki kenar eşit olduğundan ikisi de 8 cm'dir. 8 + 8 + 5 = 21 cm eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.3-09",
+    "text": "Kareli kâğıttaki her küçük karenin bir kenarı 1 birimdir. Turuncu karenin ve mavi dikdörtgenin çevre uzunlukları arasındaki fark kaç birimdir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 145\" width=\"295\" height=\"145\"><rect x=\"0\" y=\"0\" width=\"295\" height=\"145\" fill=\"#ffffff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"35\" y1=\"10\" x2=\"35\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"85\" y1=\"10\" x2=\"85\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"135\" y1=\"10\" x2=\"135\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"185\" y1=\"10\" x2=\"185\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"235\" y1=\"10\" x2=\"235\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"260\" y1=\"10\" x2=\"260\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"285\" y1=\"10\" x2=\"285\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"285\" y2=\"10\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"35\" x2=\"285\" y2=\"35\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"60\" x2=\"285\" y2=\"60\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"85\" x2=\"285\" y2=\"85\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"110\" x2=\"285\" y2=\"110\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><line x1=\"10\" y1=\"135\" x2=\"285\" y2=\"135\" stroke=\"#b0b0b0\" stroke-width=\"1\"/><rect x=\"35\" y=\"35\" width=\"75\" height=\"75\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"135\" y=\"35\" width=\"125\" height=\"50\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "2 birim",
+      "1 birim",
+      "4 birim",
+      "3 birim"
+    ],
+    "answer": 0,
+    "explanation": "Karenin çevresi 3 + 3 + 3 + 3 = 12 birim, dikdörtgenin çevresi 5 + 2 + 5 + 2 = 14 birimdir. 14 − 12 = 2 birim fark vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.3.3-10",
+    "text": "Can'ın bahçesi kısa kenarı 8 m, uzun kenarı 12 m olan dikdörtgen biçimindedir. Can bahçenin çevresine 3 sıra tel çekecektir. Kaç metre tel gerekir?",
+    "options": [
+      "40 m",
+      "120 m",
+      "60 m",
+      "96 m"
+    ],
+    "answer": 1,
+    "explanation": "Bahçenin çevresi 12 + 8 + 12 + 8 = 40 m eder. 3 sıra için 40 × 3 = 120 m tel gerekir.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.3-11",
+    "text": "Bir kenarı 5 cm olan bir kare ile bir dikdörtgenin çevre uzunlukları eşittir. Dikdörtgenin bir kenarı 6 cm olduğuna göre diğer kenarı kaç santimetredir?",
+    "options": [
+      "8 cm",
+      "14 cm",
+      "4 cm",
+      "9 cm"
+    ],
+    "answer": 2,
+    "explanation": "Karenin çevresi 4 × 5 = 20 cm eder. Dikdörtgende 6 + 6 = 12 cm, 20 − 12 = 8 cm kalır; 8 ÷ 2 = 4 cm.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.3.3-12",
+    "text": "Şekilde bir kenarı 5 cm olan iki kare yan yana getirilerek bir dikdörtgen oluşturulmuştur. Oluşan dikdörtgenin çevre uzunluğu kaç santimetredir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 160\" width=\"300\" height=\"160\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"160\" fill=\"#ffffff\"/><rect x=\"50\" y=\"30\" width=\"90\" height=\"90\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"140\" y=\"30\" width=\"90\" height=\"90\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"95\" y=\"145\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><text x=\"185\" y=\"145\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text><text x=\"255\" y=\"80\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\" text-anchor=\"middle\" font-weight=\"bold\">5 cm</text></svg>",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "35 cm",
+      "30 cm"
+    ],
+    "answer": 3,
+    "explanation": "Dikdörtgenin uzun kenarı 5 + 5 = 10 cm, kısa kenarı 5 cm olur. 10 + 5 + 10 + 5 = 30 cm eder.",
+    "difficulty": 3
+  }
+]

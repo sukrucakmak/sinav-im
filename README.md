@@ -1,7 +1,7 @@
 # sinav.im
 
 İlkokul öğrencileri için MEB müfredatına uygun, süreli online deneme sınavı platformu.
-İlk hedef: **3. ve 4. sınıflar** (şu an 3. sınıf matematik içeriği hazır, 4. sınıf "yakında").
+İlk hedef: **3. ve 4. sınıflar** (3. ve 4. sınıf matematik içeriği hazır).
 
 - Kullanıcı adı + e-posta + şifre ile üyelik, **Google ile giriş**
 - Öğrenci gördüğü **konu aralığını** (hangi öğrenme çıktısından hangisine kadar) seçer
@@ -19,10 +19,15 @@
 
 ### Soru bankası
 
-`sinavim-api/src/main/resources/curriculum/grade3-math/`
+`sinavim-api/src/main/resources/curriculum/<sınıf>-math/`
 
-- `curriculum.json` — [MEB 3. sınıf matematik öğretim programı](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/4)ndaki 6 tema ve 33 öğrenme çıktısı
-- `questions/<KOD>.json` — her öğrenme çıktısı için 12 soru (toplam 396). Biçim:
+| Klasör | Program | Tema | Öğrenme çıktısı | Soru |
+| --- | --- | --- | --- | --- |
+| `grade3-math` | [MEB 3. sınıf matematik](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/4) | 6 | 33 | 396 |
+| `grade4-math` | [MEB 4. sınıf matematik](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/5) | 7 | 34 | 408 |
+
+- `curriculum.json` — temalar ve öğrenme çıktıları
+- `questions/<KOD>.json` — her öğrenme çıktısı için 12 soru. Biçim:
 
 ```json
 {

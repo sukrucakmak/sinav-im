@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MAT.4.1.7-01",
+    "text": "Şekildeki eş şeritlerden üstteki 2, alttaki 4 eş parçaya bölünmüştür. Üstteki şeridin 1/2'i boyalıdır. Alttaki şeridin boyalı kısmını gösteren ve 1/2'e denk olan kesir hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 106\" width=\"340\" height=\"106\"><rect x=\"10\" y=\"10\" width=\"145\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"155\" y=\"10\" width=\"145\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"60\" width=\"72.5\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"82.5\" y=\"60\" width=\"72.5\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"155\" y=\"60\" width=\"72.5\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"227.5\" y=\"60\" width=\"72.5\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "2/4",
+      "1/4",
+      "2/2",
+      "3/4"
+    ],
+    "answer": 0,
+    "explanation": "Alttaki şerit 4 eş parçaya bölünmüş ve 2 parçası boyanmıştır: 2/4. Boyalı kısımlar aynı büyüklükte olduğu için 1/2 = 2/4'dir.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.7-02",
+    "text": "Aşağıdaki kesirlerden hangisi 1/3'e denktir?",
+    "options": [
+      "2/3",
+      "2/6",
+      "1/6",
+      "3/6"
+    ],
+    "answer": 1,
+    "explanation": "Bir bütünü 3 yerine 6 eş parçaya bölersek her parça 2 küçük parçaya ayrılır. 1 parça 2 parça olur: 1/3 = 2/6.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.7-03",
+    "text": "2/5 = ?/10 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "7",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Payda 5'ten 10'a çıkınca her parça 2 eş parçaya bölünür. 2 parça 4 parça olur: 2/5 = 4/10.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.7-04",
+    "text": "3/4 = 9/? eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "options": [
+      "10",
+      "16",
+      "7",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Pay 3'ten 9'a çıkmış, yani 3 katına çıkmıştır. Payda da 3 katına çıkmalıdır: 4'ün 3 katı 12'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.7-05",
+    "text": "Şekildeki daire 8 eş parçaya bölünmüştür. Boyalı kısım aşağıdaki kesirlerden hangisine denktir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" width=\"120\" height=\"120\"><path d=\"M60 60 L60 10 A50 50 0 0 1 95.36 24.64 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L95.36 24.64 A50 50 0 0 1 110 60 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L110 60 A50 50 0 0 1 95.36 95.36 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L95.36 95.36 A50 50 0 0 1 60 110 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L60 110 A50 50 0 0 1 24.64 95.36 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L24.64 95.36 A50 50 0 0 1 10 60 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L10 60 A50 50 0 0 1 24.64 24.64 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M60 60 L24.64 24.64 A50 50 0 0 1 60 10 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "1/4",
+      "4/4",
+      "1/2",
+      "1/8"
+    ],
+    "answer": 2,
+    "explanation": "Dairenin 8 parçasından 4'ü boyalıdır: 4/8. Bu, dairenin yarısıdır, yani 4/8 = 1/2.",
+    "difficulty": 1
+  },
+  {
+    "id": "MAT.4.1.7-06",
+    "text": "Şekildeki eş şeritlerden üstteki 3, alttaki 6 eş parçaya bölünmüştür. Alttaki şeridin kaç parçası boyanırsa iki şeridin boyalı kısımları denk kesirleri gösterir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 106\" width=\"340\" height=\"106\"><rect x=\"10\" y=\"10\" width=\"96.67\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"106.67\" y=\"10\" width=\"96.67\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"203.33\" y=\"10\" width=\"96.67\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"60\" width=\"48.33\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"58.33\" y=\"60\" width=\"48.33\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"106.67\" y=\"60\" width=\"48.33\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"155\" y=\"60\" width=\"48.33\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"203.33\" y=\"60\" width=\"48.33\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"251.67\" y=\"60\" width=\"48.33\" height=\"36\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Üstteki şeridin her parçası alttaki şeritte 2 parçaya karşılık gelir. Üstte 2 parça boyalı olduğu için altta 2 + 2 = 4 parça boyanmalıdır: 2/3 = 4/6.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.7-07",
+    "text": "Aşağıdaki kesirlerden hangisi diğerlerine denk değildir?",
+    "options": [
+      "6/8",
+      "4/6",
+      "8/12",
+      "2/3"
+    ],
+    "answer": 0,
+    "explanation": "4/6, 8/12 ve 2/3 aynı büyüklüğü gösterir. 6/8 ise 3/4'e denktir, bu yüzden diğerlerine denk değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.7-08",
+    "text": "Zeynep pastasını 12 eş dilime bölüp 9 dilimini yedi. Can aynı büyüklükteki pastasını 4 eş dilime böldü. Can, Zeynep'in yediği kadar pasta yemek için kaç dilim yemelidir?",
+    "options": [
+      "9",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Can'ın 1 dilimi Zeynep'in 3 dilimine eşittir (12 ÷ 4 = 3). Zeynep'in 9 dilimi Can'ın 9 ÷ 3 = 3 dilimine eşittir: 9/12 = 3/4.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.7-09",
+    "text": "Aşağıdakilerin hangisinde denk kesirler doğru eşleştirilmiştir?",
+    "options": [
+      "3/5 = 4/6",
+      "2/7 = 4/7",
+      "1/4 = 2/6",
+      "3/5 = 6/10"
+    ],
+    "answer": 3,
+    "explanation": "Beşte birlik her parça 2 eş parçaya bölünürse 3 parça 6 parça, 5 parça 10 parça olur. Bu yüzden 3/5 = 6/10'dır.",
+    "difficulty": 2
+  },
+  {
+    "id": "MAT.4.1.7-10",
+    "text": "Ayşe, 3/4 kesrine denk ve paydası 20 olan bir kesir yazdı. Bu kesrin payı kaçtır?",
+    "options": [
+      "15",
+      "19",
+      "12",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Paydayı 4'ten 20'ye çıkarmak için her parçayı 5 eş parçaya böleriz. 3 parça 3 × 5 = 15 parça olur: 3/4 = 15/20.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.7-11",
+    "text": "Şekildeki bütün 10 eş parçaya bölünmüştür. Boyalı kısım aşağıdaki kesirlerden hangisine denktir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 120\" width=\"320\" height=\"120\"><rect x=\"10\" y=\"10\" width=\"60\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"10\" width=\"60\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"60\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"190\" y=\"10\" width=\"60\" height=\"50\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"250\" y=\"10\" width=\"60\" height=\"50\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"10\" y=\"60\" width=\"60\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"60\" width=\"60\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"60\" width=\"60\" height=\"50\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"190\" y=\"60\" width=\"60\" height=\"50\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"250\" y=\"60\" width=\"60\" height=\"50\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "6/5",
+      "3/5",
+      "2/5",
+      "3/10"
+    ],
+    "answer": 1,
+    "explanation": "Bütünün 10 parçasından 6'sı boyalıdır: 6/10. Şekil 5 sütuna ayrılırsa 5 sütunun 3'ü boyalıdır, yani 6/10 = 3/5.",
+    "difficulty": 3
+  },
+  {
+    "id": "MAT.4.1.7-12",
+    "text": "Deniz bir kâğıt şeridi 4 eş parçaya bölüp 1 parçasını boyadı. Sonra her parçayı 2 eş parçaya daha böldü. Boyalı kısım şimdi hangi kesirle gösterilir?",
+    "options": [
+      "1/8",
+      "2/4",
+      "2/8",
+      "1/6"
+    ],
+    "answer": 2,
+    "explanation": "Şerit 4 × 2 = 8 eş parçaya bölündü. Boyalı 1 parça 2 küçük parça oldu. Boyalı kısım 2/8'dir ve 1/4'e denktir.",
+    "difficulty": 2
+  }
+]
