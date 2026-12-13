@@ -56,7 +56,7 @@ DNS'te `sinav.im` ve `www.sinav.im` A kayıtlarını sunucuya yönlendirip:
 docker compose --profile prod up -d --build
 ```
 
-Caddy, Let's Encrypt sertifikasını otomatik alır.
+Caddy, Let's Encrypt sertifikasını otomatik alır. Boş bir sunucudan adım adım kurulum için: [DEPLOY.md](DEPLOY.md).
 
 ## Google ile giriş
 
