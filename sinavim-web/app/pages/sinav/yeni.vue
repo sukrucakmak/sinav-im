@@ -28,7 +28,7 @@
             @click="subject = c.subject">
             <div class="text-lg font-extrabold leading-tight">{{ c.subjectTitle }}</div>
             <div class="mt-1 text-sm text-slate-500">
-              {{ c.available ? `${c.topicCount} konu · ${c.questionCount} soru` : 'Yakında' }}
+              {{ c.available ? `${c.topicCount} konu` : 'Yakında' }}
             </div>
           </button>
         </div>
@@ -131,7 +131,7 @@ const canStart = computed(() => selectedTopics.value.length > 0 && availableQues
 
 watch([availableQuestions, count], () => {
   error.value = selectedTopics.value.length && availableQuestions.value < count.value
-    ? `Seçtiğin konularda ${availableQuestions.value} soru var; aralığı genişlet ya da daha az soru seç.`
+    ? 'Seçtiğin konular bu kadar soru için yetmiyor; aralığı genişlet ya da daha az soru seç.'
     : ''
 })
 
