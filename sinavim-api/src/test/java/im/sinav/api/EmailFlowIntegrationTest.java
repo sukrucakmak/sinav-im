@@ -12,6 +12,8 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import jakarta.mail.internet.MimeMessage;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -19,6 +21,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
 import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.mail.javamail.JavaMailSenderImpl;
+import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.ResultMatcher;
 import org.springframework.test.web.servlet.request.MockHttpServletRequestBuilder;
@@ -46,6 +50,8 @@ class EmailFlowIntegrationTest {
     ExamResultMailJob resultMails;
     @Autowired
     JdbcClient jdbc;
+    @Autowired
+    JavaMailSenderImpl mailSender;
 
     MockMvc mvc;
     final JsonMapper json = JsonMapper.builder().build();
@@ -99,6 +105,21 @@ class EmailFlowIntegrationTest {
         call(put("/api/exams/" + id + "/answers"), token, Map.of("position", 1, "selectedIndex", 0), status().isOk());
         call(post("/api/exams/" + id + "/finish"), token, null, status().isOk());
         return id;
+    }
+
+    /** Message-Id ve SMTP tanıtımı container kimliği yerine alan adını kullanır (#29). */
+    @Test
+    void messageIdUsesMailDomain() throws Exception {
+        assertThat(mailSender.getJavaMailProperties().getProperty("mail.smtp.localhost")).isEqualTo("sinav.im");
+
+        MimeMessage mime = mailSender.createMimeMessage();
+        MimeMessageHelper helper = new MimeMessageHelper(mime, true, "UTF-8");
+        helper.setFrom("Sınavım Bildirim <bildirim@sinav.im>");
+        helper.setTo("ogrenci@example.com");
+        helper.setSubject("Deneme");
+        helper.setText("düz metin", "<p>html</p>");
+        mime.saveChanges();
+        assertThat(mime.getMessageID()).startsWith("<").endsWith("@sinav.im>");
     }
 
     @Test

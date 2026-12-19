@@ -40,6 +40,8 @@ services:
       MAIL_USERNAME: ${MAIL_USERNAME:-}
       MAIL_PASSWORD: ${MAIL_PASSWORD:-}
       MAIL_FROM: ${MAIL_FROM:-sinav.im <bildirim@sinav.im>}
+      # Message-Id ve SMTP tanıtımında kullanılan alan adı
+      MAIL_DOMAIN: ${MAIL_DOMAIN:-sinav.im}
       APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
     ports:
       - "127.0.0.1:8080:8080"

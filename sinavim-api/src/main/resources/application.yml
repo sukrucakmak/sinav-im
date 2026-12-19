@@ -25,6 +25,10 @@ spring:
       mail.smtp.connectiontimeout: 10000
       mail.smtp.timeout: 10000
       mail.smtp.writetimeout: 10000
+      # Message-Id "<...@sinav.im>" olsun; ayarlanmazsa Jakarta Mail container kimliğini kullanır (#29).
+      mail.from: noreply@${MAIL_DOMAIN:sinav.im}
+      # SMTP sunucusuna kendini tanıtırken (EHLO) kullanılan ad.
+      mail.smtp.localhost: ${MAIL_DOMAIN:sinav.im}
 
 server:
   port: ${PORT:8080}
