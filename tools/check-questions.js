@@ -25,6 +25,25 @@ function numberErrors(label, s) {
   return errs
 }
 
+// Alt alta işlem: sayı satırları ve tek bir tire çizgisi (sonuç satırı isteğe bağlı); en az bir satırda işlem işareti.
+// Arayüz (sinavim-web/app/utils/questionText.ts) aynı kurala göre hizalı tablo çizer.
+const OP_NUMBER_LINE = /^\s*([+−\-×x÷])?\s*([0-9■?.]+)\s*$/
+const OP_RULE_LINE = /^\s*[-−_]{3,}\s*$/
+function operationErrors(id, text) {
+  const lines = text.split('\n'), errs = []
+  lines.forEach((line, i) => {
+    if (!OP_RULE_LINE.test(line)) return
+    let a = i, b = i
+    while (a > 0 && OP_NUMBER_LINE.test(lines[a - 1])) a--
+    while (b < lines.length - 1 && (OP_NUMBER_LINE.test(lines[b + 1]) || OP_RULE_LINE.test(lines[b + 1]))) b++
+    const block = lines.slice(a, b + 1)
+    const above = lines.slice(a, i)
+    if (block.filter(l => OP_RULE_LINE.test(l)).length !== 1 || above.length < 2 || !above.some(l => OP_NUMBER_LINE.exec(l)[1]))
+      errs.push(`${id} alt alta işlem tanınmıyor (kurallar: "Alt alta işlemler")`)
+  })
+  return errs
+}
+
 function checkTopic(dir, code, title) {
   const errs = []
   const f = path.join(dir, 'questions', code + '.json')
@@ -65,6 +84,7 @@ function checkTopic(dir, code, title) {
         svgText = (q.svg.match(/>[^<]+</g) || []).map(s => s.slice(1, -1)).join(' | ')
       }
     }
+    errs.push(...operationErrors(id, q.text || ''))
     errs.push(...numberErrors(`${id} metin`, q.text || ''))
     opts.forEach((o, j) => errs.push(...numberErrors(`${id} seçenek ${j + 1}`, o)))
     errs.push(...numberErrors(`${id} çözüm`, q.explanation || ''))

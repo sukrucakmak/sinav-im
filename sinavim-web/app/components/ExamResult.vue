@@ -45,7 +45,7 @@
             <UIcon name="i-lucide-hourglass" class="align-middle" /> {{ formatDuration(q.timeSpentMs) }}
           </span>
         </div>
-        <p class="font-semibold whitespace-pre-line">{{ q.text }}</p>
+        <QuestionText :text="q.text" size="md" class="font-semibold" />
         <!-- eslint-disable-next-line vue/no-v-html -->
         <div v-if="q.svg" class="q-svg my-4 max-w-sm mx-auto" v-html="q.svg" />
         <ul class="mt-3 grid gap-2">

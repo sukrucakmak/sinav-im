@@ -52,7 +52,7 @@
           <span class="text-indigo-600 font-extrabold text-lg">Soru {{ question.position }} / {{ exam.questionCount }}</span>
           <UBadge color="neutral" variant="subtle" :title="question.topicTitle">{{ question.topicCode }}</UBadge>
         </div>
-        <p class="text-lg sm:text-xl font-semibold whitespace-pre-line leading-relaxed">{{ question.text }}</p>
+        <QuestionText :text="question.text" class="text-lg sm:text-xl font-semibold leading-relaxed" />
         <!-- eslint-disable-next-line vue/no-v-html -->
         <div v-if="question.svg" class="q-svg my-5 max-w-md mx-auto" v-html="question.svg" />
         <div class="mt-6 grid gap-3">
