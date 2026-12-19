@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ENG.3.1.G1-01",
+    "text": "\"How old are you?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "It's in July.",
+      "I'm 8 years old.",
+      "I'm good, thanks!",
+      "She's in the library."
+    ],
+    "answer": 1,
+    "explanation": "'How old are you?' yaşını sorar. Cevap 'I'm 8 years old.' olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.G1-02",
+    "text": "\"When's your birthday?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "I'm 9 years old.",
+      "Yes, there is.",
+      "This is Mr. Blue.",
+      "It's in May."
+    ],
+    "answer": 3,
+    "explanation": "'When's your birthday?' doğum gününün ne zaman olduğunu sorar. Cevap bir ay olur: 'It's in May.'",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.G1-03",
+    "text": "Bugün arkadaşının doğum günü. Ona ne dersin?",
+    "options": [
+      "Happy Birthday!",
+      "Good night!",
+      "Be careful!",
+      "See you later!"
+    ],
+    "answer": 0,
+    "explanation": "Doğum günü olan birini 'Happy Birthday!' diyerek kutlarız.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.G1-04",
+    "text": "Boşluğa hangi soru gelmelidir?\nA: ___\nB: She's in the library.",
+    "options": [
+      "Who's this?",
+      "How old is Daphne?",
+      "Where is Daphne?",
+      "When's Daphne's birthday?"
+    ],
+    "answer": 2,
+    "explanation": "Cevap bir yer söylüyor: 'in the library'. Yer sormak için 'Where' kullanılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.G1-05",
+    "text": "Sabah okula geldin ve öğretmenini gördün. Ona ne dersin?",
+    "options": [
+      "Good morning!",
+      "Good night!",
+      "Happy Birthday!",
+      "Have a nice weekend!"
+    ],
+    "answer": 0,
+    "explanation": "Sabah biriyle karşılaşınca 'Good morning!' deriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.G1-06",
+    "text": "Koridorda koşan bir arkadaşını uyarmak istiyorsun. Hangisini söylersin?",
+    "options": [
+      "You must run in the corridor.",
+      "It sounds great!",
+      "You mustn't run in the corridor.",
+      "I have an idea!"
+    ],
+    "answer": 2,
+    "explanation": "'You mustn't run in the corridor.' koridorda koşmamalısın demektir. Bu bir okul kuralıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.G1-07",
+    "text": "Boşluğa hangisi gelmelidir?\nA: Is there a nurse at school?\nB: ___",
+    "options": [
+      "It's in July.",
+      "I'm good, thanks!",
+      "This is Mr. Blue.",
+      "Yes, there is."
+    ],
+    "answer": 3,
+    "explanation": "'Is there ...?' sorusuna 'Yes, there is.' ya da 'No, there isn't.' diye cevap veririz.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.G1-08",
+    "text": "\"How many caretakers are there at school?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "I'm two years old.",
+      "There are two caretakers.",
+      "She's in the office.",
+      "Yes, there is."
+    ],
+    "answer": 1,
+    "explanation": "'How many' kaç tane olduğunu sorar. Cevap bir sayı söyler: 'There are two caretakers.'",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.1.G1-09",
+    "text": "Arkadaşın \"Let's decorate the classroom for Elif's birthday!\" diyor. Fikri çok beğendin. Ne dersin?",
+    "options": [
+      "What's the matter?",
+      "Good night!",
+      "It sounds great!",
+      "Be careful!"
+    ],
+    "answer": 2,
+    "explanation": "Bir fikri beğendiğimizde 'It sounds great!' deriz. Bu 'Kulağa harika geliyor!' demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.G1-10",
+    "text": "Boşluğa hangi soru gelmelidir?\nA: ___\nB: It's September.",
+    "options": [
+      "How old are you?",
+      "What month is it now?",
+      "Where is Mr. Blue?",
+      "Who's this?"
+    ],
+    "answer": 1,
+    "explanation": "Cevap bir ay adı söylüyor. Hangi ayda olduğumuzu 'What month is it now?' diye sorarız.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.G1-11",
+    "text": "Boşluğa hangisi gelmelidir?\nA: When is Republic Day?\nB: ___",
+    "options": [
+      "It's on 29 October.",
+      "It's on 23 April.",
+      "It's on 19 May.",
+      "It's on 30 August."
+    ],
+    "answer": 0,
+    "explanation": "Cumhuriyet Bayramı (Republic Day) 29 Ekim'dedir: 'It's on 29 October.'",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.1.G1-12",
+    "text": "Boşluğa hangi soru gelmelidir?\nElif: Hi, Can! ___\nCan: I'm good, thanks!",
+    "options": [
+      "How old are you?",
+      "Where are you?",
+      "Who's this?",
+      "How are you?"
+    ],
+    "answer": 3,
+    "explanation": "Can 'I'm good, thanks!' diyor, yani nasıl olduğunu söylüyor. Bunu 'How are you?' diye sorarız.",
+    "difficulty": 3
+  }
+]

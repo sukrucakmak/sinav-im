@@ -124,7 +124,19 @@ class ExamFlowIntegrationTest {
             }
         }
         assertThat(english3).isNotNull();
-        assertThat(english3.get("available").asBoolean()).isFalse();
+        assertThat(english3.get("subjectTitle").asString()).isEqualTo("İngilizce");
+        assertThat(english3.get("topicCount").asLong()).isEqualTo(18);
+        assertThat(english3.get("questionCount").asLong()).isEqualTo(216);
+        assertThat(english3.get("available").asBoolean()).isTrue();
+        JsonNode english = call(get("/api/curriculum?grade=3&subject=INGILIZCE"), null, null, status().isOk());
+        assertThat(english.get("themes").size()).isEqualTo(6);
+        for (JsonNode th : english.get("themes")) {
+            assertThat(th.get("topics").size()).isEqualTo(3);
+            for (JsonNode t : th.get("topics")) {
+                assertThat(t.get("code").asString()).matches("ENG\\.3\\.[1-6]\\.(V1|G1|R3)");
+                assertThat(t.get("questionCount").asLong()).as(t.get("code").asString()).isEqualTo(12);
+            }
+        }
 
         JsonNode course = call(get("/api/curriculum?grade=3&subject=FEN_BILIMLERI"), null, null, status().isOk());
         assertThat(course.get("subjectTitle").asString()).isEqualTo("Fen Bilimleri");

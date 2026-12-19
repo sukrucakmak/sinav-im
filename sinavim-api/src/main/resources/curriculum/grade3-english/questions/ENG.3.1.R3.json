@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG.3.1.R3-01",
+    "passage": "At the Library\n\nAli: Good morning, Elif! Welcome to the library! How are you?\nElif: I'm good, thanks! Where is Can?\nAli: He's in the gym.\nElif: And who's this?\nAli: This is Mr. Blue. He's our librarian.\nElif: It's nice to see you, Mr. Blue!\nMr. Blue: Nice to see you, too. You must be quiet in the library!\nElif: OK. See you later, Ali!",
+    "text": "Metne göre Can nerededir?",
+    "options": [
+      "In the gym.",
+      "In the library.",
+      "In the music room.",
+      "On the sports field."
+    ],
+    "answer": 0,
+    "explanation": "Ali 'He's in the gym.' diyor. Can spor salonundadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.R3-02",
+    "passage": "At the Library\n\nAli: Good morning, Elif! Welcome to the library! How are you?\nElif: I'm good, thanks! Where is Can?\nAli: He's in the gym.\nElif: And who's this?\nAli: This is Mr. Blue. He's our librarian.\nElif: It's nice to see you, Mr. Blue!\nMr. Blue: Nice to see you, too. You must be quiet in the library!\nElif: OK. See you later, Ali!",
+    "text": "Metne göre Mr. Blue kimdir?",
+    "options": [
+      "He's the caretaker.",
+      "He's the headteacher.",
+      "He's the librarian.",
+      "He's the school nurse."
+    ],
+    "answer": 2,
+    "explanation": "Ali 'He's our librarian.' diyor. Mr. Blue kütüphanecidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.R3-03",
+    "passage": "At the Library\n\nAli: Good morning, Elif! Welcome to the library! How are you?\nElif: I'm good, thanks! Where is Can?\nAli: He's in the gym.\nElif: And who's this?\nAli: This is Mr. Blue. He's our librarian.\nElif: It's nice to see you, Mr. Blue!\nMr. Blue: Nice to see you, too. You must be quiet in the library!\nElif: OK. See you later, Ali!",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Ali is in the gym.",
+      "Elif and Ali are in the library.",
+      "Mr. Blue is the headteacher.",
+      "Can is in the library."
+    ],
+    "answer": 1,
+    "explanation": "Ali 'Welcome to the library!' diyor; Elif ve Ali kütüphanededir. Can spor salonundadır, Mr. Blue ise kütüphanecidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.1.R3-04",
+    "passage": "Birthday Party!\n\nDear Zeynep,\nMy birthday is on 12 May. I'm nine years old now! Please come to my birthday party at my house. There is a big cake with nine candles. My mum and I decorate the room with balloons. My brother and I play the guitar. We write a song for the party. Please don't bring a gift. Just come!\nSee you later,\nAyşe",
+    "text": "Ayşe bu notu neden yazmıştır?",
+    "options": [
+      "Zeynep'e okul kurallarını anlatmak için",
+      "Zeynep'ten hediye istemek için",
+      "Zeynep'e yaz tatilini anlatmak için",
+      "Zeynep'i doğum günü partisine çağırmak için"
+    ],
+    "answer": 3,
+    "explanation": "Ayşe 'Please come to my birthday party' diyor. Bu bir doğum günü davetiyesidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.R3-05",
+    "passage": "Birthday Party!\n\nDear Zeynep,\nMy birthday is on 12 May. I'm nine years old now! Please come to my birthday party at my house. There is a big cake with nine candles. My mum and I decorate the room with balloons. My brother and I play the guitar. We write a song for the party. Please don't bring a gift. Just come!\nSee you later,\nAyşe",
+    "text": "Metne göre pastanın üzerinde kaç mum vardır?",
+    "options": [
+      "twelve",
+      "nine",
+      "eight",
+      "five"
+    ],
+    "answer": 1,
+    "explanation": "Metinde 'There is a big cake with nine candles.' yazıyor. Pastada dokuz mum var.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.R3-06",
+    "passage": "Birthday Party!\n\nDear Zeynep,\nMy birthday is on 12 May. I'm nine years old now! Please come to my birthday party at my house. There is a big cake with nine candles. My mum and I decorate the room with balloons. My brother and I play the guitar. We write a song for the party. Please don't bring a gift. Just come!\nSee you later,\nAyşe",
+    "text": "Metne göre Ayşe ile kardeşi parti için ne yapar?",
+    "options": [
+      "They play the guitar.",
+      "They decorate the cake.",
+      "They bring a gift.",
+      "They find the balloons."
+    ],
+    "answer": 0,
+    "explanation": "Metinde 'My brother and I play the guitar.' yazıyor. Ayşe ile kardeşi gitar çalar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.R3-07",
+    "passage": "School Rules\n\nWelcome to our school! You must follow the rules at school.\n- You mustn't run in the corridor.\n- You must be quiet in the library.\n- You must help your classmates.\n- You can run and play on the sports field.\nDo you need help? Ask the headteacher or the caretaker. Is there a school nurse? Yes, there is. She is in her office.\nHave a nice day!",
+    "text": "Bu duyuru ne hakkındadır?",
+    "options": [
+      "Bir doğum günü partisi",
+      "Okul kütüphanesindeki kitaplar",
+      "Okul kuralları",
+      "Yaz tatili"
+    ],
+    "answer": 2,
+    "explanation": "Başlık 'School Rules', yani okul kuralları. Duyuruda okulda neler yapılması gerektiği yazıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.R3-08",
+    "passage": "School Rules\n\nWelcome to our school! You must follow the rules at school.\n- You mustn't run in the corridor.\n- You must be quiet in the library.\n- You must help your classmates.\n- You can run and play on the sports field.\nDo you need help? Ask the headteacher or the caretaker. Is there a school nurse? Yes, there is. She is in her office.\nHave a nice day!",
+    "text": "Duyuruya göre öğrenciler nerede koşabilir?",
+    "options": [
+      "In the corridor.",
+      "In the library.",
+      "In the office.",
+      "On the sports field."
+    ],
+    "answer": 3,
+    "explanation": "Duyuruda 'You can run and play on the sports field.' yazıyor. Koridorda koşmak ise yasaktır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.R3-09",
+    "passage": "School Rules\n\nWelcome to our school! You must follow the rules at school.\n- You mustn't run in the corridor.\n- You must be quiet in the library.\n- You must help your classmates.\n- You can run and play on the sports field.\nDo you need help? Ask the headteacher or the caretaker. Is there a school nurse? Yes, there is. She is in her office.\nHave a nice day!",
+    "text": "Duyuruya göre hangisi doğrudur?",
+    "options": [
+      "There is a school nurse at the school.",
+      "You can run in the corridor.",
+      "You mustn't help your classmates.",
+      "There isn't a caretaker at the school."
+    ],
+    "answer": 0,
+    "explanation": "Duyuruda 'Is there a school nurse? Yes, there is.' yazıyor. Diğer seçenekler duyuruyla çelişir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.1.R3-10",
+    "passage": "My New School\n\nHi! My name is Tom. I'm eight years old. My birthday is in January. This is my new school. It is big. There are two caretakers and one school nurse. My classmates are Sam and Emma. Sam's birthday is in October, and Emma's birthday is in October, too! Our headteacher is Mr. Blue. My favourite room is the art room.",
+    "text": "Tom'un okulunda kaç okul görevlisi (caretaker) vardır?",
+    "options": [
+      "There is one caretaker.",
+      "There are three caretakers.",
+      "There are eight caretakers.",
+      "There are two caretakers."
+    ],
+    "answer": 3,
+    "explanation": "Tom 'There are two caretakers' diyor. Okulda iki görevli var.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.R3-11",
+    "passage": "My New School\n\nHi! My name is Tom. I'm eight years old. My birthday is in January. This is my new school. It is big. There are two caretakers and one school nurse. My classmates are Sam and Emma. Sam's birthday is in October, and Emma's birthday is in October, too! Our headteacher is Mr. Blue. My favourite room is the art room.",
+    "text": "Metne göre kimin doğum günü ocak (January) ayındadır?",
+    "options": [
+      "Sam's birthday",
+      "Tom's birthday",
+      "Emma's birthday",
+      "Mr. Blue's birthday"
+    ],
+    "answer": 1,
+    "explanation": "Tom 'My birthday is in January.' diyor. Sam'in ve Emma'nın doğum günü ise ekimdedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.R3-12",
+    "passage": "My New School\n\nHi! My name is Tom. I'm eight years old. My birthday is in January. This is my new school. It is big. There are two caretakers and one school nurse. My classmates are Sam and Emma. Sam's birthday is in October, and Emma's birthday is in October, too! Our headteacher is Mr. Blue. My favourite room is the art room.",
+    "text": "Metne göre Sam ile Emma'nın ortak özelliği nedir?",
+    "options": [
+      "İkisi de sekiz yaşındadır.",
+      "İkisi de okulda öğretmendir.",
+      "Doğum günleri aynı aydadır.",
+      "İkisi de en çok resim odasını sever."
+    ],
+    "answer": 2,
+    "explanation": "Metinde Sam'in ve Emma'nın doğum gününün ekimde olduğu yazıyor. Yaşları yazmıyor; resim odasını seven Tom'dur.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ENG.3.4.G1-01",
+    "text": "\"How old is your mother?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "She can cook.",
+      "She's thirty-five years old.",
+      "She has breakfast.",
+      "She's my aunt."
+    ],
+    "answer": 1,
+    "explanation": "Yaş sorusuna '… years old' diye cevap verilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.G1-02",
+    "text": "\"What do you do at home?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "I clean my room every morning.",
+      "I'm nine years old.",
+      "My mum is tall.",
+      "Yes, I can."
+    ],
+    "answer": 0,
+    "explanation": "Soru evde ne yaptığımızı soruyor. 'I clean my room every morning.' evde yaptığımız bir iştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.G1-03",
+    "text": "Boşluğa hangisi gelmelidir?\nDad: Give me a hand, please!\nAli: ___",
+    "options": [
+      "Follow me!",
+      "I'm eight years old.",
+      "No problem!",
+      "She can cook."
+    ],
+    "answer": 2,
+    "explanation": "'Give me a hand!' bana yardım et demektir. 'No problem!' (sorun değil) diyerek yardım ederiz.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.G1-04",
+    "text": "Çok susadın. Annenden kibarca su istiyorsun. Ne dersin?",
+    "options": [
+      "Let's eat together!",
+      "Give me a hand!",
+      "Follow me!",
+      "Can I have some water, please?"
+    ],
+    "answer": 3,
+    "explanation": "'Can I have some water, please?' biraz su alabilir miyim demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.G1-05",
+    "text": "Boşluğa hangisi gelmelidir?\nElif: What does your mum do every morning?\nCan: ___",
+    "options": [
+      "She prepares breakfast every morning.",
+      "She's thirty years old.",
+      "Yes, she can.",
+      "I go to bed every night."
+    ],
+    "answer": 0,
+    "explanation": "Elif annenin her sabah ne yaptığını soruyor. Can 'She prepares breakfast every morning.' diye cevap verir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.G1-06",
+    "text": "Mert yüzme bilmiyor. Hangi cümle Mert'i doğru anlatır?",
+    "options": [
+      "Mert can swim.",
+      "Mert can't swim.",
+      "Mert can swim well.",
+      "Mert always swims."
+    ],
+    "answer": 1,
+    "explanation": "'can't swim' yüzemez demektir. Mert yüzme bilmediği için bu cümle doğrudur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.G1-07",
+    "text": "Ayşe hiç televizyon izlemez. Hangi cümle Ayşe'yi doğru anlatır?",
+    "options": [
+      "Ayşe always watches TV.",
+      "Ayşe often watches TV.",
+      "Ayşe watches TV every evening.",
+      "Ayşe never watches TV."
+    ],
+    "answer": 3,
+    "explanation": "'never' hiçbir zaman demektir. 'always' ve 'often' ise her zaman ve sık sık anlamına gelir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.4.G1-08",
+    "text": "Arkadaşına odanı göstermek istiyorsun ve önden gidiyorsun. Ona ne dersin?",
+    "options": [
+      "No problem!",
+      "Could you help me, please?",
+      "Follow me!",
+      "Can I have some water, please?"
+    ],
+    "answer": 2,
+    "explanation": "'Follow me!' beni takip et demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.G1-09",
+    "text": "\"My grandfather is seventy years old.\" cevabı hangi soruya verilmiştir?",
+    "options": [
+      "What does your grandfather do every day?",
+      "How old is your grandfather?",
+      "Can your grandfather cook?",
+      "Could you help me, please?"
+    ],
+    "answer": 1,
+    "explanation": "Cevapta yaş söyleniyor. Yaşı 'How old …?' sorusuyla sorarız.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.4.G1-10",
+    "text": "Boşluğa hangisi gelmelidir?\nZeynep: Can your dad cook?\nDeniz: ___ But he can wash the dishes.",
+    "options": [
+      "Yes, he can.",
+      "No problem!",
+      "He's forty years old.",
+      "No, he can't."
+    ],
+    "answer": 3,
+    "explanation": "'But' (ama) zıt bir bilgi getirir: babası yemek yapamaz ama bulaşık yıkayabilir. Bu yüzden cevap 'No, he can't.' olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.4.G1-11",
+    "text": "Akşam yemeği hazır, bütün aile sofrada. Ailene ne dersin?",
+    "options": [
+      "Let's eat together!",
+      "Give me a hand!",
+      "Follow me!",
+      "Could you help me, please?"
+    ],
+    "answer": 0,
+    "explanation": "'Let's eat together!' hadi birlikte yiyelim demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.G1-12",
+    "text": "\"No problem! I can help you.\" cevabı hangi söze verilmiştir?",
+    "options": [
+      "How old is your aunt?",
+      "What do you do at home?",
+      "Could you help me, please?",
+      "Can your dad cook?"
+    ],
+    "answer": 2,
+    "explanation": "'Could you help me, please?' bana yardım eder misin demektir; cevabı 'No problem!' olur.",
+    "difficulty": 2
+  }
+]

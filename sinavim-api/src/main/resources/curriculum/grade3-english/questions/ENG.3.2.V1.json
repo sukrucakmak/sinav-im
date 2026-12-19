@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ENG.3.2.V1-01",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"210\" height=\"150\"><rect x=\"10\" y=\"62\" width=\"200\" height=\"46\" rx=\"4\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"22\" y1=\"62\" x2=\"22\" y2=\"84\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"32\" y1=\"62\" x2=\"32\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"42\" y1=\"62\" x2=\"42\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"52\" y1=\"62\" x2=\"52\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"62\" y1=\"62\" x2=\"62\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"72\" y1=\"62\" x2=\"72\" y2=\"84\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"82\" y1=\"62\" x2=\"82\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"92\" y1=\"62\" x2=\"92\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"102\" y1=\"62\" x2=\"102\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"112\" y1=\"62\" x2=\"112\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"122\" y1=\"62\" x2=\"122\" y2=\"84\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"132\" y1=\"62\" x2=\"132\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"142\" y1=\"62\" x2=\"142\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"152\" y1=\"62\" x2=\"152\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"162\" y1=\"62\" x2=\"162\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"172\" y1=\"62\" x2=\"172\" y2=\"84\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"182\" y1=\"62\" x2=\"182\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"192\" y1=\"62\" x2=\"192\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"202\" y1=\"62\" x2=\"202\" y2=\"74\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "pen",
+      "map",
+      "duster",
+      "ruler"
+    ],
+    "answer": 3,
+    "explanation": "Resimde çizgileri olan bir cetvel var. 'Ruler' cetvel demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.V1-02",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"170\" height=\"170\"><rect x=\"40\" y=\"40\" width=\"120\" height=\"18\" rx=\"4\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"85\" y=\"26\" width=\"30\" height=\"14\" rx=\"4\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"48,58 152,58 140,185 60,185\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"78\" y1=\"75\" x2=\"82\" y2=\"170\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"100\" y1=\"75\" x2=\"100\" y2=\"170\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"122\" y1=\"75\" x2=\"118\" y2=\"170\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "locker",
+      "bin",
+      "bookshelf",
+      "keyboard"
+    ],
+    "answer": 1,
+    "explanation": "Resimde kapaklı bir çöp kutusu var. 'Bin' çöp kutusu demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.V1-03",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 140\" width=\"210\" height=\"134\"><rect x=\"12\" y=\"62\" width=\"110\" height=\"16\" rx=\"8\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"122\" y=\"56\" width=\"30\" height=\"28\" fill=\"#dddddd\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M152 56 C175 56 190 62 208 70 C190 78 175 84 152 84 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"160\" y1=\"62\" x2=\"196\" y2=\"69\" stroke=\"#333333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"78\" x2=\"196\" y2=\"71\" stroke=\"#333333\" stroke-width=\"1.5\"/></svg>",
+    "options": [
+      "paintbrush",
+      "ruler",
+      "map",
+      "flashcard"
+    ],
+    "answer": 0,
+    "explanation": "Resimde ucunda kılları olan bir boya fırçası var. 'Paintbrush' boya fırçası demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.V1-04",
+    "text": "Resimdeki havayı hangisi anlatır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"170\" height=\"170\"><line x1=\"148.0\" y1=\"100.0\" x2=\"172.0\" y2=\"100.0\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"133.9\" y1=\"133.9\" x2=\"150.9\" y2=\"150.9\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"148.0\" x2=\"100.0\" y2=\"172.0\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"66.1\" y1=\"133.9\" x2=\"49.1\" y2=\"150.9\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"100.0\" x2=\"28.0\" y2=\"100.0\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"66.1\" y1=\"66.1\" x2=\"49.1\" y2=\"49.1\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"52.0\" x2=\"100.0\" y2=\"28.0\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"133.9\" y1=\"66.1\" x2=\"150.9\" y2=\"49.1\" stroke=\"#333333\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"38\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "It's raining.",
+      "It's snowing.",
+      "It's sunny.",
+      "It's windy."
+    ],
+    "answer": 2,
+    "explanation": "Resimde parlayan bir güneş var. Güneşli hava için 'It's sunny.' deriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.V1-05",
+    "text": "Okulda eşyalarımızı koyduğumuz 'dolap' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "bookshelf",
+      "basket",
+      "locker",
+      "board"
+    ],
+    "answer": 2,
+    "explanation": "'Locker' öğrencilerin eşyalarını koyduğu dolaptır. 'Bookshelf' kitaplık demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.V1-06",
+    "text": "'Keyboard' kelimesinin Türkçesi hangisidir?",
+    "options": [
+      "klavye",
+      "fare",
+      "mikrofon",
+      "tahta"
+    ],
+    "answer": 0,
+    "explanation": "'Keyboard' bilgisayarda yazı yazdığımız klavyedir. 'Mouse' fare, 'microphone' mikrofon demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.V1-07",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "Maths",
+      "winter",
+      "Turkish",
+      "Music"
+    ],
+    "answer": 1,
+    "explanation": "'Maths', 'Turkish' ve 'Music' ders adlarıdır. 'Winter' ise bir mevsimdir: kış.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.V1-08",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "spring",
+      "autumn",
+      "summer",
+      "windy"
+    ],
+    "answer": 3,
+    "explanation": "'Spring', 'autumn' ve 'summer' mevsim adlarıdır. 'Windy' ise rüzgârlı demektir, havayı anlatır.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.2.V1-09",
+    "text": "Boşluğa hangisi gelmelidir?\nLook at the ___, please! There are five words on it.",
+    "options": [
+      "board",
+      "bin",
+      "basket",
+      "locker"
+    ],
+    "answer": 0,
+    "explanation": "Sınıfta kelimeleri tahtada görürüz. 'Board' tahta demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.V1-10",
+    "text": "'Mor' rengin İngilizcesi hangisidir?",
+    "options": [
+      "pink",
+      "brown",
+      "purple",
+      "grey"
+    ],
+    "answer": 2,
+    "explanation": "'Purple' mor demektir. 'Pink' pembe, 'brown' kahverengi, 'grey' gri demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.V1-11",
+    "text": "'Otuz beş' sayısının İngilizcesi hangisidir?",
+    "options": [
+      "fifty-three",
+      "twenty-five",
+      "forty-five",
+      "thirty-five"
+    ],
+    "answer": 3,
+    "explanation": "Otuz 'thirty', beş 'five' demektir. Otuz beş 'thirty-five' olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.2.V1-12",
+    "text": "Boşluğa hangisi gelmelidir?\nCan has got fifty points. He is the ___! The prize is for Can.",
+    "options": [
+      "letter",
+      "winner",
+      "word",
+      "card"
+    ],
+    "answer": 1,
+    "explanation": "En çok puanı alan ve ödülü kazanan kişi kazanandır. 'Winner' kazanan demektir.",
+    "difficulty": 3
+  }
+]

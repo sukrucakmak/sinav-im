@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG.3.4.R3-01",
+    "passage": "Who Can Cook?\n\nAli: Can your mum cook, Zeynep?\nZeynep: Yes, she can. She cooks dinner every evening. My dad can't cook, but he washes the dishes.\nAli: My dad can cook! He prepares breakfast every morning.\nZeynep: What do you do at home?\nAli: I make my bed and I put the rubbish out.\nZeynep: I always help my mum. I clean my room.",
+    "text": "Metne göre Zeynep'in babası evde ne yapar?",
+    "options": [
+      "He cooks dinner.",
+      "He prepares breakfast.",
+      "He washes the dishes.",
+      "He makes the bed."
+    ],
+    "answer": 2,
+    "explanation": "Zeynep 'My dad can't cook, but he washes the dishes.' diyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.R3-02",
+    "passage": "Who Can Cook?\n\nAli: Can your mum cook, Zeynep?\nZeynep: Yes, she can. She cooks dinner every evening. My dad can't cook, but he washes the dishes.\nAli: My dad can cook! He prepares breakfast every morning.\nZeynep: What do you do at home?\nAli: I make my bed and I put the rubbish out.\nZeynep: I always help my mum. I clean my room.",
+    "text": "Metne göre her sabah kahvaltı hazırlayan kimdir?",
+    "options": [
+      "Zeynep's mum",
+      "Zeynep's dad",
+      "Ali",
+      "Ali's dad"
+    ],
+    "answer": 3,
+    "explanation": "Ali 'My dad can cook! He prepares breakfast every morning.' diyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.R3-03",
+    "passage": "Who Can Cook?\n\nAli: Can your mum cook, Zeynep?\nZeynep: Yes, she can. She cooks dinner every evening. My dad can't cook, but he washes the dishes.\nAli: My dad can cook! He prepares breakfast every morning.\nZeynep: What do you do at home?\nAli: I make my bed and I put the rubbish out.\nZeynep: I always help my mum. I clean my room.",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Zeynep's dad can cook.",
+      "Ali puts the rubbish out.",
+      "Zeynep's mum can't cook.",
+      "Zeynep never helps her mum."
+    ],
+    "answer": 1,
+    "explanation": "Ali 'I make my bed and I put the rubbish out.' diyor. Diğer cümleler metne uymuyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.R3-04",
+    "passage": "My Day\n\nHi! I'm Deniz. I wake up at seven o'clock. I wash my face and brush my teeth. Then I have breakfast with my parents. I go to school at eight o'clock. After school, I go home and do my homework. We have dinner together. I sometimes watch TV with my grandparents. I go to bed at nine o'clock.",
+    "text": "Bu metin en çok ne hakkındadır?",
+    "options": [
+      "Deniz'in bir günü",
+      "Deniz'in okulu",
+      "Deniz'in kuzenleri",
+      "Deniz'in doğum günü"
+    ],
+    "answer": 0,
+    "explanation": "Deniz sabah uyanmaktan akşam yatmaya kadar gününü anlatıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.R3-05",
+    "passage": "My Day\n\nHi! I'm Deniz. I wake up at seven o'clock. I wash my face and brush my teeth. Then I have breakfast with my parents. I go to school at eight o'clock. After school, I go home and do my homework. We have dinner together. I sometimes watch TV with my grandparents. I go to bed at nine o'clock.",
+    "text": "Metne göre Deniz okula saat kaçta gider?",
+    "options": [
+      "At seven o'clock.",
+      "At nine o'clock.",
+      "At five o'clock.",
+      "At eight o'clock."
+    ],
+    "answer": 3,
+    "explanation": "Deniz 'I go to school at eight o'clock.' diyor. Saat yedide uyanıyor, dokuzda yatıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.R3-06",
+    "passage": "My Day\n\nHi! I'm Deniz. I wake up at seven o'clock. I wash my face and brush my teeth. Then I have breakfast with my parents. I go to school at eight o'clock. After school, I go home and do my homework. We have dinner together. I sometimes watch TV with my grandparents. I go to bed at nine o'clock.",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Deniz always watches TV.",
+      "Deniz goes to bed at eight o'clock.",
+      "Deniz sometimes watches TV.",
+      "Deniz does homework at school."
+    ],
+    "answer": 2,
+    "explanation": "Deniz 'I sometimes watch TV with my grandparents.' diyor; 'sometimes' bazen demektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.4.R3-07",
+    "passage": "A Note for Mum\n\nDear Mum,\n\nI'm at Aunt Elif's house now. My cousins Deniz and Zeynep are here too. We often play chess together. Uncle Mert can play the piano very well. I can't play the piano, but I can play the guitar. Deniz and I sometimes play football. See you at six o'clock!\nLove,\nAli",
+    "text": "Ali bu notu kime yazmıştır?",
+    "options": [
+      "His mum",
+      "His aunt",
+      "His cousin",
+      "His uncle"
+    ],
+    "answer": 0,
+    "explanation": "Not 'Dear Mum' diye başlıyor; Ali notu annesine yazmış.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.4.R3-08",
+    "passage": "A Note for Mum\n\nDear Mum,\n\nI'm at Aunt Elif's house now. My cousins Deniz and Zeynep are here too. We often play chess together. Uncle Mert can play the piano very well. I can't play the piano, but I can play the guitar. Deniz and I sometimes play football. See you at six o'clock!\nLove,\nAli",
+    "text": "Metne göre piyanoyu çok iyi çalan kimdir?",
+    "options": [
+      "Ali",
+      "Uncle Mert",
+      "Aunt Elif",
+      "Zeynep"
+    ],
+    "answer": 1,
+    "explanation": "Notta 'Uncle Mert can play the piano very well.' yazıyor. Ali piyano çalamıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.R3-09",
+    "passage": "A Note for Mum\n\nDear Mum,\n\nI'm at Aunt Elif's house now. My cousins Deniz and Zeynep are here too. We often play chess together. Uncle Mert can play the piano very well. I can't play the piano, but I can play the guitar. Deniz and I sometimes play football. See you at six o'clock!\nLove,\nAli",
+    "text": "Nota göre Ali saat altıda ne yapacaktır?",
+    "options": [
+      "Kuzenleriyle satranç oynayacak.",
+      "Piyano çalacak.",
+      "Okula gidecek.",
+      "Annesiyle buluşacak."
+    ],
+    "answer": 3,
+    "explanation": "Ali notun sonunda 'See you at six o'clock!' yazıyor. Yani saat altıda annesiyle buluşacak.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.4.R3-10",
+    "passage": "Family Day at School\n\nCome to our school on Saturday! Bring your parents, grandparents and cousins. Children can play basketball and chess. Mums and dads can cook with the children. Grandparents can read a book to the kids in the library. Let's eat together at one o'clock! Don't forget your water.\nMr. Blue, Headteacher",
+    "text": "Metne göre çocuklar hangi oyunları oynayabilir?",
+    "options": [
+      "Football and chess",
+      "Basketball and chess",
+      "Basketball and football",
+      "Football and the guitar"
+    ],
+    "answer": 1,
+    "explanation": "Duyuruda 'Children can play basketball and chess.' yazıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.4.R3-11",
+    "passage": "Family Day at School\n\nCome to our school on Saturday! Bring your parents, grandparents and cousins. Children can play basketball and chess. Mums and dads can cook with the children. Grandparents can read a book to the kids in the library. Let's eat together at one o'clock! Don't forget your water.\nMr. Blue, Headteacher",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Everyone eats together at two o'clock.",
+      "Family Day is on Sunday.",
+      "Grandparents can read a book in the library.",
+      "Children can't play chess."
+    ],
+    "answer": 2,
+    "explanation": "Duyuruda 'Grandparents can read a book to the kids in the library.' yazıyor. Yemek saat birde, gün cumartesi ve çocuklar satranç oynayabilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.4.R3-12",
+    "passage": "Family Day at School\n\nCome to our school on Saturday! Bring your parents, grandparents and cousins. Children can play basketball and chess. Mums and dads can cook with the children. Grandparents can read a book to the kids in the library. Let's eat together at one o'clock! Don't forget your water.\nMr. Blue, Headteacher",
+    "text": "Duyuruya göre yanına almayı unutmaman gereken şey hangisidir?",
+    "options": [
+      "Water",
+      "A book",
+      "A guitar",
+      "A basketball"
+    ],
+    "answer": 0,
+    "explanation": "Duyuruda 'Don't forget your water.' yazıyor.",
+    "difficulty": 1
+  }
+]

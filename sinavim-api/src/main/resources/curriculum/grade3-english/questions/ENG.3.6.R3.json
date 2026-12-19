@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG.3.6.R3-01",
+    "passage": "Sunny Café Menu\n\nBreakfast\nToast with butter and cheese\nPancakes with fruit\nEggs and olives\n\nLunch\nVegetable soup\nPasta with cheese\nRice and salad\n\nDrinks\nMilk, tea, fruit juice, water\n\nWe are open from eight o'clock to three o'clock.\nWe've got takeaway, too!",
+    "text": "Bu metin nedir?",
+    "options": [
+      "a birthday card",
+      "a café menu",
+      "a school poster",
+      "a farm diary"
+    ],
+    "answer": 1,
+    "explanation": "Metinde kahvaltı, öğle yemeği ve içecekler listeleniyor. Bu bir kafe menüsüdür.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.R3-02",
+    "passage": "Sunny Café Menu\n\nBreakfast\nToast with butter and cheese\nPancakes with fruit\nEggs and olives\n\nLunch\nVegetable soup\nPasta with cheese\nRice and salad\n\nDrinks\nMilk, tea, fruit juice, water\n\nWe are open from eight o'clock to three o'clock.\nWe've got takeaway, too!",
+    "text": "Menüye göre kahvaltıda hangisi yoktur?",
+    "options": [
+      "Pasta with cheese",
+      "Pancakes with fruit",
+      "Toast with butter",
+      "Eggs and olives"
+    ],
+    "answer": 0,
+    "explanation": "'Pasta with cheese' kahvaltı bölümünde değil, öğle yemeği (Lunch) bölümünde yazıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.R3-03",
+    "passage": "Sunny Café Menu\n\nBreakfast\nToast with butter and cheese\nPancakes with fruit\nEggs and olives\n\nLunch\nVegetable soup\nPasta with cheese\nRice and salad\n\nDrinks\nMilk, tea, fruit juice, water\n\nWe are open from eight o'clock to three o'clock.\nWe've got takeaway, too!",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "The café opens at nine o'clock.",
+      "There is no tea.",
+      "Soup is on the breakfast menu.",
+      "You can get takeaway food."
+    ],
+    "answer": 3,
+    "explanation": "Menünün sonunda 'We've got takeaway, too!' yazıyor. Paket yemek de alabilirsin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.R3-04",
+    "passage": "At the Restaurant\n\nWaiter: Good evening! Here's the menu.\nDad: Thank you. I want some soup and rice, please.\nAyşe: Can I have some pasta, please?\nWaiter: Yes, you can. And to drink?\nAyşe: I'll take some fruit juice, please.\nDad: Water for me, please.\nWaiter: Here you are. Enjoy your meal!\nAyşe: Mmm! Dad, I am full.\nDad: Can I have the bill, please?",
+    "text": "Konuşma nerede geçiyor?",
+    "options": [
+      "on a farm",
+      "at school",
+      "in a restaurant",
+      "in a garden"
+    ],
+    "answer": 2,
+    "explanation": "Başlık 'At the Restaurant' ve konuşmada bir garson var. Konuşma restoranda geçiyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.R3-05",
+    "passage": "At the Restaurant\n\nWaiter: Good evening! Here's the menu.\nDad: Thank you. I want some soup and rice, please.\nAyşe: Can I have some pasta, please?\nWaiter: Yes, you can. And to drink?\nAyşe: I'll take some fruit juice, please.\nDad: Water for me, please.\nWaiter: Here you are. Enjoy your meal!\nAyşe: Mmm! Dad, I am full.\nDad: Can I have the bill, please?",
+    "text": "Ayşe ne içiyor?",
+    "options": [
+      "fruit juice",
+      "water",
+      "milk",
+      "tea"
+    ],
+    "answer": 0,
+    "explanation": "Ayşe 'I'll take some fruit juice, please.' diyor. Meyve suyu içiyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.R3-06",
+    "passage": "At the Restaurant\n\nWaiter: Good evening! Here's the menu.\nDad: Thank you. I want some soup and rice, please.\nAyşe: Can I have some pasta, please?\nWaiter: Yes, you can. And to drink?\nAyşe: I'll take some fruit juice, please.\nDad: Water for me, please.\nWaiter: Here you are. Enjoy your meal!\nAyşe: Mmm! Dad, I am full.\nDad: Can I have the bill, please?",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Ayşe drinks water.",
+      "Ayşe wants some soup.",
+      "Dad wants soup and rice.",
+      "Dad orders fruit juice."
+    ],
+    "answer": 2,
+    "explanation": "Baba 'I want some soup and rice, please.' diyor. Ayşe makarna ve meyve suyu, baba su istiyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.R3-07",
+    "passage": "Breakfast at My House\n\nDear Emma,\nCome to my house for breakfast on Sunday at ten o'clock! We've got some pancakes and toast. We've got some cheese, olives, eggs and butter, too. There's milk and tea. Have you got any fruit? Please bring some fruit. See you on Sunday!\nZeynep",
+    "text": "Zeynep, Emma'yı ne için davet ediyor?",
+    "options": [
+      "lunch",
+      "dinner",
+      "a birthday party",
+      "breakfast"
+    ],
+    "answer": 3,
+    "explanation": "Zeynep 'Come to my house for breakfast' diyor. Emma'yı kahvaltıya çağırıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.R3-08",
+    "passage": "Breakfast at My House\n\nDear Emma,\nCome to my house for breakfast on Sunday at ten o'clock! We've got some pancakes and toast. We've got some cheese, olives, eggs and butter, too. There's milk and tea. Have you got any fruit? Please bring some fruit. See you on Sunday!\nZeynep",
+    "text": "Zeynep, Emma'dan ne getirmesini istiyor?",
+    "options": [
+      "some milk",
+      "some fruit",
+      "some cheese",
+      "some eggs"
+    ],
+    "answer": 1,
+    "explanation": "Zeynep 'Please bring some fruit.' diyor. Emma'dan meyve getirmesini istiyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.R3-09",
+    "passage": "Breakfast at My House\n\nDear Emma,\nCome to my house for breakfast on Sunday at ten o'clock! We've got some pancakes and toast. We've got some cheese, olives, eggs and butter, too. There's milk and tea. Have you got any fruit? Please bring some fruit. See you on Sunday!\nZeynep",
+    "text": "Metne göre Zeynep'in evindeki kahvaltıda hangisi yoktur?",
+    "options": [
+      "olives",
+      "cheese",
+      "toast",
+      "pasta"
+    ],
+    "answer": 3,
+    "explanation": "Kahvaltıda pankek, kızarmış ekmek, peynir, zeytin, yumurta, tereyağı, süt ve çay var. Makarnadan söz edilmiyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.6.R3-10",
+    "passage": "Our Favourite Food\n\nHi, I'm Mert. My sister Deniz and I love food! For breakfast, I eat toast and cheese, but Deniz eats pancakes. For lunch, we have sandwiches at school. I drink milk and Deniz drinks juice. On Saturdays, we eat at a restaurant with our parents. I order pasta and Deniz orders soup and salad. Our dad always says, \"Enjoy your meal!\"",
+    "text": "Kahvaltıda pankek kim yiyor?",
+    "options": [
+      "Deniz",
+      "Mert",
+      "Mert's dad",
+      "The waiter"
+    ],
+    "answer": 0,
+    "explanation": "Metinde 'Deniz eats pancakes.' yazıyor. Pankeki Deniz yiyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.R3-11",
+    "passage": "Our Favourite Food\n\nHi, I'm Mert. My sister Deniz and I love food! For breakfast, I eat toast and cheese, but Deniz eats pancakes. For lunch, we have sandwiches at school. I drink milk and Deniz drinks juice. On Saturdays, we eat at a restaurant with our parents. I order pasta and Deniz orders soup and salad. Our dad always says, \"Enjoy your meal!\"",
+    "text": "Mert ve Deniz öğle yemeğinde aynı yiyeceği yiyor. Bu hangisidir?",
+    "options": [
+      "pasta",
+      "sandwiches",
+      "pancakes",
+      "soup"
+    ],
+    "answer": 1,
+    "explanation": "Metinde 'For lunch, we have sandwiches at school.' yazıyor. İkisi de sandviç yiyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.6.R3-12",
+    "passage": "Our Favourite Food\n\nHi, I'm Mert. My sister Deniz and I love food! For breakfast, I eat toast and cheese, but Deniz eats pancakes. For lunch, we have sandwiches at school. I drink milk and Deniz drinks juice. On Saturdays, we eat at a restaurant with our parents. I order pasta and Deniz orders soup and salad. Our dad always says, \"Enjoy your meal!\"",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Deniz orders pasta.",
+      "They have lunch at a restaurant.",
+      "Mert drinks milk.",
+      "Mert eats pancakes."
+    ],
+    "answer": 2,
+    "explanation": "Metinde 'I drink milk' yazıyor. Süt içen Mert'tir.",
+    "difficulty": 3
+  }
+]
