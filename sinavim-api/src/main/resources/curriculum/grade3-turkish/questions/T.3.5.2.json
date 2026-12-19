@@ -1,0 +1,160 @@
+[
+  {
+    "id": "T.3.5.2-01",
+    "text": "Aşağıdaki cümlelerin hangisinde benzetme yapılmıştır?",
+    "options": [
+      "Kardeşim bahçeden kırmızı elmalar topladı.",
+      "Kardeşimin yanakları elma gibi kırmızıydı.",
+      "Elmaları kasaya dikkatle yerleştirdik.",
+      "Bu elmalar dünkülerden daha tatlı."
+    ],
+    "answer": 1,
+    "explanation": "Yanakların kırmızılığı \"gibi\" sözcüğüyle elmaya benzetilmiştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.2-02",
+    "text": "“Ece'nin sesi bülbül gibi güzeldir.” cümlesinde ne neye benzetilmiştir?",
+    "options": [
+      "Bülbül Ece'nin sesine",
+      "Ece şarkı söyleyen birine",
+      "Bülbül güzel bir şarkıya",
+      "Ece'nin sesi bülbüle"
+    ],
+    "answer": 3,
+    "explanation": "Cümlede Ece'nin sesi, güzelliği yönünden \"gibi\" sözcüğüyle bülbüle benzetilmiştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.2-03",
+    "text": "“Koşucu, rüzgâr kadar hızlıydı.” cümlesinde koşucu rüzgâra hangi yönüyle benzetilmiştir?",
+    "options": [
+      "Hızı",
+      "Gücü",
+      "Soğukluğu",
+      "Sesi"
+    ],
+    "answer": 0,
+    "explanation": "Cümlede \"rüzgâr kadar hızlı\" denerek koşucunun hızı rüzgârın hızına benzetilmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.2-04",
+    "text": "Aşağıdaki cümlelerin hangisinde “gibi” sözcüğü benzetme yapmak için kullanılmamıştır?",
+    "options": [
+      "Dansçı sahnede bir kelebek gibi hafif ve zarifti.",
+      "Yeni yağan kar pamuk gibi yumuşaktı.",
+      "Ödevimi öğretmenimin söylediği gibi yaptım.",
+      "Gözleri yıldızlar gibi parlıyordu."
+    ],
+    "answer": 2,
+    "explanation": "Bu cümlede \"gibi\" bir şeyi başka bir şeye benzetmiyor, ödevin nasıl yapıldığını anlatıyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.5.2-05",
+    "text": "“Resimdeki deniz, ___ gibi masmaviydi.” cümlesinde boş bırakılan yere hangi sözcük gelirse doğru bir benzetme olur?",
+    "options": [
+      "gökyüzü",
+      "kömür",
+      "kar",
+      "çimenler"
+    ],
+    "answer": 0,
+    "explanation": "Gökyüzü mavi olduğu için mavi deniz gökyüzüne benzetilebilir. Kömür siyah, kar beyaz, çimen yeşildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.2-06",
+    "text": "“Kar topu oynadıktan sonra Elif'in elleri buz gibiydi.” cümlesinde anlatılmak istenen nedir?",
+    "options": [
+      "Elif'in elleri çok kirliydi.",
+      "Elif'in elleri çok güçlüydü.",
+      "Elif'in elleri çok soğuktu.",
+      "Elif'in elleri çok küçüktü."
+    ],
+    "answer": 2,
+    "explanation": "Buz çok soğuktur. Eller buza benzetilerek ne kadar soğuk oldukları anlatılmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.2-07",
+    "text": "“Mert, satranç turnuvasında hamlesini yapmadan önce uzun süre düşündü.” cümlesindeki “hamle” sözcüğünün anlamı nedir?",
+    "options": [
+      "Turnuvada verilen ödül",
+      "Oyunun süresini gösteren saat",
+      "Oyuncunun oturduğu yer",
+      "Oyunda bir taşı oynatma"
+    ],
+    "answer": 3,
+    "explanation": "Satrançta oyuncu sırası gelince bir taşı oynatır. Mert de bunu yapmadan önce düşünmüştür.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.2-08",
+    "text": "“Halk oyunları ekibi, gösteriden önce haftalarca prova yaptı.” cümlesindeki “prova” sözcüğünün anlamı nedir?",
+    "options": [
+      "Gösterinin sonundaki alkış",
+      "Gösteriden önce yapılan deneme",
+      "Gösteriyi izlemeye gelen seyirciler",
+      "Gösteride giyilen kıyafet"
+    ],
+    "answer": 1,
+    "explanation": "Ekip, gösteriden önce haftalarca çalışmıştır. Prova, gösteriden önce yapılan deneme çalışmasıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.2-09",
+    "text": "“Yusuf'un çizdiği kedi resmi o kadar gerçekçiydi ki herkes onu fotoğraf sandı.” cümlesindeki “gerçekçi” sözcüğünün anlamı nedir?",
+    "options": [
+      "Çok renkli ve parlak",
+      "Çok hızlı yapılmış",
+      "Büyük boyutlu olan",
+      "Gerçeğe çok benzeyen"
+    ],
+    "answer": 3,
+    "explanation": "Herkes resmi fotoğraf sandığına göre resim gerçeğe çok benziyordu.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.2-10",
+    "passage": "Buz Pisti\n\nZeynep cumartesi sabahları buz pistine gidiyor. Patenlerini ayağına giyince bambaşka biri oluyor. Pistte bir kuğu gibi süzülüyor, dönüşlerini bir topaç kadar hızlı yapıyor. Antrenörü ona her hafta yeni bir hareket öğretiyor. Zeynep ilk zamanlar çok düşüyordu ama hiç pes etmedi. Şimdi gelecek ayki gösteride buza çıkmak için sabırsızlanıyor.",
+    "text": "Metinde Zeynep'in pistte süzülmesi neye benzetilmiştir?",
+    "options": [
+      "Topaca",
+      "Kuğuya",
+      "Kelebeğe",
+      "Rüzgâra"
+    ],
+    "answer": 1,
+    "explanation": "Metinde \"Pistte bir kuğu gibi süzülüyor\" denmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.2-11",
+    "passage": "Buz Pisti\n\nZeynep cumartesi sabahları buz pistine gidiyor. Patenlerini ayağına giyince bambaşka biri oluyor. Pistte bir kuğu gibi süzülüyor, dönüşlerini bir topaç kadar hızlı yapıyor. Antrenörü ona her hafta yeni bir hareket öğretiyor. Zeynep ilk zamanlar çok düşüyordu ama hiç pes etmedi. Şimdi gelecek ayki gösteride buza çıkmak için sabırsızlanıyor.",
+    "text": "Metinde Zeynep'in dönüşleri topaca hangi yönüyle benzetilmiştir?",
+    "options": [
+      "Hızı",
+      "Rengi",
+      "Büyüklüğü",
+      "Sesi"
+    ],
+    "answer": 0,
+    "explanation": "Metinde \"dönüşlerini bir topaç kadar hızlı yapıyor\" denmiştir. Benzetme hız yönündendir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.5.2-12",
+    "text": "Aşağıdaki cümlelerin hangisinde “kadar” sözcüğüyle benzetme yapılmıştır?",
+    "options": [
+      "Akşama kadar bahçede birlikte resim yaptık.",
+      "Okula kadar birlikte yürüdük.",
+      "Ela'nın saçları ipek kadar yumuşaktı.",
+      "Gösteri saat üçe kadar sürdü."
+    ],
+    "answer": 2,
+    "explanation": "Ela'nın saçları yumuşaklık yönünden ipeğe benzetilmiştir. Diğer cümlelerde \"kadar\" bir zamanı ya da yeri gösterir.",
+    "difficulty": 3
+  }
+]

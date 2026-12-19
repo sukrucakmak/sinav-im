@@ -77,13 +77,14 @@ class ExamFlowIntegrationTest {
     @Test
     void coursesListAndScienceExam() throws Exception {
         JsonNode courses = call(get("/api/curriculum/courses"), null, null, status().isOk());
-        JsonNode math3 = null, science3 = null, life3 = null, english3 = null;
+        JsonNode math3 = null, science3 = null, life3 = null, turkish3 = null, english3 = null;
         for (JsonNode c : courses) {
             if (c.get("grade").asInt() != 3) continue;
             switch (c.get("subject").asString()) {
                 case "MATEMATIK" -> math3 = c;
                 case "FEN_BILIMLERI" -> science3 = c;
                 case "HAYAT_BILGISI" -> life3 = c;
+                case "TURKCE" -> turkish3 = c;
                 case "INGILIZCE" -> english3 = c;
                 default -> { }
             }
@@ -105,6 +106,20 @@ class ExamFlowIntegrationTest {
         for (JsonNode th : life.get("themes")) {
             for (JsonNode t : th.get("topics")) {
                 assertThat(t.get("code").asString()).startsWith("HB.3.");
+                assertThat(t.get("questionCount").asLong()).as(t.get("code").asString()).isEqualTo(12);
+            }
+        }
+        assertThat(turkish3).isNotNull();
+        assertThat(turkish3.get("subjectTitle").asString()).isEqualTo("Türkçe");
+        assertThat(turkish3.get("topicCount").asLong()).isEqualTo(24);
+        assertThat(turkish3.get("questionCount").asLong()).isEqualTo(288);
+        assertThat(turkish3.get("available").asBoolean()).isTrue();
+        JsonNode turkish = call(get("/api/curriculum?grade=3&subject=TURKCE"), null, null, status().isOk());
+        assertThat(turkish.get("themes").size()).isEqualTo(8);
+        for (JsonNode th : turkish.get("themes")) {
+            assertThat(th.get("topics").size()).isEqualTo(3);
+            for (JsonNode t : th.get("topics")) {
+                assertThat(t.get("code").asString()).startsWith("T.3.");
                 assertThat(t.get("questionCount").asLong()).as(t.get("code").asString()).isEqualTo(12);
             }
         }

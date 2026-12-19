@@ -52,6 +52,7 @@
           <span class="text-indigo-600 font-extrabold text-lg">Soru {{ question.position }} / {{ exam.questionCount }}</span>
           <TopicLabel :code="question.topicCode" :title="question.topicTitle" />
         </div>
+        <ReadingPassage v-if="question.passage" :text="question.passage" class="mb-4" />
         <QuestionText :text="question.text" class="text-lg sm:text-xl font-semibold leading-relaxed" />
         <!-- eslint-disable-next-line vue/no-v-html -->
         <div v-if="question.svg" class="q-svg my-5 max-w-md mx-auto" v-html="question.svg" />

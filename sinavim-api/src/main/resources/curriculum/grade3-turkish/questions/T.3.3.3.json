@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.3.3-01",
+    "text": "Hangi cümlede büyük harf doğru kullanılmıştır?",
+    "options": [
+      "Yazın van gölü'nde yüzdük.",
+      "Yazın Van gölü'nde yüzdük.",
+      "Yazın van Gölü'nde yüzdük.",
+      "Yazın Van Gölü'nde yüzdük."
+    ],
+    "answer": 3,
+    "explanation": "Göl, dağ ve nehir adlarında her sözcük büyük harfle başlar: Van Gölü.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.3-02",
+    "text": "Aşağıdakilerden hangisi doğru yazılmıştır?",
+    "options": [
+      "Ağrı dağı",
+      "Ağrı Dağı",
+      "ağrı Dağı",
+      "ağrı dağı"
+    ],
+    "answer": 1,
+    "explanation": "Dağ adları özel addır ve her sözcüğü büyük harfle başlar: Ağrı Dağı.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.3-03",
+    "text": "Hangi cümlede “dünya” sözcüğü büyük harfle başlamalıdır?",
+    "options": [
+      "Masalların dünyası çok renklidir.",
+      "Kardeşim doğunca dünyalar benim oldu.",
+      "Ay, dünyanın çevresinde döner.",
+      "Bu çocuğun hayal dünyası çok geniştir."
+    ],
+    "answer": 2,
+    "explanation": "\"Dünya\" sözcüğü gök cismi anlamında kullanıldığında büyük harfle başlar: Ay, Dünya'nın çevresinde döner.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.3-04",
+    "text": "Hangi cümlede yazım yanlışı vardır?",
+    "options": [
+      "Dünya, güneşin çevresinde döner.",
+      "Güneş çok büyük bir yıldızdır.",
+      "Ay, Dünya'nın çevresinde döner.",
+      "Güneş, Dünya'dan çok uzaktadır."
+    ],
+    "answer": 0,
+    "explanation": "Gök cismi anlamındaki \"Güneş\" büyük harfle başlar ve ona gelen ek kesmeyle ayrılır: Dünya, Güneş'in çevresinde döner. Diğer cümlelerde \"Güneş\", \"Dünya\" ve \"Ay\" doğru yazılmıştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.3.3-05",
+    "text": "Hangi cümlede büyük harf yanlış kullanılmıştır?",
+    "options": [
+      "Tuz Gölü'nün suyu çok tuzludur.",
+      "Erciyes Dağı'nın tepesi karla kaplıydı.",
+      "Ülkemizin en uzun akarsuyu kızılırmak'tır.",
+      "Yazın Ege Denizi'nde yüzdük."
+    ],
+    "answer": 2,
+    "explanation": "Akarsu adları özel addır ve büyük harfle başlar: Kızılırmak'tır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.3-06",
+    "text": "Hangi cümlede virgül doğru kullanılmıştır?",
+    "options": [
+      "Bahçede elma, armut, erik ağaçları var.",
+      "Bahçede elma armut, erik, ağaçları var.",
+      "Bahçede, elma armut erik ağaçları var.",
+      "Bahçede elma armut erik, ağaçları var."
+    ],
+    "answer": 0,
+    "explanation": "Sıralanan sözcüklerin arasına virgül konur: elma, armut, erik.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.3-07",
+    "text": "“Ormanda tilki ( ) tavşan ( ) sincap ve geyik gördük ( )” cümlesinde ayraçla gösterilen yerlere sırasıyla hangi işaretler gelmelidir?",
+    "options": [
+      "nokta, virgül, nokta",
+      "virgül, virgül, nokta",
+      "virgül, virgül, soru işareti",
+      "virgül, nokta, nokta"
+    ],
+    "answer": 1,
+    "explanation": "Sıralanan sözcüklerin arasına virgül, tamamlanmış bir cümlenin sonuna nokta konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.3-08",
+    "text": "Hangi cümlenin sonuna soru işareti konmalıdır?",
+    "options": [
+      "Kuşlar kışın sıcak ülkelere göç eder",
+      "Bana kuşların nereye gittiğini anlattı",
+      "Leylekler sonbaharda göç eder",
+      "Kuşlar kışın nereye göç eder"
+    ],
+    "answer": 3,
+    "explanation": "Soru soran cümlelerin sonuna soru işareti konur. \"Kuşlar kışın nereye göç eder?\" bir sorudur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.3-09",
+    "text": "Hangi cümlenin sonuna nokta konmalıdır?",
+    "options": [
+      "Deprem olunca hemen ne yapmalıyız",
+      "Deprem çantamızda su ve fener var",
+      "El feneri çantanın hangi gözünde",
+      "Deprem çantasını kim hazırladı"
+    ],
+    "answer": 1,
+    "explanation": "Bilgi veren, tamamlanmış cümlelerin sonuna nokta konur. Diğer cümleler soru olduğu için soru işaretiyle biter.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.3-10",
+    "text": "“Karadeniz kıyısındaki rize'de çay yetişir.” cümlesindeki yanlış nasıl düzeltilmelidir?",
+    "options": [
+      "“Karadeniz” yerine “karadeniz” yazılmalıdır.",
+      "“çay” yerine “Çay” yazılmalıdır.",
+      "“rize'de” yerine “Rize'de” yazılmalıdır.",
+      "“kıyısındaki” yerine “Kıyısındaki” yazılmalıdır."
+    ],
+    "answer": 2,
+    "explanation": "Şehir adları özel addır ve büyük harfle başlar: Rize'de.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.3-11",
+    "text": "Hangi cümlede hem büyük harf hem de noktalama doğru kullanılmıştır?",
+    "options": [
+      "Fırat, Dicle ve Kızılırmak birer akarsudur.",
+      "Fırat, Dicle, ve Kızılırmak birer akarsudur.",
+      "fırat, Dicle ve Kızılırmak birer akarsudur.",
+      "Fırat, Dicle ve Kızılırmak birer akarsudur"
+    ],
+    "answer": 0,
+    "explanation": "Cümle büyük harfle başlar, sıralanan adlar arasına virgül konur ama \"ve\" sözcüğünden önce virgül konmaz, cümle noktayla biter.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.3.3-12",
+    "text": "Hangi cümlede “ay” sözcüğü büyük harfle başlamalıdır?",
+    "options": [
+      "Okulumuz gelecek ay iki haftalık tatile girecek.",
+      "Kardeşim bu hafta dokuz aylık oldu.",
+      "Mart, bahar mevsiminin ilk ayıdır.",
+      "Uzay aracı ayın yüzeyine indi."
+    ],
+    "answer": 3,
+    "explanation": "\"Ay\" sözcüğü gök cismi anlamında kullanıldığında büyük harfle başlar ve ona gelen ek kesmeyle ayrılır: Ay'ın yüzeyine. Diğer cümlelerde zaman bildirdiği için küçük harfle yazılır.",
+    "difficulty": 3
+  }
+]

@@ -69,7 +69,7 @@ function checkTopic(dir, code, title) {
     if (q.id !== id) errs.push(`id ${q.id} != ${id}`)
     if (!q.text || q.text.length < 10) errs.push(`${id} text`)
     // aynı soru kökü farklı görsel ya da seçeneklerle kullanılabilir (ör. saat soruları)
-    const key = JSON.stringify([q.text, q.svg || '', q.options])
+    const key = JSON.stringify([q.passage || '', q.text, q.svg || '', q.options])
     if (texts.has(key)) errs.push(`${id} tekrar eden soru (metin, görsel ve seçenekler aynı)`)
     texts.add(key)
     const opts = Array.isArray(q.options) ? q.options.map(String) : []
@@ -82,6 +82,15 @@ function checkTopic(dir, code, title) {
     else pos[q.answer]++
     if (![1, 2, 3].includes(q.difficulty)) errs.push(`${id} difficulty`)
     if (!q.explanation) errs.push(`${id} explanation yok`)
+    // okuma metni (isteğe bağlı): 9 yaşa uygun kısa metin, 40–140 sözcük
+    if (q.passage !== undefined) {
+      if (typeof q.passage !== 'string' || !q.passage.trim()) errs.push(`${id} passage boş`)
+      else {
+        const words = q.passage.trim().split(/\s+/).length
+        if (words < 40 || words > 140) errs.push(`${id} okuma metni ${words} sözcük (40–140 olmalı)`)
+        if (/[<>]/.test(q.passage)) errs.push(`${id} okuma metninde < ya da > olmamalı`)
+      }
+    }
     let svgText = ''
     if (q.svg !== undefined) {
       if (typeof q.svg !== 'string' || !q.svg.trim().startsWith('<svg')) errs.push(`${id} svg <svg ile başlamalı`)
@@ -96,6 +105,7 @@ function checkTopic(dir, code, title) {
     }
     errs.push(...operationErrors(id, q.text || ''))
     errs.push(...numberErrors(`${id} metin`, q.text || ''))
+    errs.push(...numberErrors(`${id} okuma metni`, q.passage || ''))
     opts.forEach((o, j) => errs.push(...numberErrors(`${id} seçenek ${j + 1}`, o)))
     errs.push(...numberErrors(`${id} çözüm`, q.explanation || ''))
     errs.push(...numberErrors(`${id} görsel yazısı`, svgText))

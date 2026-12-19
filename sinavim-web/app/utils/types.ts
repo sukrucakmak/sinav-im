@@ -51,6 +51,7 @@ export interface QuestionView {
   position: number
   topicCode: string
   topicTitle: string
+  passage: string | null
   text: string
   svg: string | null
   options: string[]

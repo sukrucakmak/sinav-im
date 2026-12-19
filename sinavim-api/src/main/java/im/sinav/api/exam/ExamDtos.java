@@ -36,6 +36,7 @@ public final class ExamDtos {
             int position,
             String topicCode,
             String topicTitle,
+            String passage,
             String text,
             String svg,
             List<String> options,

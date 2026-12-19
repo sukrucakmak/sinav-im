@@ -95,7 +95,8 @@ public class ExamService {
 
     /**
      * Konulara dengeli dağılım: her konunun soruları karıştırılır, konular sırayla
-     * dolaşılarak (round-robin) soru alınır. Sonuç sırası da karıştırılır.
+     * dolaşılarak (round-robin) soru alınır. Sonuç sırası da karıştırılır; aynı okuma
+     * metnine bağlı sorular arka arkaya gelir.
      */
     static List<Question> pickQuestions(List<Question> pool, int count) {
         Map<Long, List<Question>> byTopic = new LinkedHashMap<>();
@@ -120,7 +121,17 @@ public class ExamService {
             }
         }
         Collections.shuffle(result, ThreadLocalRandom.current());
-        return result;
+        return groupByPassage(result);
+    }
+
+    /** Aynı okuma metnini paylaşan soruları ilkinin yerinde, sırası korunarak bir araya toplar. */
+    static List<Question> groupByPassage(List<Question> questions) {
+        Map<Object, List<Question>> groups = new LinkedHashMap<>();
+        for (Question q : questions) {
+            Object key = q.getPassage() != null ? q.getPassage() : q;
+            groups.computeIfAbsent(key, k -> new ArrayList<>()).add(q);
+        }
+        return groups.values().stream().flatMap(List::stream).toList();
     }
 
     @Transactional
@@ -226,7 +237,7 @@ public class ExamService {
                 .map(eq -> {
                     Question q = eq.getQuestion();
                     return new QuestionView(eq.getPosition(), q.getTopic().getCode(), q.getTopic().getTitle(),
-                            q.getText(), q.getSvg(), List.of(q.getOptions()), eq.getSelectedIndex(),
+                            q.getPassage(), q.getText(), q.getSvg(), List.of(q.getOptions()), eq.getSelectedIndex(),
                             eq.getTimeSpentMs(), finished ? q.getAnswer() : null,
                             finished ? q.getExplanation() : null);
                 })

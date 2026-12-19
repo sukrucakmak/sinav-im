@@ -31,6 +31,10 @@ public class Question {
     @Column(columnDefinition = "text")
     private String svg;
 
+    /** Okuma metni (isteğe bağlı); aynı metne bağlı sorularda tekrarlanır. */
+    @Column(columnDefinition = "text")
+    private String passage;
+
     @Column(nullable = false, columnDefinition = "text[]")
     private String[] options;
 
@@ -75,6 +79,14 @@ public class Question {
 
     public void setText(String text) {
         this.text = text;
+    }
+
+    public String getPassage() {
+        return passage;
+    }
+
+    public void setPassage(String passage) {
+        this.passage = passage;
     }
 
     public String getSvg() {

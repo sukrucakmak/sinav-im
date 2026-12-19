@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.8.3-01",
+    "text": "Aşağıdaki pekiştirmeli sözcüklerden hangisinin yazımı doğrudur?",
+    "options": [
+      "bem beyaz",
+      "bem-beyaz",
+      "bembeyaz",
+      "benbeyaz"
+    ],
+    "answer": 2,
+    "explanation": "Pekiştirmeli sözcükler bitişik yazılır: bembeyaz.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.3-02",
+    "text": "Hangi cümlede pekiştirmeli bir sözcüğün yazımı yanlıştır?",
+    "options": [
+      "Gökyüzü bugün masmavi görünüyordu.",
+      "Elif'in yanakları kıpkırmızı oldu.",
+      "Sınıfımızın kitaplığı dopdolu.",
+      "Bahçedeki çimenler yem yeşil olmuştu."
+    ],
+    "answer": 3,
+    "explanation": "Pekiştirmeli sözcükler bitişik yazılır. Doğrusu \"yemyeşil\" biçimindedir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.3-03",
+    "text": "\"Yağmurdan sonra sokaklar ____ oldu.\" cümlesindeki boşluğa hangisi yazılmalıdır?",
+    "options": [
+      "ter temiz",
+      "tertemiz",
+      "temtemiz",
+      "ter-temiz"
+    ],
+    "answer": 1,
+    "explanation": "\"Temiz\" sözcüğünün pekiştirmelisi \"tertemiz\" biçimindedir ve bitişik yazılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.3-04",
+    "text": "Aşağıdakilerden hangisi pekiştirmeli bir sözcüktür?",
+    "options": [
+      "sapsarı",
+      "sarımsı",
+      "sarılık",
+      "sararmak"
+    ],
+    "answer": 0,
+    "explanation": "\"Sapsarı\", \"sarı\" sözcüğünün anlamını güçlendirir; yani çok sarı demektir. Diğerleri pekiştirme değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.3-05",
+    "text": "Hangi cümlede pekiştirmeli sözcük doğru yazılmıştır?",
+    "options": [
+      "Bu yol up uzun bir yoldu.",
+      "Gece her yer kap karanlıktı.",
+      "Defne'nin çantası dop dolu.",
+      "Kedimizin tüyleri simsiyah."
+    ],
+    "answer": 3,
+    "explanation": "Pekiştirmeli sözcükler bitişik yazılır. \"Simsiyah\" doğru; diğerleri \"upuzun\", \"kapkaranlık\", \"dopdolu\" biçiminde yazılmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.3-06",
+    "text": "Aşağıdaki cümlelerden hangisinin sonuna nokta konmalıdır?",
+    "options": [
+      "Bu güzel resmi sınıfta sen mi yaptın",
+      "Her çocuğun oyun oynama hakkı vardır",
+      "Okula yarın sabah kaçta gideceksin",
+      "Ne kadar güzel ve güneşli bir gün"
+    ],
+    "answer": 1,
+    "explanation": "Bir bilgiyi bildiren tamamlanmış cümlelerin sonuna nokta konur. Diğerlerinin sonuna soru işareti ya da ünlem gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.3-07",
+    "text": "Aşağıdaki cümlelerden hangisinin sonuna soru işareti konmalıdır?",
+    "options": [
+      "Sınıfta herkes sırayla konuştu",
+      "Kardeşimin odasına izinsiz girmem",
+      "Fikrini söylemek ister misin",
+      "Eyvah, otobüsü kaçırdık"
+    ],
+    "answer": 2,
+    "explanation": "Soru soran cümlelerin sonuna soru işareti konur. \"ister misin\" diye soru soran cümle budur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.3-08",
+    "text": "\"Eyvah, defterimi evde unuttum___\" cümlesinin sonuna hangi noktalama işareti gelmelidir?",
+    "options": [
+      "!",
+      "?",
+      ",",
+      ":"
+    ],
+    "answer": 0,
+    "explanation": "Korku, şaşkınlık gibi duyguları anlatan cümlelerin sonuna ünlem işareti konur. \"Eyvah\" sözcüğü şaşkınlık ve telaş bildirir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.3-09",
+    "text": "Hangi cümlede virgül yanlış kullanılmıştır?",
+    "options": [
+      "Kardeşimin, odasına izinsiz girmem.",
+      "Çocukların sağlık, eğitim ve oyun hakkı vardır.",
+      "Nehir, sırayla konuşalım mı?",
+      "Kitaplar, defterler ve kalemler masadaydı."
+    ],
+    "answer": 0,
+    "explanation": "\"Kardeşimin odası\" birlikte söylenen bir sözdür; araya virgül konmaz. Diğer cümlelerde virgül, sıralanan sözcükleri ve seslenmeyi ayırıyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.3-10",
+    "text": "Hangi cümlede yazım ya da noktalama yanlışı vardır?",
+    "options": [
+      "Ömer kıpkırmızı uçurtmasını uçurdu.",
+      "Annem bana sapsarı bir kazak ördü.",
+      "Oyuncak kutun dopdolu mu.",
+      "Kardeşimin yüzü bembeyaz olmuştu."
+    ],
+    "answer": 2,
+    "explanation": "\"Oyuncak kutun dopdolu mu\" bir soru cümlesidir; sonuna nokta değil, soru işareti konmalıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.3-11",
+    "text": "\"Bu hafta sınıf başkanı kim olacak___\" cümlesinin sonuna hangi noktalama işareti gelmelidir?",
+    "options": [
+      ".",
+      "!",
+      ",",
+      "?"
+    ],
+    "answer": 3,
+    "explanation": "Cümlede \"kim\" sözcüğüyle soru sorulmaktadır. Soru cümlelerinin sonuna soru işareti konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.3-12",
+    "text": "Aşağıdaki sözcüklerden hangisi yanlış yazılmıştır?",
+    "options": [
+      "apaçık",
+      "çar çabuk",
+      "paramparça",
+      "büsbütün"
+    ],
+    "answer": 1,
+    "explanation": "Pekiştirmeli sözcükler bitişik yazılır. Doğrusu \"çarçabuk\" biçimindedir.",
+    "difficulty": 3
+  }
+]

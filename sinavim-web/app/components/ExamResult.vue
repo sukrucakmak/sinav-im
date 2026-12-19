@@ -94,6 +94,7 @@
             <UIcon name="i-lucide-hourglass" class="align-middle" /> {{ formatDuration(q.timeSpentMs) }}
           </span>
         </div>
+        <ReadingPassage v-if="q.passage" :text="q.passage" size="md" class="mb-3" />
         <QuestionText :text="q.text" size="md" class="font-semibold" />
         <!-- eslint-disable-next-line vue/no-v-html -->
         <div v-if="q.svg" class="q-svg my-4 max-w-sm mx-auto" v-html="q.svg" />

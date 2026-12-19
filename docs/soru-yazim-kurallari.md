@@ -19,6 +19,7 @@ Betik hata verirse çıkış kodu 1 olur. "uyarı" satırları işi durdurmaz am
 ```json
 {
   "id": "MAT.4.1.6-01",
+  "passage": "Okuma metni",
   "text": "Soru metni",
   "svg": "<svg ...>...</svg>",
   "options": ["...", "...", "...", "..."],
@@ -30,6 +31,9 @@ Betik hata verirse çıkış kodu 1 olur. "uyarı" satırları işi durdurmaz am
 
 - `id`: `<KOD>-01` … `<KOD>-12`.
 - `svg` isteğe bağlıdır; görsel yoksa alanı hiç yazma.
+- `passage` (okuma metni) isteğe bağlıdır: düz metin, HTML yok, 40–140 sözcük; satır sonu `\n`. Soru ve şıkların
+  üstünde ayrı kutuda gösterilir. Aynı metne bağlı sorularda metin birebir aynı yazılır; sınavda bu sorular arka
+  arkaya gelir.
 - Tam 4 seçenek; hepsi farklı ve dolu. `answer` doğru seçeneğin 0 tabanlı sırası.
 - Doğru cevabın yeri dengeli dağılsın: 12 soruda her şık 2–4 kez doğru olsun.
 - `difficulty`: 1 kolay, 2 orta, 3 zor; yaklaşık 4 kolay, 5 orta, 3 zor.
@@ -197,3 +201,25 @@ Klasör `grade3-life`, ders kodu `HAYAT_BILGISI`, konu kodları `HB.3.<alan>.<ç
   GB) sorulur; her cevap çizimdeki konumlarla denetlenir.
 - **Sanatçılar:** programdakiler: Muzaffer Sarısözen, Afife Jale, Neşet Ertaş, Barış Manço, Vincent van Gogh,
   Leonardo da Vinci.
+
+## 3. sınıf Türkçe kapsam notları (MEB 2026 programı)
+
+- **Konu düzeni:** çıktılar her temada tekrar ettiği için her tema üç konuya ayrılır: `T.3.<tema>.1` okuduğunu
+  anlama, `.2` söz varlığı, `.3` yazım ve noktalama. Alt maddeler temaya göre seçilir (ör. kısaltmalara gelen
+  ekler 2. tema, benzetme 5. tema, gerçek-mecaz anlam, deyim ve atasözü 6. tema, pekiştirmeli sözcükler 8. tema;
+  büyük harf kuralları 1. ve 3. tema).
+- **Kapsam dışı:** konuşma çıktıları, dinleme ve okuma süreçlerini yöneten ve değerlendiren çıktılar, serbest yazma;
+  sesli ya da yazılı üretim gerektirdikleri için çoktan seçmeli soruya çevrilmez.
+- **Okuma metinleri:** okuduğunu anlama konularında 4 metin × 3 soru; her metin 60–120 sözcük, ilk satırı başlık.
+  Metinler özgündür; ders kitabından ya da yayımlanmış eserlerden alıntı ve uyarlama yapılmaz. Tür çeşitlenir:
+  hikâye, fabl, bilgilendirici metin, mektup, günlük, kısa şiir, diyalog. Bir metnin üç sorusu farklı şeyleri
+  ölçer ve yalnızca metinden cevaplanabilir.
+- **Tek doğru cevap:** ana fikir ve konu sorularında çeldiriciler açıkça yanlıştır (konu dışı, ayrıntı ya da metinle
+  çelişen); "kısmen doğru" şık olmaz.
+- **Yazım:** her kök, şık, çözüm ve metin TDK Yazım Kılavuzu'na uyar. Yazım sorularında yanlış şıklar tek ve açık bir
+  hatayla yanlıştır; "hangisinde yanlışlık vardır?" sorularında yalnızca bir şıkta hata bulunur.
+- **Terimler:** 3. sınıf düzeyi (eş anlamlı, zıt anlamlı, gerçek ve mecaz anlam, benzetme, deyim, atasözü, özel ad,
+  kısaltma, pekiştirme); dil bilgisi terimlerine girilmez.
+- **Deyim ve atasözü:** yalnızca sık karşılaşılanlar.
+- **Hassas konular:** Atatürk, Millî Mücadele, İstiklâl Marşı ve millî bayramlarda yalnızca yerleşik bilgiler;
+  gerçek kişilere söz uydurulmaz.

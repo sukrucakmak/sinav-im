@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.4.2-01",
+    "text": "“Kütüphanede sessiz olmalıyız ..... başkaları da kitap okuyor.” cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "ama",
+      "çünkü",
+      "veya",
+      "ile"
+    ],
+    "answer": 1,
+    "explanation": "Boşluktan sonra sessiz olmamızın nedeni anlatılıyor. Neden bildiren sözcük \"çünkü\"dür.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.2-02",
+    "text": "Hangi cümlede “ama” sözcüğü doğru kullanılmıştır?",
+    "options": [
+      "Kütüphaneye gittim ama kitap aldım.",
+      "Kitapları severim ama çok okurum.",
+      "Kütüphaneye gittim ama kapalıydı.",
+      "Hava güzeldi ama parkta oynadık."
+    ],
+    "answer": 2,
+    "explanation": "\"Ama\" karşıtlık bildirir. Kütüphaneye gitmek ile onun kapalı olması beklenenin tersidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.2-03",
+    "text": "“Okumayı çok seviyorum ..... her gece yatmadan önce kitap okuyorum.” cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "ama",
+      "çünkü",
+      "veya",
+      "ve"
+    ],
+    "answer": 3,
+    "explanation": "İki cümle birbirini destekliyor; aralarında karşıtlık, neden ya da seçenek yok. Bu yüzden \"ve\" kullanılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.2-04",
+    "text": "Hangi cümlede “ile” sözcüğü “ve” anlamında kullanılmıştır?",
+    "options": [
+      "Defne ile Ela kitap okudu.",
+      "Ödevimi kurşun kalem ile yazdım.",
+      "Kütüphaneye otobüs ile gittik.",
+      "Sayfayı ayraç ile işaretledim."
+    ],
+    "answer": 0,
+    "explanation": "\"Defne ile Ela\" yerine \"Defne ve Ela\" denebilir. Diğer cümlelerde \"ile\", bir işin neyle yapıldığını gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.2-05",
+    "text": "Hangi cümlede “çünkü” sözcüğü doğru kullanılmıştır?",
+    "options": [
+      "Çok merak ediyordum çünkü kitabı hemen bitirdim.",
+      "Yağmur yağıyordu çünkü şemsiyemi açtım.",
+      "Kütüphane kapalıydı çünkü kitap okudum.",
+      "Kitabı hemen bitirdim çünkü çok merak ediyordum."
+    ],
+    "answer": 3,
+    "explanation": "\"Çünkü\" sözcüğünden sonra nedeni anlatılır. Kitabı hemen bitirmenin nedeni çok merak etmektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.2-06",
+    "text": "“Bu kitap bana çok yararlı bilgiler öğretti.” cümlesinde “yararlı” yerine eş anlamlısı olan hangi sözcük kullanılabilir?",
+    "options": [
+      "faydalı",
+      "zararlı",
+      "eğlenceli",
+      "kısa"
+    ],
+    "answer": 0,
+    "explanation": "\"Yararlı\" ve \"faydalı\" aynı anlama gelir. \"Zararlı\" ise zıt anlamlısıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.2-07",
+    "text": "“Okuduğum öykünün sonunu tahmin edemedim.” cümlesindeki “öykü” sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "şiir",
+      "hikâye",
+      "bilmece",
+      "mektup"
+    ],
+    "answer": 1,
+    "explanation": "\"Öykü\" ve \"hikâye\" aynı anlama gelir, yani eş anlamlıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.2-08",
+    "text": "“Yazar, bu kitabında çocukluk anılarını anlatmış.” cümlesindeki “anı” sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "rüya",
+      "hayal",
+      "hatıra",
+      "haber"
+    ],
+    "answer": 2,
+    "explanation": "\"Anı\" ve \"hatıra\" geçmişte yaşanıp hatırlanan olay anlamına gelir, yani eş anlamlıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.2-09",
+    "text": "“Bu akşam kitap okuyabilirsin veya resim yapabilirsin.” cümlesinde “veya” yerine hangisi kullanılırsa anlam değişmez?",
+    "options": [
+      "ama",
+      "çünkü",
+      "ya da",
+      "ile"
+    ],
+    "answer": 2,
+    "explanation": "\"Veya\" ve \"ya da\" iki seçenekten birini anlatır, bu yüzden biri yerine diğeri kullanılabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.2-10",
+    "text": "Hangi cümlede anlamca uygun olmayan bir sözcük kullanılmıştır?",
+    "options": [
+      "Bilmediğim sözcüklerin anlamına sözlükten baktım.",
+      "Kütüphanede yüksek sesle konuşarak sessizliği korudum.",
+      "Okuduğum kitabı arkadaşıma kısaca ve heyecanla anlattım.",
+      "Kitabı bitirince onu rafına geri koydum."
+    ],
+    "answer": 1,
+    "explanation": "Yüksek sesle konuşan biri sessizliği korumaz, bozar. Bu cümlede \"korudum\" sözcüğü anlama uymuyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.2-11",
+    "text": "“Kütüphanede çok kıymetli kitaplar var.” cümlesi anlamı değişmeden nasıl söylenebilir?",
+    "options": [
+      "Kütüphanede çok değerli kitaplar var.",
+      "Kütüphanede çok kalın kitaplar var.",
+      "Kütüphanede çok eski kitaplar var.",
+      "Kütüphanede çok renkli kitaplar var."
+    ],
+    "answer": 0,
+    "explanation": "\"Kıymetli\" ve \"değerli\" eş anlamlıdır, bu yüzden biri yerine diğeri kullanılınca anlam değişmez.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.2-12",
+    "text": "“Ela bugün kütüphaneye gidemedi çünkü hastaydı.” cümlesinde “çünkü” sözcüğü neyi bildirir?",
+    "options": [
+      "Karşıt bir durumu",
+      "İki seçenekten birini",
+      "Bir olayın zamanını",
+      "Bir durumun nedenini"
+    ],
+    "answer": 3,
+    "explanation": "\"Çünkü\" sözcüğünden sonra Ela'nın kütüphaneye gidememesinin nedeni anlatılıyor.",
+    "difficulty": 3
+  }
+]

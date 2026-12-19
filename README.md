@@ -1,7 +1,7 @@
 # sinav.im
 
 İlkokul öğrencileri için MEB müfredatına uygun, süreli online deneme sınavı platformu.
-İlk hedef: **3. ve 4. sınıflar** (3. ve 4. sınıf matematik, 3. sınıf fen bilimleri ve hayat bilgisi içeriği hazır).
+İlk hedef: **3. ve 4. sınıflar** (3. ve 4. sınıf matematik, 3. sınıf Türkçe, fen bilimleri ve hayat bilgisi içeriği hazır).
 
 - Kullanıcı adı + e-posta + şifre ile üyelik, **Google ile giriş**
 - Öğrenci gördüğü **konu aralığını** (hangi öğrenme çıktısından hangisine kadar) seçer
@@ -19,7 +19,7 @@
 
 ### Soru bankası
 
-`sinavim-api/src/main/resources/curriculum/<sınıf>-<ders>/` (ders kodları: `MATEMATIK`, `FEN_BILIMLERI`, `HAYAT_BILGISI`; yeni ders klasörü eklendiğinde yeni sınav sayfasında kendiliğinden açılır)
+`sinavim-api/src/main/resources/curriculum/<sınıf>-<ders>/` (ders kodları: `TURKCE`, `MATEMATIK`, `FEN_BILIMLERI`, `HAYAT_BILGISI`; yeni ders klasörü eklendiğinde yeni sınav sayfasında kendiliğinden açılır)
 
 | Klasör | Program | Tema | Öğrenme çıktısı | Soru |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,9 @@
 | `grade4-math` | [MEB 4. sınıf matematik](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/5) | 7 | 34 | 408 |
 | `grade3-science` | [MEB 3. sınıf fen bilimleri](https://tymm.meb.gov.tr/ogretim-programlari/fen-bilimleri-dersi/4) | 8 | 20 | 240 |
 | `grade3-life` | [MEB 3. sınıf hayat bilgisi](https://tymm.meb.gov.tr/ogretim-programlari/hayat-bilgisi-dersi/4) | 6 | 20 | 240 |
+| `grade3-turkish` | [MEB 3. sınıf Türkçe](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-turkce-dersi/4) | 8 | 24 konu* | 288 |
+
+\* Türkçede öğrenme çıktıları her temada tekrar ettiği için her tema sınavla ölçülebilen üç konuya ayrıldı: okuduğunu anlama, söz varlığı, yazım ve noktalama (`T.3.<tema>.<konu>`). Konuşma, dinleme süreci ve serbest yazma çıktıları çoktan seçmeli sınavla ölçülemediği için kapsam dışı; ayrıntı `curriculum.json` içindeki `note` alanında.
 
 - `curriculum.json` — temalar ve öğrenme çıktıları
 - `questions/<KOD>.json` — her öğrenme çıktısı için 12 soru. Biçim:
@@ -34,6 +37,7 @@
 ```json
 {
   "id": "MAT.3.1.1-01",
+  "passage": "Okuma metni (isteğe bağlı; soru ve şıkların üstünde ayrı kutuda gösterilir)",
   "text": "Soru metni",
   "svg": "<svg ...>...</svg>",
   "options": ["...", "...", "...", "..."],

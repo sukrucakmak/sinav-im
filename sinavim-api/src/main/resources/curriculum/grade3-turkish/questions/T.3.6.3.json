@@ -1,0 +1,160 @@
+[
+  {
+    "id": "T.3.6.3-01",
+    "text": "“Mıknatıs (demiri çeken cisim) ile bir deney yaptık.” cümlesinde yay ayraç ne için kullanılmıştır?",
+    "options": [
+      "Bir soru sormak için",
+      "Konuşan kişiyi göstermek için",
+      "Bir sözcüğü açıklamak için",
+      "Cümleyi bitirmek için"
+    ],
+    "answer": 2,
+    "explanation": "Yay ayraç içine açıklama yazılır. Burada \"mıknatıs\" sözcüğünün ne olduğu açıklanmıştır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.3-02",
+    "text": "“Laboratuvarda pek çok araç vardı: tüp, mikroskop, büyüteç___” Sayılabilecek başka araçlar da olduğunu göstermek için bu cümlenin sonuna hangi işaret konmalıdır?",
+    "options": [
+      "Nokta (.)",
+      "İki nokta (:)",
+      "Soru işareti (?)",
+      "Üç nokta (...)"
+    ],
+    "answer": 3,
+    "explanation": "Sayılabilecek daha çok şey olduğunu göstermek için sıralamanın sonuna üç nokta konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.3-03",
+    "text": "“Bilim fuarında üç deney sergiledik___ yanardağ, mıknatıs ve gökkuşağı deneyleri.” cümlesinde boş bırakılan yere hangi işaret gelmelidir?",
+    "options": [
+      "İki nokta (:)",
+      "Üç nokta (...)",
+      "Soru işareti (?)",
+      "Ünlem (!)"
+    ],
+    "answer": 0,
+    "explanation": "Örnek ya da açıklama verilecek sözlerden önce iki nokta konur. Burada hangi deneylerin sergilendiği açıklanıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.3-04",
+    "text": "Aşağıdaki cümlelerin hangisinde üç nokta, yarım bırakılan bir cümleyi göstermek için kullanılmıştır?",
+    "options": [
+      "Bahçede elma, armut, erik... ağaçları vardı.",
+      "Kutuyu açtım ve içinde...",
+      "Laboratuvarda tüp, büyüteç, mıknatıs... gördük.",
+      "Deneyin sonucunu merakla bekliyoruz."
+    ],
+    "answer": 1,
+    "explanation": "Bu cümle tamamlanmamıştır; kutunun içinde ne olduğu söylenmemiştir. Diğer iki cümlede üç nokta sayılabilecek başka şeyleri gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.6.3-05",
+    "text": "Aşağıdaki cümlelerin hangisinin sonuna nokta konmalıdır?",
+    "options": [
+      "Mikroskopla küçük canlıları inceledik",
+      "Bu deneyi sınıfta kim yaptı",
+      "Ne harika bir buluş",
+      "Robotu hangi gün yarışmaya götüreceğiz"
+    ],
+    "answer": 0,
+    "explanation": "Bu cümle bir bilgi veriyor; soru sormuyor ve duygu bildirmiyor. Tamamlanmış bilgi cümlesinin sonuna nokta konur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.3-06",
+    "text": "Aşağıdaki cümlelerin hangisinde yay ayraç doğru kullanılmıştır?",
+    "options": [
+      "Ali, (kodlama) bilgisayara komut verme dersini çok seviyor.",
+      "Ali, kodlama bilgisayara (komut) verme dersini çok seviyor.",
+      "Ali, kodlama (bilgisayara komut verme) dersini çok seviyor.",
+      "Ali, kodlama bilgisayara komut verme (dersini) çok seviyor."
+    ],
+    "answer": 2,
+    "explanation": "Açıklama, açıkladığı sözcüğün hemen ardından yay ayraç içinde yazılır: kodlama (bilgisayara komut verme).",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.3-07",
+    "text": "Aşağıdaki cümlelerin hangisinde iki nokta (:) doğru kullanılmıştır?",
+    "options": [
+      "Deneyimiz yarın: saat 10.30'da başlayacak.",
+      "Üç kıtayı öğrendik: Asya, Avrupa ve Afrika.",
+      "Mıknatıs demirden yapılmış: cisimleri çeker.",
+      "Ela bugün sınıfta: çok mutlu görünüyordu."
+    ],
+    "answer": 1,
+    "explanation": "İki nokta, örnek ya da açıklama verilecek sözlerden önce konur. Hangi kıtaların öğrenildiği iki noktadan sonra sayılmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.3-08",
+    "passage": "Gece Gözlemi\n\nDün akşam babamla balkonda gökyüzünü izledik. Babam teleskobu (uzaktaki cisimleri yakın gösteren alet) kurdu. Önce Ay'a baktık. Ay'ın yüzeyinde çukurlar, düzlükler, dağlar... vardı. Sonra babam bana parlak bir noktayı gösterdi ve şöyle dedi: \"Bu bir yıldız değil, bir gezegen.\" Çok şaşırdım. Bir sonraki gözlemimizi şimdiden merak ediyorum.",
+    "text": "Metinde yay ayraç içindeki söz ne için yazılmıştır?",
+    "options": [
+      "Babanın söylediği sözleri aktarmak için",
+      "Ay'daki dağları saymak için",
+      "Gözlemin saatini bildirmek için",
+      "“Teleskop” sözcüğünü açıklamak için"
+    ],
+    "answer": 3,
+    "explanation": "Yay ayraç içindeki \"uzaktaki cisimleri yakın gösteren alet\" sözü, teleskobun ne olduğunu açıklar.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.3-09",
+    "passage": "Gece Gözlemi\n\nDün akşam babamla balkonda gökyüzünü izledik. Babam teleskobu (uzaktaki cisimleri yakın gösteren alet) kurdu. Önce Ay'a baktık. Ay'ın yüzeyinde çukurlar, düzlükler, dağlar... vardı. Sonra babam bana parlak bir noktayı gösterdi ve şöyle dedi: \"Bu bir yıldız değil, bir gezegen.\" Çok şaşırdım. Bir sonraki gözlemimizi şimdiden merak ediyorum.",
+    "text": "Metindeki “çukurlar, düzlükler, dağlar...” sözündeki üç nokta neyi gösterir?",
+    "options": [
+      "Cümlenin bir soru olduğunu",
+      "Babanın konuşmaya başlamak üzere olduğunu",
+      "Gözlemin sona erdiğini",
+      "Sayılabilecek başka şeyler de olduğunu"
+    ],
+    "answer": 3,
+    "explanation": "Sıralanan sözcüklerin sonundaki üç nokta, Ay'ın yüzeyinde sayılabilecek başka şeyler de olduğunu gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.6.3-10",
+    "text": "Aşağıdaki cümlelerin hangisinde noktalama yanlışı vardır?",
+    "options": [
+      "Deneyde şunları kullandık: su, sirke ve karbonat.",
+      "Kerem hangi deneyi seçti.",
+      "Pusula (yön bulmaya yarayan araç) çok işe yaradı.",
+      "Robotumuz yarın yarışmaya katılacak."
+    ],
+    "answer": 1,
+    "explanation": "Bu cümle bir soru cümlesidir; sonuna nokta değil soru işareti konmalıdır: \"Kerem hangi deneyi seçti?\"",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.6.3-11",
+    "text": "Aşağıdaki cümlelerin hangisinde nokta, sıra bildirmek için kullanılmıştır?",
+    "options": [
+      "Deney saat 10.15'te başladı.",
+      "Teleskobu balkona kurduk.",
+      "Bilim yarışmasında 2. olduk.",
+      "Robotu okula götürdük."
+    ],
+    "answer": 2,
+    "explanation": "Sayıdan sonra konan nokta sıra bildirir: \"2.\" sözü \"ikinci\" diye okunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.3-12",
+    "text": "“Yarın sana çok önemli bir şey söyleyeceğim ama...” cümlesinde üç nokta neden kullanılmıştır?",
+    "options": [
+      "Cümle yarım bırakıldığı için",
+      "Sayılacak başka şeyler olduğu için",
+      "Bir soru sorulduğu için",
+      "Bir sözcük açıklandığı için"
+    ],
+    "answer": 0,
+    "explanation": "Cümle tamamlanmamış, yarım bırakılmıştır. Tamamlanmamış cümlelerin sonuna üç nokta konur.",
+    "difficulty": 1
+  }
+]

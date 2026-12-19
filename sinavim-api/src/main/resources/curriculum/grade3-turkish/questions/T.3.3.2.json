@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.3.2-01",
+    "text": "“Ormandaki yaşlı ağaçlar çok güzeldi.” cümlesindeki “yaşlı” sözcüğünün zıt anlamlısı hangisidir?",
+    "options": [
+      "ihtiyar",
+      "genç",
+      "büyük",
+      "uzun"
+    ],
+    "answer": 1,
+    "explanation": "\"Yaşlı\" sözcüğünün zıt anlamlısı \"genç\"tir. \"İhtiyar\" ise \"yaşlı\" ile eş anlamlıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.2-02",
+    "text": "Hangi sözcük “doğa” sözcüğünün eş anlamlısıdır?",
+    "options": [
+      "orman",
+      "toprak",
+      "iklim",
+      "tabiat"
+    ],
+    "answer": 3,
+    "explanation": "\"Doğa\" ve \"tabiat\" aynı anlama gelir, yani eş anlamlıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.2-03",
+    "text": "“Dere kenarındaki taşlar ıslaktı.” cümlesindeki “ıslak” sözcüğünün zıt anlamlısı hangisidir?",
+    "options": [
+      "kuru",
+      "nemli",
+      "soğuk",
+      "sert"
+    ],
+    "answer": 0,
+    "explanation": "\"Islak\" sözcüğünün zıt anlamlısı \"kuru\"dur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.2-04",
+    "text": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlıdır?",
+    "options": [
+      "göl – deniz",
+      "bulut – yağmur",
+      "ırmak – nehir",
+      "dal – yaprak"
+    ],
+    "answer": 2,
+    "explanation": "\"Irmak\" ve \"nehir\" aynı anlama gelir. Diğer çiftler farklı şeyleri anlatır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.2-05",
+    "text": "Aşağıdaki sözcük çiftlerinden hangisi zıt anlamlıdır?",
+    "options": [
+      "derin – sığ",
+      "geniş – büyük",
+      "sıcak – ılık",
+      "yüksek – uzun"
+    ],
+    "answer": 0,
+    "explanation": "\"Derin\" ile \"sığ\" birbirinin karşıtıdır, bu yüzden zıt anlamlıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.2-06",
+    "text": "“Fırtına dinince balıkçılar denize açıldı.” cümlesindeki “dinince” sözcüğünün anlamı nedir?",
+    "options": [
+      "Artınca, güçlenince",
+      "Başlayınca, çıkınca",
+      "Durunca, sona erince",
+      "Yön değiştirince"
+    ],
+    "answer": 2,
+    "explanation": "Balıkçılar fırtına bitince denize açılır. Bu yüzden \"dinince\" sözcüğü \"durunca, sona erince\" anlamındadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.2-07",
+    "text": "“Kurak geçen yazdan sonra köydeki kuyular boşaldı.” cümlesindeki “kurak” sözcüğünün anlamı nedir?",
+    "options": [
+      "Rüzgârı çok olan",
+      "Bol yağışlı olan",
+      "Çok kısa süren",
+      "Yağmuru az olan"
+    ],
+    "answer": 3,
+    "explanation": "Kuyuların boşalması o yaz az yağmur yağdığını gösterir. \"Kurak\" yağmuru az olan demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.2-08",
+    "text": "“Bu dağın zirvesine çıkmak çok zordur.” cümlesinde “zirve” sözcüğünün yerine eş anlamlısı olan hangi sözcük kullanılabilir?",
+    "options": [
+      "etek",
+      "doruk",
+      "yamaç",
+      "vadi"
+    ],
+    "answer": 1,
+    "explanation": "\"Zirve\" ve \"doruk\" bir dağın en yüksek yeri anlamına gelir, yani eş anlamlıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.3.2-09",
+    "text": "Hangi cümlede zıt anlamlı iki sözcük birlikte kullanılmıştır?",
+    "options": [
+      "Ağacın üst dallarında da alt dallarında da kuş vardı.",
+      "Göl kenarında yemyeşil çimenler ve rengârenk çiçekler vardı.",
+      "Dağın tepesindeki bembeyaz kar, güneşte parlıyordu.",
+      "Nehir, vadinin içinden hızla ve coşkuyla akıyordu."
+    ],
+    "answer": 0,
+    "explanation": "İlk cümledeki \"üst\" ve \"alt\" sözcükleri zıt anlamlıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.3.2-10",
+    "text": "Hangi cümlede eş anlamlı iki sözcük birlikte kullanılmıştır?",
+    "options": [
+      "Sabah serin, öğlen sıcak bir gün oldu.",
+      "Gölün suyu berrak ve buz gibiydi.",
+      "Küçük kuş, yuvasına geri döndü.",
+      "Kocaman ağacın dev gövdesine sarıldık."
+    ],
+    "answer": 3,
+    "explanation": "\"Kocaman\" ve \"dev\" sözcükleri \"çok büyük\" anlamına gelir, yani eş anlamlıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.3.2-11",
+    "text": "“Fidanlar büyüyünce bu tepe yemyeşil bir ormana dönüşecek.” cümlesindeki “fidan” sözcüğünün anlamı nedir?",
+    "options": [
+      "Yaşlı ve kurumuş ağaç",
+      "Yeni dikilmiş, küçük ağaç",
+      "Ağaçtan toplanan meyve",
+      "Ağacın toprak altındaki kökü"
+    ],
+    "answer": 1,
+    "explanation": "Fidanlar büyüyünce orman olacağına göre \"fidan\", yeni dikilmiş küçük ağaç demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.3.2-12",
+    "text": "“Kış gelince göl donar, bahar gelince buzlar ..... .” cümlesini “donmak” sözcüğünün zıt anlamlısıyla tamamlayan sözcük hangisidir?",
+    "options": [
+      "kırılır",
+      "birikir",
+      "çözülür",
+      "sertleşir"
+    ],
+    "answer": 2,
+    "explanation": "Donan buz baharda çözülür. \"Çözülmek\" sözcüğü \"donmak\" sözcüğünün zıt anlamlısıdır.",
+    "difficulty": 3
+  }
+]

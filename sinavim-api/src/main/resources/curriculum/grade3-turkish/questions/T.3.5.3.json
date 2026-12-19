@@ -1,0 +1,160 @@
+[
+  {
+    "id": "T.3.5.3-01",
+    "text": "Karşılıklı konuşmalarda konuşan kişinin sözünden önce satır başında hangi işaret kullanılır?",
+    "options": [
+      "Kısa çizgi (-)",
+      "İki nokta (:)",
+      "Tırnak işareti (“ ”)",
+      "Konuşma çizgisi (—)"
+    ],
+    "answer": 3,
+    "explanation": "Karşılıklı konuşmalarda her konuşmanın başına, satır başında konuşma çizgisi konur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.3-02",
+    "text": "Aşağıdaki cümlelerin hangisinde virgül doğru yerde kullanılmıştır?",
+    "options": [
+      "Can gitarını, getirdin mi?",
+      "Can, gitarını getirdin mi?",
+      "Can gitarını getirdin, mi?",
+      "Can gitarını getirdin mi?"
+    ],
+    "answer": 1,
+    "explanation": "Seslenilen kişinin adından, yani hitaptan sonra virgül konur: \"Can, gitarını getirdin mi?\"",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.3-03",
+    "text": "“Ayşe___ ne güzel bir resim yapmışsın___” cümlesinde boş bırakılan yerlere sırasıyla hangi işaretler gelmelidir?",
+    "options": [
+      "Nokta (.) ve virgül (,)",
+      "Ünlem (!) ve virgül (,)",
+      "Virgül (,) ve ünlem (!)",
+      "Virgül (,) ve soru işareti (?)"
+    ],
+    "answer": 2,
+    "explanation": "Hitap olan \"Ayşe\" sözcüğünden sonra virgül, beğeni ve sevinç bildiren cümlenin sonuna ünlem konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.3-04",
+    "text": "Satır sonuna sığmayan “resimler” sözcüğü kısa çizgiyle hangi seçenekte doğru bölünmüştür?",
+    "options": [
+      "resim-ler",
+      "resi-mler",
+      "res-imler",
+      "resiml-er"
+    ],
+    "answer": 0,
+    "explanation": "Satır sonunda bölünen sözcük hece sınırından bölünür: re-sim-ler. Bu yüzden \"resim-ler\" doğrudur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.3-05",
+    "text": "“Resim atölyesine kayıtlar 1___5 Ekim tarihleri arasında yapılacak.” cümlesinde boş bırakılan yere hangi işaret gelmelidir?",
+    "options": [
+      "Virgül (,)",
+      "Kısa çizgi (-)",
+      "İki nokta (:)",
+      "Konuşma çizgisi (—)"
+    ],
+    "answer": 1,
+    "explanation": "Arası verilen sayıların arasına kısa çizgi konur: 1-5 Ekim.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.3-06",
+    "text": "Aşağıdaki cümlelerin hangisinin sonuna ünlem işareti konmalıdır?",
+    "options": [
+      "Resim dersi saat onda başlıyor",
+      "Boyalarını yanına aldın mı",
+      "Defterimi çantama koydum",
+      "Eyvah, fırçam yere düştü"
+    ],
+    "answer": 3,
+    "explanation": "\"Eyvah\" sözü üzüntü ve telaş bildirir. Bu duyguyu anlatan cümlenin sonuna ünlem konur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.3-07",
+    "text": "Aşağıdaki cümlelerin hangisinde hitaptan sonra konması gereken virgül unutulmuştur?",
+    "options": [
+      "Arkadaşlar bugün yeni bir şarkı öğreneceğiz.",
+      "Ali, topu bana atar mısın?",
+      "Öğretmenim, resmimi de panoya asabilir miyim?",
+      "Deniz, piyano dersin saat kaçta?"
+    ],
+    "answer": 0,
+    "explanation": "\"Arkadaşlar\" bir hitaptır, ondan sonra virgül konmalıdır: \"Arkadaşlar, bugün yeni bir şarkı öğreneceğiz.\"",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.3-08",
+    "passage": "Gösteri Hazırlığı\n\nElif ile annesi, okulun yıl sonu gösterisine gitmek için hazırlanıyordu. Annesi kapının önünde Elif'e seslendi:\n— Elif, kostümün hazır mı?\n— Evet, dün akşam bitirdim.\n— Ne güzel! Gösteri saat kaçta başlıyor?\n— Saat 14.30'da başlıyor. Ben ikinci sıradayım.\n— Kızım, ben de çok heyecanlıyım!\n— Anneciğim, hadi geç kalmayalım.",
+    "text": "Metinde satır başlarında kullanılan konuşma çizgisi (—) neyi gösterir?",
+    "options": [
+      "Satır sonunda bölünen sözcüğü",
+      "Sayılar arasındaki aralığı",
+      "Konuşan kişinin sözlerini",
+      "Cümlenin bittiği yeri"
+    ],
+    "answer": 2,
+    "explanation": "Konuşma çizgisi, karşılıklı konuşmalarda her konuşanın sözünü göstermek için satır başında kullanılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.5.3-09",
+    "passage": "Gösteri Hazırlığı\n\nElif ile annesi, okulun yıl sonu gösterisine gitmek için hazırlanıyordu. Annesi kapının önünde Elif'e seslendi:\n— Elif, kostümün hazır mı?\n— Evet, dün akşam bitirdim.\n— Ne güzel! Gösteri saat kaçta başlıyor?\n— Saat 14.30'da başlıyor. Ben ikinci sıradayım.\n— Kızım, ben de çok heyecanlıyım!\n— Anneciğim, hadi geç kalmayalım.",
+    "text": "Metindeki “Ne güzel!” sözünün sonundaki ünlem işareti hangi duyguyu gösterir?",
+    "options": [
+      "Korku",
+      "Öfke",
+      "Sevinç",
+      "Üzüntü"
+    ],
+    "answer": 2,
+    "explanation": "Anne, kostümün bittiğini duyunca sevinmiştir. Ünlem bu sevinci gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.5.3-10",
+    "text": "Aşağıdaki cümlelerin hangisinde noktalama yanlışı vardır?",
+    "options": [
+      "Ela, bu akşam piyano çalacak mısın?",
+      "Yaşasın! Takımımız kazandı.",
+      "Gösteri 10-15 Mayıs tarihleri arasında yapılacak.",
+      "Emir resmini, bana gösterir misin?"
+    ],
+    "answer": 3,
+    "explanation": "Virgül hitaptan sonra konmalıdır: \"Emir, resmini bana gösterir misin?\" Diğer cümleler doğru yazılmıştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.5.3-11",
+    "text": "Aşağıdaki cümlelerin hangisinde kısa çizgi (-) yanlış kullanılmıştır?",
+    "options": [
+      "Ali-topu bana atar mısın?",
+      "Bu kutu oyunu 2-4 kişiyle birlikte oynanır.",
+      "Koro çalışmaları 9-13 Mart tarihleri arasında yapılacak.",
+      "Yarışmaya 7-10 yaş arası çocuklar katılabilir."
+    ],
+    "answer": 0,
+    "explanation": "Hitaptan sonra kısa çizgi değil virgül konur: \"Ali, topu bana atar mısın?\" Diğerlerinde kısa çizgi sayı aralığını gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.5.3-12",
+    "text": "“Vay, ne güzel dans ediyorsun___” ve “Kaç yıldır kursa gidiyorsun___” cümlelerinin sonuna sırasıyla hangi işaretler gelmelidir?",
+    "options": [
+      "Soru işareti (?) ve ünlem (!)",
+      "Ünlem (!) ve soru işareti (?)",
+      "Soru işareti (?) ve soru işareti (?)",
+      "Nokta (.) ve ünlem (!)"
+    ],
+    "answer": 1,
+    "explanation": "İlk cümle soru sormuyor, \"Vay, ne güzel\" diyerek beğeni ve şaşkınlık bildiriyor; sonuna ünlem konur. İkinci cümle \"Kaç yıldır\" diye soru sorduğu için soru işaretiyle biter.",
+    "difficulty": 3
+  }
+]
