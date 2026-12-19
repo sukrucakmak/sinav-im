@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.1.1-01",
+    "text": "Can, sınıftaki fasulye fidesinin her gün ne kadar uzadığını öğrenmek istiyor. Bunun için en uygun yol hangisidir?",
+    "options": [
+      "Fidenin boyunu tahmin edip söylemek",
+      "Arkadaşlarına fidenin boyunu sormak",
+      "Fideyi her gün ölçüp sonucu not etmek",
+      "Fideye bir kez bakıp karar vermek"
+    ],
+    "answer": 2,
+    "explanation": "Fideyi her gün ölçüp not eden Can, tahmin yerine kendi gözlemine dayanan doğru bilgiye ulaşır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.1-02",
+    "text": "Aşağıdakilerden hangisi bilimsel bilgiye ulaşmak için güvenilir bir kaynaktır?",
+    "options": [
+      "Bilim ansiklopedisi",
+      "Sosyal medyadaki bir söylenti",
+      "Bir ürünün reklamı",
+      "Komşudan duyulan bir haber"
+    ],
+    "answer": 0,
+    "explanation": "Bilim ansiklopedileri uzmanlar tarafından hazırlanır ve kontrol edilir; söylentiler ve reklamlar ise güvenilir değildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.1-03",
+    "text": "Zeynep, \"Buz, sıcak suda mı yoksa soğuk suda mı daha çabuk erir?\" sorusunun cevabını bulmak istiyor. Zeynep'in yapması gereken en uygun iş hangisidir?",
+    "options": [
+      "Hangisinin daha çabuk eriyeceğine tahminle karar vermek",
+      "Kardeşine hangisinin daha çabuk eriyeceğini sormak",
+      "Bir çizgi filmde gördüklerine güvenmek",
+      "İki bardağa eşit buz koyup erime sürelerini karşılaştırmak"
+    ],
+    "answer": 3,
+    "explanation": "Sorunun cevabını deney yaparak bulabilir: Eşit buzları sıcak ve soğuk suya koyup hangisinin önce eridiğine bakar.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.1-04",
+    "text": "Ali, dinozorların nasıl yaşadığını merak ediyor. Dinozor kemiklerini kendi gözüyle görebileceği en uygun yer hangisidir?",
+    "options": [
+      "Oyuncak mağazası",
+      "Doğa tarihi müzesi",
+      "Sinema salonu",
+      "Kırtasiye"
+    ],
+    "answer": 1,
+    "explanation": "Doğa tarihi müzelerinde gerçek dinozor kemikleri sergilenir ve uzmanların hazırladığı bilgiler bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.1-05",
+    "text": "Elif, internette \"Bu içeceği içen çocuklar bir haftada 10 cm uzar!\" yazan bir reklam gördü. Elif için en doğru davranış hangisidir?",
+    "options": [
+      "Hemen içeceği alıp denemek",
+      "Bilgiyi güvenilir kaynaklardan araştırmak",
+      "Bilgiyi arkadaşlarına doğruymuş gibi anlatmak",
+      "Reklamda yazdığı için bilgiye inanmak"
+    ],
+    "answer": 1,
+    "explanation": "Reklamlar ürün satmak için hazırlanır; bilginin doğru olup olmadığı güvenilir kaynaklardan araştırılmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.1-06",
+    "text": "Aşağıdakilerden hangisi gözlem yaparak elde edilmiş bir bilgidir?",
+    "options": [
+      "Yarın kesinlikle yağmur yağacak.",
+      "Kedimiz bütün kedilerden daha akıllıdır.",
+      "Bu bitki dünyanın en güzel bitkisidir.",
+      "Akvaryumdaki balığın sırtında üç siyah benek var."
+    ],
+    "answer": 3,
+    "explanation": "Balığın sırtındaki benekler bakılarak görülüp sayılabilir; diğerleri tahmin ya da kişisel düşüncedir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.1.1-07",
+    "text": "Mert; çivi, silgi, ataç ve tahta bir kalemi tek tek mıknatısa yaklaştırdı. Mıknatısın yalnızca çiviyi ve atacı çektiğini gördü. Mert bu bilgiye hangi yolla ulaşmıştır?",
+    "options": [
+      "Deney yaparak",
+      "Yalnızca tahmin yürüterek",
+      "Kitaplardan araştırarak",
+      "Başkalarının görüşünü sorarak"
+    ],
+    "answer": 0,
+    "explanation": "Mert maddeleri mıknatısa kendisi yaklaştırıp sonucu gördüğü için bilgiye deney yaparak ulaşmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.1-08",
+    "text": "Merak ettiğimiz bir konuyu öğrenmeye başlarken ilk adım hangisidir?",
+    "options": [
+      "Hemen sonuca karar vermek",
+      "İlk duyduğumuz bilgiye inanmak",
+      "Merak ettiğimiz şeyle ilgili soru sormak",
+      "Başkasının fikrini kanıtsız kabul etmek"
+    ],
+    "answer": 2,
+    "explanation": "Bilimsel bilgiye ulaşmak merakla ve soru sormakla başlar; cevabı daha sonra araştırarak buluruz.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.1-09",
+    "text": "Deniz, kuşların neden göç ettiğini öğrenmek istiyor. Aşağıdakilerden hangisi en güvenilir bilgi kaynağıdır?",
+    "options": [
+      "Tanımadığı birinin paylaştığı mesaj",
+      "Bir oyundaki karakterin söylediği söz",
+      "Kulaktan kulağa duyduğu bilgi",
+      "Bir kuş bilimcinin yazdığı kitap"
+    ],
+    "answer": 3,
+    "explanation": "Kuşları inceleyen bir bilim insanının yazdığı kitap araştırmaya dayanır, bu yüzden en güvenilir kaynaktır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.1-10",
+    "text": "Ece \"Bitkiler karanlıkta da sağlıklı büyür.\" diyor, Can ise \"Büyüyemez.\" diyor. Kimin haklı olduğunu anlamak için en uygun yol hangisidir?",
+    "options": [
+      "İki bitkiyi aydınlık ve karanlık yerde büyütüp gözlemlemek",
+      "Sınıfta oylama yapıp en çok oy alan fikri doğru saymak",
+      "Daha büyük olan kişinin söylediğini doğru kabul etmek",
+      "Bir reklamda bitkiler hakkında söylenenlere inanmak"
+    ],
+    "answer": 0,
+    "explanation": "Bilimsel bir sorunun cevabı oylamayla değil, deney ve gözlemle bulunur; iki bitki karşılaştırılarak sonuç görülür.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.1.1-11",
+    "text": "Zeynep, ödevi için arıların nasıl bal yaptığını ansiklopediden ve okul kütüphanesindeki kitaplardan okudu. Zeynep bilgiye hangi yolla ulaşmıştır?",
+    "options": [
+      "Deney yaparak",
+      "Kaynaklardan araştırma yaparak",
+      "Arıları gözlemleyerek",
+      "Tahmin yürüterek"
+    ],
+    "answer": 1,
+    "explanation": "Zeynep ansiklopedi ve kitap gibi kaynakları okuduğu için bilgiye araştırma yaparak ulaşmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.1-12",
+    "text": "Ali bir web sitesinde ilginç bir bilgi okudu. Bu bilginin güvenilir olup olmadığını anlamak için hangisini yapmalıdır?",
+    "options": [
+      "Sitenin renkli ve güzel görünmesine bakmak",
+      "Bilgiyi kaç kişinin beğendiğine bakmak",
+      "Bilgiyi başka güvenilir kaynaklarla karşılaştırmak",
+      "Sitede çok reklam olup olmadığına bakmak"
+    ],
+    "answer": 2,
+    "explanation": "Bir bilgi ansiklopedi gibi başka güvenilir kaynaklarda da aynıysa doğru olma ihtimali yüksektir; beğeni sayısı doğruluğu göstermez.",
+    "difficulty": 3
+  }
+]

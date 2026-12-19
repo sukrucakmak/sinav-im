@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.4.3-01",
+    "text": "Boş bir cam şişe hangi geri dönüşüm kutusuna atılmalıdır?",
+    "options": [
+      "Kâğıt kutusuna",
+      "Cam kutusuna",
+      "Plastik kutusuna",
+      "Metal kutusuna"
+    ],
+    "answer": 1,
+    "explanation": "Cam şişe cam atıktır ve cam geri dönüşüm kutusuna atılır. Böylece eritilip yeniden cam eşya yapılabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.3-02",
+    "text": "Biten piller nereye atılmalıdır?",
+    "options": [
+      "Plastik atık kutusuna",
+      "Evdeki çöp kovasına",
+      "Atık pil toplama kutusuna",
+      "Kâğıt atık kutusuna"
+    ],
+    "answer": 2,
+    "explanation": "Piller çevreye zararlı maddeler içerir. Bu yüzden diğer atıklardan ayrı olarak atık pil kutularında toplanır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.3-03",
+    "text": "Zeynep okulda atıkları geri dönüşüm kutularına ayırıyor. Hangi eşleştirme doğrudur?",
+    "options": [
+      "Gazete – kâğıt kutusu",
+      "Cam kavanoz – plastik kutusu",
+      "Konserve kutusu – cam kutusu",
+      "Plastik şişe – metal kutusu"
+    ],
+    "answer": 0,
+    "explanation": "Gazete kâğıttan yapılır ve kâğıt kutusuna atılır. Cam kavanoz cam, konserve kutusu metal, plastik şişe ise plastik kutusuna gider.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.3-04",
+    "text": "Aşağıdakilerden hangisi organik (yemek) atığıdır?",
+    "options": [
+      "Konserve kutusu",
+      "Gazete",
+      "Plastik şişe",
+      "Elma kabuğu"
+    ],
+    "answer": 3,
+    "explanation": "Elma kabuğu bir besin artığıdır, yani organik atıktır. Diğerleri metal, kâğıt ve plastik atıktır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.3-05",
+    "text": "Atık piller diğer çöplerle birlikte atılmamalıdır. Bunun sebebi nedir?",
+    "options": [
+      "İçlerindeki maddeler toprağı ve suyu kirletir.",
+      "Çöp poşetlerini delip yırtarlar.",
+      "Kâğıt atıklarla aynı maddeden yapılırlar.",
+      "Toprakta çok kısa sürede çürürler."
+    ],
+    "answer": 0,
+    "explanation": "Pillerin içinde zararlı maddeler vardır. Çöpe atılan piller bu maddeleri toprağa ve suya bırakarak çevreyi kirletir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.3-06",
+    "text": "Geri dönüşümün doğaya olan faydası hangisidir?",
+    "options": [
+      "Daha çok ağaç kesilmesini sağlar.",
+      "Doğal kaynakların ve enerjinin korunmasını sağlar.",
+      "Çöplüklerdeki atık miktarını artırır.",
+      "Daha fazla maden çıkarılmasını sağlar."
+    ],
+    "answer": 1,
+    "explanation": "Atıklar geri dönüştürülünce yeni ürün için daha az ağaç, maden ve enerji kullanılır. Böylece doğal kaynaklar korunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.3-07",
+    "text": "Aşağıdakilerden hangisi bir atığı yeniden kullanmaya örnektir?",
+    "options": [
+      "Eski kâğıtları yakmak",
+      "Boş plastik şişeyi çöpe atmak",
+      "Boş kavanozu kalemlik yapmak",
+      "Biten pilleri toprağa gömmek"
+    ],
+    "answer": 2,
+    "explanation": "Boş kavanozu kalemlik olarak kullanmak, atığı çöpe atmadan başka bir işte yeniden kullanmaktır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.3-08",
+    "text": "Can evdeki meyve ve sebze kabuklarını bahçedeki bir kutuda biriktirdi. Bir süre sonra bu kabuklar bitkiler için faydalı bir gübreye dönüştü. Can ne yapmıştır?",
+    "options": [
+      "Kâğıt geri dönüşümü",
+      "Atık pil toplama",
+      "Cam geri dönüşümü",
+      "Kompost yapma"
+    ],
+    "answer": 3,
+    "explanation": "Meyve ve sebze artıklarının zamanla çürüyerek gübreye dönüşmesine kompost denir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.3-09",
+    "text": "Aşağıdaki atıklardan hangisi metal atık kutusuna atılmalıdır?",
+    "options": [
+      "Boş reçel kavanozu",
+      "Boş konserve kutusu",
+      "Eski bir defter",
+      "Plastik yoğurt kabı"
+    ],
+    "answer": 1,
+    "explanation": "Konserve kutusu metalden yapılır, bu yüzden metal kutusuna atılır. Kavanoz cam, defter kâğıt, yoğurt kabı plastiktir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.3-10",
+    "text": "Elif bir poşetteki gazete, plastik şişe, alüminyum içecek kutusu ve muz kabuğunu ayırdı. Elif'in yaptığı ayırmalardan hangisi doğru değildir?",
+    "options": [
+      "Gazeteyi kâğıt kutusuna attı.",
+      "Plastik şişeyi plastik kutusuna attı.",
+      "Muz kabuğunu organik atık kutusuna attı.",
+      "İçecek kutusunu cam kutusuna attı."
+    ],
+    "answer": 3,
+    "explanation": "Alüminyum içecek kutusu metal atıktır, cam kutusuna değil metal kutusuna atılmalıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.4.3-11",
+    "text": "Mert'in sınıfında her gün çok fazla kâğıt atılıyor. Kâğıt atığını azaltmak için sınıfta hangisi yapılabilir?",
+    "options": [
+      "Kâğıtların iki yüzünü de kullanmak",
+      "Her derste yeni bir defter açmak",
+      "Az yazılmış kâğıtları hemen atmak",
+      "Kâğıtları plastik kutusuna atmak"
+    ],
+    "answer": 0,
+    "explanation": "Kâğıdın iki yüzünü de kullanmak daha az kâğıt harcanmasını sağlar. Böylece atık azalır ve ağaçlar korunur.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.4.3-12",
+    "text": "Ali metal atıkları ayırmak için mıknatıs kullanıyor. Mıknatıs aşağıdakilerden hangisini çekmez?",
+    "options": [
+      "Demir çivi",
+      "Demir vida",
+      "Alüminyum içecek kutusu",
+      "Demir tel"
+    ],
+    "answer": 2,
+    "explanation": "Mıknatıs demiri çeker ama alüminyumu çekmez. Bu yüzden alüminyum kutular mıknatısla ayrılamaz.",
+    "difficulty": 3
+  }
+]

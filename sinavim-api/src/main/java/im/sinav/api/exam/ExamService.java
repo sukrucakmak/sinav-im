@@ -16,6 +16,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import im.sinav.api.common.ApiException;
 import im.sinav.api.config.AppProperties;
+import im.sinav.api.curriculum.CurriculumController;
 import im.sinav.api.curriculum.Question;
 import im.sinav.api.curriculum.QuestionRepository;
 import im.sinav.api.curriculum.Topic;
@@ -166,6 +167,7 @@ public class ExamService {
         return exams.findAllForUser(userId).stream()
                 .peek(this::finishIfExpired)
                 .map(e -> new ExamSummary(e.getId(), status(e), e.getGrade(), e.getSubject(),
+                        CurriculumController.subjectTitle(e.getSubject()),
                         ref(e.getFromTopic()), ref(e.getToTopic()), e.getQuestionCount(), e.getStartedAt(),
                         e.getFinishedAt(), result(e)))
                 .toList();
@@ -230,6 +232,7 @@ public class ExamService {
                 })
                 .toList();
         return new ExamView(exam.getId(), status(exam), exam.getGrade(), exam.getSubject(),
+                CurriculumController.subjectTitle(exam.getSubject()),
                 ref(exam.getFromTopic()), ref(exam.getToTopic()), exam.getQuestionCount(),
                 exam.getDurationSeconds(), exam.getStartedAt(), exam.getEndsAt(), exam.getFinishedAt(),
                 Instant.now(clock), qs, result(exam));

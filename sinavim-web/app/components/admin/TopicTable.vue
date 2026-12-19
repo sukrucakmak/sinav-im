@@ -3,7 +3,15 @@
     <div v-if="!topics.length" class="py-8 text-center text-sm text-slate-500">
       Henüz bitirilmiş sınav yok.
     </div>
-    <div v-else class="overflow-x-auto">
+    <div v-else-if="courses.length > 1" class="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Derse göre süz">
+      <button v-for="c in [{ key: '', label: 'Tümü' }, ...courses]" :key="c.key" type="button" :aria-pressed="course === c.key"
+        class="min-h-9 rounded-lg px-3 text-xs font-semibold transition"
+        :class="course === c.key ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'"
+        @click="course = c.key">
+        {{ c.label }}
+      </button>
+    </div>
+    <div v-if="topics.length" class="overflow-x-auto">
       <table class="w-full text-sm">
         <thead>
           <tr class="text-left text-slate-500 border-b border-slate-200">
@@ -25,7 +33,8 @@
           <tr v-for="t in sorted" :key="t.code" class="border-b border-slate-100 last:border-0">
             <td class="py-2 pr-3">
               <span class="font-semibold text-slate-800">{{ t.code }}</span>
-              <span class="block text-xs text-slate-500 line-clamp-1" :title="t.title">{{ t.title }}</span>
+              <span class="block text-xs text-slate-500">{{ t.title }}</span>
+              <span v-if="courses.length > 1 && !course" class="block text-[11px] text-slate-400">{{ courseLabel(t) }}</span>
             </td>
             <td class="py-2 px-3 text-right tabular text-slate-600">{{ t.asked }}</td>
             <td class="py-2 px-3">
@@ -57,8 +66,17 @@ function rate(t: TopicStat) {
   return t.asked ? Math.round((t.correct * 100) / t.asked) : 0
 }
 
+const courseKey = (t: TopicStat) => `${t.grade}/${t.subject}`
+const courseLabel = (t: TopicStat) => `${t.grade}. sınıf ${t.subjectTitle}`
+/** Birden fazla dersin istatistiği varsa derse göre süzülebilir */
+const courses = computed(() => {
+  const seen = new Map<string, string>()
+  for (const t of props.topics) if (!seen.has(courseKey(t))) seen.set(courseKey(t), courseLabel(t))
+  return [...seen].map(([key, label]) => ({ key, label }))
+})
+const course = ref('')
 const sorted = computed(() => {
-  const list = [...props.topics]
+  const list = props.topics.filter(t => !course.value || courseKey(t) === course.value)
   if (sortBy.value === 'rate') list.sort((a, b) => rate(a) - rate(b) || b.asked - a.asked)
   if (!asc.value) list.reverse()
   return list

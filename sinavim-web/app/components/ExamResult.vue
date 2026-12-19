@@ -1,7 +1,7 @@
 <template>
   <div class="max-w-3xl mx-auto px-4 py-8">
     <section class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm text-center">
-      <p class="text-slate-500 font-semibold">{{ exam.grade }}. sınıf Matematik · {{ exam.questionCount }} soru</p>
+      <p class="text-slate-500 font-semibold">{{ exam.grade }}. sınıf {{ exam.subjectTitle }} · {{ exam.questionCount }} soru</p>
       <div class="mx-auto my-5 size-36 rounded-full grid place-items-center text-5xl font-extrabold" :class="scoreClass">
         {{ result.score }}
       </div>

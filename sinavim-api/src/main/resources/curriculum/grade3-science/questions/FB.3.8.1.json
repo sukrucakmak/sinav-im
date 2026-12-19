@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.8.1-01",
+    "text": "Suyu tuzlu olan, çok geniş ve derin yaşam alanı hangisidir?",
+    "options": [
+      "Okyanus",
+      "Akarsu",
+      "Mağara",
+      "Çöl"
+    ],
+    "answer": 0,
+    "explanation": "Deniz ve okyanusların suyu tuzludur. Okyanuslar çok geniş ve derin yaşam alanlarıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.1-02",
+    "text": "Çöllerin özellikleri hangi seçenekte doğru verilmiştir?",
+    "options": [
+      "Çok yağış alır, sık ağaçlarla kaplıdır",
+      "Her yeri buzla kaplıdır, çok soğuktur",
+      "Az yağış alır, gündüzleri çok sıcaktır",
+      "Karanlıktır, güneş ışığı hiç ulaşmaz"
+    ],
+    "answer": 2,
+    "explanation": "Çöller çok az yağış alır ve gündüzleri çok sıcaktır. Bu yüzden çölde su ve bitki azdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.1-03",
+    "text": "Ördeğin ayak parmakları arasında perde vardır. Bu özelliği sayesinde ördek hangi yaşam alanında rahatça yaşar?",
+    "options": [
+      "Çöl",
+      "Mağara",
+      "Kayalık dağ",
+      "Göl"
+    ],
+    "answer": 3,
+    "explanation": "Perdeli ayaklar ördeğin suda kolayca yüzmesini sağlar. Bu özellik ördeğin göl gibi sulu bir yaşam alanına uygun olduğunu gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.1-04",
+    "text": "Vücudu kalın bir kürkle kaplı olan ve derisinin altında kalın bir yağ tabakası bulunan bir hayvanın yaşam alanı büyük olasılıkla hangisidir?",
+    "options": [
+      "Çöl",
+      "Kutup",
+      "Göl",
+      "Mağara"
+    ],
+    "answer": 1,
+    "explanation": "Kalın kürk ve yağ tabakası hayvanı soğuktan korur. Bu özellikler hayvanın kutup gibi çok soğuk bir yerde yaşadığını gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.1-05",
+    "text": "Sincap ağaç kovuklarında barınır, ağaçlarda dolaşır ve ceviz, fındık gibi meyvelerle beslenir. Sincabın yaşam alanı hangisidir?",
+    "options": [
+      "Çöl",
+      "Kutup",
+      "Orman",
+      "Okyanus"
+    ],
+    "answer": 2,
+    "explanation": "Sincap ağaçlarda barınıp ağaçların meyveleriyle beslenir. Ağaçların çok olduğu yaşam alanı ormandır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.1-06",
+    "text": "Karanlık, serin ve nemli olan, güneş ışığının çok az ulaştığı yaşam alanı hangisidir?",
+    "options": [
+      "Mağara",
+      "Çöl",
+      "Çayır",
+      "Göl kıyısı"
+    ],
+    "answer": 0,
+    "explanation": "Mağaraların içi karanlık, serin ve nemlidir. Güneş ışığı mağaranın içine çok az ulaşır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.1-07",
+    "text": "Bir yaşam alanı canlılar için neden önemlidir?",
+    "options": [
+      "Canlılar orada yalnızca uyur ve dinlenir",
+      "Canlılar orada hiç besin bulamaz",
+      "Canlılar orada yalnızca su içer",
+      "Canlılar orada barınır, beslenir ve korunur"
+    ],
+    "answer": 3,
+    "explanation": "Yaşam alanı, canlının barınma, beslenme ve korunma ihtiyaçlarını karşıladığı yerdir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.1-08",
+    "text": "Aşağıdaki canlılardan hangisinin yaşam alanı deniz değildir?",
+    "options": [
+      "Yunus",
+      "Kirpi",
+      "Ahtapot",
+      "Denizyıldızı"
+    ],
+    "answer": 1,
+    "explanation": "Yunus, ahtapot ve denizyıldızı denizde yaşar. Kirpi ise karada; bahçe, çayır ve orman gibi yerlerde yaşar.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.1-09",
+    "text": "Mert bir yaşam alanında şunları gözledi: Bitki çok az, gündüzleri çok sıcak, yağmur çok az yağıyor ve her yerde kum tepeleri var. Bu yaşam alanında yaşayan canlı hangisi olabilir?",
+    "options": [
+      "Penguen",
+      "Ördek",
+      "Kunduz",
+      "Deve"
+    ],
+    "answer": 3,
+    "explanation": "Mert'in gözlemleri çöle aittir. Uzun süre susuz kalabilen deve çölde yaşar; penguen kutupta, ördek ve kunduz suyun olduğu yerlerde yaşar.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.8.1-10",
+    "text": "Dağ keçisi yüksek ve kayalık dağlarda yaşar. Dağ keçisinin hangi özelliği bu yaşam alanına uygundur?",
+    "options": [
+      "Sarp kayalara kolayca tırmanabilmesi",
+      "Suyun içinde uzun süre yüzebilmesi",
+      "Kumda günlerce su içmeden kalabilmesi",
+      "Karanlıkta göz kullanmadan yol bulabilmesi"
+    ],
+    "answer": 0,
+    "explanation": "Kayalık dağlarda yaşayan bir hayvanın sarp kayalara tırmanabilmesi gerekir. Dağ keçisi kayalarda kolayca tırmanabilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.1-11",
+    "text": "Can, bir bitkinin çöl bitkisi olduğunu söylüyor. Aşağıdaki gözlemlerden hangisi Can'ın görüşünü destekleyen bir kanıttır?",
+    "options": [
+      "Bitkinin yaprakları çok geniş ve incedir",
+      "Bitkinin gövdesi kalındır ve içinde su depolar",
+      "Bitki gölgede, nemli toprakta yetişir",
+      "Bitki göl suyunun üstünde yüzer"
+    ],
+    "answer": 1,
+    "explanation": "Çölde su çok azdır. Gövdesinde su depolayan bitki, susuz geçen günlerde bu suyu kullanır; bu özellik bitkinin çöle uygun olduğunu gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.8.1-12",
+    "text": "Ece iki yaşam alanını inceledi:\n1. yaşam alanı: sık ağaçlar var, gölgeli ve nemli.\n2. yaşam alanı: her yer buz ve karla kaplı, çok soğuk.\nYaşam alanları ve orada yaşayan canlılar hangi seçenekte doğru eşleştirilmiştir?",
+    "options": [
+      "1: orman – penguen, 2: kutup – sincap",
+      "1: çöl – deve, 2: kutup – penguen",
+      "1: orman – sincap, 2: kutup – penguen",
+      "1: orman – sincap, 2: çöl – deve"
+    ],
+    "answer": 2,
+    "explanation": "Sık ağaçlı, gölgeli ve nemli yer ormandır, burada sincap yaşar. Buz ve karla kaplı soğuk yer kutuptur, burada penguen yaşar.",
+    "difficulty": 3
+  }
+]

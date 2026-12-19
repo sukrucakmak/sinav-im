@@ -25,6 +25,15 @@ export interface ThemeView {
   topics: TopicView[]
 }
 
+export interface CourseSummary {
+  grade: number
+  subject: string
+  subjectTitle: string
+  topicCount: number
+  questionCount: number
+  available: boolean
+}
+
 export interface CourseView {
   grade: number
   subject: string
@@ -65,6 +74,7 @@ export interface ExamView {
   status: ExamStatus
   grade: number
   subject: string
+  subjectTitle: string
   fromTopic: TopicRef
   toTopic: TopicRef
   questionCount: number
@@ -82,6 +92,7 @@ export interface ExamSummary {
   status: ExamStatus
   grade: number
   subject: string
+  subjectTitle: string
   fromTopic: TopicRef
   toTopic: TopicRef
   questionCount: number
@@ -122,6 +133,9 @@ export interface ScoreBucket {
 export interface TopicStat {
   code: string
   title: string
+  grade: number
+  subject: string
+  subjectTitle: string
   theme: number
   asked: number
   correct: number
@@ -175,6 +189,7 @@ export interface AdminExamRow {
   username: string
   grade: number
   subject: string
+  subjectTitle: string
   fromTopicCode: string
   fromTopicTitle: string
   toTopicCode: string

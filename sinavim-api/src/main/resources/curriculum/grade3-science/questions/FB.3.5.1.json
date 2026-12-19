@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FB.3.5.1-01",
+    "text": "Aşağıdakilerden hangisi dönme hareketi yapar?",
+    "options": ["Salıncak", "Dönme dolap", "Asansör", "Raydaki tren"],
+    "answer": 1,
+    "explanation": "Dönme dolap bir merkezin etrafında döner. Salıncak sallanır, asansör ve raydaki tren ise düz bir yol boyunca hareket eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.1-02",
+    "text": "Parktaki salıncakta ileri geri giden Elif hangi hareketi yapar?",
+    "options": ["Dönme hareketi", "Düz ileri hareket", "Yukarı doğru düz hareket", "Sallanma hareketi"],
+    "answer": 3,
+    "explanation": "Salıncak bir noktaya asılıdır ve ileri geri gidip gelir. Bu hareketin adı sallanma hareketidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.1-03",
+    "text": "Can, okul bahçesindeki bayrak direğine bakarak koşan arkadaşı Ali'nin hareket ettiğini anladı. Can bunu neye bakarak anlamıştır?",
+    "options": ["Ali'nin direğe göre yerinin değişmesine", "Ali'nin tişörtünün renginin değişmesine", "Bayrağın rüzgârda dalgalanmasına", "Direğin boyunun Ali'den uzun olmasına"],
+    "answer": 0,
+    "explanation": "Bir varlığın hareket ettiğini, sabit duran bir şeye göre yerinin değişmesinden anlarız. Ali'nin direğe göre yeri değiştiği için Ali hareket etmektedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.1-04",
+    "text": "Aşağıdaki varlıklardan hangisi duran (hareketsiz) bir varlıktır?",
+    "options": ["Gökyüzünde uçan kuş", "Dereden akan su", "Masanın üzerindeki kitap", "Bahçede yürüyen kedi"],
+    "answer": 2,
+    "explanation": "Masanın üzerindeki kitabın yeri değişmez, bu yüzden kitap duran bir varlıktır. Kuş, su ve kedinin ise yeri değişmektedir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.1-05",
+    "text": "Asansör binada katlar arasında nasıl bir hareket yapar?",
+    "options": ["Dönme hareketi", "Sallanma hareketi", "Yukarı ve aşağı düz hareket", "Hem dönme hem sallanma"],
+    "answer": 2,
+    "explanation": "Asansör katlar arasında dönmeden ve sallanmadan, düz bir yol boyunca yukarı ya da aşağı gider.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.1-06",
+    "text": "Aşağıdakilerden hangisi sallanma hareketine örnektir?",
+    "options": ["Duvar saatinin sarkacı", "Rüzgârgülünün pervanesi", "Raylarda giden tren", "Yürüyen merdiven"],
+    "answer": 0,
+    "explanation": "Duvar saatinin sarkacı salıncak gibi iki yana gidip gelir, yani sallanır. Pervane döner; tren ve yürüyen merdiven düz hareket eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.1-07",
+    "text": "Ece, Can ve Ali aynı çizgiden aynı anda koşmaya başladı. Bitiş çizgisine önce Can, sonra Ece, en son Ali vardı. Buna göre en hızlı ve en yavaş koşan kimdir?",
+    "options": ["En hızlı Ece, en yavaş Ali", "En hızlı Ali, en yavaş Can", "En hızlı Can, en yavaş Ece", "En hızlı Can, en yavaş Ali"],
+    "answer": 3,
+    "explanation": "Aynı yerden aynı anda çıkanlardan bitişe ilk varan en hızlı, en son varan en yavaştır. Can ilk, Ali en son varmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.1-08",
+    "text": "Aşağıdaki varlıklardan hangisi en yavaş hareket eder?",
+    "options": ["Uçak", "Kaplumbağa", "Bisiklet", "Otomobil"],
+    "answer": 1,
+    "explanation": "Kaplumbağa çok yavaş yürür. Bisiklet, otomobil ve uçak kaplumbağadan çok daha hızlı hareket eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.1-09",
+    "text": "Trende oturan Elif pencereden bakınca ağaçların geride kaldığını görüyor. Yanındaki koltukta oturan annesinin ise Elif'e göre yeri değişmiyor. Buna göre hangisi söylenebilir?",
+    "options": ["Tren hareket ediyor, annesi Elif'e göre duruyor", "Tren duruyor, ağaçlar yerinden hareket ediyor", "Tren duruyor, annesi Elif'e göre hareket ediyor", "Tren duruyor, ağaçlar trenle birlikte ilerliyor"],
+    "answer": 0,
+    "explanation": "Ağaçlar toprağa bağlıdır, yerinden oynamaz; geride kalıyorlarsa hareket eden trendir. Annesinin Elif'e göre yeri değişmediği için annesi Elif'e göre durmaktadır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.5.1-10",
+    "text": "Ali, oyuncak arabasını bir rampanın tepesinden birkaç kez bıraktı. Araba her seferinde rampadan aşağı doğru ilerledi. Ali arabayı bir kez daha aynı yerden bırakırsa ne olmasını bekler?",
+    "options": ["Araba olduğu yerde döner", "Araba rampada yukarı çıkar", "Araba rampadan aşağı iner", "Araba ileri geri sallanır"],
+    "answer": 2,
+    "explanation": "Ali'nin gözlemlerinde araba her seferinde aşağı inmiştir. Bu gözlemlere dayanarak arabanın yine rampadan aşağı ineceği tahmin edilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.1-11",
+    "text": "Mert varlıkları hareket türlerine göre şöyle gruplandırdı:\nDönme: atlıkarınca, pervane\nSallanma: salıncak, asansör\nDüz hareket: raydaki tren, yürüyen merdiven\nMert hangi varlığı yanlış gruba yazmıştır?",
+    "options": ["Pervane", "Asansör", "Raydaki tren", "Atlıkarınca"],
+    "answer": 1,
+    "explanation": "Asansör sallanmaz; katlar arasında yukarı ve aşağı düz hareket eder. Bu yüzden asansör \"Düz hareket\" grubunda olmalıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.5.1-12",
+    "text": "Elif ve Can okul kapısından aynı anda yürümeye başladı. İkisi de aynı yolda aynı yöne yürüdü. Bir dakika sonra Elif, okul kapısına Can'dan daha uzaktaydı. Buna göre hangisi söylenebilir?",
+    "options": ["Can, Elif'ten daha hızlı yürümüştür", "İkisi de aynı hızla yürümüştür", "Elif hiç yer değiştirmemiştir", "Elif, Can'dan daha hızlı yürümüştür"],
+    "answer": 3,
+    "explanation": "Aynı anda yola çıkan iki kişiden aynı sürede daha uzağa giden daha hızlıdır. Elif daha uzaktaysa Elif daha hızlı yürümüştür.",
+    "difficulty": 3
+  }
+]

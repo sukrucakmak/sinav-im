@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.3.2-01",
+    "text": "Çok uzun zaman önce yaşamış canlıların kalıntılarına veya izlerine ne ad verilir?",
+    "options": [
+      "Mineral",
+      "Kayaç",
+      "Fosil",
+      "Maden"
+    ],
+    "answer": 2,
+    "explanation": "Çok eski zamanlarda yaşamış canlıların kayaçlarda korunan kalıntıları ve izleri fosil olarak adlandırılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.2-02",
+    "text": "Aşağıdakilerden hangisi bir fosil olabilir?",
+    "options": [
+      "Taşta kalmış çok eski bir yaprak izi",
+      "Dün kumda bırakılan bir ayak izi",
+      "Bahçeden toplanan taze bir yaprak",
+      "Kumsaldan yeni toplanan bir deniz kabuğu"
+    ],
+    "answer": 0,
+    "explanation": "Fosiller çok uzun zaman önce yaşamış canlılara aittir ve kayaçlarda korunur. Dünkü iz ya da taze yaprak fosil değildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.2-03",
+    "text": "Fosiller genellikle nasıl oluşur?",
+    "options": [
+      "Canlı kalıntıları yanıp küle dönüşerek",
+      "Canlı kalıntıları rüzgârla uzaklara savrularak",
+      "Canlı kalıntıları suyun içinde tamamen eriyerek",
+      "Canlı kalıntıları çamur katmanları arasında korunarak"
+    ],
+    "answer": 3,
+    "explanation": "Canlı kalıntıları ya da izleri çamur veya kum katmanları altında kalır. Bu katmanlar çok uzun sürede sertleşir ve fosil korunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.2-04",
+    "text": "Bilim insanları fosilleri inceleyerek hangisini öğrenebilir?",
+    "options": [
+      "Yarın havanın nasıl olacağını",
+      "Geçmişte yaşamış canlıları",
+      "Bir taşın kaç lira ettiğini",
+      "Ay'ın Dünya'ya uzaklığını"
+    ],
+    "answer": 1,
+    "explanation": "Fosiller geçmişte yaşamış canlılar ve onların yaşadığı ortamlar hakkında bilgi verir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.2-05",
+    "text": "Bilim insanları bir dağın tepesindeki kayaçlarda balık ve deniz kabuğu fosilleri buldu. Bu bulgudan hangi sonuç çıkarılabilir?",
+    "options": [
+      "Bu bölge geçmişte deniz olabilir.",
+      "Balıklar dağlarda da yaşayabilir.",
+      "Bu bölge her zaman kurak olmuştur.",
+      "Deniz kabukları ağaçlarda yetişir."
+    ],
+    "answer": 0,
+    "explanation": "Balıklar ve deniz kabuklu canlıları denizde yaşar. Bu fosiller, o bölgenin çok eskiden deniz olabileceğini gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.2-06",
+    "text": "Ece, ıslak kumda yürüyen bir kuşun ayak izlerini gördü. Bu izlerin bir gün fosile dönüşebilmesi için hangisi gereklidir?",
+    "options": [
+      "İzlerin rüzgârla hemen silinmesi",
+      "Kuşun aynı yoldan geri yürümesi",
+      "İzlerin çamurla örtülüp çok uzun süre korunması",
+      "İzlerin güneşte bir gün boyunca kuruması"
+    ],
+    "answer": 2,
+    "explanation": "İzin fosil olması için üstünün çamur ya da kumla örtülmesi ve çok uzun süre bozulmadan korunması gerekir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.2-07",
+    "text": "Bir kayacın üzerinde görülen hangisi, çok eski bir canlının bıraktığı iz olabilir?",
+    "options": [
+      "Bir çatlak",
+      "Bir boya lekesi",
+      "Bir kalem çizgisi",
+      "Bir dinozor ayak izi"
+    ],
+    "answer": 3,
+    "explanation": "Dinozorlar çok uzun zaman önce yaşamıştır. Kayaçta korunmuş dinozor ayak izi bir fosildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.2-08",
+    "text": "Fosiller ile ilgili hangisi doğru değildir?",
+    "options": [
+      "Geçmiş hakkında bilgi verirler.",
+      "Birkaç gün içinde oluşurlar.",
+      "Kayaçların içinde bulunabilirler.",
+      "Bilim insanları tarafından incelenirler."
+    ],
+    "answer": 1,
+    "explanation": "Fosillerin oluşması binlerce, hatta milyonlarca yıl sürer. Birkaç günde fosil oluşmaz.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.2-09",
+    "text": "Mert fosil oluşumunu anlatmak için bir kaba yumuşak çamur koydu. Çamura bir deniz kabuğunu bastırıp çıkardı ve çamuru kurumaya bıraktı. Çamur kuruyunca Mert ne görür?",
+    "options": [
+      "Deniz kabuğunun kendisini",
+      "Çamurun yeniden ıslandığını",
+      "Deniz kabuğunun şeklinde bir iz",
+      "Çamurun sıvı hâle geldiğini"
+    ],
+    "answer": 2,
+    "explanation": "Kabuk çamurda şeklini bırakır, çamur kuruyunca bu iz korunur. Doğada da izler böyle korunarak fosil olabilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.2-10",
+    "text": "Bir kazıda alttaki katmanda yaprak ve böcek fosilleri, onun üstündeki katmanda ise balık ve deniz kabuğu fosilleri bulundu. Alttaki katmanlar daha önce oluşmuştur. Bu bölge için hangisi söylenebilir?",
+    "options": [
+      "Önce kara, daha sonra deniz olmuş olabilir.",
+      "Önce deniz, daha sonra kara olmuş olabilir.",
+      "Bu bölge her zaman deniz olmuştur.",
+      "Bu bölgede hiç canlı yaşamamıştır."
+    ],
+    "answer": 0,
+    "explanation": "Alttaki eski katmanda kara canlılarının, üstteki yeni katmanda deniz canlılarının fosilleri var. Demek ki bölge önce kara, sonra deniz olmuş olabilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.3.2-11",
+    "text": "Ali kurak bir bölgedeki bir kayaçta eğrelti otu yaprağı fosili buldu. Eğrelti otları nemli yerlerde yetişir. Ali bu bilgilerden hangi sonuca ulaşabilir?",
+    "options": [
+      "Bölge her zaman kurak olmuştur.",
+      "Eğrelti otları kurak yerlerde yetişir.",
+      "Bu fosil geçen yıl oluşmuştur.",
+      "Bölge geçmişte daha nemli olabilir."
+    ],
+    "answer": 3,
+    "explanation": "Nemli yerlerde yetişen bir bitkinin fosili bulunduğuna göre bölge çok eskiden bugünkünden daha nemli olabilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.3.2-12",
+    "text": "Ölen bir canlının kalıntısının fosile dönüşme olasılığı en çok hangi ortamda vardır?",
+    "options": [
+      "Rüzgârlı bir dağ tepesinde",
+      "Çamurlu bir göl tabanında",
+      "Güneşli bir kayalık yamaçta",
+      "Sık ağaçlı bir ormanın açık zemininde"
+    ],
+    "answer": 1,
+    "explanation": "Göl tabanında kalıntının üstü kısa sürede çamurla örtülür ve korunur. Açıkta kalan kalıntılar ise bozulup kaybolur.",
+    "difficulty": 3
+  }
+]

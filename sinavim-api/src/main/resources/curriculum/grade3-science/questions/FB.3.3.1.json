@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.3.1-01",
+    "text": "Yer kabuğunu oluşturan katı ve doğal maddelere ne ad verilir?",
+    "options": [
+      "Maden",
+      "Kayaç",
+      "Fosil",
+      "Bitki"
+    ],
+    "answer": 1,
+    "explanation": "Yer kabuğu kayaçlardan oluşur. Kayaçlar doğada kendiliğinden bulunan katı maddelerdir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.1-02",
+    "text": "Elektrik kablolarının içinde genellikle hangi maden kullanılır?",
+    "options": [
+      "Kömür",
+      "Tuz",
+      "Altın",
+      "Bakır"
+    ],
+    "answer": 3,
+    "explanation": "Bakır elektriği iyi iletir ve kolayca tel hâline getirilebilir. Bu yüzden kabloların içinde bakır kullanılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.1-03",
+    "text": "Zeynep iki taşı birbirine sürttü. A taşı, B taşının üzerinde çizik bıraktı; B taşı ise A taşını çizemedi. Zeynep bu deneyle taşların hangi özelliğini karşılaştırdı?",
+    "options": [
+      "Sertlik",
+      "Renk",
+      "Parlaklık",
+      "Koku"
+    ],
+    "answer": 0,
+    "explanation": "Sert olan taş, daha yumuşak olan taşı çizer. Zeynep taşların sertliğini karşılaştırmıştır; A taşı daha serttir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.1-04",
+    "text": "Aşağıdakilerden hangisi kayaçlardan elde edilen bir madendir?",
+    "options": [
+      "Odun",
+      "Pamuk",
+      "Demir",
+      "Yün"
+    ],
+    "answer": 2,
+    "explanation": "Demir kayaçlardan çıkarılan bir madendir. Odun ve pamuk bitkilerden, yün ise hayvanlardan elde edilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.1-05",
+    "text": "Binaların merdivenlerinde ve zeminlerinde sıkça kullanılan, parlatılabilen kayaç hangisidir?",
+    "options": [
+      "Kömür",
+      "Bakır",
+      "Mermer",
+      "Tuz"
+    ],
+    "answer": 2,
+    "explanation": "Mermer sağlam bir kayaçtır ve parlatılabilir. Bu yüzden merdivenlerde, zeminlerde ve tezgâhlarda kullanılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.1-06",
+    "text": "Mineraller ile ilgili hangisi doğrudur?",
+    "options": [
+      "Kayaçların yapısında bulunurlar.",
+      "Yalnızca fabrikalarda üretilirler.",
+      "Hepsi sıvı hâlde bulunur.",
+      "Sadece deniz suyunda bulunurlar."
+    ],
+    "answer": 0,
+    "explanation": "Kayaçlar minerallerden oluşur. Yani mineraller kayaçların yapısında doğal olarak bulunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.1-07",
+    "text": "Yemeklere tat vermek için kullandığımız ve yer altındaki kayaçlardan da çıkarılabilen madde hangisidir?",
+    "options": [
+      "Şeker",
+      "Un",
+      "Kömür",
+      "Tuz"
+    ],
+    "answer": 3,
+    "explanation": "Tuz, yer altındaki tuz kayaçlarından çıkarılabilir. Şeker ve un ise bitkilerden elde edilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.3.1-08",
+    "text": "Ali'nin elinde aynı büyüklükte iki taş var. Taşlardan biri ışıkta pırıl pırıl parlıyor, diğeri ise mat görünüyor. Ali bu iki taşı hangi özelliklerine bakarak birbirinden ayırt etmiştir?",
+    "options": [
+      "Sertlik",
+      "Parlaklık",
+      "Ağırlık",
+      "Sıcaklık"
+    ],
+    "answer": 1,
+    "explanation": "Işıkta parlayan ve mat görünen taşlar parlaklıklarına göre ayrılır. Taşlar renk, sertlik ve parlaklıkla karşılaştırılabilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.1-09",
+    "text": "Öğretmen \"Madenler kayaçlardan elde edilir.\" dedi. Elif, altının bir maden olduğunu biliyor. Elif bu iki bilgiden hangi sonuca ulaşır?",
+    "options": [
+      "Altın kayaçlardan elde edilir.",
+      "Altın denizde yetişen bir maddedir.",
+      "Bütün kayaçlar altından oluşur.",
+      "Altın bitkilerden elde edilir."
+    ],
+    "answer": 0,
+    "explanation": "Madenler kayaçlardan elde edildiğine ve altın bir maden olduğuna göre altın da kayaçlardan elde edilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.3.1-10",
+    "text": "Madenler doğada sınırlı miktarda bulunur. Doğal kaynakları dikkatli kullanmak için hangisi yapılmalıdır?",
+    "options": [
+      "Eski metal eşyaları çöpe atmak",
+      "Kullanılmayan kabloları toprağa gömmek",
+      "Her gün yeni araç gereç almak",
+      "Metal kutuları geri dönüşüme vermek"
+    ],
+    "answer": 3,
+    "explanation": "Metal kutular geri dönüşümle yeniden kullanılır. Böylece yer altından daha az maden çıkarılır ve kaynaklar korunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.3.1-11",
+    "text": "Mert madenleri ve kullanım alanlarını eşleştirdi. Mert'in yaptığı eşleştirmelerden hangisi doğru değildir?",
+    "options": [
+      "Bakır – elektrik kablosu",
+      "Demir – çivi",
+      "Kömür – yüzük ve kolye",
+      "Alüminyum – içecek kutusu"
+    ],
+    "answer": 2,
+    "explanation": "Kömür yakıt olarak kullanılır, takı yapımında kullanılmaz. Yüzük ve kolye genellikle altın ya da gümüşten yapılır. Bakır kabloda, demir çivide, alüminyum içecek kutularında kullanılır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.3.1-12",
+    "text": "Elif üç taşı inceledi: 1. taş beyaz ve parlak, 2. taş siyah ve mat, 3. taş beyaz ve mat. Elif \"Beyaz taşların hepsi parlaktır.\" dedi. Elif'in bu sözü için hangisi doğrudur?",
+    "options": [
+      "Doğru, çünkü 1. taş beyaz ve parlaktır.",
+      "Yanlış, çünkü 3. taş beyaz ama mattır.",
+      "Doğru, çünkü 2. taş siyah renklidir.",
+      "Yanlış, çünkü 2. taş siyah ve mattır."
+    ],
+    "answer": 1,
+    "explanation": "3. taş beyaz olduğu hâlde parlak değildir. Bu yüzden \"Beyaz taşların hepsi parlaktır.\" sözü yanlıştır.",
+    "difficulty": 3
+  }
+]

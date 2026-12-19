@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.8.3-01",
+    "text": "Aşağıdakilerden hangisi yaşam alanlarının korunmasına yardımcı olur?",
+    "options": [
+      "Ormana çöp bırakmak",
+      "Ağaç dikmek",
+      "Göle atık dökmek",
+      "Kuş yuvalarını bozmak"
+    ],
+    "answer": 1,
+    "explanation": "Ağaçlar birçok canlıya barınak ve besin sağlar. Ağaç dikmek yaşam alanlarını korur ve genişletir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.3-02",
+    "text": "Ece ailesiyle ormanda piknik yaptı. Piknik bitince yapmaları gereken davranış hangisidir?",
+    "options": [
+      "Ateşi tamamen söndürüp çöplerini yanlarında götürmek",
+      "Ateşi yanar hâlde bırakıp hemen eve dönmek",
+      "Çöplerini poşetle ağaçların dibine bırakmak",
+      "Artan yiyecekleri ve ambalajları dereye atmak"
+    ],
+    "answer": 0,
+    "explanation": "Söndürülmeyen ateş orman yangınına, bırakılan çöpler de kirliliğe neden olur. Bu yüzden ateş tamamen söndürülmeli, çöpler götürülmelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.3-03",
+    "text": "Bir ormanda yangın çıkarsa o ormanda yaşayan hayvanlar için hangisi olur?",
+    "options": [
+      "Daha kolay ve daha çok besin bulurlar",
+      "Yaşadıkları alan daha da genişler",
+      "Barınma ve beslenme yerlerini kaybederler",
+      "Yaşam alanlarında daha güvenli yaşarlar"
+    ],
+    "answer": 2,
+    "explanation": "Yangında ağaçlar ve bitkiler yanar. Hayvanlar barındıkları ve beslendikleri yerleri kaybeder.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.3-04",
+    "text": "Aşağıdakilerden hangisi suların kirlenmesine neden olan davranışlardan biri değildir?",
+    "options": [
+      "Fabrika atıklarını dereye dökmek",
+      "Denize plastik şişe atmak",
+      "Göl kenarına çöp bırakmak",
+      "Kullanılmış pilleri pil toplama kutusuna atmak"
+    ],
+    "answer": 3,
+    "explanation": "Pilleri pil toplama kutusuna atmak, pillerdeki zararlı maddelerin toprağa ve suya karışmasını önler. Diğer davranışlar suları kirletir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.3-05",
+    "text": "Bir gölde balıklar yavrulama döneminde de çok fazla avlanırsa ne olur?",
+    "options": [
+      "Balıkların sayısı azalır, hatta tükenebilir",
+      "Göldeki balıkların sayısı hızla artar",
+      "Gölün suyu her zamankinden temiz olur",
+      "Göldeki diğer canlılar hiç etkilenmez"
+    ],
+    "answer": 0,
+    "explanation": "Çok fazla avlanan ve yavrulayamayan balıkların sayısı azalır. Bu devam ederse göldeki balıklar tükenebilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.3-06",
+    "text": "Millî parklar ve koruma alanları neden oluşturulur?",
+    "options": [
+      "Bu alanlara büyük binalar yapmak için",
+      "Bu alanlarda serbestçe avlanmak için",
+      "Bu alanlardaki ağaçları kesmek için",
+      "Canlıların yaşam alanlarını korumak için"
+    ],
+    "answer": 3,
+    "explanation": "Koruma alanlarında avlanmak, ağaç kesmek ve yapı yapmak yasaklanır. Böylece canlıların yaşam alanları korunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.3-07",
+    "text": "Kışın karla kaplı günlerde kuşlar besin bulmakta zorlanır. Ali kuşlara yardım etmek için ne yapabilir?",
+    "options": [
+      "Yuvalardaki kuş yumurtalarını toplayabilir",
+      "Kuşları yakalayıp kafese koyabilir",
+      "Bahçeye kuş yemliği ve kuş yuvası asabilir",
+      "Ağaçlardaki kuş yuvalarını sökebilir"
+    ],
+    "answer": 2,
+    "explanation": "Kuş yemliği kuşların besin bulmasına, kuş yuvası da barınmasına yardım eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.3-08",
+    "text": "Aşağıdaki çocuklardan hangisinin davranışı yaşam alanlarına zarar verir?",
+    "options": [
+      "Zeynep'in evdeki çöpleri ayrıştırıp geri dönüşüme atması",
+      "Mert'in dere kenarındaki kaplumbağayı alıp eve götürmesi",
+      "Can'ın piknikten sonra ateşi tamamen söndürmesi",
+      "Elif'in okul bahçesine fidan dikmesi"
+    ],
+    "answer": 1,
+    "explanation": "Hayvanlar kendi yaşam alanlarında barınır ve beslenir. Kaplumbağayı yaşam alanından almak ona zarar verir; diğer davranışlar yaşam alanlarını korur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.3-09",
+    "text": "Bir köyün yakınındaki ormanda çok sayıda ağaç kesildi. Bunun sonucunda aşağıdakilerden hangisi beklenmez?",
+    "options": [
+      "Bazı hayvanların başka yerlere gitmesi",
+      "Ormandaki canlı sayısının azalması",
+      "Yağmurla toprağın daha kolay taşınması",
+      "Hayvanların barınacak daha çok yer bulması"
+    ],
+    "answer": 3,
+    "explanation": "Ağaçlar kesilince hayvanlar barınaklarını kaybeder, bu yüzden daha çok yer bulmaları beklenmez. Ağaç kökleri toprağı tuttuğu için ağaçsız toprak yağmurla daha kolay taşınır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.8.3-10",
+    "text": "Çöpleri ayrıştırıp geri dönüşüm kutularına atmak yaşam alanlarını nasıl korur?",
+    "options": [
+      "Ormanlardaki hayvanların sayısı birden iki katına çıkar",
+      "Atıklar doğaya karışmaz, kâğıt için daha az ağaç kesilir",
+      "Denizlerin tuzlu suyu hemen tatlı suya dönüşür",
+      "Çöpler doğada daha hızlı ve daha çok birikir"
+    ],
+    "answer": 1,
+    "explanation": "Geri dönüştürülen atıklar doğaya atılmaz ve yeniden kullanılır. Örneğin kâğıt geri dönüştürülünce yeni kâğıt için daha az ağaç kesilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.3-11",
+    "text": "Okulun yanındaki derenin kenarında çöpler birikti ve derede balıklar azaldı. Öğrencilerin önerilerinden hangisi dereyi korumaya yardımcı olur?",
+    "options": [
+      "Çöpleri toplayıp dere kenarına çöp kutuları ve uyarı levhaları koymak",
+      "Çöpleri dere kenarından toplayıp yakındaki ormanın içine bırakmak",
+      "Dereye dışarıdan getirilen balıkları bırakıp çöplere dokunmamak",
+      "Dere kenarına ağaç yerine yeni bir otopark yapılmasını istemek"
+    ],
+    "answer": 0,
+    "explanation": "Çöpler toplanınca dere temizlenir; çöp kutuları ve uyarı levhaları da insanların yeniden çöp atmasını önler. Çöpü ormana taşımak ise başka bir yaşam alanını kirletir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.8.3-12",
+    "text": "Elif, \"Ormandan yalnızca bir çiçek koparırsam bir şey olmaz.\" diyor. Ormana gelen herkes böyle düşünürse ne olur?",
+    "options": [
+      "Ormandaki çiçeklerin sayısı her yıl biraz daha artar",
+      "Ormandaki çiçekler ve böcekler bundan hiç etkilenmez",
+      "Çiçekler azalır, onlarla beslenen arı ve kelebekler zarar görür",
+      "Ormandaki ağaçlar eskisinden çok daha hızlı büyür"
+    ],
+    "answer": 2,
+    "explanation": "Herkes bir çiçek koparırsa ormandaki çiçekler azalır. Çiçeklerle beslenen arı ve kelebekler de besin bulamaz ve zarar görür.",
+    "difficulty": 3
+  }
+]

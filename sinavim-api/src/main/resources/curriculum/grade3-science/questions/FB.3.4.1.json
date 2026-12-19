@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FB.3.4.1-01",
+    "text": "Aşağıdakilerden hangisi katı bir maddedir?",
+    "options": ["Taş", "Süt", "Hava", "Su buharı"],
+    "answer": 0,
+    "explanation": "Taşın belirli bir şekli vardır, bu yüzden katıdır. Süt sıvı, hava ve su buharı ise gazdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.1-02",
+    "text": "Aşağıdakilerden hangisi sıvı bir maddedir?",
+    "options": ["Kalem", "Hava", "Zeytinyağı", "Buz"],
+    "answer": 2,
+    "explanation": "Zeytinyağı akar ve konulduğu kabın şeklini alır, yani sıvıdır. Kalem ve buz katı, hava ise gazdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.1-03",
+    "text": "Ece balonunu ağzıyla şişirdi. Balonun içini dolduran madde ve bu maddenin hâli hangisidir?",
+    "options": ["Su – sıvı", "Hava – gaz", "Kum – katı", "Hava – sıvı"],
+    "answer": 1,
+    "explanation": "Balonu şişiren madde havadır. Hava gaz hâlindedir ve bulunduğu balonun içini doldurur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.1-04",
+    "text": "Can, aynı suyu önce bir bardağa, sonra bir şişeye, sonra da bir kaseye döktü. Can bu deneyde suyun hangi özelliğini gözlemledi?",
+    "options": ["Belirli bir şeklinin olduğunu", "Kabın dışına kendiliğinden taştığını", "Gözle görülemediğini", "Konulduğu kabın şeklini aldığını"],
+    "answer": 3,
+    "explanation": "Su her kapta o kabın şeklini aldı. Sıvılar akar ve konuldukları kabın şeklini alır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.1-05",
+    "text": "Katı maddeler için hangisi doğrudur?",
+    "options": ["Konuldukları kabın şeklini alırlar.", "Bulundukları ortamı tamamen doldururlar.", "Çoğu gözle görülmez.", "Belirli bir şekilleri vardır."],
+    "answer": 3,
+    "explanation": "Kalem, taş ve kitap gibi katıların belirli bir şekli vardır; kaptan kaba konulunca şekilleri değişmez.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.1-06",
+    "text": "Odanın bir köşesine sıkılan oda spreyinin kokusu kısa sürede bütün odaya yayıldı. Bu durum gazların hangi özelliğini gösterir?",
+    "options": ["Belirli bir şekillerinin olduğunu", "Bulundukları ortamı doldurduklarını", "Hiç hareket etmediklerini", "Her zaman renkli olduklarını"],
+    "answer": 1,
+    "explanation": "Kokuyu taşıyan gaz odanın her yerine yayıldı. Gazlar bulundukları ortamı doldurur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.1-07",
+    "text": "Su buharı için hangisi doğrudur?",
+    "options": ["Gaz hâlindedir.", "Sıvı hâlindedir.", "Katı hâlindedir.", "Belirli bir şekli vardır."],
+    "answer": 0,
+    "explanation": "Su buharı, suyun gaz hâlidir. Hava gibi gözle görülmez ve bulunduğu ortama yayılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.1-08",
+    "text": "Zeynep \"kaşık, süt, hava, tabak, su\" maddelerini hâllerine göre gruplandırdı. Hangi grupta doğru bir gruplandırma vardır?",
+    "options": ["Katı: kaşık, süt", "Sıvı: su, hava", "Katı: kaşık, tabak", "Gaz: süt, hava"],
+    "answer": 2,
+    "explanation": "Kaşık ve tabağın belirli şekli vardır, ikisi de katıdır. Süt ve su sıvı, hava ise gazdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.1-09",
+    "text": "Aşağıdakilerden hangisi hâli bakımından diğerlerinden farklıdır?",
+    "options": ["Buz", "Su", "Süt", "Ayran"],
+    "answer": 0,
+    "explanation": "Buz katıdır. Su, süt ve ayran ise sıvıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.1-10",
+    "text": "Elif boş sandığı bir şişeyi ağzı aşağıda olacak şekilde su dolu bir kaba dik olarak bastırdı. Şişenin içine neredeyse hiç su girmediğini gördü. Bunun sebebi nedir?",
+    "options": ["Şişe katı olduğu için su içine giremez.", "Su yukarı doğru hiçbir zaman hareket edemez.", "Şişenin içinde hiçbir madde yoktur.", "Şişenin içinde görünmeyen hava vardır."],
+    "answer": 3,
+    "explanation": "Boş sanılan şişede hava vardır. Hava gazdır, yer kaplar ve suyun şişeye girmesine engel olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.4.1-11",
+    "text": "Mert sıvıların özelliklerini sayıyor. Aşağıdakilerden hangisi sıvıların bir özelliği değildir?",
+    "options": ["Akabilirler.", "Belirli bir şekilleri vardır.", "Konuldukları kabın şeklini alırlar.", "Bir kaptan başka bir kaba dökülebilirler."],
+    "answer": 1,
+    "explanation": "Sıvıların belirli bir şekli yoktur; konuldukları kabın şeklini alırlar. Belirli şekli olanlar katılardır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.4.1-12",
+    "text": "Ali kumu bir bardağa döktü ve kumun bardağın şeklini aldığını gördü. Bunun üzerine \"Kum sıvıdır.\" dedi. Ali'nin düşüncesi için hangisi doğrudur?",
+    "options": ["Doğrudur, çünkü kum bir kaptan dökülebilir.", "Doğrudur, çünkü kum kabın şeklini alır.", "Yanlıştır, çünkü her kum tanesinin belirli bir şekli vardır.", "Yanlıştır, çünkü kum gaz hâlinde bir maddedir."],
+    "answer": 2,
+    "explanation": "Kum, çok sayıda küçük katı taneden oluşur. Her tanenin belirli bir şekli vardır, bu yüzden kum katıdır.",
+    "difficulty": 3
+  }
+]

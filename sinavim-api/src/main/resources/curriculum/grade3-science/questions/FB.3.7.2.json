@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.7.2-01",
+    "text": "Bir bitkinin sağlıklı yetişmesi için gerekenler hangi seçenekte birlikte verilmiştir?",
+    "options": [
+      "Su, karanlık, hava ve çok soğuk",
+      "Yalnızca su ve karanlık bir yer",
+      "Su, ışık, hava ve uygun sıcaklık",
+      "Yalnızca ışık ve kuru bir toprak"
+    ],
+    "answer": 2,
+    "explanation": "Bitkilerin yetişmesi için su, ışık, hava ve uygun sıcaklık gerekir. Toprak da bitkinin köklerini tutar ve yetişmesine yardım eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.2-02",
+    "text": "Can, saksısındaki çiçeği iki hafta boyunca hiç sulamadı. Çiçekte ne gözlemlemesi beklenir?",
+    "options": [
+      "Yaprakları solar ve kurur",
+      "Her gün daha hızlı büyür",
+      "Üzerinde yeni çiçekler açar",
+      "Yaprakları daha parlak olur"
+    ],
+    "answer": 0,
+    "explanation": "Bitkilerin yetişmek için suya ihtiyacı vardır. Uzun süre sulanmayan bitkinin yaprakları solar ve kurur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.2-03",
+    "text": "Elif, aynı tür iki fasulye fidesinden birini pencerenin önüne, diğerini karanlık bir dolaba koydu. İkisini de aynı miktarda suladı. Bir süre sonra dolaptaki fide sarardı. Elif bu deneyde neyin etkisini araştırmıştır?",
+    "options": [
+      "Suyun",
+      "Toprağın",
+      "Saksının büyüklüğünün",
+      "Işığın"
+    ],
+    "answer": 3,
+    "explanation": "İki fide arasındaki tek fark, birinin aydınlıkta diğerinin karanlıkta olmasıdır. Bu yüzden Elif ışığın bitkiye etkisini araştırmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.2-04",
+    "text": "Ali, fasulye tohumlarını ıslak pamuğun üzerine koydu. Birkaç gün sonra tohumlardan küçük kökler ve filizler çıktı. Bu olaya ne ad verilir?",
+    "options": [
+      "Solma",
+      "Çimlenme",
+      "Sararma",
+      "Hasat"
+    ],
+    "answer": 1,
+    "explanation": "Tohumdan kök ve filiz çıkmasına çimlenme denir. Tohum, uygun koşullarda su alınca çimlenir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.2-05",
+    "text": "Zeynep, aynı tür bitkileri iki saksıya dikti ve saksıları aynı aydınlık yere koydu. Saksılardan birini her gün suladı, diğerini hiç sulamadı. Bu deneyde iki saksı arasında farklı olan nedir?",
+    "options": [
+      "Aldıkları ışık",
+      "Bitkilerin türü",
+      "Ortamın sıcaklığı",
+      "Verilen su miktarı"
+    ],
+    "answer": 3,
+    "explanation": "İki saksı aynı yerde durduğu için ışık ve sıcaklık aynıdır, bitkiler de aynı türdendir. Tek fark birinin sulanıp diğerinin sulanmamasıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.2-06",
+    "text": "Çiftçiler tohum ekmeden önce tarlayı sürer. Bunun bitkilere faydası hangisidir?",
+    "options": [
+      "Toprak sertleşir, tohumlar yerinden çıkamaz",
+      "Toprak gevşer, köklere hava ve su kolay ulaşır",
+      "Topraktaki suyun tamamı hemen kurur",
+      "Tarladaki bütün taşlar toprağa dönüşür"
+    ],
+    "answer": 1,
+    "explanation": "Sürülen toprak gevşer. Gevşek toprakta bitki kökleri kolay uzar, hava ve su da köklere daha kolay ulaşır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.2-07",
+    "text": "Bitkilerin çoğu çok soğuk kış günlerinde dışarıda iyi büyüyemez. Bu durum bitkilerin hangi ihtiyacıyla ilgilidir?",
+    "options": [
+      "Uygun sıcaklık",
+      "Su",
+      "Toprak",
+      "Işık"
+    ],
+    "answer": 0,
+    "explanation": "Bitkilerin büyümesi için ortamın sıcaklığı uygun olmalıdır. Çok soğuk havada bitkilerin çoğu iyi büyüyemez.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.2-08",
+    "text": "Ece, sulanmayan bitkilerin solduğunu, karanlıkta bırakılan bitkilerin de sarardığını gözlemledi. Ece bu gözlemlerinden hangi genellemeyi yapabilir?",
+    "options": [
+      "Bitkiler yalnızca toprak olunca yetişir",
+      "Bitkiler karanlıkta daha iyi büyür",
+      "Bitkilerin yetişmesi için su ve ışık gerekir",
+      "Bitkilerin suya hiç ihtiyacı yoktur"
+    ],
+    "answer": 2,
+    "explanation": "Su verilmeyen bitkiler soldu, ışık almayan bitkiler sarardı. Buradan bitkilerin yetişmesi için hem suya hem ışığa ihtiyaç olduğu sonucu çıkar.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.2-09",
+    "text": "Can, suyun bitkilerin yetişmesi için gerekli olup olmadığını araştırmak istiyor. Can hangi deneyi yapmalıdır?",
+    "options": [
+      "Bitkilerden birini karanlığa, diğerini aydınlığa koyup yalnızca birini sulamalı",
+      "Aynı tür iki bitkiyi aydınlık bir yere koyup yalnızca birini sulamalı",
+      "Farklı tür iki bitkiyi farklı yerlere koyup ikisini de sulamalı",
+      "Aynı tür iki bitkiyi aydınlık bir yere koyup ikisini de sulamalı"
+    ],
+    "answer": 1,
+    "explanation": "Suyun etkisini görmek için iki bitki arasında yalnızca su farklı olmalı, diğer her şey aynı kalmalıdır. Bu yüzden aynı tür bitkiler aynı yere konur ve yalnızca biri sulanır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.7.2-10",
+    "text": "Çiftçiler yağmurun az yağdığı yaz aylarında tarlalarını sular. Bunun nedeni hangisidir?",
+    "options": [
+      "Toprağın daha hızlı ısınmasının istenmesi",
+      "Tarladaki taşların temizlenmek istenmesi",
+      "Bitkilerin ışık ihtiyacının suyla karşılanması",
+      "Bitkilerin yetişmek için suya ihtiyacı olması"
+    ],
+    "answer": 3,
+    "explanation": "Bitkiler suya ihtiyaç duyar. Yağmur az yağdığında bu ihtiyacı karşılamak için çiftçiler tarlalarını sular.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.2-11",
+    "text": "Mert, aynı tür bitkileri dört saksıda farklı koşullarda büyüttü:\nK: aydınlık oda, her gün sulanıyor\nL: karanlık dolap, her gün sulanıyor\nM: aydınlık oda, hiç sulanmıyor\nN: soğuk ve karlı balkon, her gün sulanıyor\nHangi saksıdaki bitkinin en sağlıklı büyümesi beklenir?",
+    "options": [
+      "K",
+      "L",
+      "M",
+      "N"
+    ],
+    "answer": 0,
+    "explanation": "K saksısındaki bitki hem ışık hem su alıyor, oda sıcaklığı da uygun. Diğer saksılarda ışık, su ya da uygun sıcaklıktan biri eksik.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.7.2-12",
+    "text": "Zeynep, aynı tür bitkileri dört saksıda şöyle büyüttü:\nK: aydınlık, her gün sulanıyor\nL: karanlık, her gün sulanıyor\nM: aydınlık, hiç sulanmıyor\nN: karanlık, hiç sulanmıyor\nZeynep ışığın bitkiler için gerekli olup olmadığını anlamak istiyor. Hangi iki saksıyı karşılaştırmalıdır?",
+    "options": [
+      "K ile M",
+      "L ile M",
+      "K ile L",
+      "K ile N"
+    ],
+    "answer": 2,
+    "explanation": "K ve L saksılarının ikisi de sulanıyor; aralarındaki tek fark ışıktır. Bu yüzden ışığın etkisini görmek için K ile L karşılaştırılır.",
+    "difficulty": 3
+  }
+]

@@ -155,3 +155,24 @@ Aşağıdaki toplama işleminde ■ yerine hangi rakam gelmelidir?
 - 4.3.10: kareli zeminde yön ve adım kodlarıyla şekil çizme; kodun çizdiği şekli belirleme, hatalı kodu bulma.
 - 4.4.1: olasılık sözel ifadelerle: "imkânsız", "olabilir", "kesin". Kesir, yüzde ve oran kullanma.
 - 4.4.2: en çok iki veri grubu; çetele, sıklık tablosu, nesne ve şekil grafiği, nokta grafiği okuma ve yorumlama.
+
+## 3. sınıf fen bilimleri kapsam notları (MEB 2026 programı)
+
+Klasör `grade3-science`, ders kodu `FEN_BILIMLERI`, konu kodları `FB.3.<tema>.<çıktı>`.
+
+- **Canlılar:** yalnızca dört grup: mikroskopla görülebilen canlılar, mantarlar, bitkiler, hayvanlar.
+  Âlem, cins, tür terimleri yok; grupların alt çeşitlerine (omurgalı/omurgasız, çiçekli/çiçeksiz, mantar türleri) girilmez.
+  Mantar bitki değildir; ekmek küfü mantardır.
+- **Canlı çeşitliliği:** bir yaşam alanındaki *farklı* canlı sayısıdır. Aynı canlının çok sayıda olması çeşitliliği
+  artırmaz; taş, su gibi cansız varlıklar sayılmaz.
+- **Yer bilimi:** kayaç türlerine (magmatik, tortul, başkalaşım), mineral sınıflandırmasına ve fosil çeşitlerine girilmez.
+  Mermer bir kayaçtır, maden değildir.
+- **Madde:** katı, sıvı, gaz; maddenin tanecikli yapısına girilmez.
+- **Karışımları ayırma:** yalnızca eleme, süzme, dinlendirme, yüzdürme ve mıknatısla ayırma. Suda çözünmüş
+  maddeler (tuzlu su, şekerli su) kullanılmaz. Alüminyum mıknatısa çekilmez; demir ve çelik çekilir.
+- **Kuvvet ve hareket:** kuvvet itme veya çekmedir; hız formülü, birimler, newton ve dinamometre yok.
+- **Elektrik:** elektrik devresi, akım, gerilim ve devre sembolleri yok (sonraki sınıfların konusu).
+- **Bitkiler:** bitkinin su, ışık, hava ve uygun sıcaklığa ihtiyacı vardır; "toprak bitkinin besinidir" denmez,
+  fotosentez ve besin zinciri terimleri kullanılmaz.
+- **Süreç becerileri** (sorgulama, çıkarım, genelleme, deney): ezber tanım yerine çocuk adlı kısa senaryolarla sorulur
+  ("Ece … gözlemledi. Buna göre hangisi söylenebilir?").

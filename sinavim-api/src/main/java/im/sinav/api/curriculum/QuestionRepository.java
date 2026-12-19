@@ -21,6 +21,24 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
         long getCount();
     }
 
+    interface CourseCount {
+        int getGrade();
+
+        String getSubject();
+
+        long getTopics();
+
+        long getCount();
+    }
+
+    @Query("""
+            select th.grade as grade, th.subject as subject, count(distinct t.id) as topics, count(q) as count
+            from Question q join q.topic t join t.theme th
+            where q.active = true
+            group by th.grade, th.subject
+            """)
+    List<CourseCount> countActiveByCourse();
+
     @Query("select q.topic.id as topicId, count(q) as count from Question q where q.active = true group by q.topic.id")
     List<TopicCount> countActiveByTopic();
 }
