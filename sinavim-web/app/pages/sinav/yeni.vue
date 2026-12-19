@@ -20,26 +20,10 @@
       <section>
         <h2 class="font-bold mb-3">2. Konu aralığı <span class="font-normal text-slate-500">(Matematik)</span></h2>
         <UAlert v-if="courseError" color="error" variant="soft" :title="courseError" />
-        <div v-else class="grid sm:grid-cols-2 gap-4">
-          <UFormField label="Hangi konudan">
-            <USelect v-model="fromId" :items="topicItems" placeholder="Başlangıç konusu" class="w-full" size="lg"
-              :loading="pending" :ui="{ content: 'max-h-96' }" />
-          </UFormField>
-          <UFormField label="Hangi konuya kadar">
-            <USelect v-model="toId" :items="toItems" placeholder="Bitiş konusu" class="w-full" size="lg"
-              :loading="pending" :ui="{ content: 'max-h-96' }" />
-          </UFormField>
+        <div v-else-if="pending && !course" class="rounded-2xl bg-white border border-slate-200 p-6 text-center text-slate-500">
+          Konular yükleniyor…
         </div>
-        <div v-if="selectedTopics.length" class="mt-4 rounded-xl bg-white border border-slate-200 p-4">
-          <p class="text-sm font-semibold text-slate-600">
-            Seçilen aralık: {{ selectedTopics.length }} konu · {{ availableQuestions }} soru
-          </p>
-          <ul class="mt-2 flex flex-wrap gap-1.5">
-            <li v-for="t in selectedTopics" :key="t.id">
-              <UBadge color="neutral" variant="subtle" :title="t.title">{{ t.code }}</UBadge>
-            </li>
-          </ul>
-        </div>
+        <TopicRangePicker v-else-if="course" v-model:from="fromId" v-model:to="toId" :themes="course.themes" />
       </section>
 
       <section>
@@ -97,24 +81,7 @@ const courseError = computed(() => (fetchErr.value ? 'Konular yüklenemedi. Sayf
 
 const allTopics = computed<TopicView[]>(() => course.value?.themes.flatMap(t => t.topics) ?? [])
 
-function itemsFor(minOrder = 0) {
-  return (course.value?.themes ?? []).map(th => [
-    { type: 'label' as const, label: `${th.order}. Tema: ${th.title}` },
-    ...th.topics
-      .filter(t => t.sortOrder >= minOrder)
-      .map(t => ({ label: `${t.code} · ${t.title}`, value: t.id })),
-  ]).filter(group => group.length > 1)
-}
-const topicItems = computed(() => itemsFor())
 const fromTopic = computed(() => allTopics.value.find(t => t.id === fromId.value))
-const toItems = computed(() => itemsFor(fromTopic.value?.sortOrder ?? 0))
-
-watch(fromId, () => {
-  const to = allTopics.value.find(t => t.id === toId.value)
-  if (fromTopic.value && (!to || to.sortOrder < fromTopic.value.sortOrder)) {
-    toId.value = fromTopic.value.id
-  }
-})
 
 const selectedTopics = computed(() => {
   const from = fromTopic.value
@@ -127,7 +94,7 @@ const canStart = computed(() => selectedTopics.value.length > 0 && availableQues
 
 watch([availableQuestions, count], () => {
   error.value = selectedTopics.value.length && availableQuestions.value < count.value
-    ? `Bu aralıkta ${availableQuestions.value} soru var; aralığı genişlet ya da 10 soru seç.`
+    ? `Seçtiğin konularda ${availableQuestions.value} soru var; aralığı genişlet ya da daha az soru seç.`
     : ''
 })
 
