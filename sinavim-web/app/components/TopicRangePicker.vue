@@ -40,9 +40,8 @@
                   <span class="text-slate-400"> · </span>
                   <span>{{ t.title }}</span>
                 </span>
-                <span class="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                  <span class="tabular">{{ t.questionCount }} soru</span>
-                  <span v-if="endLabel(t)" class="rounded-full bg-indigo-600 text-white px-2 py-0.5 font-bold">{{ endLabel(t) }}</span>
+                <span v-if="endLabel(t)" class="mt-1 flex flex-wrap items-center gap-2 text-xs">
+                  <span class="rounded-full bg-indigo-600 text-white px-2 py-0.5 font-bold">{{ endLabel(t) }}</span>
                 </span>
               </span>
               <span class="sr-only">{{ srState(t) }}</span>
@@ -58,7 +57,7 @@
         :class="phase === 'done' ? 'bg-white border-indigo-200' : 'bg-white border-slate-200'" aria-live="polite">
         <template v-if="phase === 'done' && fromTopic && toTopic">
           <p class="font-bold text-slate-800">
-            Seçilen: {{ selected.length }} konu · <span class="tabular">{{ questionTotal }}</span> soru
+            Seçilen: <span class="tabular">{{ selected.length }}</span> konu
           </p>
           <p class="mt-1 text-slate-600">
             <template v-if="fromTopic.id === toTopic.id">
@@ -110,7 +109,6 @@ const selected = computed(() => {
   if (!a || !b) return []
   return allTopics.value.filter(t => t.sortOrder >= a.sortOrder && t.sortOrder <= b.sortOrder)
 })
-const questionTotal = computed(() => selected.value.reduce((s, t) => s + t.questionCount, 0))
 
 function pick(t: TopicView) {
   if (phase.value !== 'end') {
