@@ -52,6 +52,26 @@ Betik hata verirse çıkış kodu 1 olur. "uyarı" satırları işi durdurmaz am
   7/10 → `7/10'si` (yedi; `7/10'u` değil); 5/14 → `5/14'i` (beş); 1/5 → `1/5'dir` (bir; `1/5'tir` değil);
   3/4 → `3/4'ü` (üç).
 
+## Alt alta işlemler
+
+Toplama, çıkarma ve çarpmayı alt alta göstermek için soru metninde her sayıyı ayrı satıra, işlem işaretini (`+`, `−`,
+`×`) ikinci sayının başına yaz; çizgi için en az üç tire kullan. Sonuç satırı isteğe bağlıdır; eksik rakam için `■`
+kullanılabilir:
+
+```text
+Aşağıdaki toplama işleminde ■ yerine hangi rakam gelmelidir?
+  4■7
++ 285
+-----
+  762
+```
+
+- Satır başındaki boşluklar önemsizdir; arayüz basamakları kendisi sağa yaslar, işareti ayrı sütuna koyar ve tireler
+  yerine gerçek bir çizgi çizer.
+- Bir blokta tek çizgi olur; çizginin üstünde en az iki sayı ve en az bir işlem işareti bulunur. Denetim betiği bu
+  biçime uymayan blokları hata olarak bildirir.
+- İşlem satırlarına sayı dışında yazı ekleme (ör. `+ 285 TL` olmaz); açıklamayı soru cümlesinde yap.
+
 ## İçerik
 
 - Doğal, dil bilgisi doğru Türkçe; 8–10 yaş çocuğa uygun. Türkçe isimler (Elif, Can, Zeynep, Mert, Ayşe, Ali, Deniz,
