@@ -25,10 +25,10 @@
               {{ e.grade }}. sınıf Matematik · {{ e.questionCount }} soru
               <UBadge v-if="e.status === 'IN_PROGRESS'" color="warning" variant="subtle" class="ml-1">Devam ediyor</UBadge>
             </p>
-            <p class="text-sm text-slate-500 truncate">
-              {{ e.fromTopic.code }}<template v-if="e.fromTopic.id !== e.toTopic.id"> → {{ e.toTopic.code }}</template>
-              · {{ formatDateTime(e.startedAt) }}
+            <p class="text-sm text-slate-600 mt-0.5">
+              <TopicRange :from="e.fromTopic" :to="e.toTopic" />
             </p>
+            <p class="text-xs text-slate-500 mt-0.5">{{ formatDateTime(e.startedAt) }}</p>
             <p v-if="e.result" class="text-sm mt-0.5">
               <span class="text-emerald-600 font-semibold">{{ e.result.correct }} doğru</span> ·
               <span class="text-rose-600 font-semibold">{{ e.result.wrong }} yanlış</span> ·

@@ -197,7 +197,8 @@ public class AdminService {
         long total = jdbc.sql("SELECT count(*) FROM exam e JOIN app_user u ON u.id = e.user_id " + where)
                 .param("q", pattern).param("status", st).query(Long.class).single();
         List<ExamRow> items = jdbc.sql("""
-                SELECT e.id, u.id AS user_id, u.username, e.grade, e.subject, ft.code AS from_code, tt.code AS to_code,
+                SELECT e.id, u.id AS user_id, u.username, e.grade, e.subject, ft.code AS from_code, ft.title AS from_title,
+                       tt.code AS to_code, tt.title AS to_title,
                        e.question_count, e.started_at, e.finished_at, e.correct_count, e.wrong_count, e.empty_count,
                        (SELECT coalesce(sum(time_spent_ms), 0) FROM exam_question WHERE exam_id = e.id) AS total_ms
                   FROM exam e
@@ -211,7 +212,7 @@ public class AdminService {
                     int count = rs.getInt("question_count");
                     return new ExamRow(rs.getLong("id"), rs.getLong("user_id"), rs.getString("username"),
                             rs.getInt("grade"), rs.getString("subject"), rs.getString("from_code"),
-                            rs.getString("to_code"), count, instant(rs, "started_at"), instant(rs, "finished_at"),
+                            rs.getString("from_title"), rs.getString("to_code"), rs.getString("to_title"), count, instant(rs, "started_at"), instant(rs, "finished_at"),
                             correct, intOrNull(rs, "wrong_count"), intOrNull(rs, "empty_count"),
                             correct == null ? null : Math.round(correct * 100f / count), rs.getLong("total_ms"));
                 })

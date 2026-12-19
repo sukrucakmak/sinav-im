@@ -24,10 +24,10 @@
         <span><UIcon name="i-lucide-timer" class="align-middle" /> Toplam süre: <b class="tabular">{{ formatDuration(totalMs) }}</b></span>
         <span><UIcon name="i-lucide-gauge" class="align-middle" /> Soru başına ortalama: <b class="tabular">{{ formatDuration(avgMs) }}</b></span>
       </div>
-      <p class="mt-2 text-xs text-slate-400">
-        Konu aralığı: {{ exam.fromTopic.code }}<template v-if="exam.fromTopic.id !== exam.toTopic.id"> → {{ exam.toTopic.code }}</template>
-        · {{ formatDateTime(exam.startedAt) }}
+      <p class="mt-3 text-sm text-slate-600">
+        <span class="text-slate-500">Konu aralığı:</span> <TopicRange :from="exam.fromTopic" :to="exam.toTopic" class="justify-center" />
       </p>
+      <p class="mt-1 text-xs text-slate-400">{{ formatDateTime(exam.startedAt) }}</p>
       <div v-if="!readonly" class="mt-6 flex flex-wrap justify-center gap-3">
         <UButton icon="i-lucide-rotate-ccw" :loading="retrying" @click="retry">Aynı konulardan yeni sınav</UButton>
         <UButton to="/sinav/yeni" variant="outline" icon="i-lucide-list-checks">Farklı konu seç</UButton>
@@ -40,7 +40,7 @@
         <div class="flex flex-wrap items-center gap-2 mb-3">
           <span class="font-extrabold">Soru {{ q.position }}</span>
           <UBadge :color="badgeColor(q)" variant="subtle">{{ statusText(q) }}</UBadge>
-          <UBadge color="neutral" variant="outline" :title="q.topicTitle">{{ q.topicCode }}</UBadge>
+          <TopicLabel :code="q.topicCode" :title="q.topicTitle" tone="outline" />
           <span class="ml-auto text-sm text-slate-500 tabular" title="Bu soruya harcanan süre">
             <UIcon name="i-lucide-hourglass" class="align-middle" /> {{ formatDuration(q.timeSpentMs) }}
           </span>

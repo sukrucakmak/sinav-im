@@ -176,7 +176,9 @@ export interface AdminExamRow {
   grade: number
   subject: string
   fromTopicCode: string
+  fromTopicTitle: string
   toTopicCode: string
+  toTopicTitle: string
   questionCount: number
   startedAt: string
   finishedAt: string | null
