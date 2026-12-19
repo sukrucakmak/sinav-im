@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ENG.3.1.V1-01",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><path d=\"M100 20 C140 20 152 55 148 80 C144 108 120 128 100 130 C80 128 56 108 52 80 C48 55 60 20 100 20 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M78 45 C84 36 92 33 98 33\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"100,130 92,142 108,142\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M100 142 C90 155 110 165 100 178 C92 186 104 190 100 195\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "gift",
+      "cake",
+      "balloon",
+      "candle"
+    ],
+    "answer": 2,
+    "explanation": "Resimde bir balon var. 'Balloon' balon demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.V1-02",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><rect x=\"40\" y=\"95\" width=\"120\" height=\"90\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"32\" y=\"72\" width=\"136\" height=\"26\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"92\" y=\"72\" width=\"16\" height=\"113\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M100 72 C80 40 55 50 70 66 C78 72 92 72 100 72 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M100 72 C120 40 145 50 130 66 C122 72 108 72 100 72 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "gift",
+      "balloon",
+      "candle",
+      "guitar"
+    ],
+    "answer": 0,
+    "explanation": "Resimde kurdeleli bir hediye kutusu var. 'Gift' hediye demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.V1-03",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"170\" height=\"170\"><rect x=\"45\" y=\"172\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"82\" y=\"72\" width=\"36\" height=\"100\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"88\" y1=\"95\" x2=\"112\" y2=\"85\" stroke=\"#f5b7b1\" stroke-width=\"5\"/><line x1=\"88\" y1=\"125\" x2=\"112\" y2=\"115\" stroke=\"#f5b7b1\" stroke-width=\"5\"/><line x1=\"88\" y1=\"155\" x2=\"112\" y2=\"145\" stroke=\"#f5b7b1\" stroke-width=\"5\"/><line x1=\"100\" y1=\"72\" x2=\"100\" y2=\"58\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M100 18 C112 34 116 46 110 54 C106 60 94 60 90 54 C84 46 88 34 100 18 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"3\"/></svg>",
+    "options": [
+      "cake",
+      "guitar",
+      "balloon",
+      "candle"
+    ],
+    "answer": 3,
+    "explanation": "Resimde yanan bir mum var. 'Candle' mum demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.V1-04",
+    "text": "Resimde doğum günü için hazırlanmış ne var?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><rect x=\"15\" y=\"176\" width=\"170\" height=\"10\" rx=\"5\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"30\" y=\"92\" width=\"140\" height=\"84\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"3\"/><path d=\"M30 92 L170 92 L170 112 C160 124 150 108 140 120 C130 130 120 108 110 120 C100 130 90 108 80 120 C70 130 60 108 50 120 C42 128 36 116 30 114 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"30\" y1=\"145\" x2=\"170\" y2=\"145\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"60\" y=\"58\" width=\"10\" height=\"34\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M65 36 C72 45 72 52 65 55 C58 52 58 45 65 36 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"95\" y=\"58\" width=\"10\" height=\"34\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M100 36 C107 45 107 52 100 55 C93 52 93 45 100 36 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"58\" width=\"10\" height=\"34\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M135 36 C142 45 142 52 135 55 C128 52 128 45 135 36 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "a gift",
+      "a cake",
+      "a balloon",
+      "a guitar"
+    ],
+    "answer": 1,
+    "explanation": "Resimde üzerinde mumlar olan bir pasta var. 'Cake' pasta demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.V1-05",
+    "text": "'Kütüphaneci' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "caretaker",
+      "librarian",
+      "headteacher",
+      "school nurse"
+    ],
+    "answer": 1,
+    "explanation": "'Librarian' kütüphaneci demektir. Kütüphanede çalışır.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.1.V1-06",
+    "text": "'Headteacher' kelimesinin Türkçesi hangisidir?",
+    "options": [
+      "okul hemşiresi",
+      "sınıf arkadaşı",
+      "okul görevlisi",
+      "okul müdürü"
+    ],
+    "answer": 3,
+    "explanation": "'Headteacher' okul müdürü demektir. 'School nurse' okul hemşiresi, 'classmate' sınıf arkadaşıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.V1-07",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "corridor",
+      "March",
+      "July",
+      "October"
+    ],
+    "answer": 0,
+    "explanation": "'March', 'July' ve 'October' ay adlarıdır. 'Corridor' ise okulda bir yerdir: koridor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.V1-08",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "classmate",
+      "librarian",
+      "office",
+      "school nurse"
+    ],
+    "answer": 2,
+    "explanation": "'Classmate', 'librarian' ve 'school nurse' okuldaki kişilerdir. 'Office' ise bir yerdir: ofis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.V1-09",
+    "text": "Boşluğa hangisi gelmelidir?\nYou must be quiet in the ___. Mr. Blue is our librarian.",
+    "options": [
+      "gym",
+      "sports field",
+      "corridor",
+      "library"
+    ],
+    "answer": 3,
+    "explanation": "Sessiz olmamız gereken ve kütüphanecinin çalıştığı yer kütüphanedir. 'Library' kütüphane demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.1.V1-10",
+    "text": "'Ekim' (October) ile 'Aralık' (December) arasındaki ay hangisidir?",
+    "options": [
+      "November",
+      "September",
+      "January",
+      "August"
+    ],
+    "answer": 0,
+    "explanation": "Ekimden sonra kasım, kasımdan sonra aralık gelir. Kasım İngilizcede 'November' olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.1.V1-11",
+    "text": "'Süslemek' anlamına gelen ifade hangisidir?",
+    "options": [
+      "to prepare",
+      "to bring",
+      "to decorate",
+      "to find"
+    ],
+    "answer": 2,
+    "explanation": "'To decorate' süslemek demektir. 'To prepare' hazırlamak, 'to bring' getirmek, 'to find' bulmak demektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.1.V1-12",
+    "text": "Okullar kapandı ve temmuz ayı geldi. Bu uzun dinlenme zamanının İngilizcesi hangisidir?",
+    "options": [
+      "birthday party",
+      "summer holiday",
+      "meeting room",
+      "surprise"
+    ],
+    "answer": 1,
+    "explanation": "Okulların kapandığı yaz dönemine yaz tatili denir. 'Summer holiday' yaz tatili demektir.",
+    "difficulty": 3
+  }
+]

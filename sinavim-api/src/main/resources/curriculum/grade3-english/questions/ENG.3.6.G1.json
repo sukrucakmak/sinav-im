@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ENG.3.6.G1-01",
+    "text": "Garson \"What do you want?\" diye soruyor. Hangisi uygun bir cevaptır?",
+    "options": [
+      "Dinner is ready!",
+      "Yes, you can.",
+      "I want some soup, please.",
+      "I'm in the café."
+    ],
+    "answer": 2,
+    "explanation": "Garson ne istediğini soruyor. 'I want some soup, please.' çorba istediğini söyler.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.G1-02",
+    "text": "Annen yemeği hazırladı ve herkesi masaya çağırıyor. Ne der?",
+    "options": [
+      "I am full.",
+      "Here you are.",
+      "Can I see the menu?",
+      "Dinner is ready!"
+    ],
+    "answer": 3,
+    "explanation": "Yemek hazır olunca 'Dinner is ready!' (Yemek hazır!) denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.G1-03",
+    "text": "Arkadaşın senden tuzu istedi. Tuzu ona uzatırken ne dersin?",
+    "options": [
+      "I am full.",
+      "Here you are.",
+      "What's for lunch?",
+      "Dinner is ready!"
+    ],
+    "answer": 1,
+    "explanation": "Birine bir şey uzatırken 'Here you are.' (Buyurun.) deriz.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.G1-04",
+    "text": "Çok yemek yedin, artık yiyemiyorsun. Ne dersin?",
+    "options": [
+      "I am full.",
+      "Here you are.",
+      "Pass me the salt, please.",
+      "Dinner is ready!"
+    ],
+    "answer": 0,
+    "explanation": "Doyduğumuzda 'I am full.' (Doydum.) deriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.G1-05",
+    "text": "Restoranda ne yiyeceğini seçmek için yemek listesini görmek istiyorsun. Garsona ne dersin?",
+    "options": [
+      "Can I have the bill, please?",
+      "Enjoy your meal!",
+      "Dinner is ready!",
+      "Can I see the menu, please?"
+    ],
+    "answer": 3,
+    "explanation": "Yemek listesine 'menu' denir. 'Can I see the menu, please?' diye isteriz.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.G1-06",
+    "text": "Boşluğa hangisi gelmelidir?\nCan: Can I have some juice, please?\nMum: ___",
+    "options": [
+      "Yes, I am.",
+      "It's Maths.",
+      "Yes, you can.",
+      "No idea."
+    ],
+    "answer": 2,
+    "explanation": "'Can I have ...?' ile bir şey isteriz. Cevap 'Yes, you can.' olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.G1-07",
+    "text": "Boşluğa hangi soru gelmelidir?\nElif: ___\nTom: Yes, I've got some olives.",
+    "options": [
+      "Have you got any olives?",
+      "What do you want?",
+      "Can I see the menu, please?",
+      "What's for lunch?"
+    ],
+    "answer": 0,
+    "explanation": "Tom 'Yes' diyerek zeytini olduğunu söylüyor. Soru 'Have you got any olives?' olmalı.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.G1-08",
+    "text": "Boşluğa hangisi gelmelidir?\nCan: Mum, what's for lunch?\nMum: ___",
+    "options": [
+      "Yes, you can.",
+      "We've got some pasta and salad.",
+      "I am full.",
+      "Enjoy your meal!"
+    ],
+    "answer": 1,
+    "explanation": "Can öğle yemeğinde ne olduğunu soruyor. Annesi 'We've got some pasta and salad.' diyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.G1-09",
+    "text": "Garson yemeğinizi masaya koyuyor. Ne der?",
+    "options": [
+      "I am full.",
+      "Enjoy your meal!",
+      "Help me!",
+      "Can I see the menu?"
+    ],
+    "answer": 1,
+    "explanation": "Yemek servis edilince 'Enjoy your meal!' (Afiyet olsun!) denir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.G1-10",
+    "text": "Boşluğa hangisi gelmelidir?\nWaiter: What do you want?\nZeynep: ___\nWaiter: Here you are. Enjoy your meal!",
+    "options": [
+      "Dinner is ready!",
+      "What's for lunch?",
+      "I'll take some fruit juice, please.",
+      "I am full, thanks."
+    ],
+    "answer": 2,
+    "explanation": "Garson ne istediğini soruyor ve sonra 'Here you are.' diyor. Zeynep bir şey ısmarlamış olmalı: 'I'll take some fruit juice, please.'",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.6.G1-11",
+    "text": "\"What have you got for lunch?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "Enjoy your meal!",
+      "Yes, you can.",
+      "I'm in the restaurant.",
+      "We've got some bread and cheese."
+    ],
+    "answer": 3,
+    "explanation": "Öğle yemeği için ne olduğu soruluyor. Cevap 'We've got some bread and cheese.' olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.6.G1-12",
+    "text": "Çorban tuzsuz ve tuz kardeşinin önünde duruyor. Kardeşine ne dersin?",
+    "options": [
+      "Pass me the salt, please.",
+      "Here you are.",
+      "Can I see the menu, please?",
+      "I'll take some juice, please."
+    ],
+    "answer": 0,
+    "explanation": "Bir şeyi uzatmasını isterken 'Pass me the salt, please.' (Tuzu uzatır mısın?) deriz.",
+    "difficulty": 3
+  }
+]

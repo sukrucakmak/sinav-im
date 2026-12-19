@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG.3.3.R3-01",
+    "passage": "What Are You Wearing?\n\nElif: Hi, Can! What are you wearing today?\nCan: I'm wearing a jumper and jeans. It's winter and it's cold.\nElif: Nice jumper! I'm wearing a coat and boots.\nCan: Have you got any sunglasses?\nElif: No, I haven't. I dislike sunglasses. I love earrings.\nCan: Your earrings are beautiful!\nElif: Thank you!",
+    "text": "Metne göre Can bugün ne giyiyor?",
+    "options": [
+      "A coat and boots",
+      "A shirt and a skirt",
+      "A dress and shoes",
+      "A jumper and jeans"
+    ],
+    "answer": 3,
+    "explanation": "Can 'I'm wearing a jumper and jeans.' diyor. Palto ve çizmeyi Elif giyiyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.R3-02",
+    "passage": "What Are You Wearing?\n\nElif: Hi, Can! What are you wearing today?\nCan: I'm wearing a jumper and jeans. It's winter and it's cold.\nElif: Nice jumper! I'm wearing a coat and boots.\nCan: Have you got any sunglasses?\nElif: No, I haven't. I dislike sunglasses. I love earrings.\nCan: Your earrings are beautiful!\nElif: Thank you!",
+    "text": "Metne göre hava nasıldır?",
+    "options": [
+      "It's warm.",
+      "It's cold.",
+      "It's sunny.",
+      "It's windy."
+    ],
+    "answer": 1,
+    "explanation": "Can 'It's winter and it's cold.' diyor; hava soğuk.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.R3-03",
+    "passage": "What Are You Wearing?\n\nElif: Hi, Can! What are you wearing today?\nCan: I'm wearing a jumper and jeans. It's winter and it's cold.\nElif: Nice jumper! I'm wearing a coat and boots.\nCan: Have you got any sunglasses?\nElif: No, I haven't. I dislike sunglasses. I love earrings.\nCan: Your earrings are beautiful!\nElif: Thank you!",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Can is wearing boots.",
+      "Elif is wearing a jumper.",
+      "Elif dislikes sunglasses.",
+      "Can dislikes earrings."
+    ],
+    "answer": 2,
+    "explanation": "Elif 'I dislike sunglasses.' diyor. Can ise Elif'in küpelerini güzel buluyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.R3-04",
+    "passage": "This Is Me\n\nHello! My name is Zeynep. I'm 9 years old. I'm tall and I've got curly brown hair. I've got big eyes and a small nose. I'm happy and hardworking. I love dresses and skirts. I dislike jeans. Today I'm wearing my school uniform and black shoes. This is my friend Ayşe. She's short and she's got straight blonde hair. She's nice!",
+    "text": "Bu metin en çok ne hakkındadır?",
+    "options": [
+      "Zeynep kendini ve arkadaşını tanıtıyor.",
+      "Zeynep okuldaki derslerini anlatıyor.",
+      "Zeynep doğum günü partisini anlatıyor.",
+      "Zeynep kış mevsimini anlatıyor."
+    ],
+    "answer": 0,
+    "explanation": "Zeynep adını, yaşını, görünüşünü ve sevdiği giysileri anlatıyor; sonunda arkadaşı Ayşe'yi tanıtıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.R3-05",
+    "passage": "This Is Me\n\nHello! My name is Zeynep. I'm 9 years old. I'm tall and I've got curly brown hair. I've got big eyes and a small nose. I'm happy and hardworking. I love dresses and skirts. I dislike jeans. Today I'm wearing my school uniform and black shoes. This is my friend Ayşe. She's short and she's got straight blonde hair. She's nice!",
+    "text": "Metne göre Ayşe ile ilgili hangisi doğrudur?",
+    "options": [
+      "She's got curly hair.",
+      "She's short.",
+      "She's tall.",
+      "She's got brown hair."
+    ],
+    "answer": 1,
+    "explanation": "Metinde 'She's short and she's got straight blonde hair.' yazıyor. Uzun boylu ve kıvırcık kahverengi saçlı olan Zeynep'tir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.3.R3-06",
+    "passage": "This Is Me\n\nHello! My name is Zeynep. I'm 9 years old. I'm tall and I've got curly brown hair. I've got big eyes and a small nose. I'm happy and hardworking. I love dresses and skirts. I dislike jeans. Today I'm wearing my school uniform and black shoes. This is my friend Ayşe. She's short and she's got straight blonde hair. She's nice!",
+    "text": "Metne göre Zeynep bugün ne giyiyor?",
+    "options": [
+      "A dress and a skirt",
+      "Jeans and boots",
+      "A jacket and socks",
+      "Her school uniform and black shoes"
+    ],
+    "answer": 3,
+    "explanation": "Zeynep 'Today I'm wearing my school uniform and black shoes.' diyor. Elbise ve eteği sadece sevdiğini söylüyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.R3-07",
+    "passage": "Is This Your Bag?\n\nWhose bag is this? It's a small, pink bag. There are two T-shirts, some socks and a necklace in the bag. The necklace is very pretty. Is it your bag? Please come to the school office on Monday and ask Mr. Blue. Don't forget!\nThank you!",
+    "text": "Bu duyuru ne için yazılmıştır?",
+    "options": [
+      "Çantanın sahibini bulmak için",
+      "Bir partiye çağırmak için",
+      "Yeni tişörtleri tanıtmak için",
+      "Okulun kurallarını anlatmak için"
+    ],
+    "answer": 0,
+    "explanation": "Duyuru 'Whose bag is this?' diye başlıyor; çantanın sahibi aranıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.R3-08",
+    "passage": "Is This Your Bag?\n\nWhose bag is this? It's a small, pink bag. There are two T-shirts, some socks and a necklace in the bag. The necklace is very pretty. Is it your bag? Please come to the school office on Monday and ask Mr. Blue. Don't forget!\nThank you!",
+    "text": "Metne göre hangisi çantanın içinde yoktur?",
+    "options": [
+      "T-shirts",
+      "socks",
+      "sunglasses",
+      "a necklace"
+    ],
+    "answer": 2,
+    "explanation": "Çantada iki tişört, çoraplar ve bir kolye var. Güneş gözlüğünden söz edilmiyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.R3-09",
+    "passage": "Is This Your Bag?\n\nWhose bag is this? It's a small, pink bag. There are two T-shirts, some socks and a necklace in the bag. The necklace is very pretty. Is it your bag? Please come to the school office on Monday and ask Mr. Blue. Don't forget!\nThank you!",
+    "text": "Çantası kaybolan öğrenci nereye gitmelidir?",
+    "options": [
+      "To the gym",
+      "To the school office",
+      "To the library",
+      "To the music room"
+    ],
+    "answer": 1,
+    "explanation": "Duyuruda 'Please come to the school office on Monday' yazıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.R3-10",
+    "passage": "My Diary\n\nMonday\nToday it's cold and windy. I'm wearing my red jacket, a grey jumper and boots. My friend Tom is wearing a T-shirt. He's cold and sad! I've got a new necklace. It's a gift from my mum. Tom says, \"Nice necklace!\" I'm so excited. Don't forget your coat tomorrow, Tom!",
+    "text": "Metne göre Tom neden üşüyor?",
+    "options": [
+      "He's wearing a coat.",
+      "He's wearing boots.",
+      "He's wearing a T-shirt.",
+      "He's got a necklace."
+    ],
+    "answer": 2,
+    "explanation": "Hava soğuk ve rüzgârlı ama Tom sadece tişört giyiyor; bu yüzden üşüyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.R3-11",
+    "passage": "My Diary\n\nMonday\nToday it's cold and windy. I'm wearing my red jacket, a grey jumper and boots. My friend Tom is wearing a T-shirt. He's cold and sad! I've got a new necklace. It's a gift from my mum. Tom says, \"Nice necklace!\" I'm so excited. Don't forget your coat tomorrow, Tom!",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "Tom is wearing a red jacket.",
+      "It is sunny today.",
+      "Tom is happy today.",
+      "The necklace is new."
+    ],
+    "answer": 3,
+    "explanation": "Metinde 'I've got a new necklace.' yazıyor. Kırmızı ceketi metni yazan çocuk giyiyor; hava soğuk ve rüzgârlı, Tom ise üzgün.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.3.R3-12",
+    "passage": "My Diary\n\nMonday\nToday it's cold and windy. I'm wearing my red jacket, a grey jumper and boots. My friend Tom is wearing a T-shirt. He's cold and sad! I've got a new necklace. It's a gift from my mum. Tom says, \"Nice necklace!\" I'm so excited. Don't forget your coat tomorrow, Tom!",
+    "text": "Metne göre soğuk ve rüzgârlı havaya uygun giyinen kimdir? Neden?",
+    "options": [
+      "Metni yazan çocuk, çünkü ceket ve kazak giyiyor.",
+      "Tom, çünkü tişört giyiyor.",
+      "Tom, çünkü kolye takıyor.",
+      "Metni yazan çocuk, çünkü tişört giyiyor."
+    ],
+    "answer": 0,
+    "explanation": "Metni yazan çocuk ceket, kazak ve çizme giyiyor. Tom ise soğukta sadece tişört giyiyor ve üşüyor.",
+    "difficulty": 3
+  }
+]

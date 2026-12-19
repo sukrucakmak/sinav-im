@@ -1,0 +1,63 @@
+{
+  "grade": 3,
+  "subject": "INGILIZCE",
+  "subjectTitle": "İngilizce",
+  "source": "https://tymm.meb.gov.tr/ogretim-programlari/ingilizce-dersi-temel-egitim/4",
+  "note": "Her ünitede sınavla ölçülebilen üç MEB çıktısı konu olarak alındı: ENG.3.N.V1 (kelimeler), ENG.3.N.G1 (dil kalıpları ve günlük ifadeler), ENG.3.N.R3 (okuma; R2 de kapsanır). Kapsam dışı: dinleme (L1–L4), telaffuz (P1), konuşma (S1–S6), yazma (W1–W6), okumanın hazırlık ve yansıtma çıktıları (R1, R4); ses, sözlü ya da yazılı üretim gerektirdikleri için çoktan seçmeli sınavla ölçülemez. Yönergeler Türkçe, içerik İngiliz İngilizcesiyle; dil bilgisi terimi ve telaffuz sembolü kullanılmaz.",
+  "themes": [
+    {
+      "order": 1,
+      "title": "School Life",
+      "topics": [
+        { "code": "ENG.3.1.V1", "title": "Kelimeler" },
+        { "code": "ENG.3.1.G1", "title": "Dil kalıpları ve günlük ifadeler" },
+        { "code": "ENG.3.1.R3", "title": "Okuma" }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Classroom Life",
+      "topics": [
+        { "code": "ENG.3.2.V1", "title": "Kelimeler" },
+        { "code": "ENG.3.2.G1", "title": "Dil kalıpları ve günlük ifadeler" },
+        { "code": "ENG.3.2.R3", "title": "Okuma" }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Personal Life",
+      "topics": [
+        { "code": "ENG.3.3.V1", "title": "Kelimeler" },
+        { "code": "ENG.3.3.G1", "title": "Dil kalıpları ve günlük ifadeler" },
+        { "code": "ENG.3.3.R3", "title": "Okuma" }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Family Life",
+      "topics": [
+        { "code": "ENG.3.4.V1", "title": "Kelimeler" },
+        { "code": "ENG.3.4.G1", "title": "Dil kalıpları ve günlük ifadeler" },
+        { "code": "ENG.3.4.R3", "title": "Okuma" }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Homes & Houses & The Neighbourhood",
+      "topics": [
+        { "code": "ENG.3.5.V1", "title": "Kelimeler" },
+        { "code": "ENG.3.5.G1", "title": "Dil kalıpları ve günlük ifadeler" },
+        { "code": "ENG.3.5.R3", "title": "Okuma" }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Life in the City & the World",
+      "topics": [
+        { "code": "ENG.3.6.V1", "title": "Kelimeler" },
+        { "code": "ENG.3.6.G1", "title": "Dil kalıpları ve günlük ifadeler" },
+        { "code": "ENG.3.6.R3", "title": "Okuma" }
+      ]
+    }
+  ]
+}

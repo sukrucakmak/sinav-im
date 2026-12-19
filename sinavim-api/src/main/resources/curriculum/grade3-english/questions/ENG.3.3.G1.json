@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ENG.3.3.G1-01",
+    "text": "\"What's your name?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "I'm 8 years old.",
+      "I'm wearing a coat.",
+      "My name is Zeynep.",
+      "She's got curly hair."
+    ],
+    "answer": 2,
+    "explanation": "Adın sorulunca 'My name is …' diye cevap verilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.G1-02",
+    "text": "\"What does she look like?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "She's tall and beautiful.",
+      "I like big sunglasses.",
+      "This is Jasmine's dress.",
+      "My name is Elif."
+    ],
+    "answer": 0,
+    "explanation": "Bu soru birinin nasıl göründüğünü sorar. 'She's tall and beautiful.' onun görünüşünü anlatır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.G1-03",
+    "text": "Arkadaşının yeni tişörtünü çok beğendin. Ona ne dersin?",
+    "options": [
+      "Calm down!",
+      "Anytime!",
+      "Come on!",
+      "Nice T-shirt!"
+    ],
+    "answer": 3,
+    "explanation": "'Nice T-shirt!' güzel tişört demektir; beğendiğimizi böyle söyleriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.G1-04",
+    "text": "\"What colour hair has she got?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "She's got curly hair.",
+      "She's got blonde hair.",
+      "She's wearing a skirt.",
+      "She's tall and pretty."
+    ],
+    "answer": 1,
+    "explanation": "Soru saçın rengini soruyor. 'blonde' sarı saç rengidir; 'curly' ise saçın şeklidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.3.G1-05",
+    "text": "\"Whose dress is this?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "This is Jasmine's dress.",
+      "I'm wearing a dress.",
+      "I like pink dresses.",
+      "She's got a small nose."
+    ],
+    "answer": 0,
+    "explanation": "'Whose' kimin demektir. Cevapta elbisenin sahibi söylenir: Jasmine'in elbisesi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.G1-06",
+    "text": "Boşluğa hangisi gelmelidir?\nTom: Have you got a big or small nose?\nEmma: ___",
+    "options": [
+      "It's my pleasure!",
+      "She's got blonde hair.",
+      "I've got a small nose.",
+      "I'm wearing boots."
+    ],
+    "answer": 2,
+    "explanation": "Tom burnun büyük mü küçük mü olduğunu soruyor. Emma 'I've got a small nose.' diye cevap verir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.G1-07",
+    "text": "\"I'm wearing a jacket. It's cold.\" cevabı hangi soruya verilmiştir?",
+    "options": [
+      "Whose jacket is this?",
+      "What are you wearing today?",
+      "What does he look like?",
+      "What's your name?"
+    ],
+    "answer": 1,
+    "explanation": "Ne giydiğimizi 'What are you wearing today?' sorusuyla sorarız.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.G1-08",
+    "text": "'Sakin ol!' anlamına gelen ifade hangisidir?",
+    "options": [
+      "Come on!",
+      "Nice T-shirt!",
+      "I'm so excited!",
+      "Calm down!"
+    ],
+    "answer": 3,
+    "explanation": "'Calm down!' sakin ol demektir. 'Come on!' haydi, 'I'm so excited!' çok heyecanlıyım demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.G1-09",
+    "text": "Boşluğa hangisi gelmelidir?\nTom: Thank you for your help!\nEmma: ___",
+    "options": [
+      "Calm down!",
+      "Come on!",
+      "I'm so excited!",
+      "It's my pleasure!"
+    ],
+    "answer": 3,
+    "explanation": "Tom teşekkür ediyor. Teşekküre 'It's my pleasure!' (rica ederim, ne demek) diye cevap verilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.G1-10",
+    "text": "Arkadaşın yarın okula üniformasını getirmeyi unutabilir. Ona hangisini söylersin?",
+    "options": [
+      "Don't forget your uniform!",
+      "Nice uniform!",
+      "Calm down!",
+      "It's my pleasure!"
+    ],
+    "answer": 0,
+    "explanation": "'Don't forget …' unutma demektir. Arkadaşımıza üniformasını unutmamasını hatırlatırız.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.G1-11",
+    "text": "Boşluğa hangisi gelmelidir?\nEmma: What are you wearing today, Sam?\nSam: ___ It's sunny and warm.",
+    "options": [
+      "I'm wearing a coat.",
+      "I'm wearing a jumper and boots.",
+      "I'm wearing a T-shirt.",
+      "It's Jasmine's T-shirt."
+    ],
+    "answer": 2,
+    "explanation": "Hava güneşli ve ılık. Böyle bir günde tişört giyilir; palto, kazak ve çizme giyilmez.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.3.G1-12",
+    "text": "\"She's got curly hair.\" cevabı hangi soruya verilmiştir?",
+    "options": [
+      "What colour is her dress?",
+      "What's her hair like?",
+      "Whose bag is this?",
+      "How old is she?"
+    ],
+    "answer": 1,
+    "explanation": "'What's her hair like?' saçının nasıl olduğunu sorar; cevap 'curly' (kıvırcık) olabilir.",
+    "difficulty": 3
+  }
+]

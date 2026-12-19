@@ -1,0 +1,163 @@
+[
+  {
+    "id": "ENG.3.6.V1-01",
+    "text": "Resimdeki yiyeceğin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><rect x=\"30\" y=\"114\" width=\"160\" height=\"22\" rx=\"6\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M26,114 Q36,102 46,112 Q56,102 66,112 Q76,102 86,112 Q96,102 106,112 Q116,102 126,112 Q136,102 146,112 Q156,102 166,112 Q176,102 186,112 Q192,106 194,114 Z\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"36\" y=\"92\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"88\" y=\"92\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"140\" y=\"92\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"34,82 186,82 194,92 26,92\" fill=\"#f7dc6f\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M30,82 L30,64 Q30,40 60,40 L160,40 Q190,40 190,64 L190,82 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "sandwich",
+      "pancake",
+      "soup",
+      "salad"
+    ],
+    "answer": 0,
+    "explanation": "Resimde iki ekmek dilimi arasında peynir, domates ve marul var. Buna 'sandwich' (sandviç) denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.V1-02",
+    "text": "Resimdeki yiyeceğin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><path d=\"M80,60 Q70,45 80,32 Q90,20 80,8 M110,60 Q100,45 110,32 Q120,20 110,8 M140,60 Q130,45 140,32 Q150,20 140,8\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"20\" y=\"138\" width=\"180\" height=\"10\" rx=\"5\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M28,78 L192,78 Q188,138 110,138 Q32,138 28,78 Z\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M28,78 Q110,92 192,78 Q110,66 28,78 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"140\" y1=\"80\" x2=\"190\" y2=\"30\" stroke=\"#555555\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>",
+    "options": [
+      "cake",
+      "bread",
+      "soup",
+      "olives"
+    ],
+    "answer": 2,
+    "explanation": "Resimde kaşıklı, dumanı tüten bir kâse çorba var. 'Soup' çorba demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.V1-03",
+    "text": "Resimdeki yiyeceğin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><rect x=\"15\" y=\"132\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"35\" y=\"116\" width=\"150\" height=\"16\" rx=\"8\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"35\" y=\"100\" width=\"150\" height=\"16\" rx=\"8\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"35\" y=\"84\" width=\"150\" height=\"16\" rx=\"8\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"35\" y=\"68\" width=\"150\" height=\"16\" rx=\"8\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"96\" y=\"54\" width=\"28\" height=\"16\" rx=\"2\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "olives",
+      "pancakes",
+      "eggs",
+      "sandwiches"
+    ],
+    "answer": 1,
+    "explanation": "Resimde üst üste konmuş pankekler ve üstünde tereyağı var. 'Pancakes' pankekler demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.V1-04",
+    "text": "Resimdeki yiyeceğin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><polygon points=\"30,90 190,90 190,45\" fill=\"#f7dc6f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"30\" y=\"90\" width=\"160\" height=\"50\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"112\" r=\"9\" fill=\"#f4d03f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"122\" r=\"7\" fill=\"#f4d03f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"108\" r=\"11\" fill=\"#f4d03f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"172\" cy=\"130\" r=\"5\" fill=\"#f4d03f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"76\" r=\"5\" fill=\"#f4d03f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "bread",
+      "juice",
+      "rice",
+      "cheese"
+    ],
+    "answer": 3,
+    "explanation": "Resimde delikli, üçgen bir dilim peynir var. 'Cheese' peynir demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.V1-05",
+    "text": "Resimdeki içeceğin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"200\" height=\"160\"><path d=\"M88,30 Q82,20 88,10 M112,30 Q106,20 112,10\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M75,52 L125,52 Q123,72 112,85 Q124,104 121,128 L79,128 Q76,104 88,85 Q77,72 75,52 Z\" fill=\"#cd6155\"/><path d=\"M72,36 L128,36 Q124,70 112,85 Q126,104 122,130 L78,130 Q74,104 88,85 Q76,70 72,36 Z\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"45\" y=\"130\" width=\"110\" height=\"10\" rx=\"5\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><line x1=\"130\" y1=\"128\" x2=\"165\" y2=\"118\" stroke=\"#555555\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "options": [
+      "juice",
+      "milk",
+      "soup",
+      "tea"
+    ],
+    "answer": 3,
+    "explanation": "Resimde ince belli bir bardakta çay var. 'Tea' çay demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.V1-06",
+    "text": "'Kadın garson' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "waitress",
+      "waiter",
+      "restaurant",
+      "takeaway"
+    ],
+    "answer": 0,
+    "explanation": "'Waitress' kadın garson demektir. 'Waiter' erkek garson için kullanılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.V1-07",
+    "text": "'Tereyağı' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "bread",
+      "cheese",
+      "butter",
+      "water"
+    ],
+    "answer": 2,
+    "explanation": "'Butter' tereyağı demektir. 'Bread' ekmek, 'cheese' peynir, 'water' su demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.6.V1-08",
+    "text": "'rice' kelimesinin Türkçesi hangisidir?",
+    "options": [
+      "makarna",
+      "pirinç",
+      "çorba",
+      "salata"
+    ],
+    "answer": 1,
+    "explanation": "'Rice' pirinç demektir; pişmiş pirince pilav deriz. Makarna 'pasta', çorba 'soup', salata 'salad' olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.V1-09",
+    "text": "'takeaway' kelimesinin anlamı hangisidir?",
+    "options": [
+      "hesap",
+      "lokanta",
+      "paket yemek",
+      "kahvaltı"
+    ],
+    "answer": 2,
+    "explanation": "'Takeaway' restorandan alıp eve götürdüğümüz paket yemektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.6.V1-10",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "breakfast",
+      "juice",
+      "lunch",
+      "dinner"
+    ],
+    "answer": 1,
+    "explanation": "'Breakfast', 'lunch' ve 'dinner' öğün adlarıdır. 'Juice' ise meyve suyu, bir içecektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.6.V1-11",
+    "text": "Boşluğa hangisi gelmelidir?\n\"In the restaurant, the ___ brings the menu and the food to our table.\"",
+    "options": [
+      "waiter",
+      "bill",
+      "café",
+      "soup"
+    ],
+    "answer": 0,
+    "explanation": "Restoranda menüyü ve yemeği masaya garson getirir. 'Waiter' garson demektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.6.V1-12",
+    "text": "Boşluğa hangisi gelmelidir?\n\"Elif looks at the menu and ___ some pasta and salad.\"",
+    "options": [
+      "drinks",
+      "milks",
+      "waters",
+      "orders"
+    ],
+    "answer": 3,
+    "explanation": "Menüye bakıp yemek ısmarlarız. 'Order' sipariş vermek demektir.",
+    "difficulty": 3
+  }
+]

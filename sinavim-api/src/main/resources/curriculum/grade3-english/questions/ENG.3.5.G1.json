@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ENG.3.5.G1-01",
+    "text": "\"How many cows are there on your farm?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "I milk our cows.",
+      "There are five cows.",
+      "There's a farmhouse.",
+      "He's in the barn."
+    ],
+    "answer": 1,
+    "explanation": "'How many' ile kaç tane olduğu sorulur. Cevap 'There are five cows.' olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.G1-02",
+    "text": "\"What is there on your farm?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "There are six.",
+      "I feed the hens every day.",
+      "He's watering the plants.",
+      "There's a barn on our farm."
+    ],
+    "answer": 3,
+    "explanation": "Çiftlikte ne olduğu soruluyor. 'There's a barn on our farm.' çiftlikte bir ahır olduğunu söyler.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.G1-03",
+    "text": "\"What do you do on your farm every day?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "I feed the chickens every day.",
+      "There are four chickens.",
+      "It's a cottage.",
+      "There's a tractor on our farm."
+    ],
+    "answer": 0,
+    "explanation": "Her gün ne yaptığın soruluyor. 'I feed the chickens every day.' her gün tavukları beslediğini söyler.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.G1-04",
+    "text": "\"What is the farmer doing now?\" sorusunun cevabı hangisidir?",
+    "options": [
+      "There are three cows.",
+      "It's on the farm.",
+      "He's milking the cows now.",
+      "I've got a horse."
+    ],
+    "answer": 2,
+    "explanation": "Çiftçinin şu an ne yaptığı soruluyor. 'He's milking the cows now.' şu an inekleri sağdığını söyler.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.G1-05",
+    "text": "Arkadaşın sana minik, sevimli bir tavşan gösteriyor. Ne dersin?",
+    "options": [
+      "Cute!",
+      "Help me!",
+      "No idea.",
+      "Good night!"
+    ],
+    "answer": 0,
+    "explanation": "Sevimli bir şey gördüğümüzde 'Cute!' deriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.G1-06",
+    "text": "Arkadaşın çiftçinin şu an ne yaptığını soruyor ama sen bilmiyorsun. Ne dersin?",
+    "options": [
+      "Cute!",
+      "No idea.",
+      "Fantastic!",
+      "How beautiful!"
+    ],
+    "answer": 1,
+    "explanation": "Bir şeyi bilmediğimizde 'No idea.' (Hiçbir fikrim yok.) deriz.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.G1-07",
+    "text": "Çiftlikte keçi kaçıyor ve onu tek başına tutamıyorsun. Ne dersin?",
+    "options": [
+      "Cute!",
+      "Fantastic!",
+      "No idea.",
+      "Help me!"
+    ],
+    "answer": 3,
+    "explanation": "Yardım isterken 'Help me!' deriz.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.G1-08",
+    "text": "Boşluğa hangi soru gelmelidir?\nAli: ___\nElif: There are ten sheep.",
+    "options": [
+      "What is the farmer doing now?",
+      "What do you do every day?",
+      "Is the sheep in the barn?",
+      "How many sheep are there on your farm?"
+    ],
+    "answer": 3,
+    "explanation": "Cevapta koyunların sayısı söyleniyor. Sayı 'How many ...?' ile sorulur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.G1-09",
+    "text": "Boşluğa hangisi gelmelidir?\nAli: What is your mum doing now?\nElif: ___",
+    "options": [
+      "He's planting trees now.",
+      "There are two trees.",
+      "She's planting trees now.",
+      "I've got a tree."
+    ],
+    "answer": 2,
+    "explanation": "Soru Elif'in annesiyle ilgili. Anne için 'She's' denir: 'She's planting trees now.'",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.5.G1-10",
+    "text": "Bahçedeki çiçekleri çok güzel buluyorsun. Ne dersin?",
+    "options": [
+      "How beautiful!",
+      "Help me!",
+      "No idea.",
+      "No way!"
+    ],
+    "answer": 0,
+    "explanation": "Çok güzel bir şey gördüğümüzde 'How beautiful!' deriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.G1-11",
+    "text": "Boşluğa hangisi gelmelidir?\nCan: There are fifty ducks on our farm!\nZeynep: ___ Fifty ducks?",
+    "options": [
+      "Help me!",
+      "No way!",
+      "No idea.",
+      "Good night!"
+    ],
+    "answer": 1,
+    "explanation": "Zeynep çok şaşırıyor ve inanamıyor. Buna 'No way!' (Olamaz!) deriz.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.5.G1-12",
+    "text": "Boşluğa hangi soru gelmelidir?\nMert: ___\nAyşe: I collect eggs every day.",
+    "options": [
+      "What is there on your farm?",
+      "How many eggs are there?",
+      "What do you do on your farm every day?",
+      "What is the farmer doing now?"
+    ],
+    "answer": 2,
+    "explanation": "Ayşe her gün ne yaptığını anlatıyor. Bunun sorusu 'What do you do on your farm every day?' olur.",
+    "difficulty": 3
+  }
+]

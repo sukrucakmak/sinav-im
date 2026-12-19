@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ENG.3.3.V1-01",
+    "text": "Resimdeki nesnenin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 110\" width=\"200\" height=\"110\"><line x1=\"22\" y1=\"45\" x2=\"6\" y2=\"28\" stroke=\"#333333\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"178\" y1=\"45\" x2=\"194\" y2=\"28\" stroke=\"#333333\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M88 50 Q100 38 112 50\" fill=\"none\" stroke=\"#333333\" stroke-width=\"4\"/><rect x=\"22\" y=\"35\" width=\"66\" height=\"45\" rx=\"18\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"112\" y=\"35\" width=\"66\" height=\"45\" rx=\"18\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"34\" y1=\"48\" x2=\"48\" y2=\"42\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"48\" x2=\"138\" y2=\"42\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "options": [
+      "necklace",
+      "sunglasses",
+      "earring",
+      "jacket"
+    ],
+    "answer": 1,
+    "explanation": "Resimde güneş gözlüğü var. 'sunglasses' güneş gözlüğü demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.V1-02",
+    "text": "'Etek' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "shirt",
+      "jacket",
+      "socks",
+      "skirt"
+    ],
+    "answer": 3,
+    "explanation": "'Skirt' etek demektir. 'shirt' ise gömlektir, karıştırma.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.V1-03",
+    "text": "Resimdeki nesnelerin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 130\" width=\"210\" height=\"124\"><path d=\"M10 22 L54 22 L54 88 L78 88 Q90 90 90 102 L90 110 L10 110 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"6\" y=\"14\" width=\"52\" height=\"12\" rx=\"3\" fill=\"#a0522d\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"8\" y=\"110\" width=\"84\" height=\"8\" rx=\"2\" fill=\"#333333\"/><path d=\"M108 22 L152 22 L152 88 L176 88 Q188 90 188 102 L188 110 L108 110 Z\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"104\" y=\"14\" width=\"52\" height=\"12\" rx=\"3\" fill=\"#a0522d\" stroke=\"#333333\" stroke-width=\"3\"/><rect x=\"106\" y=\"110\" width=\"84\" height=\"8\" rx=\"2\" fill=\"#333333\"/></svg>",
+    "options": [
+      "boots",
+      "coat",
+      "dress",
+      "uniform"
+    ],
+    "answer": 0,
+    "explanation": "Resimde uzun konçlu çizmeler var. 'boots' çizme demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.V1-04",
+    "text": "Resimdeki vücut bölümünün İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 180\" width=\"180\" height=\"162\"><path d=\"M60 45 Q60 18 85 22 Q100 28 115 22 Q140 18 140 45 Q140 85 128 130 Q120 160 110 130 L100 100 L90 130 Q80 160 72 130 Q60 85 60 45 Z\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M74 44 Q76 34 86 34\" fill=\"none\" stroke=\"#aed6f1\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "options": [
+      "chin",
+      "back",
+      "tooth",
+      "foot"
+    ],
+    "answer": 2,
+    "explanation": "Resimde bir diş var. 'tooth' diş demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.V1-05",
+    "text": "'curly' kelimesinin Türkçesi hangisidir?",
+    "options": [
+      "düz",
+      "sarışın",
+      "kıvırcık",
+      "kısa"
+    ],
+    "answer": 2,
+    "explanation": "'Curly' kıvırcık demektir. Düz saç için 'straight' denir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.V1-06",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "chin",
+      "jumper",
+      "coat",
+      "skirt"
+    ],
+    "answer": 0,
+    "explanation": "'Jumper', 'coat' ve 'skirt' giysidir. 'chin' (çene) ise bir vücut bölümüdür.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.V1-07",
+    "text": "Boşluğa hangisi gelmelidir?\n\"It's winter and it's cold. I'm wearing my ___.\"",
+    "options": [
+      "sunglasses",
+      "T-shirt",
+      "earrings",
+      "coat"
+    ],
+    "answer": 3,
+    "explanation": "Hava soğuk olduğu için palto giyeriz. 'coat' palto demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.V1-08",
+    "text": "Resimdeki giysinin İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"180\" height=\"180\"><path d=\"M72 20 L88 20 L100 50 L112 20 L128 20 L132 85 L168 180 L32 180 L68 85 Z\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"68\" y1=\"85\" x2=\"132\" y2=\"85\" stroke=\"#333333\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"66\" r=\"4\" fill=\"#333333\"/></svg>",
+    "options": [
+      "skirt",
+      "dress",
+      "shirt",
+      "jeans"
+    ],
+    "answer": 1,
+    "explanation": "Resimde askılı, tek parça bir elbise var. 'dress' elbise demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.3.V1-09",
+    "text": "'Kirpik' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "eyelash",
+      "eyebrow",
+      "chin",
+      "back"
+    ],
+    "answer": 0,
+    "explanation": "'Eyelash' kirpik demektir. 'eyebrow' ise kaştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.3.V1-10",
+    "text": "'tall' kelimesinin zıt anlamlısı hangisidir?",
+    "options": [
+      "strong",
+      "young",
+      "pretty",
+      "short"
+    ],
+    "answer": 3,
+    "explanation": "'Tall' uzun boylu, 'short' kısa boylu demektir. İkisi zıt anlamlıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.3.V1-11",
+    "text": "Boşluğa hangisi gelmelidir?\n\"I wear ___ on my feet.\"",
+    "options": [
+      "earrings",
+      "socks",
+      "sunglasses",
+      "necklaces"
+    ],
+    "answer": 1,
+    "explanation": "Ayağımıza çorap giyeriz. 'socks' çoraplar demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.3.V1-12",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "eyebrow",
+      "eyelash",
+      "earring",
+      "chin"
+    ],
+    "answer": 2,
+    "explanation": "'Eyebrow', 'eyelash' ve 'chin' yüzümüzün bölümleridir. 'earring' (küpe) ise bir takıdır.",
+    "difficulty": 3
+  }
+]

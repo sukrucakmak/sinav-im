@@ -223,3 +223,16 @@ Klasör `grade3-life`, ders kodu `HAYAT_BILGISI`, konu kodları `HB.3.<alan>.<ç
 - **Deyim ve atasözü:** yalnızca sık karşılaşılanlar.
 - **Hassas konular:** Atatürk, Millî Mücadele, İstiklâl Marşı ve millî bayramlarda yalnızca yerleşik bilgiler;
   gerçek kişilere söz uydurulmaz.
+
+## 3. sınıf İngilizce kapsam notları (MEB 2026 programı)
+
+- **Konu düzeni:** her ünitede sınavla ölçülebilen üç MEB çıktısı konu olur: `ENG.3.N.V1` kelimeler, `ENG.3.N.G1` dil
+  kalıpları ve günlük ifadeler, `ENG.3.N.R3` okuma. Dinleme, telaffuz, konuşma ve yazma kapsam dışı.
+- **Dil:** yönerge ve çözüm Türkçe; içerik, şıklar ve okuma metinleri İngiliz İngilizcesiyle (colour, Maths, mum, jumper).
+- **Sınırlar:** yalnızca ünitenin hedef kelime ve kalıpları; dil bilgisi terimi, kural açıklaması ve telaffuz sembolü yok.
+  1. ve 2. ünitede there is/are ve have got yalnızca sayılabilir isimler ve sayılarla; 2. ünitede sayılar 20–50.
+  Saat yalnızca sözcükle ("It's five o'clock."). Some/any açıklamasız kullanılır.
+- **Kalıp soruları:** çeldiriciler anlamca ya da duruma göre açıkça yanlış olur; ince dil bilgisi tuzağı kurulmaz.
+- **Okuma:** 4 özgün metin × 3 soru; metin 40–80 sözcük, ilk satırı İngilizce başlık; diyalog, not, davetiye, afiş, menü.
+- **Görseller:** kelime sorularında nesne açıkça tanınır; cevap kelimesi görselde yazmaz; hiçbir soru yalnızca renge dayanmaz.
+- **Kişiler:** "fat", "ugly" gibi sözcükler kişileri tanımlamak için kullanılmaz.

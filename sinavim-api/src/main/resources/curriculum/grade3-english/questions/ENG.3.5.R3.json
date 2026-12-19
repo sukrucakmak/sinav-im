@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG.3.5.R3-01",
+    "passage": "A Day on the Farm\n\nAli: Hello, Elif! What is there on your farm?\nElif: There's a farmhouse and a big barn.\nAli: How many cows are there on your farm?\nElif: There are six cows. I milk our cows every day.\nAli: Fantastic! Are there any horses?\nElif: Yes, there are two horses.\nAli: Where is your dad now?\nElif: He's in the field. He's watering the vegetables now.",
+    "text": "Metin en çok neyi anlatıyor?",
+    "options": [
+      "Ali's school",
+      "A big city",
+      "A birthday party",
+      "Elif's farm"
+    ],
+    "answer": 3,
+    "explanation": "Ali, Elif'e çiftliğini soruyor. Metin Elif'in çiftliğini anlatıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.R3-02",
+    "passage": "A Day on the Farm\n\nAli: Hello, Elif! What is there on your farm?\nElif: There's a farmhouse and a big barn.\nAli: How many cows are there on your farm?\nElif: There are six cows. I milk our cows every day.\nAli: Fantastic! Are there any horses?\nElif: Yes, there are two horses.\nAli: Where is your dad now?\nElif: He's in the field. He's watering the vegetables now.",
+    "text": "Elif'in çiftliğinde kaç inek vardır?",
+    "options": [
+      "two",
+      "six",
+      "five",
+      "ten"
+    ],
+    "answer": 1,
+    "explanation": "Elif 'There are six cows.' diyor. Çiftlikte altı inek var.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.R3-03",
+    "passage": "A Day on the Farm\n\nAli: Hello, Elif! What is there on your farm?\nElif: There's a farmhouse and a big barn.\nAli: How many cows are there on your farm?\nElif: There are six cows. I milk our cows every day.\nAli: Fantastic! Are there any horses?\nElif: Yes, there are two horses.\nAli: Where is your dad now?\nElif: He's in the field. He's watering the vegetables now.",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "There are six horses.",
+      "There are five cows.",
+      "Elif's dad is in the field.",
+      "There isn't a barn."
+    ],
+    "answer": 2,
+    "explanation": "Elif 'He's in the field.' diyor. Babası şu an tarlada. Çiftlikte altı inek, iki at ve büyük bir ahır var.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.R3-04",
+    "passage": "A Note from Grandma\n\nHello Can,\nGrandpa is in the field with the donkey and the goat today. Please feed the chickens in the barn and collect the eggs. Don't forget to water the plants in the garden, too. I'm baking bread in the cottage now. See you later!\nLove,\nGrandma",
+    "text": "Bu notu kim yazmıştır?",
+    "options": [
+      "Grandma",
+      "Can",
+      "Grandpa",
+      "The farmer"
+    ],
+    "answer": 0,
+    "explanation": "Notun sonunda 'Love, Grandma' yazıyor. Notu büyükanne yazmış.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.R3-05",
+    "passage": "A Note from Grandma\n\nHello Can,\nGrandpa is in the field with the donkey and the goat today. Please feed the chickens in the barn and collect the eggs. Don't forget to water the plants in the garden, too. I'm baking bread in the cottage now. See you later!\nLove,\nGrandma",
+    "text": "Notta büyükanne Can'dan hangisini yapmasını istememiştir?",
+    "options": [
+      "feed the chickens",
+      "collect the eggs",
+      "milk the cows",
+      "water the plants"
+    ],
+    "answer": 2,
+    "explanation": "Büyükanne tavukları beslemesini, yumurtaları toplamasını ve bitkileri sulamasını istiyor. İnek sağmaktan söz etmiyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.R3-06",
+    "passage": "A Note from Grandma\n\nHello Can,\nGrandpa is in the field with the donkey and the goat today. Please feed the chickens in the barn and collect the eggs. Don't forget to water the plants in the garden, too. I'm baking bread in the cottage now. See you later!\nLove,\nGrandma",
+    "text": "Büyükanne şu anda nerededir?",
+    "options": [
+      "in the barn",
+      "in the field",
+      "in the garden",
+      "in the cottage"
+    ],
+    "answer": 3,
+    "explanation": "Büyükanne 'I'm baking bread in the cottage now.' diyor. Şu an küçük evde ekmek pişiriyor. Tarlada olan büyükbabadır.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.5.R3-07",
+    "passage": "Sunny Farm Open Day\n\nCome to Sunny Farm on Saturday!\nThere are fifteen sheep, ten goats, eight cows and four horses on our farm.\nFeed the rabbits and the ducks.\nCollect eggs with the farmer.\nPlant a tree in our garden.\nSee the big tractor in the barn.\nYou mustn't run in the barn.\nThe farm opens at nine o'clock.",
+    "text": "Afişe göre seçeneklerdeki hayvanlardan hangisi çiftlikte en çoktur?",
+    "options": [
+      "goats",
+      "sheep",
+      "horses",
+      "cows"
+    ],
+    "answer": 1,
+    "explanation": "Afişte on beş koyun, on keçi, sekiz inek ve dört at yazıyor. En çok koyun var.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.5.R3-08",
+    "passage": "Sunny Farm Open Day\n\nCome to Sunny Farm on Saturday!\nThere are fifteen sheep, ten goats, eight cows and four horses on our farm.\nFeed the rabbits and the ducks.\nCollect eggs with the farmer.\nPlant a tree in our garden.\nSee the big tractor in the barn.\nYou mustn't run in the barn.\nThe farm opens at nine o'clock.",
+    "text": "Metne göre çiftlikte hangisini yapmamalısın?",
+    "options": [
+      "run in the barn",
+      "feed the rabbits",
+      "plant a tree",
+      "collect eggs"
+    ],
+    "answer": 0,
+    "explanation": "Afişte 'You mustn't run in the barn.' yazıyor. Ahırda koşmamalısın.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.R3-09",
+    "passage": "Sunny Farm Open Day\n\nCome to Sunny Farm on Saturday!\nThere are fifteen sheep, ten goats, eight cows and four horses on our farm.\nFeed the rabbits and the ducks.\nCollect eggs with the farmer.\nPlant a tree in our garden.\nSee the big tractor in the barn.\nYou mustn't run in the barn.\nThe farm opens at nine o'clock.",
+    "text": "Metne göre traktör nerededir?",
+    "options": [
+      "in the barn",
+      "in the field",
+      "in the garden",
+      "in the farmhouse"
+    ],
+    "answer": 0,
+    "explanation": "Afişte 'See the big tractor in the barn.' yazıyor. Traktör ahırda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.R3-10",
+    "passage": "At My Uncle's Farm\n\nHi! My name is Deniz. I'm in my uncle's village now. My uncle has got a big farm. Today we are all on the farm. My uncle is milking the cows. My aunt is baking bread. My cousin Mert is feeding the horses. I'm collecting eggs in the barn. Oh, there's a little rabbit in the grass. Cute!",
+    "text": "Metne göre ekmeği kim pişiriyor?",
+    "options": [
+      "Deniz's uncle",
+      "Mert",
+      "Deniz",
+      "Deniz's aunt"
+    ],
+    "answer": 3,
+    "explanation": "Metinde 'My aunt is baking bread.' yazıyor. Ekmeği Deniz'in 'aunt'ı (teyzesi, halası ya da yengesi) pişiriyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.R3-11",
+    "passage": "At My Uncle's Farm\n\nHi! My name is Deniz. I'm in my uncle's village now. My uncle has got a big farm. Today we are all on the farm. My uncle is milking the cows. My aunt is baking bread. My cousin Mert is feeding the horses. I'm collecting eggs in the barn. Oh, there's a little rabbit in the grass. Cute!",
+    "text": "Mert şu anda ne yapıyor?",
+    "options": [
+      "He's milking the cows.",
+      "He's collecting eggs.",
+      "He's feeding the horses.",
+      "He's baking bread."
+    ],
+    "answer": 2,
+    "explanation": "Metinde 'My cousin Mert is feeding the horses.' yazıyor. Mert atları besliyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.R3-12",
+    "passage": "At My Uncle's Farm\n\nHi! My name is Deniz. I'm in my uncle's village now. My uncle has got a big farm. Today we are all on the farm. My uncle is milking the cows. My aunt is baking bread. My cousin Mert is feeding the horses. I'm collecting eggs in the barn. Oh, there's a little rabbit in the grass. Cute!",
+    "text": "Deniz metnin sonunda 'Cute!' derken neyden söz ediyor?",
+    "options": [
+      "the big farm",
+      "a little rabbit",
+      "the cows",
+      "the eggs"
+    ],
+    "answer": 1,
+    "explanation": "Deniz çimenlerde küçük bir tavşan görüyor ve 'Cute!' (Ne sevimli!) diyor.",
+    "difficulty": 3
+  }
+]

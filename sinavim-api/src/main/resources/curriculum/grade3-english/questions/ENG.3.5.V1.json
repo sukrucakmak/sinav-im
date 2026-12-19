@@ -1,0 +1,163 @@
+[
+  {
+    "id": "ENG.3.5.V1-01",
+    "text": "Resimdeki hayvanın İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><path d=\"M42,62 Q26,80 30,100\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"50\" y=\"100\" width=\"12\" height=\"40\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"50\" y=\"134\" width=\"12\" height=\"8\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"100\" width=\"12\" height=\"40\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"70\" y=\"134\" width=\"12\" height=\"8\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"100\" width=\"12\" height=\"40\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"130\" y=\"134\" width=\"12\" height=\"8\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"148\" y=\"100\" width=\"12\" height=\"40\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"148\" y=\"134\" width=\"12\" height=\"8\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"40\" y=\"50\" width=\"122\" height=\"60\" rx=\"20\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"70\" r=\"10\" fill=\"#333333\"/><circle cx=\"118\" cy=\"88\" r=\"12\" fill=\"#333333\"/><circle cx=\"140\" cy=\"64\" r=\"7\" fill=\"#333333\"/><circle cx=\"104\" cy=\"113\" r=\"8\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"156,34 146,12 164,28\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"192,34 202,12 184,28\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"150\" y=\"28\" width=\"48\" height=\"48\" rx=\"14\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"44\" r=\"3\" fill=\"#333333\"/><circle cx=\"184\" cy=\"44\" r=\"3\" fill=\"#333333\"/><rect x=\"156\" y=\"56\" width=\"36\" height=\"22\" rx=\"9\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"167\" cy=\"67\" r=\"2.5\" fill=\"#333333\"/><circle cx=\"181\" cy=\"67\" r=\"2.5\" fill=\"#333333\"/></svg>",
+    "options": [
+      "horse",
+      "goat",
+      "cow",
+      "sheep"
+    ],
+    "answer": 2,
+    "explanation": "Resimde boynuzlu, benekli bir inek var. 'Cow' inek demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.V1-02",
+    "text": "Resimdeki hayvanın İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><rect x=\"0\" y=\"112\" width=\"220\" height=\"48\" fill=\"#aed6f1\"/><path d=\"M20,130 Q30,124 40,130 Q50,136 60,130 M150,140 Q160,134 170,140 Q180,146 190,140\" fill=\"none\" stroke=\"#333333\" stroke-width=\"1.5\"/><path d=\"M30,92 L18,74 L48,84 Q60,76 100,78 L140,80 Q168,84 162,108 Q150,122 100,122 Q45,122 30,92 Z\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><path d=\"M70,92 Q100,84 125,96 Q100,110 72,100 Z\" fill=\"#f7dc6f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"56\" r=\"22\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"168,50 198,54 198,62 168,66\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"48\" r=\"3.5\" fill=\"#333333\"/></svg>",
+    "options": [
+      "duck",
+      "chicken",
+      "turkey",
+      "rabbit"
+    ],
+    "answer": 0,
+    "explanation": "Resimde suda yüzen, yassı gagalı bir ördek var. 'Duck' ördek demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.V1-03",
+    "text": "Resimdeki aracın İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><line x1=\"5\" y1=\"148\" x2=\"215\" y2=\"148\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"148\" y=\"40\" width=\"9\" height=\"38\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"85\" y=\"76\" width=\"105\" height=\"38\" rx=\"4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"38\" y=\"28\" width=\"58\" height=\"56\" rx=\"4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"48\" y=\"36\" width=\"38\" height=\"28\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"111\" r=\"35\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"111\" r=\"13\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"126\" r=\"20\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"126\" r=\"8\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "barn",
+      "field",
+      "garden",
+      "tractor"
+    ],
+    "answer": 3,
+    "explanation": "Resimde büyük tekerlekli bir traktör var. 'Tractor' traktör demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.V1-04",
+    "text": "Resimdeki hayvanın İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"200\" height=\"160\"><rect x=\"78\" y=\"4\" width=\"16\" height=\"50\" rx=\"8\" fill=\"#dddddd\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"83\" y=\"12\" width=\"6\" height=\"34\" rx=\"3\" fill=\"#f5b7b1\"/><rect x=\"106\" y=\"4\" width=\"16\" height=\"50\" rx=\"8\" fill=\"#dddddd\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"111\" y=\"12\" width=\"6\" height=\"34\" rx=\"3\" fill=\"#f5b7b1\"/><circle cx=\"138\" cy=\"128\" r=\"10\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"112\" r=\"36\" fill=\"#dddddd\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"64\" r=\"26\" fill=\"#dddddd\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"58\" r=\"3.5\" fill=\"#333333\"/><circle cx=\"110\" cy=\"58\" r=\"3.5\" fill=\"#333333\"/><circle cx=\"100\" cy=\"70\" r=\"4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"96\" y=\"76\" width=\"8\" height=\"7\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"94\" y1=\"72\" x2=\"70\" y2=\"66\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"94\" y1=\"74\" x2=\"70\" y2=\"76\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"106\" y1=\"72\" x2=\"130\" y2=\"66\" stroke=\"#333333\" stroke-width=\"1\"/><line x1=\"106\" y1=\"74\" x2=\"130\" y2=\"76\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"74\" y=\"140\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"104\" y=\"140\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "donkey",
+      "rabbit",
+      "goat",
+      "cow"
+    ],
+    "answer": 1,
+    "explanation": "Resimde uzun kulaklı bir tavşan var. 'Rabbit' tavşan demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.V1-05",
+    "text": "Resimdeki hayvanın İngilizcesi hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 160\" width=\"220\" height=\"160\"><rect x=\"72\" y=\"100\" width=\"9\" height=\"42\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"90\" y=\"100\" width=\"9\" height=\"42\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"116\" y=\"100\" width=\"9\" height=\"42\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"132\" y=\"100\" width=\"9\" height=\"42\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"75\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"68\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"68\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"78\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"68\" cy=\"97\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"102\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"102\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"142\" cy=\"96\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"85\" r=\"18\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"160\" y=\"62\" width=\"14\" height=\"8\" rx=\"4\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\" transform=\"rotate(20 167 66)\"/><circle cx=\"168\" cy=\"78\" r=\"17\" fill=\"#555555\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"74\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"176\" cy=\"74\" r=\"3\" fill=\"#ffffff\"/></svg>",
+    "options": [
+      "goat",
+      "sheep",
+      "horse",
+      "duck"
+    ],
+    "answer": 1,
+    "explanation": "Resimde yünlü bir koyun var. 'Sheep' koyun demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.V1-06",
+    "text": "'Ahır' kelimesinin İngilizcesi hangisidir?",
+    "options": [
+      "cottage",
+      "field",
+      "village",
+      "barn"
+    ],
+    "answer": 3,
+    "explanation": "'Barn' ahır demektir. 'Cottage' küçük ev, 'field' tarla, 'village' köy demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.5.V1-07",
+    "text": "'goat' kelimesinin Türkçesi hangisidir?",
+    "options": [
+      "keçi",
+      "eşek",
+      "koyun",
+      "at"
+    ],
+    "answer": 0,
+    "explanation": "'Goat' keçi demektir. Eşek 'donkey', koyun 'sheep', at 'horse' olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.V1-08",
+    "text": "Çiftlik hayvanı olan 'turkey' kelimesinin Türkçesi hangisidir?",
+    "options": [
+      "tavuk",
+      "ördek",
+      "hindi",
+      "tavşan"
+    ],
+    "answer": 2,
+    "explanation": "Çiftlikteki 'turkey' hindi demektir. Tavuk 'chicken', ördek 'duck', tavşan 'rabbit' olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.V1-09",
+    "text": "Hangisi diğerlerinden farklı bir gruptadır?",
+    "options": [
+      "goat",
+      "donkey",
+      "turkey",
+      "plant"
+    ],
+    "answer": 3,
+    "explanation": "'Goat', 'donkey' ve 'turkey' birer hayvandır. 'Plant' ise bitki demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.5.V1-10",
+    "text": "Boşluğa hangisi gelmelidir?\n\"The hens are in the barn. I ___ eggs every morning.\"",
+    "options": [
+      "water",
+      "collect",
+      "milk",
+      "plant"
+    ],
+    "answer": 1,
+    "explanation": "Tavuklar yumurtlar, biz de yumurtaları toplarız. 'Collect eggs' yumurta toplamak demektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.5.V1-11",
+    "text": "Boşluğa hangisi gelmelidir?\n\"Grandma is in the cottage. She ___ bread every morning.\"",
+    "options": [
+      "milks",
+      "waters",
+      "bakes",
+      "plants"
+    ],
+    "answer": 2,
+    "explanation": "Ekmek fırında pişirilir. 'Bake bread' ekmek pişirmek demektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.5.V1-12",
+    "text": "Boşluğa hangisi gelmelidir?\n\"I ___ the flowers in the garden every day.\"",
+    "options": [
+      "water",
+      "milk",
+      "bake",
+      "cook"
+    ],
+    "answer": 0,
+    "explanation": "Bahçedeki çiçekleri sularız. 'Water the flowers' çiçekleri sulamak demektir.",
+    "difficulty": 3
+  }
+]

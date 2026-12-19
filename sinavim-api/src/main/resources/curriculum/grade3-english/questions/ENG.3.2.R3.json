@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG.3.2.R3-01",
+    "passage": "In the Classroom\n\nTeacher: Good morning, class! Take your seat, please.\nMert: Good morning! What lesson is it now?\nTeacher: It's English. Open your coursebook, please.\nZeynep: How many flashcards are there on your desk?\nTeacher: There are twenty flashcards. Work in pairs and match the words!\nZeynep: Can I work with Mert?\nTeacher: Yes, you can. Let's start!",
+    "text": "Metne göre şimdi hangi ders vardır?",
+    "options": [
+      "Maths",
+      "English",
+      "Music",
+      "Turkish"
+    ],
+    "answer": 1,
+    "explanation": "Öğretmen 'It's English.' diyor. Şimdi İngilizce dersi var.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.R3-02",
+    "passage": "In the Classroom\n\nTeacher: Good morning, class! Take your seat, please.\nMert: Good morning! What lesson is it now?\nTeacher: It's English. Open your coursebook, please.\nZeynep: How many flashcards are there on your desk?\nTeacher: There are twenty flashcards. Work in pairs and match the words!\nZeynep: Can I work with Mert?\nTeacher: Yes, you can. Let's start!",
+    "text": "Metne göre masada kaç kart (flashcard) vardır?",
+    "options": [
+      "twelve",
+      "thirty",
+      "two",
+      "twenty"
+    ],
+    "answer": 3,
+    "explanation": "Öğretmen 'There are twenty flashcards.' diyor. Masada yirmi kart var.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.R3-03",
+    "passage": "In the Classroom\n\nTeacher: Good morning, class! Take your seat, please.\nMert: Good morning! What lesson is it now?\nTeacher: It's English. Open your coursebook, please.\nZeynep: How many flashcards are there on your desk?\nTeacher: There are twenty flashcards. Work in pairs and match the words!\nZeynep: Can I work with Mert?\nTeacher: Yes, you can. Let's start!",
+    "text": "Metne göre hangisi doğrudur?",
+    "options": [
+      "It is a Maths lesson.",
+      "Mert and Zeynep close their books.",
+      "Zeynep and Mert work in pairs.",
+      "There are two flashcards."
+    ],
+    "answer": 2,
+    "explanation": "Zeynep 'Can I work with Mert?' diye soruyor, öğretmen 'Yes, you can.' diyor. Zeynep ile Mert birlikte çalışır; öğretmen kitapları açmalarını istiyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.2.R3-04",
+    "passage": "Spelling Game!\n\nIs there an English lesson on Monday? Yes, there is! Come to our spelling game in the English lesson at ten o'clock. Listen to the word and spell the word. Every correct word is one point. There is a prize for the winner: a new school bag! Bring a pen and an exercise book. Listen and spell!",
+    "text": "Duyuruya göre oyun saat kaçtadır?",
+    "options": [
+      "at ten o'clock",
+      "at two o'clock",
+      "at one o'clock",
+      "at twelve o'clock"
+    ],
+    "answer": 0,
+    "explanation": "Duyuruda 'at ten o'clock' yazıyor. Oyun saat ondadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.R3-05",
+    "passage": "Spelling Game!\n\nIs there an English lesson on Monday? Yes, there is! Come to our spelling game in the English lesson at ten o'clock. Listen to the word and spell the word. Every correct word is one point. There is a prize for the winner: a new school bag! Bring a pen and an exercise book. Listen and spell!",
+    "text": "Duyuruya göre kazananın ödülü nedir?",
+    "options": [
+      "a pen",
+      "an exercise book",
+      "a school bag",
+      "a flashcard"
+    ],
+    "answer": 2,
+    "explanation": "Duyuruda 'There is a prize for the winner: a new school bag!' yazıyor. Kalem ve defter ise getirilecek eşyalardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.R3-06",
+    "passage": "Spelling Game!\n\nIs there an English lesson on Monday? Yes, there is! Come to our spelling game in the English lesson at ten o'clock. Listen to the word and spell the word. Every correct word is one point. There is a prize for the winner: a new school bag! Bring a pen and an exercise book. Listen and spell!",
+    "text": "Duyuruya göre beş kelimeyi doğru heceleyen bir öğrenci kaç puan alır?",
+    "options": [
+      "one point",
+      "five points",
+      "ten points",
+      "fifty points"
+    ],
+    "answer": 1,
+    "explanation": "Her doğru kelime bir puandır: 'Every correct word is one point.' Beş doğru kelime beş puan eder.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.2.R3-07",
+    "passage": "Seasons\n\nHi! I'm Deniz. My favourite season is winter. It's snowing in winter. Brrr, it's freezing! My classmate Ayşe's favourite season is spring. It's warm and sunny in spring. Mert's favourite season is autumn. It's windy in autumn, and it's raining. And today? Today it's sunny. What nice weather!",
+    "text": "Metne göre Deniz'in en sevdiği mevsim hangisidir?",
+    "options": [
+      "spring",
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "answer": 3,
+    "explanation": "Deniz 'My favourite season is winter.' diyor. En sevdiği mevsim kıştır.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.R3-08",
+    "passage": "Seasons\n\nHi! I'm Deniz. My favourite season is winter. It's snowing in winter. Brrr, it's freezing! My classmate Ayşe's favourite season is spring. It's warm and sunny in spring. Mert's favourite season is autumn. It's windy in autumn, and it's raining. And today? Today it's sunny. What nice weather!",
+    "text": "Metne göre en sevdiği mevsim sonbahar (autumn) olan kimdir?",
+    "options": [
+      "Mert",
+      "Ayşe",
+      "Deniz",
+      "Elif"
+    ],
+    "answer": 0,
+    "explanation": "Metinde 'Mert's favourite season is autumn.' yazıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.R3-09",
+    "passage": "Seasons\n\nHi! I'm Deniz. My favourite season is winter. It's snowing in winter. Brrr, it's freezing! My classmate Ayşe's favourite season is spring. It's warm and sunny in spring. Mert's favourite season is autumn. It's windy in autumn, and it's raining. And today? Today it's sunny. What nice weather!",
+    "text": "Metne göre ilkbaharda (spring) hava nasıldır?",
+    "options": [
+      "It's warm and sunny.",
+      "It's snowing.",
+      "It's windy and raining.",
+      "It's freezing."
+    ],
+    "answer": 0,
+    "explanation": "Metinde 'It's warm and sunny in spring.' yazıyor. İlkbaharda hava ılık ve güneşlidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ENG.3.2.R3-10",
+    "passage": "My Classroom\n\nHi, I'm Emma. This is my classroom. There are twenty-eight desks and a teacher's desk. There is a big board and a map. There are two bookshelves, and there are forty-five books on the bookshelves. I've got a grey locker, too. In my school bag, I've got a coursebook, a workbook and three pens. My favourite lesson is Music. What time is it? It's one o'clock. It's Music time!",
+    "text": "Metne göre kitaplıklarda kaç kitap vardır?",
+    "options": [
+      "twenty-eight",
+      "fifty-four",
+      "forty-five",
+      "twenty-five"
+    ],
+    "answer": 2,
+    "explanation": "Emma 'there are forty-five books on the bookshelves' diyor. Yirmi sekiz ise sıraların sayısıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "ENG.3.2.R3-11",
+    "passage": "My Classroom\n\nHi, I'm Emma. This is my classroom. There are twenty-eight desks and a teacher's desk. There is a big board and a map. There are two bookshelves, and there are forty-five books on the bookshelves. I've got a grey locker, too. In my school bag, I've got a coursebook, a workbook and three pens. My favourite lesson is Music. What time is it? It's one o'clock. It's Music time!",
+    "text": "Metne göre Emma'nın çantasında hangisi yoktur?",
+    "options": [
+      "a coursebook",
+      "a ruler",
+      "a workbook",
+      "pens"
+    ],
+    "answer": 1,
+    "explanation": "Emma çantasında ders kitabı, çalışma kitabı ve üç kalem olduğunu söylüyor. Cetvelden bahsetmiyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "ENG.3.2.R3-12",
+    "passage": "My Classroom\n\nHi, I'm Emma. This is my classroom. There are twenty-eight desks and a teacher's desk. There is a big board and a map. There are two bookshelves, and there are forty-five books on the bookshelves. I've got a grey locker, too. In my school bag, I've got a coursebook, a workbook and three pens. My favourite lesson is Music. What time is it? It's one o'clock. It's Music time!",
+    "text": "Metne göre saat birde hangi ders vardır?",
+    "options": [
+      "Maths",
+      "English",
+      "PE",
+      "Music"
+    ],
+    "answer": 3,
+    "explanation": "Emma 'It's one o'clock. It's Music time!' diyor. Saat birde müzik dersi var.",
+    "difficulty": 2
+  }
+]
