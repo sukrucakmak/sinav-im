@@ -34,9 +34,58 @@
       </div>
     </section>
 
-    <h2 class="mt-10 mb-4 text-xl font-extrabold">Soruların çözümleri</h2>
+    <!-- Hata özeti -->
+    <section v-if="mistakes.length" class="mt-8 rounded-3xl bg-white border border-slate-200 p-5 sm:p-6 shadow-sm">
+      <h2 class="text-xl font-extrabold">Hataların <span class="text-slate-400 font-bold">({{ mistakes.length }})</span></h2>
+      <p class="text-sm text-slate-500">Bir satıra dokununca o sorunun çözümüne gidersin.</p>
+      <ul class="mt-4 divide-y divide-slate-100">
+        <li v-for="q in mistakes" :key="q.position">
+          <button type="button" class="w-full text-left py-3 px-2 -mx-2 rounded-xl hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-indigo-500"
+            @click="goTo(q, true)">
+            <span class="flex flex-wrap items-center gap-2">
+              <span class="font-extrabold">Soru {{ q.position }}</span>
+              <UBadge :color="badgeColor(q)" variant="subtle">{{ statusText(q) }}</UBadge>
+              <TopicLabel :code="q.topicCode" :title="q.topicTitle" />
+            </span>
+            <span class="mt-1.5 block text-sm">
+              <template v-if="q.selectedIndex === null"><span class="text-slate-500">Boş bıraktın</span></template>
+              <template v-else>Senin cevabın: <b class="text-rose-600">{{ OPTION_LETTERS[q.selectedIndex] }}</b></template>
+              <span class="text-slate-400"> · </span>Doğru: <b class="text-emerald-600">{{ q.correctIndex !== null ? OPTION_LETTERS[q.correctIndex] : '—' }}</b>
+            </span>
+            <span v-if="q.explanation" class="mt-0.5 block text-sm text-slate-600 line-clamp-2">{{ firstSentence(q.explanation) }}</span>
+          </button>
+        </li>
+      </ul>
+
+      <h3 class="mt-6 font-extrabold">Çalışman gereken konular</h3>
+      <ul class="mt-2 grid gap-2">
+        <li v-for="t in weakTopics" :key="t.code" class="flex flex-wrap items-center gap-2">
+          <TopicLabel :code="t.code" :title="t.title" tone="outline" />
+          <span class="text-sm font-semibold text-rose-600 whitespace-nowrap">{{ t.count }} hata</span>
+        </li>
+      </ul>
+    </section>
+    <section v-else-if="gradable" class="mt-8 rounded-3xl bg-emerald-50 border border-emerald-200 p-5 text-center">
+      <p class="text-lg font-extrabold text-emerald-700">Hiç hatan yok, bütün sorular doğru! 🎉</p>
+    </section>
+
+    <div class="mt-10 mb-4 flex flex-wrap items-center justify-between gap-3">
+      <h2 class="text-xl font-extrabold">Soruların çözümleri</h2>
+      <div class="inline-flex rounded-xl bg-slate-100 p-1 text-sm font-semibold" role="group" aria-label="Soruları süz">
+        <button v-for="f in filters" :key="f.key" type="button" :aria-pressed="filter === f.key"
+          class="min-h-11 rounded-lg px-3 transition"
+          :class="filter === f.key ? 'bg-white shadow-sm text-indigo-700' : 'text-slate-600 hover:text-slate-900'"
+          @click="setFilter(f.key)">
+          {{ f.label }} <span class="tabular text-slate-400">{{ f.count }}</span>
+        </button>
+      </div>
+    </div>
+    <p v-if="!visibleQuestions.length" class="rounded-2xl bg-white border border-slate-200 p-6 text-center text-slate-500">
+      Bu grupta soru yok.
+    </p>
     <ol class="space-y-4">
-      <li v-for="q in exam.questions" :key="q.position" class="rounded-3xl bg-white border-2 p-5" :class="borderOf(q)">
+      <li v-for="q in visibleQuestions" :id="`soru-${q.position}`" :key="q.position"
+        class="rounded-3xl bg-white border-2 p-5 scroll-mt-24 transition-shadow duration-500" :class="[borderOf(q), { 'ring-4 ring-indigo-300': highlighted === q.position }]">
         <div class="flex flex-wrap items-center gap-2 mb-3">
           <span class="font-extrabold">Soru {{ q.position }}</span>
           <UBadge :color="badgeColor(q)" variant="subtle">{{ statusText(q) }}</UBadge>
@@ -62,6 +111,25 @@
         </p>
       </li>
     </ol>
+
+    <!-- Hatalar arasında gezinme: aşağı kaydırırken ekranın altında kalır -->
+    <div v-if="navList.length" class="sticky bottom-0 z-10 mt-6 -mx-4 px-4 pb-3 pt-2 bg-gradient-to-t from-slate-50 via-slate-50/95 to-slate-50/0">
+      <div class="flex items-center justify-between gap-2 rounded-2xl bg-white border border-slate-200 shadow-lg p-2">
+        <UButton size="lg" variant="soft" icon="i-lucide-chevron-left" :disabled="navIndex <= 0" class="min-h-11"
+          aria-label="Önceki hata" @click="step(-1)">
+          <span class="hidden sm:inline">Önceki hata</span>
+        </UButton>
+        <span class="text-sm font-bold tabular text-slate-700" aria-live="polite">
+          <template v-if="navIndex >= 0">{{ navNoun.title }} {{ navIndex + 1 }} / {{ navList.length }}</template>
+          <template v-else>{{ navList.length }} {{ navNoun.word }}</template>
+        </span>
+        <UButton size="lg" variant="soft" trailing-icon="i-lucide-chevron-right" :disabled="navIndex >= navList.length - 1"
+          class="min-h-11" aria-label="Sonraki hata" @click="step(1)">
+          <span class="hidden sm:inline">Sonraki hata</span>
+        </UButton>
+      </div>
+      <p class="mt-1 hidden text-center text-xs text-slate-400 sm:block">Klavyede ← ve → tuşlarıyla da geçebilirsin.</p>
+    </div>
   </div>
 </template>
 
@@ -93,6 +161,83 @@ const message = computed(() => {
   if (s >= 50) return 'Güzel! Biraz daha pratikle daha da iyi olacak. 💪'
   return 'Pes etmek yok! Çözümleri inceleyip tekrar dene. 📚'
 })
+
+/** Sonucu belli olan sorular (doğru cevabı biliniyor) */
+const gradable = computed(() => props.exam.questions.some(q => q.correctIndex !== null))
+const isWrong = (q: QuestionView) => q.correctIndex !== null && q.selectedIndex !== null && q.selectedIndex !== q.correctIndex
+const isEmpty = (q: QuestionView) => q.correctIndex !== null && q.selectedIndex === null
+/** Hatalar: yanlış ve boş sorular, soru sırasıyla */
+const mistakes = computed(() => props.exam.questions.filter(q => isWrong(q) || isEmpty(q)))
+const weakTopics = computed(() => {
+  const map = new Map<string, { code: string, title: string, count: number, first: number }>()
+  for (const q of mistakes.value) {
+    const t = map.get(q.topicCode) ?? { code: q.topicCode, title: q.topicTitle, count: 0, first: q.position }
+    t.count++
+    map.set(q.topicCode, t)
+  }
+  return [...map.values()].sort((a, b) => b.count - a.count || a.first - b.first)
+})
+function firstSentence(text: string) {
+  const m = text.match(/^.*?[.!?](?=\s|$)/)
+  return m ? m[0] : text
+}
+
+type Filter = 'all' | 'wrong' | 'empty'
+const wrongCount = computed(() => props.exam.questions.filter(isWrong).length)
+const emptyCount = computed(() => props.exam.questions.filter(isEmpty).length)
+// Hata varsa sayfa "Yanlışlar" ile açılır (yanlış yoksa "Boşlar")
+const filter = ref<Filter>(wrongCount.value ? 'wrong' : emptyCount.value ? 'empty' : 'all')
+const filters = computed(() => [
+  { key: 'all' as const, label: 'Tümü', count: props.exam.questions.length },
+  { key: 'wrong' as const, label: 'Yanlışlar', count: wrongCount.value },
+  { key: 'empty' as const, label: 'Boşlar', count: emptyCount.value },
+])
+const visibleQuestions = computed(() => props.exam.questions.filter(q =>
+  filter.value === 'wrong' ? isWrong(q) : filter.value === 'empty' ? isEmpty(q) : true))
+/** Gezinme çubuğunun dolaştığı hatalar: görünen sorular içindeki yanlış ve boşlar */
+const navList = computed(() => visibleQuestions.value.filter(q => isWrong(q) || isEmpty(q)))
+/** Çubukta ne dolaşıldığı: süzgece göre yanlışlar, boşlar ya da tüm hatalar */
+const navNoun = computed(() => filter.value === 'wrong'
+  ? { title: 'Yanlış', word: 'yanlış' }
+  : filter.value === 'empty' ? { title: 'Boş', word: 'boş' } : { title: 'Hata', word: 'hata' })
+const current = ref<number | null>(null)
+const navIndex = computed(() => navList.value.findIndex(q => q.position === current.value))
+function setFilter(f: Filter) {
+  filter.value = f
+  current.value = null
+}
+
+const highlighted = ref<number | null>(null)
+let highlightTimer: ReturnType<typeof setTimeout> | undefined
+async function goTo(q: QuestionView, fromList = false) {
+  // Listeden seçilen soru mevcut süzgeçte görünmüyorsa "Tümü"ne geç
+  if (fromList && !visibleQuestions.value.some(v => v.position === q.position)) filter.value = 'all'
+  current.value = q.position
+  await nextTick()
+  const el = document.getElementById(`soru-${q.position}`)
+  if (!el) return
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
+  highlighted.value = q.position
+  clearTimeout(highlightTimer)
+  highlightTimer = setTimeout(() => { highlighted.value = null }, 1600)
+}
+function step(dir: 1 | -1) {
+  const list = navList.value
+  if (!list.length) return
+  const i = navIndex.value < 0 ? (dir === 1 ? 0 : list.length - 1) : navIndex.value + dir
+  const q = list[Math.min(Math.max(i, 0), list.length - 1)]
+  if (q) goTo(q)
+}
+function onKey(e: KeyboardEvent) {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+  const t = e.target as HTMLElement | null
+  if (t && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName))) return
+  if (e.key === 'ArrowRight' || e.key === 'j' || e.key === 'J') { e.preventDefault(); step(1) }
+  else if (e.key === 'ArrowLeft' || e.key === 'k' || e.key === 'K') { e.preventDefault(); step(-1) }
+}
+onMounted(() => window.addEventListener('keydown', onKey))
+onBeforeUnmount(() => { window.removeEventListener('keydown', onKey); clearTimeout(highlightTimer) })
 
 function isCorrect(q: QuestionView) {
   return q.selectedIndex !== null && q.selectedIndex === q.correctIndex
