@@ -5,7 +5,7 @@
     "options": [
       "425",
       "452",
-      "4025",
+      "4.025",
       "245"
     ],
     "answer": 0,
@@ -33,7 +33,7 @@
       "324",
       "234",
       "243",
-      "2034"
+      "2.034"
     ],
     "answer": 1,
     "explanation": "2 yüzlük, 3 onluk ve 4 birlik vardır. 200 + 30 + 4 = 234.",
@@ -46,7 +46,7 @@
       "370",
       "37",
       "307",
-      "3007"
+      "3.007"
     ],
     "answer": 2,
     "explanation": "3 yüzlük = 300, onluk yok, 7 birlik = 7. Sayı 307 olur.",
@@ -57,7 +57,7 @@
     "text": "\"Yedi yüz on\" sayısı rakamlarla nasıl yazılır?",
     "options": [
       "701",
-      "7010",
+      "7.010",
       "170",
       "710"
     ],
@@ -69,7 +69,7 @@
     "id": "MAT.3.1.1-06",
     "text": "Elif 5 yüzlük, 12 onluk ve 3 birlik blokla bir sayı oluşturdu. Elif hangi sayıyı oluşturdu?",
     "options": [
-      "5123",
+      "5.123",
       "623",
       "523",
       "633"
@@ -85,7 +85,7 @@
       "909",
       "990",
       "999",
-      "9090"
+      "9.090"
     ],
     "answer": 1,
     "explanation": "Dokuz yüz = 900, doksan = 90. 900 + 90 = 990.",
@@ -99,7 +99,7 @@
       "416",
       "461",
       "614",
-      "4106"
+      "4.106"
     ],
     "answer": 0,
     "explanation": "4 yüzlük, 1 onluk ve 6 birlik vardır. 400 + 10 + 6 = 416.",
@@ -135,7 +135,7 @@
     "id": "MAT.3.1.1-11",
     "text": "Zeynep 2 yüzlük ve 15 birlik blok kullandı. Zeynep hangi sayıyı gösterdi?",
     "options": [
-      "2015",
+      "2.015",
       "217",
       "350",
       "215"

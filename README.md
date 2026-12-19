@@ -41,6 +41,9 @@
 }
 ```
 
+Soru yazım kuralları (sayı yazımı, ek uyumu, görseller, kapsam notları): [docs/soru-yazim-kurallari.md](docs/soru-yazim-kurallari.md).
+Biçim denetimi: `node tools/check-questions.js` (tüm klasörler) ya da `node tools/check-questions.js MAT.4.1.1`.
+
 API her açılışta bu dosyaları veritabanına senkronize eder (`CurriculumSeeder`): yeni sorular eklenir, değişenler güncellenir, dosyadan silinenler pasife alınır. Yeni sınıf/ders için `curriculum/<klasör>/` altına aynı yapıda dosya eklemek yeterlidir.
 
 ## Çalıştırma (Docker)

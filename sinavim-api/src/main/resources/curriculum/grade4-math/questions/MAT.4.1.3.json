@@ -1,80 +1,80 @@
 [
   {
     "id": "MAT.4.1.3-01",
-    "text": "458 120 ile 458 210 sayıları karşılaştırıldığında hangisi doğrudur?",
+    "text": "458.120 ile 458.210 sayıları karşılaştırıldığında hangisi doğrudur?",
     "options": [
-      "458 120 < 458 210",
-      "458 120 > 458 210",
-      "458 120 = 458 210",
-      "458 210 < 458 120"
+      "458.120 < 458.210",
+      "458.120 > 458.210",
+      "458.120 = 458.210",
+      "458.210 < 458.120"
     ],
     "answer": 0,
-    "explanation": "Soldan başlayarak karşılaştırırız. Binler bölüğü aynı (458); yüzler basamağında 1 < 2 olduğu için 458 120 < 458 210.",
+    "explanation": "Soldan başlayarak karşılaştırırız. Binler bölüğü aynı (458); yüzler basamağında 1 < 2 olduğu için 458.120 < 458.210.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.3-02",
     "text": "Aşağıdaki sayılardan en büyüğü hangisidir?",
     "options": [
-      "98 765",
-      "99 999",
-      "100 999",
-      "102 345"
+      "98.765",
+      "99.999",
+      "100.999",
+      "102.345"
     ],
     "answer": 3,
-    "explanation": "Altı basamaklı sayılar beş basamaklılardan büyüktür. 102 345 ile 100 999'u karşılaştırırsak binler basamağında 2 > 0 olduğu için en büyüğü 102 345'tir.",
+    "explanation": "Altı basamaklı sayılar beş basamaklılardan büyüktür. 102.345 ile 100.999'u karşılaştırırsak binler basamağında 2 > 0 olduğu için en büyüğü 102.345'tir.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.3-03",
-    "text": "305 600, 350 060, 305 060 ve 350 600 sayılarının küçükten büyüğe sıralanışı hangisidir?",
+    "text": "305.600, 350.060, 305.060 ve 350.600 sayılarının küçükten büyüğe sıralanışı hangisidir?",
     "options": [
-      "305 600 < 305 060 < 350 060 < 350 600",
-      "305 060 < 305 600 < 350 060 < 350 600",
-      "305 060 < 350 060 < 305 600 < 350 600",
-      "350 600 < 350 060 < 305 600 < 305 060"
+      "305.600 < 305.060 < 350.060 < 350.600",
+      "305.060 < 305.600 < 350.060 < 350.600",
+      "305.060 < 350.060 < 305.600 < 350.600",
+      "350.600 < 350.060 < 305.600 < 305.060"
     ],
     "answer": 1,
-    "explanation": "On binler basamağı 0 olanlar (305 ...) daha küçüktür. 305 060 < 305 600 ve 350 060 < 350 600 olduğundan sıralama 305 060 < 305 600 < 350 060 < 350 600 olur.",
+    "explanation": "On binler basamağı 0 olanlar (305 ...) daha küçüktür. 305.060 < 305.600 ve 350.060 < 350.600 olduğundan sıralama 305.060 < 305.600 < 350.060 < 350.600 olur.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.3-04",
-    "text": "3 748 sayısı en yakın yüzlüğe yuvarlanırsa hangi sayı elde edilir?",
+    "text": "3.748 sayısı en yakın yüzlüğe yuvarlanırsa hangi sayı elde edilir?",
     "options": [
-      "3 800",
-      "3 750",
-      "3 700",
-      "4 000"
+      "3.800",
+      "3.750",
+      "3.700",
+      "4.000"
     ],
     "answer": 2,
-    "explanation": "Onlar basamağındaki rakama bakarız: 4, 5'ten küçüktür. Yüzler basamağı aynı kalır, sağı sıfır olur: 3 700.",
+    "explanation": "Onlar basamağındaki rakama bakarız: 4, 5'ten küçüktür. Yüzler basamağı aynı kalır, sağı sıfır olur: 3.700.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.3-05",
-    "text": "6 250 sayısı en yakın yüzlüğe yuvarlanırsa hangi sayı elde edilir?",
+    "text": "6.250 sayısı en yakın yüzlüğe yuvarlanırsa hangi sayı elde edilir?",
     "options": [
-      "6 200",
-      "6 000",
-      "7 000",
-      "6 300"
+      "6.200",
+      "6.000",
+      "7.000",
+      "6.300"
     ],
     "answer": 3,
-    "explanation": "Onlar basamağındaki rakam 5'tir. 5 ve 5'ten büyükse yüzler basamağı 1 artar: 6 300.",
+    "explanation": "Onlar basamağındaki rakam 5'tir. 5 ve 5'ten büyükse yüzler basamağı 1 artar: 6.300.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.3-06",
-    "text": "4 529 sayısı en yakın bine yuvarlanırsa hangi sayı elde edilir?",
+    "text": "4.529 sayısı en yakın bine yuvarlanırsa hangi sayı elde edilir?",
     "options": [
-      "5 000",
-      "4 000",
-      "4 500",
-      "4 600"
+      "5.000",
+      "4.000",
+      "4.500",
+      "4.600"
     ],
     "answer": 0,
-    "explanation": "Yüzler basamağındaki rakama bakarız: 5. Bu yüzden binler basamağı 1 artar ve sayı 5 000 olur.",
+    "explanation": "Yüzler basamağındaki rakama bakarız: 5. Bu yüzden binler basamağı 1 artar ve sayı 5.000 olur.",
     "difficulty": 2
   },
   {
@@ -92,33 +92,33 @@
   },
   {
     "id": "MAT.4.1.3-08",
-    "text": "En yakın onluğa yuvarlandığında 2 380 olan sayı aşağıdakilerden hangisi olabilir?",
+    "text": "En yakın onluğa yuvarlandığında 2.380 olan sayı aşağıdakilerden hangisi olabilir?",
     "options": [
-      "2 384",
-      "2 389",
-      "2 374",
-      "2 391"
+      "2.384",
+      "2.389",
+      "2.374",
+      "2.391"
     ],
     "answer": 0,
-    "explanation": "2 384'ün birler basamağı 4 olduğu için 2 380'e yuvarlanır. 2 389 ve 2 391 sayıları 2 390'a, 2 374 ise 2 370'e yuvarlanır.",
+    "explanation": "2.384'ün birler basamağı 4 olduğu için 2.380'e yuvarlanır. 2.389 ve 2.391 sayıları 2.390'a, 2.374 ise 2.370'e yuvarlanır.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.3-09",
-    "text": "En yakın yüzlüğe yuvarlandığında 5 400 olan en büyük sayı hangisidir?",
+    "text": "En yakın yüzlüğe yuvarlandığında 5.400 olan en büyük sayı hangisidir?",
     "options": [
-      "5 450",
-      "5 499",
-      "5 449",
-      "5 400"
+      "5.450",
+      "5.499",
+      "5.449",
+      "5.400"
     ],
     "answer": 2,
-    "explanation": "5 450 ve üstü 5 500'e yuvarlanır. Onlar basamağı en çok 4 olabilir, birler basamağı da en büyük 9 olur: 5 449.",
+    "explanation": "5.450 ve üstü 5.500'e yuvarlanır. Onlar basamağı en çok 4 olabilir, birler basamağı da en büyük 9 olur: 5.449.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.1.3-10",
-    "text": "45□ 320 > 458 000 olması için kutuya yazılabilecek en küçük rakam hangisidir?",
+    "text": "45□ 320 > 458.000 olması için kutuya yazılabilecek en küçük rakam hangisidir?",
     "options": [
       "7",
       "8",
@@ -126,12 +126,12 @@
       "0"
     ],
     "answer": 1,
-    "explanation": "Kutuya 7 yazarsak 457 320 olur ve 458 000'den küçüktür. 8 yazarsak 458 320 > 458 000 olur. En küçük rakam 8'dir.",
+    "explanation": "Kutuya 7 yazarsak 457.320 olur ve 458.000'den küçüktür. 8 yazarsak 458.320 > 458.000 olur. En küçük rakam 8'dir.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.1.3-11",
-    "text": "Dört ilçenin nüfusları şöyledir: A ilçesi 245 380, B ilçesi 254 038, C ilçesi 245 830, D ilçesi 254 380. Nüfusu en az olan ilçe hangisidir?",
+    "text": "Dört ilçenin nüfusları şöyledir: A ilçesi 245.380, B ilçesi 254.038, C ilçesi 245.830, D ilçesi 254.380. Nüfusu en az olan ilçe hangisidir?",
     "options": [
       "B ilçesi",
       "C ilçesi",
@@ -139,12 +139,12 @@
       "A ilçesi"
     ],
     "answer": 3,
-    "explanation": "On binler basamağı 4 olanlar daha küçüktür: 245 380 ve 245 830. Yüzlerde 3 < 8 olduğu için en az nüfus 245 380 ile A ilçesindedir.",
+    "explanation": "On binler basamağı 4 olanlar daha küçüktür: 245.380 ve 245.830. Yüzlerde 3 < 8 olduğu için en az nüfus 245.380 ile A ilçesindedir.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.3-12",
-    "text": "Bir kitapçıda 2 865 kitap var. Elif bu sayıyı en yakın yüzlüğe, Can ise en yakın bine yuvarladı. Bulunan iki sayının farkı kaçtır?",
+    "text": "Bir kitapçıda 2.865 kitap var. Elif bu sayıyı en yakın yüzlüğe, Can ise en yakın bine yuvarladı. Bulunan iki sayının farkı kaçtır?",
     "options": [
       "135",
       "200",
@@ -152,7 +152,7 @@
       "0"
     ],
     "answer": 2,
-    "explanation": "Elif: 2 865 → 2 900. Can: 2 865 → 3 000. Fark: 3 000 − 2 900 = 100.",
+    "explanation": "Elif: 2.865 → 2.900. Can: 2.865 → 3.000. Fark: 3.000 − 2.900 = 100.",
     "difficulty": 3
   }
 ]

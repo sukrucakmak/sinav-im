@@ -6,7 +6,7 @@
       "10 kuruş",
       "50 kuruş",
       "100 kuruş",
-      "1000 kuruş"
+      "1.000 kuruş"
     ],
     "answer": 2,
     "explanation": "1 TL 100 kuruştur.",
@@ -151,7 +151,7 @@
       "150 kuruş",
       "51 kuruş",
       "105 kuruş",
-      "1050 kuruş"
+      "1.050 kuruş"
     ],
     "answer": 0,
     "explanation": "1 TL 100 kuruştur. 100 + 50 = 150 kuruş eder.",

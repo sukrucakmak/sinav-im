@@ -1,137 +1,137 @@
 [
   {
     "id": "MAT.4.2.2-01",
-    "text": "4785 + 3926 işleminin sonucu kaçtır?",
+    "text": "4.785 + 3.926 işleminin sonucu kaçtır?",
     "options": [
-      "7711",
-      "8711",
-      "8611",
-      "8701"
+      "7.711",
+      "8.711",
+      "8.611",
+      "8.701"
     ],
     "answer": 1,
-    "explanation": "Birlerden başlayarak eldeli toplarız: 5 + 6 = 11, 8 + 2 + 1 = 11, 7 + 9 + 1 = 17, 4 + 3 + 1 = 8. Sonuç 8711 olur.",
+    "explanation": "Birlerden başlayarak eldeli toplarız: 5 + 6 = 11, 8 + 2 + 1 = 11, 7 + 9 + 1 = 17, 4 + 3 + 1 = 8. Sonuç 8.711 olur.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.2.2-02",
-    "text": "6352 − 2147 işleminin sonucu kaçtır?",
+    "text": "6.352 − 2.147 işleminin sonucu kaçtır?",
     "options": [
-      "4215",
-      "4205",
-      "4195",
-      "3205"
+      "4.215",
+      "4.205",
+      "4.195",
+      "3.205"
     ],
     "answer": 1,
-    "explanation": "2'den 7 çıkmadığı için onluk bozarız: 12 − 7 = 5, 4 − 4 = 0, 3 − 1 = 2, 6 − 2 = 4. Sonuç 4205 olur.",
+    "explanation": "2'den 7 çıkmadığı için onluk bozarız: 12 − 7 = 5, 4 − 4 = 0, 3 − 1 = 2, 6 − 2 = 4. Sonuç 4.205 olur.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.2.2-03",
-    "text": "2508 + 1394 işleminin sonucu kaçtır?",
+    "text": "2.508 + 1.394 işleminin sonucu kaçtır?",
     "options": [
-      "3802",
-      "3892",
-      "4902",
-      "3902"
+      "3.802",
+      "3.892",
+      "4.902",
+      "3.902"
     ],
     "answer": 3,
-    "explanation": "8 + 4 = 12, 0 + 9 + 1 = 10, 5 + 3 + 1 = 9, 2 + 1 = 3. Sonuç 3902 olur.",
+    "explanation": "8 + 4 = 12, 0 + 9 + 1 = 10, 5 + 3 + 1 = 9, 2 + 1 = 3. Sonuç 3.902 olur.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.2.2-04",
-    "text": "7430 − 2210 işleminin sonucu kaçtır?",
+    "text": "7.430 − 2.210 işleminin sonucu kaçtır?",
     "options": [
-      "5220",
-      "5200",
-      "5320",
-      "9640"
+      "5.220",
+      "5.200",
+      "5.320",
+      "9.640"
     ],
     "answer": 0,
-    "explanation": "Basamakları sırayla çıkarırız: 0 − 0 = 0, 3 − 1 = 2, 4 − 2 = 2, 7 − 2 = 5. Sonuç 5220 olur.",
+    "explanation": "Basamakları sırayla çıkarırız: 0 − 0 = 0, 3 − 1 = 2, 4 − 2 = 2, 7 − 2 = 5. Sonuç 5.220 olur.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.2.2-05",
-    "text": "5000 − 1236 işleminin sonucu kaçtır?",
+    "text": "5.000 − 1.236 işleminin sonucu kaçtır?",
     "options": [
-      "3764",
-      "4236",
-      "3864",
-      "4764"
+      "3.764",
+      "4.236",
+      "3.864",
+      "4.764"
     ],
     "answer": 0,
-    "explanation": "Eksilende sıfırlar olduğu için binlikten başlayarak bozarız. 5000 − 1236 = 3764 olur; sağlama: 3764 + 1236 = 5000.",
+    "explanation": "Eksilende sıfırlar olduğu için binlikten başlayarak bozarız. 5.000 − 1.236 = 3.764 olur; sağlama: 3.764 + 1.236 = 5.000.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.2.2-06",
-    "text": "? + 2865 = 7140 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "text": "? + 2.865 = 7.140 eşitliğinde ? yerine hangi sayı gelmelidir?",
     "options": [
-      "10 005",
-      "4385",
-      "4275",
-      "5325"
+      "10.005",
+      "4.385",
+      "4.275",
+      "5.325"
     ],
     "answer": 2,
-    "explanation": "Bilinmeyen toplananı bulmak için toplamdan bilinen toplananı çıkarırız: 7140 − 2865 = 4275.",
+    "explanation": "Bilinmeyen toplananı bulmak için toplamdan bilinen toplananı çıkarırız: 7.140 − 2.865 = 4.275.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.2.2-07",
-    "text": "? − 1478 = 3520 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "text": "? − 1.478 = 3.520 eşitliğinde ? yerine hangi sayı gelmelidir?",
     "options": [
-      "2042",
-      "4988",
-      "5998",
-      "4998"
+      "2.042",
+      "4.988",
+      "5.998",
+      "4.998"
     ],
     "answer": 3,
-    "explanation": "Eksileni bulmak için farka çıkanı ekleriz: 3520 + 1478 = 4998.",
+    "explanation": "Eksileni bulmak için farka çıkanı ekleriz: 3.520 + 1.478 = 4.998.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.2.2-08",
-    "text": "Bir okul kütüphanesinde 3485 kitap vardı. Kütüphaneye 1768 yeni kitap alındı. Kütüphanede kaç kitap oldu?",
+    "text": "Bir okul kütüphanesinde 3.485 kitap vardı. Kütüphaneye 1.768 yeni kitap alındı. Kütüphanede kaç kitap oldu?",
     "options": [
-      "4253",
-      "5243",
-      "1717",
-      "5253"
+      "4.253",
+      "5.243",
+      "1.717",
+      "5.253"
     ],
     "answer": 3,
-    "explanation": "Kitapları toplarız: 3485 + 1768 = 5253.",
+    "explanation": "Kitapları toplarız: 3.485 + 1.768 = 5.253.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.2.2-09",
-    "text": "Bir çiftçi 4250 kg patates üretti. Bunun 2675 kg'ını sattı. Çiftçinin kaç kilogram patatesi kaldı?",
+    "text": "Bir çiftçi 4.250 kg patates üretti. Bunun 2.675 kg'ını sattı. Çiftçinin kaç kilogram patatesi kaldı?",
     "options": [
-      "2425 kg",
-      "1675 kg",
-      "1575 kg",
-      "6925 kg"
+      "2.425 kg",
+      "1.675 kg",
+      "1.575 kg",
+      "6.925 kg"
     ],
     "answer": 2,
-    "explanation": "Satılan patatesi üretilenden çıkarırız: 4250 − 2675 = 1575 kg.",
+    "explanation": "Satılan patatesi üretilenden çıkarırız: 4.250 − 2.675 = 1.575 kg.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.2.2-10",
-    "text": "Can 2345 TL biriktirdi. Annesi ona 1580 TL daha verdi. Can bu parayla 2790 TL'ye bir bisiklet aldı. Can'ın kaç TL'si kaldı?",
+    "text": "Can 2.345 TL biriktirdi. Annesi ona 1.580 TL daha verdi. Can bu parayla 2.790 TL'ye bir bisiklet aldı. Can'ın kaç TL'si kaldı?",
     "options": [
-      "1135 TL",
-      "3925 TL",
-      "1235 TL",
+      "1.135 TL",
+      "3.925 TL",
+      "1.235 TL",
       "445 TL"
     ],
     "answer": 0,
-    "explanation": "Önce 2345 + 1580 = 3925 TL olur. Sonra 3925 − 2790 = 1135 TL kalır.",
+    "explanation": "Önce 2.345 + 1.580 = 3.925 TL olur. Sonra 3.925 − 2.790 = 1.135 TL kalır.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.2.2-11",
-    "text": "4☐72 + 2519 = 7391 işleminde ☐ yerine hangi rakam gelmelidir?",
+    "text": "4☐72 + 2.519 = 7.391 işleminde ☐ yerine hangi rakam gelmelidir?",
     "options": [
       "7",
       "8",
@@ -139,20 +139,20 @@
       "6"
     ],
     "answer": 1,
-    "explanation": "Bilinmeyen toplanan 7391 − 2519 = 4872'dir. Yüzler basamağındaki rakam 8 olur.",
+    "explanation": "Bilinmeyen toplanan 7.391 − 2.519 = 4.872'dir. Yüzler basamağındaki rakam 8 olur.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.2.2-12",
-    "text": "8004 − ? = 3567 eşitliğinde ? yerine hangi sayı gelmelidir?",
+    "text": "8.004 − ? = 3.567 eşitliğinde ? yerine hangi sayı gelmelidir?",
     "options": [
-      "11 571",
-      "4547",
-      "4437",
-      "5437"
+      "11.571",
+      "4.547",
+      "4.437",
+      "5.437"
     ],
     "answer": 2,
-    "explanation": "Çıkanı bulmak için eksilenden farkı çıkarırız: 8004 − 3567 = 4437.",
+    "explanation": "Çıkanı bulmak için eksilenden farkı çıkarırız: 8.004 − 3.567 = 4.437.",
     "difficulty": 3
   }
 ]

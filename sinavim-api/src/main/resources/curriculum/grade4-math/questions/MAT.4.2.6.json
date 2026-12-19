@@ -93,15 +93,15 @@
   },
   {
     "id": "MAT.4.2.6-08",
-    "text": "Bir oyunda Can'ın puanı şu yönergeyle hesaplanıyor: \"Topladığın altın sayısını 100'e böl, 75 ekle, sonucu 4 ile çarp.\" Can 3000 altın topladıysa puanı kaçtır?",
+    "text": "Bir oyunda Can'ın puanı şu yönergeyle hesaplanıyor: \"Topladığın altın sayısını 100'e böl, 75 ekle, sonucu 4 ile çarp.\" Can 3.000 altın topladıysa puanı kaçtır?",
     "options": [
       "105",
       "420",
       "195",
-      "12 300"
+      "12.300"
     ],
     "answer": 1,
-    "explanation": "3000 ÷ 100 = 30, 30 + 75 = 105, 105 × 4 = 420 puan bulunur.",
+    "explanation": "3.000 ÷ 100 = 30, 30 + 75 = 105, 105 × 4 = 420 puan bulunur.",
     "difficulty": 2
   },
   {
@@ -127,7 +127,7 @@
       "100 ile çarp, 25'e böl."
     ],
     "answer": 0,
-    "explanation": "Sonuçlar: 30 + 15 = 45, 50 − 20 = 30, 30 ÷ 2 = 15, 1000 ÷ 25 = 40. En büyük sonuç 45'tir.",
+    "explanation": "Sonuçlar: 30 + 15 = 45, 50 − 20 = 30, 30 ÷ 2 = 15, 1.000 ÷ 25 = 40. En büyük sonuç 45'tir.",
     "difficulty": 2
   },
   {

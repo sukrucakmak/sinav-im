@@ -1,15 +1,15 @@
 [
   {
     "id": "MAT.4.2.7-01",
-    "text": "Bir kitapçıda 1250 kitap vardı. Bunlardan 375'i satıldı, ardından 480 yeni kitap geldi. Kitapçıda kaç kitap oldu?",
+    "text": "Bir kitapçıda 1.250 kitap vardı. Bunlardan 375'i satıldı, ardından 480 yeni kitap geldi. Kitapçıda kaç kitap oldu?",
     "options": [
-      "1355",
-      "1145",
-      "2105",
+      "1.355",
+      "1.145",
+      "2.105",
       "875"
     ],
     "answer": 0,
-    "explanation": "1250 − 375 = 875 kitap kalır. 875 + 480 = 1355 kitap olur.",
+    "explanation": "1.250 − 375 = 875 kitap kalır. 875 + 480 = 1.355 kitap olur.",
     "difficulty": 1
   },
   {
@@ -53,15 +53,15 @@
   },
   {
     "id": "MAT.4.2.7-05",
-    "text": "Mert'in kumbarasında 1875 TL var. Mert kumbarasına her ay 250 TL eklerse 6 ay sonra kumbarasında kaç TL olur?",
+    "text": "Mert'in kumbarasında 1.875 TL var. Mert kumbarasına her ay 250 TL eklerse 6 ay sonra kumbarasında kaç TL olur?",
     "options": [
-      "2125",
-      "3375",
-      "1500",
-      "3125"
+      "2.125",
+      "3.375",
+      "1.500",
+      "3.125"
     ],
     "answer": 1,
-    "explanation": "6 ayda 250 × 6 = 1500 TL ekler. 1875 + 1500 = 3375 TL olur.",
+    "explanation": "6 ayda 250 × 6 = 1.500 TL ekler. 1.875 + 1.500 = 3.375 TL olur.",
     "difficulty": 2
   },
   {
@@ -79,20 +79,20 @@
   },
   {
     "id": "MAT.4.2.7-07",
-    "text": "Bir fırın her gün 875 ekmek üretiyor. Bir haftada üretilen ekmeklerden 5980 tanesi satıldı. Satılmayan kaç ekmek kaldı?",
+    "text": "Bir fırın her gün 875 ekmek üretiyor. Bir haftada üretilen ekmeklerden 5.980 tanesi satıldı. Satılmayan kaç ekmek kaldı?",
     "options": [
       "155",
-      "6125",
+      "6.125",
       "245",
       "145"
     ],
     "answer": 3,
-    "explanation": "Bir hafta 7 gündür: 875 × 7 = 6125 ekmek üretilir. 6125 − 5980 = 145 ekmek kalır.",
+    "explanation": "Bir hafta 7 gündür: 875 × 7 = 6.125 ekmek üretilir. 6.125 − 5.980 = 145 ekmek kalır.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.2.7-08",
-    "text": "Deniz ve 4 arkadaşı yemekte 1250 TL'lik hesabı eşit olarak paylaştı. Her biri kaç TL ödedi?",
+    "text": "Deniz ve 4 arkadaşı yemekte 1.250 TL'lik hesabı eşit olarak paylaştı. Her biri kaç TL ödedi?",
     "options": [
       "250",
       "125",
@@ -100,7 +100,7 @@
       "200"
     ],
     "answer": 0,
-    "explanation": "Deniz ile birlikte 5 kişi vardır. 1250 ÷ 5 = 250 TL öder.",
+    "explanation": "Deniz ile birlikte 5 kişi vardır. 1.250 ÷ 5 = 250 TL öder.",
     "difficulty": 1
   },
   {
@@ -110,7 +110,7 @@
       "231",
       "896",
       "221",
-      "1571"
+      "1.571"
     ],
     "answer": 2,
     "explanation": "Salonda 28 × 32 = 896 koltuk vardır. 896 − 675 = 221 koltuk boş kalır.",
@@ -123,10 +123,10 @@
       "700",
       "140",
       "216",
-      "1080"
+      "1.080"
     ],
     "answer": 1,
-    "explanation": "24 × 45 = 1080 kg elma vardır. 1080 − 380 = 700 kg kalır. 700 ÷ 5 = 140 poşet olur.",
+    "explanation": "24 × 45 = 1.080 kg elma vardır. 1.080 − 380 = 700 kg kalır. 700 ÷ 5 = 140 poşet olur.",
     "difficulty": 3
   },
   {
@@ -147,12 +147,12 @@
     "text": "Bir fabrikada saatte 125 oyuncak üretiliyor. Fabrika günde 8 saat çalışıyor. Fabrika 5 günde kaç oyuncak üretir?",
     "options": [
       "625",
-      "1000",
-      "4000",
-      "5000"
+      "1.000",
+      "4.000",
+      "5.000"
     ],
     "answer": 3,
-    "explanation": "Bir günde 125 × 8 = 1000 oyuncak üretilir. 5 günde 1000 × 5 = 5000 oyuncak üretilir.",
+    "explanation": "Bir günde 125 × 8 = 1.000 oyuncak üretilir. 5 günde 1.000 × 5 = 5.000 oyuncak üretilir.",
     "difficulty": 2
   }
 ]

@@ -1,60 +1,60 @@
 [
   {
     "id": "MAT.4.1.4-01",
-    "text": "Yüzer ileriye sayılan örüntüde boş yere hangi sayı gelmelidir?\n3 400, 3 500, 3 600, __",
+    "text": "Yüzer ileriye sayılan örüntüde boş yere hangi sayı gelmelidir?\n3.400, 3.500, 3.600, __",
     "options": [
-      "3 700",
-      "4 600",
-      "3 610",
-      "3 800"
+      "3.700",
+      "4.600",
+      "3.610",
+      "3.800"
     ],
     "answer": 0,
-    "explanation": "Her adımda 100 eklenir: 3 600 + 100 = 3 700.",
+    "explanation": "Her adımda 100 eklenir: 3.600 + 100 = 3.700.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.4-02",
-    "text": "9 000'den başlayarak biner geriye sayan Ali'nin söylediği 5. sayı hangisidir?\n9 000, 8 000, ...",
+    "text": "9.000'den başlayarak biner geriye sayan Ali'nin söylediği 5. sayı hangisidir?\n9.000, 8.000, ...",
     "options": [
-      "4 000",
-      "6 000",
-      "5 000",
-      "8 500"
+      "4.000",
+      "6.000",
+      "5.000",
+      "8.500"
     ],
     "answer": 2,
-    "explanation": "Sayılar 9 000, 8 000, 7 000, 6 000, 5 000 diye gider. 5. sayı 5 000'dir.",
+    "explanation": "Sayılar 9.000, 8.000, 7.000, 6.000, 5.000 diye gider. 5. sayı 5.000'dir.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.4-03",
-    "text": "Deniz 2 750'den başlayarak onar ileriye sayıyor. Deniz'in söylediği 4. sayı hangisidir?\n2 750, 2 760, ...",
+    "text": "Deniz 2.750'den başlayarak onar ileriye sayıyor. Deniz'in söylediği 4. sayı hangisidir?\n2.750, 2.760, ...",
     "options": [
-      "2 790",
-      "2 780",
-      "2 770",
-      "3 050"
+      "2.790",
+      "2.780",
+      "2.770",
+      "3.050"
     ],
     "answer": 1,
-    "explanation": "2 750, 2 760, 2 770, 2 780. Dördüncü sayı 2 780'dir.",
+    "explanation": "2.750, 2.760, 2.770, 2.780. Dördüncü sayı 2.780'dir.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.4-04",
     "text": "Sayı doğrusundaki sayılar biner artmaktadır. Soru işareti olan yere hangi sayı gelmelidir?",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\" width=\"360\" height=\"90\"><line x1=\"15\" y1=\"40\" x2=\"345\" y2=\"40\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"345,34 357,40 345,46\" fill=\"#333333\"/><polygon points=\"15,34 3,40 15,46\" fill=\"#333333\"/><line x1=\"40\" y1=\"32\" x2=\"40\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"40\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">1 500</text><line x1=\"110\" y1=\"32\" x2=\"110\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"110\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">2 500</text><line x1=\"180\" y1=\"32\" x2=\"180\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"180\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">3 500</text><line x1=\"250\" y1=\"32\" x2=\"250\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"234\" y=\"56\" width=\"32\" height=\"22\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"250\" y=\"72\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">?</text><line x1=\"320\" y1=\"32\" x2=\"320\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"320\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">5 500</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 90\" width=\"360\" height=\"90\"><line x1=\"15\" y1=\"40\" x2=\"345\" y2=\"40\" stroke=\"#333333\" stroke-width=\"2\"/><polygon points=\"345,34 357,40 345,46\" fill=\"#333333\"/><polygon points=\"15,34 3,40 15,46\" fill=\"#333333\"/><line x1=\"40\" y1=\"32\" x2=\"40\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"40\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">1.500</text><line x1=\"110\" y1=\"32\" x2=\"110\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"110\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">2.500</text><line x1=\"180\" y1=\"32\" x2=\"180\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"180\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">3.500</text><line x1=\"250\" y1=\"32\" x2=\"250\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"234\" y=\"56\" width=\"32\" height=\"22\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"250\" y=\"72\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">?</text><line x1=\"320\" y1=\"32\" x2=\"320\" y2=\"48\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"320\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">5.500</text></svg>",
     "options": [
-      "3 600",
-      "4 000",
-      "5 000",
-      "4 500"
+      "3.600",
+      "4.000",
+      "5.000",
+      "4.500"
     ],
     "answer": 3,
-    "explanation": "Her çentikte 1 000 artıyor: 3 500 + 1 000 = 4 500. Ayrıca 4 500 + 1 000 = 5 500 olduğu da doğrulanır.",
+    "explanation": "Her çentikte 1.000 artıyor: 3.500 + 1.000 = 4.500. Ayrıca 4.500 + 1.000 = 5.500 olduğu da doğrulanır.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.4-05",
-    "text": "Ayşe 5 600'den başlayarak yüzer geriye sayıyor. 5 000'e ulaşana kadar kaç kez 100 geriye sayması gerekir?",
+    "text": "Ayşe 5.600'den başlayarak yüzer geriye sayıyor. 5.000'e ulaşana kadar kaç kez 100 geriye sayması gerekir?",
     "options": [
       "5",
       "7",
@@ -62,51 +62,51 @@
       "60"
     ],
     "answer": 2,
-    "explanation": "5 600, 5 500, 5 400, 5 300, 5 200, 5 100, 5 000. 600 içinde 6 tane 100 olduğundan 6 kez sayar.",
+    "explanation": "5.600, 5.500, 5.400, 5.300, 5.200, 5.100, 5.000. 600 içinde 6 tane 100 olduğundan 6 kez sayar.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.4-06",
-    "text": "Mert 1 250'den başlayarak biner ileriye sayıyor. Aşağıdaki sayılardan hangisini söylemez?",
+    "text": "Mert 1.250'den başlayarak biner ileriye sayıyor. Aşağıdaki sayılardan hangisini söylemez?",
     "options": [
-      "6 520",
-      "4 250",
-      "7 250",
-      "9 250"
+      "6.520",
+      "4.250",
+      "7.250",
+      "9.250"
     ],
     "answer": 0,
-    "explanation": "Biner sayarken son üç basamak hep 250 kalır: 2 250, 3 250, 4 250 ... 9 250. 6 520'nin son üç basamağı 520 olduğu için söylenmez.",
+    "explanation": "Biner sayarken son üç basamak hep 250 kalır: 2.250, 3.250, 4.250 ... 9.250. 6.520'nin son üç basamağı 520 olduğu için söylenmez.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.4-07",
-    "text": "3 800'den başlayarak önce 2 kez biner ileriye, sonra 3 kez yüzer ileriye sayılırsa hangi sayıya ulaşılır?",
+    "text": "3.800'den başlayarak önce 2 kez biner ileriye, sonra 3 kez yüzer ileriye sayılırsa hangi sayıya ulaşılır?",
     "options": [
-      "5 100",
-      "7 000",
-      "6 300",
-      "6 100"
+      "5.100",
+      "7.000",
+      "6.300",
+      "6.100"
     ],
     "answer": 3,
-    "explanation": "Biner: 3 800 → 4 800 → 5 800. Yüzer: 5 900 → 6 000 → 6 100.",
+    "explanation": "Biner: 3.800 → 4.800 → 5.800. Yüzer: 5.900 → 6.000 → 6.100.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.1.4-08",
-    "text": "Onar geriye sayılan örüntüde boş yere hangi sayı gelmelidir?\n__, 7 010, 7 000, 6 990",
+    "text": "Onar geriye sayılan örüntüde boş yere hangi sayı gelmelidir?\n__, 7.010, 7.000, 6.990",
     "options": [
-      "7 020",
-      "7 100",
-      "6 980",
-      "7 011"
+      "7.020",
+      "7.100",
+      "6.980",
+      "7.011"
     ],
     "answer": 0,
-    "explanation": "Sayılar 10'ar azalıyor. Boş yer 7 010'dan 10 fazla olmalıdır: 7 010 + 10 = 7 020.",
+    "explanation": "Sayılar 10'ar azalıyor. Boş yer 7.010'dan 10 fazla olmalıdır: 7.010 + 10 = 7.020.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.4-09",
-    "text": "9 450, 8 450, 7 450, ... diye biner geriye sayılıyor. Bu sayılardan kaç tanesi 3 000 ile 5 000 arasındadır?",
+    "text": "9.450, 8.450, 7.450, ... diye biner geriye sayılıyor. Bu sayılardan kaç tanesi 3.000 ile 5.000 arasındadır?",
     "options": [
       "1",
       "2",
@@ -114,12 +114,12 @@
       "4"
     ],
     "answer": 1,
-    "explanation": "Sayma devam eder: 6 450, 5 450, 4 450, 3 450, 2 450 ... 3 000 ile 5 000 arasında 4 450 ve 3 450 vardır, yani 2 sayı.",
+    "explanation": "Sayma devam eder: 6.450, 5.450, 4.450, 3.450, 2.450 ... 3.000 ile 5.000 arasında 4.450 ve 3.450 vardır, yani 2 sayı.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.1.4-10",
-    "text": "Efe her hafta kumbarasına 100 TL atıyor. Kumbarasında şu anda 2 300 TL var. Kaç hafta sonra kumbarasında 3 000 TL olur?",
+    "text": "Efe her hafta kumbarasına 100 TL atıyor. Kumbarasında şu anda 2.300 TL var. Kaç hafta sonra kumbarasında 3.000 TL olur?",
     "options": [
       "6",
       "8",
@@ -127,33 +127,33 @@
       "7"
     ],
     "answer": 3,
-    "explanation": "3 000 − 2 300 = 700 TL daha gerekir. 700 içinde 7 tane 100 vardır, yani 7 hafta sonra.",
+    "explanation": "3.000 − 2.300 = 700 TL daha gerekir. 700 içinde 7 tane 100 vardır, yani 7 hafta sonra.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.4-11",
-    "text": "Sayı doğrusunda 4 900'de duran bir kurbağa her zıplayışta 100 ileri gidiyor. 4 zıplayıştan sonra kurbağa hangi sayıya ulaşır?",
+    "text": "Sayı doğrusunda 4.900'de duran bir kurbağa her zıplayışta 100 ileri gidiyor. 4 zıplayıştan sonra kurbağa hangi sayıya ulaşır?",
     "options": [
-      "4 940",
-      "8 900",
-      "5 300",
-      "5 400"
+      "4.940",
+      "8.900",
+      "5.300",
+      "5.400"
     ],
     "answer": 2,
-    "explanation": "4 900 → 5 000 → 5 100 → 5 200 → 5 300. Kurbağa 5 300'e ulaşır.",
+    "explanation": "4.900 → 5.000 → 5.100 → 5.200 → 5.300. Kurbağa 5.300'e ulaşır.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.4-12",
-    "text": "Zeynep 6 370'ten başlayarak yüzer ileriye sayarken bir sayıyı yanlış söyledi:\n6 370, 6 470, 6 570, 6 760, 6 770\nYanlış söylenen sayı hangisidir?",
+    "text": "Zeynep 6.370'ten başlayarak yüzer ileriye sayarken bir sayıyı yanlış söyledi:\n6.370, 6.470, 6.570, 6.760, 6.770\nYanlış söylenen sayı hangisidir?",
     "options": [
-      "6 470",
-      "6 570",
-      "6 760",
-      "6 770"
+      "6.470",
+      "6.570",
+      "6.760",
+      "6.770"
     ],
     "answer": 2,
-    "explanation": "6 570'ten sonra 6 670 gelmeliydi, Zeynep 6 760 dedi. 6 670 + 100 = 6 770 olduğu için son sayı doğrudur.",
+    "explanation": "6.570'ten sonra 6.670 gelmeliydi, Zeynep 6.760 dedi. 6.670 + 100 = 6.770 olduğu için son sayı doğrudur.",
     "difficulty": 3
   }
 ]

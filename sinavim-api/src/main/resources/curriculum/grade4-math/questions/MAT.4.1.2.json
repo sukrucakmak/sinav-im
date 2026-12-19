@@ -1,20 +1,20 @@
 [
   {
     "id": "MAT.4.1.2-01",
-    "text": "485 263 sayısındaki 8 rakamının basamak değeri kaçtır?",
+    "text": "485.263 sayısındaki 8 rakamının basamak değeri kaçtır?",
     "options": [
-      "80 000",
-      "8 000",
-      "800 000",
+      "80.000",
+      "8.000",
+      "800.000",
       "8"
     ],
     "answer": 0,
-    "explanation": "8 rakamı on binler basamağındadır. Basamak değeri 8 tane on bin yani 80 000'dir.",
+    "explanation": "8 rakamı on binler basamağındadır. Basamak değeri 8 tane on bin yani 80.000'dir.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.2-02",
-    "text": "702 519 sayısının binler bölüğünde hangi rakamlar bulunur?",
+    "text": "702.519 sayısının binler bölüğünde hangi rakamlar bulunur?",
     "options": [
       "5, 1, 9",
       "0, 2, 5",
@@ -27,25 +27,25 @@
   },
   {
     "id": "MAT.4.1.2-03",
-    "text": "300 000 + 40 000 + 600 + 5 biçiminde çözümlenen sayı hangisidir?",
+    "text": "300.000 + 40.000 + 600 + 5 biçiminde çözümlenen sayı hangisidir?",
     "options": [
-      "346 005",
-      "340 605",
-      "34 605",
-      "340 650"
+      "346.005",
+      "340.605",
+      "34.605",
+      "340.650"
     ],
     "answer": 1,
-    "explanation": "Binlik ve onluk olmadığı için o basamaklara 0 yazarız: 3 yüz binlik, 4 on binlik, 0 binlik, 6 yüzlük, 0 onluk, 5 birlik = 340 605.",
+    "explanation": "Binlik ve onluk olmadığı için o basamaklara 0 yazarız: 3 yüz binlik, 4 on binlik, 0 binlik, 6 yüzlük, 0 onluk, 5 birlik = 340.605.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.2-04",
-    "text": "563 918 sayısının basamak değerlerine göre çözümlenmesi hangisidir?",
+    "text": "563.918 sayısının basamak değerlerine göre çözümlenmesi hangisidir?",
     "options": [
-      "500 000 + 6 000 + 300 + 90 + 10 + 8",
+      "500.000 + 6.000 + 300 + 90 + 10 + 8",
       "5 + 6 + 3 + 9 + 1 + 8",
-      "500 000 + 60 000 + 3 000 + 900 + 1 + 8",
-      "500 000 + 60 000 + 3 000 + 900 + 10 + 8"
+      "500.000 + 60.000 + 3.000 + 900 + 1 + 8",
+      "500.000 + 60.000 + 3.000 + 900 + 10 + 8"
     ],
     "answer": 3,
     "explanation": "Her rakamı bulunduğu basamağın değeriyle yazarız: 5 yüz binlik, 6 on binlik, 3 binlik, 9 yüzlük, 1 onluk, 8 birlik.",
@@ -53,54 +53,54 @@
   },
   {
     "id": "MAT.4.1.2-05",
-    "text": "777 777 sayısında yüz binler basamağındaki 7'nin basamak değeri, yüzler basamağındaki 7'nin basamak değerinden kaç fazladır?",
+    "text": "777.777 sayısında yüz binler basamağındaki 7'nin basamak değeri, yüzler basamağındaki 7'nin basamak değerinden kaç fazladır?",
     "options": [
       "0",
-      "693 000",
-      "699 300",
-      "700 700"
+      "693.000",
+      "699.300",
+      "700.700"
     ],
     "answer": 2,
-    "explanation": "Yüz binler basamağındaki 7'nin değeri 700 000, yüzler basamağındakinin değeri 700'dür. 700 000 − 700 = 699 300.",
+    "explanation": "Yüz binler basamağındaki 7'nin değeri 700.000, yüzler basamağındakinin değeri 700'dür. 700.000 − 700 = 699.300.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.1.2-06",
-    "text": "629 054 sayısındaki 9 rakamının sayı değeri ve basamak değeri sırasıyla hangisidir?",
+    "text": "629.054 sayısındaki 9 rakamının sayı değeri ve basamak değeri sırasıyla hangisidir?",
     "options": [
-      "9 ve 9 000",
-      "9 000 ve 9",
-      "9 ve 90 000",
+      "9 ve 9.000",
+      "9.000 ve 9",
+      "9 ve 90.000",
       "9 ve 900"
     ],
     "answer": 0,
-    "explanation": "Bir rakamın sayı değeri kendisidir: 9. 9 rakamı binler basamağında olduğu için basamak değeri 9 000'dir.",
+    "explanation": "Bir rakamın sayı değeri kendisidir: 9. 9 rakamı binler basamağında olduğu için basamak değeri 9.000'dir.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.2-07",
     "text": "4 yüz binlik, 12 binlik ve 5 onluktan oluşan sayı hangisidir?",
     "options": [
-      "401 250",
-      "412 005",
-      "41 250",
-      "412 050"
+      "401.250",
+      "412.005",
+      "41.250",
+      "412.050"
     ],
     "answer": 3,
-    "explanation": "400 000 + 12 000 + 50 = 412 050. 12 binlik 1 on binlik ve 2 binlik demektir.",
+    "explanation": "400.000 + 12.000 + 50 = 412.050. 12 binlik 1 on binlik ve 2 binlik demektir.",
     "difficulty": 3
   },
   {
     "id": "MAT.4.1.2-08",
     "text": "Aşağıdaki sayılardan hangisinin on binler basamağında 3 rakamı vardır?",
     "options": [
-      "320 415",
-      "230 415",
-      "203 415",
-      "302 415"
+      "320.415",
+      "230.415",
+      "203.415",
+      "302.415"
     ],
     "answer": 1,
-    "explanation": "On binler basamağı soldan ikinci basamaktır. 230 415 sayısında soldan ikinci rakam 3'tür.",
+    "explanation": "On binler basamağı soldan ikinci basamaktır. 230.415 sayısında soldan ikinci rakam 3'tür.",
     "difficulty": 1
   },
   {
@@ -114,20 +114,20 @@
       "70"
     ],
     "answer": 3,
-    "explanation": "Tablodaki sayı 814 076'dır. Onlar basamağında 7 vardır; basamak değeri 7 onluk yani 70'tir.",
+    "explanation": "Tablodaki sayı 814.076'dır. Onlar basamağında 7 vardır; basamak değeri 7 onluk yani 70'tir.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.1.2-10",
     "text": "Altı basamaklı bir sayının binler bölüğünde 305, birler bölüğünde 048 yazmaktadır. Bu sayı hangisidir?",
     "options": [
-      "305 048",
-      "305 480",
-      "30 548",
-      "350 048"
+      "305.048",
+      "305.480",
+      "30.548",
+      "350.048"
     ],
     "answer": 0,
-    "explanation": "Binler bölüğü soldaki üç basamak, birler bölüğü sağdaki üç basamaktır. İkisini yan yana yazarız: 305 048.",
+    "explanation": "Binler bölüğü soldaki üç basamak, birler bölüğü sağdaki üç basamaktır. İkisini yan yana yazarız: 305.048.",
     "difficulty": 3
   },
   {
@@ -140,12 +140,12 @@
       "4"
     ],
     "answer": 2,
-    "explanation": "Rakamları farklı en büyük altı basamaklı sayı 987 654'tür. Binler basamağı soldan üçüncü basamaktır, orada 7 vardır.",
+    "explanation": "Rakamları farklı en büyük altı basamaklı sayı 987.654'tür. Binler basamağı soldan üçüncü basamaktır, orada 7 vardır.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.1.2-12",
-    "text": "65 000 sayısında kaç tane binlik vardır?",
+    "text": "65.000 sayısında kaç tane binlik vardır?",
     "options": [
       "6",
       "650",
@@ -153,7 +153,7 @@
       "65"
     ],
     "answer": 3,
-    "explanation": "65 000 = 65 × 1 000 olduğu için sayıda 65 tane binlik vardır. 6 on binlik de 60 binlik eder, 5 binlikle birlikte 65 olur.",
+    "explanation": "65.000 = 65 × 1.000 olduğu için sayıda 65 tane binlik vardır. 6 on binlik de 60 binlik eder, 5 binlikle birlikte 65 olur.",
     "difficulty": 2
   }
 ]

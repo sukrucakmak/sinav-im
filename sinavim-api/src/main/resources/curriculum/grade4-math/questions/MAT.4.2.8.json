@@ -2,28 +2,28 @@
   {
     "id": "MAT.4.2.8-01",
     "text": "Şekildeki ölçü kabında bir miktar su vardır. Kabı 1 litreye tamamlamak için kaç mililitre su eklenmelidir?",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"300\" height=\"240\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"240\" fill=\"#ffffff\"/><rect x=\"120\" y=\"70\" width=\"100\" height=\"150\" fill=\"#aed6f1\"/><polyline points=\"120,10 120,220 220,220 220,10\" fill=\"none\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"120\" y1=\"220\" x2=\"140\" y2=\"220\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"225\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">0 mL</text><line x1=\"120\" y1=\"170\" x2=\"140\" y2=\"170\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"175\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">250 mL</text><line x1=\"120\" y1=\"120\" x2=\"140\" y2=\"120\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"125\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">500 mL</text><line x1=\"120\" y1=\"70\" x2=\"140\" y2=\"70\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"75\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">750 mL</text><line x1=\"120\" y1=\"20\" x2=\"140\" y2=\"20\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"25\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">1000 mL</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"300\" height=\"240\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"240\" fill=\"#ffffff\"/><rect x=\"120\" y=\"70\" width=\"100\" height=\"150\" fill=\"#aed6f1\"/><polyline points=\"120,10 120,220 220,220 220,10\" fill=\"none\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"120\" y1=\"220\" x2=\"140\" y2=\"220\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"225\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">0 mL</text><line x1=\"120\" y1=\"170\" x2=\"140\" y2=\"170\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"175\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">250 mL</text><line x1=\"120\" y1=\"120\" x2=\"140\" y2=\"120\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"125\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">500 mL</text><line x1=\"120\" y1=\"70\" x2=\"140\" y2=\"70\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"75\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">750 mL</text><line x1=\"120\" y1=\"20\" x2=\"140\" y2=\"20\" stroke=\"#333333\" stroke-width=\"2\"/><text x=\"112\" y=\"25\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#333333\" text-anchor=\"end\" font-weight=\"bold\">1.000 mL</text></svg>",
     "options": [
       "250 mL",
       "750 mL",
-      "1000 mL",
+      "1.000 mL",
       "500 mL"
     ],
     "answer": 0,
-    "explanation": "Kapta 750 mL su var ve 1 L = 1000 mL eder. 1000 − 750 = 250 mL su eklenmelidir.",
+    "explanation": "Kapta 750 mL su var ve 1 L = 1.000 mL eder. 1.000 − 750 = 250 mL su eklenmelidir.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.2.8-02",
     "text": "3 L 250 mL kaç mililitredir?",
     "options": [
-      "3025 mL",
-      "3250 mL",
+      "3.025 mL",
+      "3.250 mL",
       "325 mL",
-      "32 500 mL"
+      "32.500 mL"
     ],
     "answer": 1,
-    "explanation": "3 L = 3000 mL eder. 3000 + 250 = 3250 mL olur.",
+    "explanation": "3 L = 3.000 mL eder. 3.000 + 250 = 3.250 mL olur.",
     "difficulty": 1
   },
   {
@@ -36,7 +36,7 @@
       "25"
     ],
     "answer": 2,
-    "explanation": "1 L = 1000 mL eder. 1000 ÷ 250 = 4 bardak dolar.",
+    "explanation": "1 L = 1.000 mL eder. 1.000 ÷ 250 = 4 bardak dolar.",
     "difficulty": 1
   },
   {
@@ -62,7 +62,7 @@
       "250 mL"
     ],
     "answer": 0,
-    "explanation": "2 L = 2000 mL eder. 2000 ÷ 4 = 500 mL olur.",
+    "explanation": "2 L = 2.000 mL eder. 2.000 ÷ 4 = 500 mL olur.",
     "difficulty": 2
   },
   {
@@ -80,28 +80,28 @@
   },
   {
     "id": "MAT.4.2.8-07",
-    "text": "Bir sürahide 1500 mL limonata var. Can 200 mL alan 3 bardağı bu limonatayla doldurdu. Sürahide kaç mililitre limonata kaldı?",
+    "text": "Bir sürahide 1.500 mL limonata var. Can 200 mL alan 3 bardağı bu limonatayla doldurdu. Sürahide kaç mililitre limonata kaldı?",
     "options": [
-      "1300 mL",
+      "1.300 mL",
       "600 mL",
       "900 mL",
-      "1100 mL"
+      "1.100 mL"
     ],
     "answer": 2,
-    "explanation": "3 bardağa 200 + 200 + 200 = 600 mL limonata gider. 1500 − 600 = 900 mL kalır.",
+    "explanation": "3 bardağa 200 + 200 + 200 = 600 mL limonata gider. 1.500 − 600 = 900 mL kalır.",
     "difficulty": 2
   },
   {
     "id": "MAT.4.2.8-08",
     "text": "5 litrelik bir bidondaki suyun 1 L 600 mL'si çiçekleri sulamak için kullanıldı. Bidonda kaç mililitre su kaldı?",
     "options": [
-      "4400 mL",
-      "3600 mL",
-      "4600 mL",
-      "3400 mL"
+      "4.400 mL",
+      "3.600 mL",
+      "4.600 mL",
+      "3.400 mL"
     ],
     "answer": 3,
-    "explanation": "5 L = 5000 mL, 1 L 600 mL = 1600 mL eder. 5000 − 1600 = 3400 mL kalır.",
+    "explanation": "5 L = 5.000 mL, 1 L 600 mL = 1.600 mL eder. 5.000 − 1.600 = 3.400 mL kalır.",
     "difficulty": 2
   },
   {
@@ -127,7 +127,7 @@
       "10 L 50 mL"
     ],
     "answer": 1,
-    "explanation": "1 hafta 7 gündür. 7 × 1 L = 7 L ve 7 × 500 mL = 3500 mL = 3 L 500 mL eder. Toplam 7 L + 3 L 500 mL = 10 L 500 mL olur.",
+    "explanation": "1 hafta 7 gündür. 7 × 1 L = 7 L ve 7 × 500 mL = 3.500 mL = 3 L 500 mL eder. Toplam 7 L + 3 L 500 mL = 10 L 500 mL olur.",
     "difficulty": 3
   },
   {
@@ -140,7 +140,7 @@
       "4"
     ],
     "answer": 2,
-    "explanation": "1 L = 1000 mL olduğundan 500 mL alan kap 1 litre için 2 kez doldurulur. 8 L için 8 × 2 = 16 kez doldurulmalıdır.",
+    "explanation": "1 L = 1.000 mL olduğundan 500 mL alan kap 1 litre için 2 kez doldurulur. 8 L için 8 × 2 = 16 kez doldurulmalıdır.",
     "difficulty": 3
   },
   {
@@ -153,7 +153,7 @@
       "2"
     ],
     "answer": 3,
-    "explanation": "8 bardağa 8 × 250 = 2000 mL gider. 3000 − 2000 = 1000 mL kalır; 1000 ÷ 500 = 2 şişe dolar.",
+    "explanation": "8 bardağa 8 × 250 = 2.000 mL gider. 3.000 − 2.000 = 1.000 mL kalır; 1.000 ÷ 500 = 2 şişe dolar.",
     "difficulty": 3
   }
 ]

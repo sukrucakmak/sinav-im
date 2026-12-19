@@ -2,7 +2,7 @@
   {
     "id": "MAT.3.2.3-01",
     "text": "34 × 10 işleminin sonucu kaçtır?",
-    "options": ["44", "304", "340", "3400"],
+    "options": ["44", "304", "340", "3.400"],
     "answer": 2,
     "explanation": "Bir sayı 10 ile çarpılırken sayının sağına bir sıfır yazılır: 34 × 10 = 340.",
     "difficulty": 1
@@ -10,7 +10,7 @@
   {
     "id": "MAT.3.2.3-02",
     "text": "7 × 100 işleminin sonucu kaçtır?",
-    "options": ["70", "700", "107", "7000"],
+    "options": ["70", "700", "107", "7.000"],
     "answer": 1,
     "explanation": "Bir sayı 100 ile çarpılırken sayının sağına iki sıfır yazılır: 7 × 100 = 700.",
     "difficulty": 1
@@ -82,7 +82,7 @@
   {
     "id": "MAT.3.2.3-11",
     "text": "Can, 6 × 50 işlemini zihinden şöyle yapıyor: Önce 6 × 5 = 30 buluyor, sonra 30'u 10 ile çarpıyor. Aynı yolla 8 × 50 işleminin sonucu kaçtır?",
-    "options": ["40", "4000", "58", "400"],
+    "options": ["40", "4.000", "58", "400"],
     "answer": 3,
     "explanation": "8 × 5 = 40 olur. 40 × 10 = 400 bulunur. Yani 8 × 50 = 400.",
     "difficulty": 3
