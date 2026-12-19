@@ -176,6 +176,93 @@ class ExamFlowIntegrationTest {
     }
 
     @Test
+    void mixedExamAcrossSubjects() throws Exception {
+        String token = call(post("/api/auth/register"), null,
+                java.util.Map.of("username", "ayse_karma", "email", "ayse.karma@example.com", "password", "gizli123"),
+                status().isOk()).get("token").asString();
+
+        JsonNode preview = call(get("/api/exams/distribution?grade=3&subjects=HAYAT_BILGISI,TURKCE,FEN_BILIMLERI,MATEMATIK&questionCount=10"),
+                token, null, status().isOk());
+        assertThat(preview.size()).isEqualTo(4);
+        String[] order = { "TURKCE", "MATEMATIK", "FEN_BILIMLERI", "HAYAT_BILGISI" };
+        int[] expected = { 3, 3, 2, 2 };
+        for (int i = 0; i < 4; i++) {
+            assertThat(preview.get(i).get("subject").asString()).isEqualTo(order[i]);
+            assertThat(preview.get(i).get("min").asInt()).isEqualTo(expected[i]);
+            assertThat(preview.get(i).get("max").asInt()).isEqualTo(expected[i]);
+        }
+        JsonNode five = call(get("/api/exams/distribution?grade=3&subjects=TURKCE,MATEMATIK,FEN_BILIMLERI,HAYAT_BILGISI,INGILIZCE&questionCount=10"),
+                token, null, status().isOk());
+        assertThat(five.get(4).get("min").asInt()).isEqualTo(1);
+        assertThat(five.get(4).get("max").asInt()).isEqualTo(2);
+
+        JsonNode turkish = call(get("/api/curriculum?grade=3&subject=TURKCE"), null, null, status().isOk());
+        long tFrom = turkish.get("themes").get(0).get("topics").get(0).get("id").asLong();
+        long tTo = turkish.get("themes").get(1).get("topics").get(2).get("id").asLong();
+        var parts = java.util.List.of(
+                java.util.Map.of("subject", "MATEMATIK"),
+                java.util.Map.of("subject", "TURKCE", "fromTopicId", tFrom, "toTopicId", tTo),
+                java.util.Map.of("subject", "FEN_BILIMLERI"),
+                java.util.Map.of("subject", "HAYAT_BILGISI"));
+        JsonNode exam = call(post("/api/exams"), token,
+                java.util.Map.of("grade", 3, "questionCount", 20, "parts", parts), status().isCreated());
+        assertThat(exam.get("mixed").asBoolean()).isTrue();
+        assertThat(exam.get("subjectTitle").asString()).isEqualTo("Karışık");
+        assertThat(exam.get("questions").size()).isEqualTo(20);
+        assertThat(exam.get("durationSeconds").asInt()).isEqualTo(20 * 90);
+        assertThat(exam.get("parts").size()).isEqualTo(4);
+        int[] counts = { 6, 6, 4, 4 };
+        for (int i = 0; i < 4; i++) {
+            assertThat(exam.get("parts").get(i).get("subject").asString()).isEqualTo(order[i]);
+            assertThat(exam.get("parts").get(i).get("questionCount").asInt()).isEqualTo(counts[i]);
+        }
+        // Sorular ders ders gruplanır; Türkçe soruları seçilen aralıktan (1. ve 2. tema) gelir
+        StringBuilder seq = new StringBuilder();
+        for (JsonNode q : exam.get("questions")) {
+            String subject = q.get("subject").asString();
+            if (seq.isEmpty() || !seq.toString().endsWith(subject + ";")) {
+                seq.append(subject).append(';');
+            }
+            if (subject.equals("TURKCE")) {
+                assertThat(q.get("topicCode").asString()).matches("T\\.3\\.[12]\\..*");
+            }
+        }
+        assertThat(seq.toString()).isEqualTo("TURKCE;MATEMATIK;FEN_BILIMLERI;HAYAT_BILGISI;");
+
+        long id = exam.get("id").asLong();
+        call(put("/api/exams/" + id + "/answers"), token,
+                java.util.Map.of("position", 1, "selectedIndex", 0, "timeSpentDeltaMs", 1000), status().isOk());
+        JsonNode done = call(post("/api/exams/" + id + "/finish"), token, null, status().isOk());
+        int answered = 0;
+        for (JsonNode p : done.get("parts")) {
+            JsonNode r = p.get("result");
+            assertThat(r.get("correct").asInt() + r.get("wrong").asInt() + r.get("empty").asInt())
+                    .isEqualTo(p.get("questionCount").asInt());
+            answered += r.get("correct").asInt() + r.get("wrong").asInt();
+        }
+        assertThat(answered).isEqualTo(1);
+        JsonNode list = call(get("/api/exams"), token, null, status().isOk());
+        assertThat(list.get(0).get("mixed").asBoolean()).isTrue();
+        assertThat(list.get(0).get("parts").size()).isEqualTo(4);
+
+        // Hatalı istekler: tek ders, 15 soru, aynı ders iki kez, hazır olmayan ders
+        call(post("/api/exams"), token, java.util.Map.of("grade", 3, "questionCount", 10,
+                "parts", java.util.List.of(java.util.Map.of("subject", "TURKCE"))), status().isBadRequest());
+        call(post("/api/exams"), token, java.util.Map.of("grade", 3, "questionCount", 15, "parts", parts),
+                status().isBadRequest());
+        call(post("/api/exams"), token, java.util.Map.of("grade", 3, "questionCount", 10, "parts", java.util.List.of(
+                java.util.Map.of("subject", "TURKCE"), java.util.Map.of("subject", "TURKCE"))), status().isBadRequest());
+        call(post("/api/exams"), token, java.util.Map.of("grade", 4, "questionCount", 10, "parts", java.util.List.of(
+                java.util.Map.of("subject", "MATEMATIK"), java.util.Map.of("subject", "INGILIZCE"))), status().isBadRequest());
+        // Türkçe ve İngilizce, 30 soru: Türkçe payı 18; tek konudaki 12 soru yetmez
+        long oneTopic = turkish.get("themes").get(0).get("topics").get(0).get("id").asLong();
+        JsonNode err = call(post("/api/exams"), token, java.util.Map.of("grade", 3, "questionCount", 30, "parts", java.util.List.of(
+                java.util.Map.of("subject", "TURKCE", "fromTopicId", oneTopic, "toTopicId", oneTopic),
+                java.util.Map.of("subject", "INGILIZCE"))), status().isBadRequest());
+        assertThat(err.toString()).contains("Türkçe");
+    }
+
+    @Test
     void registerLoginAndTakeExam() throws Exception {
         call(post("/api/exams"), null, java.util.Map.of(), status().isUnauthorized());
 

@@ -50,7 +50,10 @@
       <section v-if="question" class="rounded-3xl bg-white border border-slate-200 p-5 sm:p-8 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
           <span class="text-indigo-600 font-extrabold text-lg">Soru {{ question.position }} / {{ exam.questionCount }}</span>
-          <TopicLabel :code="question.topicCode" :title="question.topicTitle" />
+          <span class="flex flex-wrap items-center gap-2">
+            <UBadge v-if="exam.mixed" color="primary" variant="soft" size="lg">{{ question.subjectTitle }}</UBadge>
+            <TopicLabel :code="question.topicCode" :title="question.topicTitle" />
+          </span>
         </div>
         <ReadingPassage v-if="question.passage" :text="question.passage" class="mb-4" />
         <QuestionText :text="question.text" class="text-lg sm:text-xl font-semibold leading-relaxed" />
@@ -86,17 +89,24 @@
       <aside class="rounded-3xl bg-white border border-slate-200 p-4 h-fit lg:sticky lg:top-20">
         <h2 class="font-bold mb-3">Sorular</h2>
         <div class="grid grid-cols-5 gap-2">
-          <button v-for="(q, i) in exam.questions" :key="q.position" type="button"
+          <template v-for="(q, i) in exam.questions" :key="q.position">
+          <p v-if="exam.mixed && (i === 0 || exam.questions[i - 1]!.subject !== q.subject)"
+            class="col-span-5 text-xs font-extrabold uppercase tracking-wide text-indigo-700" :class="{ 'mt-2 border-t border-slate-100 pt-2': i > 0 }">
+            {{ q.subjectTitle }}
+          </p>
+          <button type="button"
             class="rounded-xl py-1.5 text-center border-2 transition"
             :class="[
               q.selectedIndex !== null ? 'bg-indigo-600 border-indigo-600 text-white' : 'bg-white border-slate-200 text-slate-700',
               i === current ? 'ring-2 ring-offset-2 ring-amber-400' : '',
             ]"
-            :title="`Soru ${q.position} · ${formatDuration(timeOf(i))}`"
+            :title="`Soru ${q.position}${exam.mixed ? ` · ${q.subjectTitle}` : ''} · ${formatDuration(timeOf(i))}`"
+            :aria-label="`Soru ${q.position}${exam.mixed ? `, ${q.subjectTitle}` : ''}`"
             @click="go(i)">
             <div class="font-extrabold leading-tight">{{ q.position }}</div>
             <div class="text-[10px] tabular opacity-80">{{ formatDuration(timeOf(i)) }}</div>
           </button>
+          </template>
         </div>
         <div class="mt-4 text-xs text-slate-500 space-y-1">
           <p><span class="inline-block size-3 rounded bg-indigo-600 align-middle mr-1" /> Cevaplandı</p>

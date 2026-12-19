@@ -24,6 +24,9 @@ import im.sinav.api.user.User;
 @Table(name = "exam")
 public class Exam {
 
+    /** Karışık sınavın ders kodu; konu aralıkları parçalarda tutulur. */
+    public static final String MIXED = "KARMA";
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -38,11 +41,11 @@ public class Exam {
     @Column(nullable = false, length = 40)
     private String subject;
 
-    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "from_topic_id")
     private Topic fromTopic;
 
-    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "to_topic_id")
     private Topic toTopic;
 
@@ -74,6 +77,10 @@ public class Exam {
     @OrderBy("position")
     private List<ExamQuestion> questions = new ArrayList<>();
 
+    @OneToMany(mappedBy = "exam", cascade = CascadeType.ALL, orphanRemoval = true)
+    @OrderBy("partOrder")
+    private List<ExamPart> parts = new ArrayList<>();
+
     protected Exam() {
     }
 
@@ -88,6 +95,10 @@ public class Exam {
         this.durationSeconds = durationSeconds;
         this.startedAt = startedAt;
         this.endsAt = startedAt.plusSeconds(durationSeconds);
+    }
+
+    public boolean isMixed() {
+        return MIXED.equals(subject);
     }
 
     public boolean isFinished() {
@@ -168,5 +179,9 @@ public class Exam {
 
     public List<ExamQuestion> getQuestions() {
         return questions;
+    }
+
+    public List<ExamPart> getParts() {
+        return parts;
     }
 }

@@ -6,6 +6,7 @@
 - Kullanıcı adı + e-posta + şifre ile üyelik, **Google ile giriş**
 - Öğrenci gördüğü **konu aralığını** (hangi öğrenme çıktısından hangisine kadar) seçer
 - **10 ya da 20 soruluk** sınav; soru başına 90 sn (10 soru = 15 dk, 20 soru = 30 dk)
+- **Karışık sınav:** en az iki dersten 10, 20 ya da 30 soru. Her ders için tüm konular ya da bir konu aralığı seçilir. Sorular ders ağırlığına göre dağıtılır (`curriculum.json` içindeki `weight`: Türkçe ve Matematik 3, diğerleri 2); ağırlığı yüksek ders her zaman daha çok soru alır, tam bölünmeyen sorular eşit ağırlıktaki dersler arasında dönüşümlü dağılır. Sonuçta ders bazlı döküm gösterilir.
 - Sınav sırasında üstte **kalan süre** ve **o soruya harcanan süre**; soru haritasında her sorunun süresi
 - Süre dolunca sınav sunucuda otomatik biter; sonuçta doğru/yanlış/boş, puan, çözümler ve soru başına süre
 
@@ -117,7 +118,8 @@ Testler (gömülü PostgreSQL ile uçtan uca akış): `cd sinavim-api && ./mvnw 
 | POST | `/api/auth/google` | `{credential}` (Google ID token) |
 | GET | `/api/auth/me` | Oturumdaki kullanıcı |
 | GET | `/api/curriculum?grade=3&subject=MATEMATIK` | Temalar, konular, soru sayıları |
-| POST | `/api/exams` | `{fromTopicId, toTopicId, questionCount: 10\|20}` |
+| POST | `/api/exams` | Tek ders: `{fromTopicId, toTopicId, questionCount: 10\|20}`; karışık: `{grade, questionCount: 10\|20\|30, parts: [{subject, fromTopicId?, toTopicId?}]}` |
+| GET | `/api/exams/distribution?grade=&subjects=A,B&questionCount=` | Karışık sınavın derslere dağılımı (önizleme; `min`–`max` farklıysa ders dönüşümlü) |
 | GET | `/api/exams` | Sınav geçmişi |
 | GET | `/api/exams/{id}` | Sınav (bitmeden doğru cevaplar gönderilmez) |
 | PUT | `/api/exams/{id}/answers` | `{position, selectedIndex\|null, timeSpentDeltaMs}` |

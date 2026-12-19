@@ -1,7 +1,7 @@
 <template>
   <div class="max-w-3xl mx-auto px-4 py-8">
     <section class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm text-center">
-      <p class="text-slate-500 font-semibold">{{ exam.grade }}. sınıf {{ exam.subjectTitle }} · {{ exam.questionCount }} soru</p>
+      <p class="text-slate-500 font-semibold">{{ exam.grade }}. sınıf {{ examSubjectLabel(exam) }} · {{ exam.questionCount }} soru</p>
       <div class="mx-auto my-5 size-36 rounded-full grid place-items-center text-5xl font-extrabold" :class="scoreClass">
         {{ result.score }}
       </div>
@@ -24,9 +24,29 @@
         <span><UIcon name="i-lucide-timer" class="align-middle" /> Toplam süre: <b class="tabular">{{ formatDuration(totalMs) }}</b></span>
         <span><UIcon name="i-lucide-gauge" class="align-middle" /> Soru başına ortalama: <b class="tabular">{{ formatDuration(avgMs) }}</b></span>
       </div>
-      <p class="mt-3 text-sm text-slate-600">
+      <p v-if="exam.fromTopic && exam.toTopic" class="mt-3 text-sm text-slate-600">
         <span class="text-slate-500">Konu aralığı:</span> <TopicRange :from="exam.fromTopic" :to="exam.toTopic" class="justify-center" />
       </p>
+      <!-- Karışık sınav: ders bazlı döküm -->
+      <div v-if="exam.mixed && exam.parts.length" class="mt-6 text-left">
+        <h2 class="font-extrabold text-center">Derslere göre</h2>
+        <ul class="mt-3 grid gap-2">
+          <li v-for="p in exam.parts" :key="p.subject" class="rounded-2xl border border-slate-200 p-3">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+              <span class="font-bold">{{ p.subjectTitle }} <span class="font-normal text-slate-500 text-sm">· {{ p.questionCount }} soru</span></span>
+              <span v-if="p.result" class="text-lg font-extrabold tabular" :class="partScoreClass(p.result.score)">%{{ p.result.score }}</span>
+            </div>
+            <p v-if="p.result" class="mt-1 text-sm tabular">
+              <span class="text-emerald-700 font-semibold">{{ p.result.correct }} doğru</span><span class="text-slate-400"> · </span>
+              <span class="text-rose-700 font-semibold">{{ p.result.wrong }} yanlış</span><span class="text-slate-400"> · </span>
+              <span class="text-slate-600 font-semibold">{{ p.result.empty }} boş</span>
+            </p>
+            <p class="mt-1 text-xs text-slate-500">
+              <TopicRange :from="p.fromTopic" :to="p.toTopic" />
+            </p>
+          </li>
+        </ul>
+      </div>
       <p class="mt-1 text-xs text-slate-400">{{ formatDateTime(exam.startedAt) }}</p>
       <div v-if="!readonly" class="mt-6 flex flex-wrap justify-center gap-3">
         <UButton icon="i-lucide-rotate-ccw" :loading="retrying" @click="retry">Aynı konulardan yeni sınav</UButton>
@@ -38,8 +58,12 @@
     <section v-if="mistakes.length" class="mt-8 rounded-3xl bg-white border border-slate-200 p-5 sm:p-6 shadow-sm">
       <h2 class="text-xl font-extrabold">Hataların <span class="text-slate-400 font-bold">({{ mistakes.length }})</span></h2>
       <p class="text-sm text-slate-500">Bir satıra dokununca o sorunun çözümüne gidersin.</p>
-      <ul class="mt-4 divide-y divide-slate-100">
-        <li v-for="q in mistakes" :key="q.position">
+      <div v-for="g in mistakeGroups" :key="g.subject">
+      <h3 v-if="exam.mixed" class="mt-5 flex items-center gap-2 font-extrabold text-indigo-700">
+        {{ g.subjectTitle }} <span class="text-sm font-bold text-slate-400">({{ g.items.length }})</span>
+      </h3>
+      <ul class="divide-y divide-slate-100" :class="exam.mixed ? 'mt-1' : 'mt-4'">
+        <li v-for="q in g.items" :key="q.position">
           <button type="button" class="w-full text-left py-3 px-2 -mx-2 rounded-xl hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-indigo-500"
             @click="goTo(q, true)">
             <span class="flex flex-wrap items-center gap-2">
@@ -56,6 +80,7 @@
           </button>
         </li>
       </ul>
+      </div>
 
       <h3 class="mt-6 font-extrabold">Çalışman gereken konular</h3>
       <ul class="mt-2 grid gap-2">
@@ -89,6 +114,7 @@
         <div class="flex flex-wrap items-center gap-2 mb-3">
           <span class="font-extrabold">Soru {{ q.position }}</span>
           <UBadge :color="badgeColor(q)" variant="subtle">{{ statusText(q) }}</UBadge>
+          <UBadge v-if="exam.mixed" color="neutral" variant="soft">{{ q.subjectTitle }}</UBadge>
           <TopicLabel :code="q.topicCode" :title="q.topicTitle" tone="outline" />
           <span class="ml-auto text-sm text-slate-500 tabular" title="Bu soruya harcanan süre">
             <UIcon name="i-lucide-hourglass" class="align-middle" /> {{ formatDuration(q.timeSpentMs) }}
@@ -169,6 +195,20 @@ const isWrong = (q: QuestionView) => q.correctIndex !== null && q.selectedIndex 
 const isEmpty = (q: QuestionView) => q.correctIndex !== null && q.selectedIndex === null
 /** Hatalar: yanlış ve boş sorular, soru sırasıyla */
 const mistakes = computed(() => props.exam.questions.filter(q => isWrong(q) || isEmpty(q)))
+/** Karışık sınavda hatalar ders ders; tek ders sınavında tek grup */
+const mistakeGroups = computed(() => {
+  const groups: { subject: string, subjectTitle: string, items: QuestionView[] }[] = []
+  for (const q of mistakes.value) {
+    const key = props.exam.mixed ? q.subject : ''
+    let g = groups.find(x => x.subject === key)
+    if (!g) groups.push(g = { subject: key, subjectTitle: q.subjectTitle, items: [] })
+    g.items.push(q)
+  }
+  return groups
+})
+function partScoreClass(s: number) {
+  return s >= 85 ? 'text-emerald-600' : s >= 50 ? 'text-amber-600' : 'text-rose-600'
+}
 const weakTopics = computed(() => {
   const map = new Map<string, { code: string, title: string, count: number, first: number }>()
   for (const q of mistakes.value) {
@@ -264,7 +304,13 @@ async function retry() {
   try {
     const exam = await useApi()<ExamView>('/exams', {
       method: 'POST',
-      body: { fromTopicId: props.exam.fromTopic.id, toTopicId: props.exam.toTopic.id, questionCount: props.exam.questionCount },
+      body: props.exam.mixed
+        ? {
+            grade: props.exam.grade,
+            questionCount: props.exam.questionCount,
+            parts: props.exam.parts.map(p => ({ subject: p.subject, fromTopicId: p.fromTopic.id, toTopicId: p.toTopic.id })),
+          }
+        : { fromTopicId: props.exam.fromTopic?.id, toTopicId: props.exam.toTopic?.id, questionCount: props.exam.questionCount },
     })
     await navigateTo(`/sinav/${exam.id}`)
   } catch (e) {

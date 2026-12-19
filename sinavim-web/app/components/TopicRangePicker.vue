@@ -76,6 +76,10 @@
           <p class="mt-1 text-slate-500">Şimdi bitiş konusuna dokun. Yalnızca bu konuyu istiyorsan ona tekrar dokun.</p>
         </template>
         <p v-else class="text-slate-500">Henüz konu seçmedin.</p>
+        <p v-if="warning" class="mt-2 flex items-start gap-1.5 font-semibold text-red-700">
+          <UIcon name="i-lucide-circle-alert" class="size-4 mt-0.5 shrink-0" aria-hidden="true" />
+          <span>{{ warning }}</span>
+        </p>
       </div>
     </div>
   </div>
@@ -84,7 +88,8 @@
 <script setup lang="ts">
 import type { ThemeView, TopicView } from '~/utils/types'
 
-const props = defineProps<{ themes: ThemeView[] }>()
+/** warning: seçim özetinde gösterilen uyarı (ör. konular istenen soru sayısına yetmiyor) */
+const props = defineProps<{ themes: ThemeView[], warning?: string }>()
 /** Seçilen aralığın uçları; bitiş seçilene kadar `to` boş kalır. */
 const from = defineModel<number | undefined>('from')
 const to = defineModel<number | undefined>('to')

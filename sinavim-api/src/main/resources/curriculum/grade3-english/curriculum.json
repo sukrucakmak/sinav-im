@@ -2,6 +2,7 @@
   "grade": 3,
   "subject": "INGILIZCE",
   "subjectTitle": "İngilizce",
+  "weight": 2,
   "source": "https://tymm.meb.gov.tr/ogretim-programlari/ingilizce-dersi-temel-egitim/4",
   "note": "Her ünitede sınavla ölçülebilen üç MEB çıktısı konu olarak alındı: ENG.3.N.V1 (kelimeler), ENG.3.N.G1 (dil kalıpları ve günlük ifadeler), ENG.3.N.R3 (okuma; R2 de kapsanır). Kapsam dışı: dinleme (L1–L4), telaffuz (P1), konuşma (S1–S6), yazma (W1–W6), okumanın hazırlık ve yansıtma çıktıları (R1, R4); ses, sözlü ya da yazılı üretim gerektirdikleri için çoktan seçmeli sınavla ölçülemez. Yönergeler Türkçe, içerik İngiliz İngilizcesiyle; dil bilgisi terimi ve telaffuz sembolü kullanılmaz.",
   "themes": [

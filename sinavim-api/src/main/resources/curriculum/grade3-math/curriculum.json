@@ -2,6 +2,7 @@
   "grade": 3,
   "subject": "MATEMATIK",
   "subjectTitle": "Matematik",
+  "weight": 3,
   "source": "https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/4",
   "themes": [
     {
