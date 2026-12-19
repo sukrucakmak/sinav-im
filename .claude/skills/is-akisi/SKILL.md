@@ -20,7 +20,8 @@ Küçük sorular, açıklama istekleri ve salt okuma işleri bu akışa girmez; 
 - **Başlık** — kısa, Türkçe, ne yapılacağını söyler.
 - **Sorun / ihtiyaç** — kullanıcının talebi, bugünkü durum ve neden yetersiz olduğu.
 - **Önerilen çözüm** — yapılacak değişiklik, gerekiyorsa arayüz taslağı veya yaklaşım seçenekleri.
-- **Kabul kriterleri** — işaretlenebilir madde listesi (`- [ ]`).
+- **Kabul kriterleri** — işaretlenebilir madde listesi (`- [ ]`). Arayüze dokunan her issue'ya şu madde kendiliğinden
+  eklenir: `- [ ] Web, tablet ve mobilde düzgün görünüyor ve kullanılabiliyor.`
 - **Etkilenen alanlar** — API / web / soru bankası / veritabanı / deploy.
 - **Etiket önerisi** — `enhancement`, `bug`, `content` vb.
 
@@ -45,10 +46,24 @@ Etiket repoda yoksa etiketsiz aç (etiket oluşturma). Issue numarasını ve ba�
   - API değiştiyse `cd sinavim-api && ./mvnw test`
   - Web değiştiyse `cd sinavim-web && npx nuxt build`
   - Soru bankası değiştiyse soru biçimini denetle ve seeder'ın "0 atlandı" dediğini gör.
-  - Arayüz değiştiyse yerel Docker'da (`docker compose up -d --build`) tarayıcıda masaüstü ve mobil genişlikte bak.
+  - Arayüz değiştiyse yerel Docker'da (`docker compose up -d --build`) tarayıcıda masaüstü (1280 px), tablet
+    (768 px dikey, 1024 px yatay) ve mobil (375 px) genişlikte bak; kontrol listesi aşağıdaki
+    "Web, tablet ve mobil uyumluluk" bölümünde.
   - Denemek için açılan test hesaplarını sonra sil.
 - Commit et (mesaj Türkçe, gövdede `Closes #<no>`), ama **push etme**. Neyin yapıldığını, nasıl doğrulandığını ve
-  doğrulanamayanları özetleyip PR açıp merge edip etmeyeceğini sor.
+  doğrulanamayanları özetleyip PR açıp merge edip etmeyeceğini sor. Arayüz değiştiyse özette hangi genişliklerde
+  bakıldığını ve neyin doğrulanamadığını da yaz.
+
+### Web, tablet ve mobil uyumluluk
+
+Arayüz her zaman web, tablet ve mobil uyumlu olmalı. Bu her işte varsayılandır; issue'da ayrıca istenmesi gerekmez.
+Arayüz değiştiyse değişen her ekranda kontrol et:
+
+- Genişlikler: masaüstü 1280 px, tablet 768 px dikey ve 1024 px yatay, mobil 375 px.
+- Taşma ya da yatay kaydırma yok; metinler kesilmeden okunuyor.
+- Hiçbir bilgi yalnızca fareyle görülen ipucuna (`title`, hover) bağlı değil; dokunmatik ekranda da ulaşılabiliyor.
+- Dokunma hedefleri (düğme, bağlantı, seçenek) yaklaşık 44 px.
+- Ekran klavyeyle de kullanılabiliyor: odak görünür, sıra mantıklı.
 
 ## 4. PR ve merge (onaydan sonra)
 
