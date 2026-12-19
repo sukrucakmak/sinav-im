@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.1.1-01",
+    "text": "Can resim yapmayı çok seviyor ve resimleri sınıfta hep beğeniliyor. Ama matematik problemlerini çözerken zorlanıyor. Buna göre Can'ın güçlü olduğu alan hangisidir?",
+    "options": [
+      "Matematik problemi çözmek",
+      "Problemleri hızlı okumak",
+      "Resim yapmak",
+      "İşlem sonuçlarını kontrol etmek"
+    ],
+    "answer": 2,
+    "explanation": "Can'ın resimleri hep beğeniliyor, bu yüzden resim yapmak onun güçlü olduğu alandır. Matematik problemleri ise gelişime açık olduğu alandır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.1-02",
+    "text": "Zeynep kitap okumayı seviyor ve okuduklarını arkadaşlarına güzel anlatıyor. Ancak ip atlarken çabuk yoruluyor. Zeynep'in gelişime açık olduğu alan hangisidir?",
+    "options": [
+      "İp atlamak",
+      "Kitap okumak",
+      "Okuduğunu anlatmak",
+      "Arkadaşlarıyla konuşmak"
+    ],
+    "answer": 0,
+    "explanation": "Zeynep ip atlarken çabuk yorulduğu için bu alanda kendini geliştirebilir. Kitap okumak ve okuduğunu anlatmak ise onun güçlü yanlarıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.1-03",
+    "text": "Mert, okulda hangi kulübe katılacağına karar vermek istiyor. Karar verirken ilk olarak ne yapmalıdır?",
+    "options": [
+      "Hemen ilk gördüğü kulübe yazılmalıdır",
+      "Seçtiği kulübün nasıl geçtiğini düşünmelidir",
+      "Arkadaşı hangi kulübü seçerse onu seçmelidir",
+      "Kulübe katılmaktaki amacını belirlemelidir"
+    ],
+    "answer": 3,
+    "explanation": "Karar vermenin ilk adımı amaç belirlemektir. Mert önce bu kulüple neyi başarmak istediğini düşünmelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.1-04",
+    "text": "Deniz, satranç kursuna mı yoksa yüzme kursuna mı gideceğine karar verecek. Deniz bilgi toplamak için ne yapmalıdır?",
+    "options": [
+      "Gözünü kapatıp rastgele birini seçmelidir",
+      "Kursların gün ve saatlerini öğrenmelidir",
+      "Hiçbir şey sormadan kayıt olmalıdır",
+      "Karar vermeyi sürekli ertelemelidir"
+    ],
+    "answer": 1,
+    "explanation": "Bilgi toplamak, seçenekler hakkında bilgi edinmektir. Kursların gün ve saatlerini öğrenmek Deniz'in doğru karar vermesine yardım eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.1-05",
+    "text": "Karar verirken izlenen adımlar hangi seçenekte doğru sırayla verilmiştir?",
+    "options": [
+      "Seçim yapma → Amaç belirleme → Bilgi toplama",
+      "Amaç belirleme → Bilgi toplama → Seçim yapma",
+      "Bilgi toplama → Seçim yapma → Amaç belirleme",
+      "Seçim yapma → Bilgi toplama → Amaç belirleme"
+    ],
+    "answer": 1,
+    "explanation": "Önce amaç belirlenir, sonra bilgi toplanır, en son seçim yapılır. Seçim, bilgi toplamadan sonra gelir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.1-06",
+    "text": "Ali'nin amacı her gün kitap okumaya zaman ayırmaktır. Ali seçeneklerini mantıksal olarak denetlediğinde hangisini seçmelidir?",
+    "options": [
+      "Bütün boş zamanını ekran başında geçirmek",
+      "Kitabını yalnızca tatillerde açmak",
+      "Okuma saatini her gün oyuna ayırmak",
+      "Her akşam yatmadan önce yarım saat okumak"
+    ],
+    "answer": 3,
+    "explanation": "Ali'nin amacı her gün okumaktır. Her akşam yarım saat okumak bu amaca uyan tek seçenektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.1-07",
+    "text": "Ece, başarılı bir sporcunun her gün düzenli antrenman yaptığını okudu. Ece bu sporcuyu örnek alarak ne yapabilir?",
+    "options": [
+      "Kendi hedefi için düzenli çalışmaya başlayabilir",
+      "Hiç çalışmadan başarılı olmayı bekleyebilir",
+      "Zorlanınca hedefinden hemen vazgeçebilir",
+      "Yalnızca yarışmadan önceki gün çalışabilir"
+    ],
+    "answer": 0,
+    "explanation": "Başarılı insanlar hedeflerine düzenli çalışarak ulaşır. Ece de sporcunun bu özelliğini örnek alıp düzenli çalışabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.1-08",
+    "text": "Kerem gitar kursuna başlamaya karar verdi ve iki ay kursa gitti. Kerem kararı üzerine düşünürken kendine hangi soruyu sormalıdır?",
+    "options": [
+      "Hangi kursun adı daha güzeldi?",
+      "Arkadaşlarım hangi renk gitar aldı?",
+      "Bu karar amacıma ulaşmamı sağladı mı?",
+      "Kursa giderken hangi yoldan yürüdüm?"
+    ],
+    "answer": 2,
+    "explanation": "Kararı üzerine düşünmek, kararın amaca ulaşmayı sağlayıp sağlamadığını sorgulamaktır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.1-09",
+    "text": "Elif, resim kursu ile tiyatro kursundan hangisinin kendine uygun olduğunu düşünüyor. Her kursun güzel ve zor yanlarını kâğıda yazıp karşılaştırıyor. Elif karar vermenin hangi adımındadır?",
+    "options": [
+      "Amaç belirleme",
+      "Verdiği kararı üzerine düşünme",
+      "Seçeneklerden birini seçme",
+      "Seçenekleri mantıksal olarak denetleme"
+    ],
+    "answer": 3,
+    "explanation": "Elif seçeneklerin güzel ve zor yanlarını karşılaştırıyor. Bu, seçenekleri mantıksal olarak denetleme adımıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.1-10",
+    "text": "Aşağıdaki kişilerden hangisi ülkemize katkı sağlamış bir bilim insanıdır?",
+    "options": [
+      "Aziz Sancar",
+      "Naim Süleymanoğlu",
+      "Barış Manço",
+      "Âşık Veysel"
+    ],
+    "answer": 0,
+    "explanation": "Aziz Sancar, Nobel Kimya Ödülü kazanmış bir bilim insanıdır. Naim Süleymanoğlu bir sporcu, Barış Manço ve Âşık Veysel ise sanatçıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.1-11",
+    "text": "Aşağıdakilerden hangisi karar vermedeki \"bilgi toplama\" adımına örnek değildir?",
+    "options": [
+      "Kurs hakkında öğretmenine soru sormak",
+      "Kursun tanıtım broşürünü okumak",
+      "Kurslardan birini seçip kaydolmak",
+      "Kursa giden bir arkadaşıyla konuşmak"
+    ],
+    "answer": 2,
+    "explanation": "Soru sormak, broşür okumak ve kursa giden biriyle konuşmak bilgi toplamaktır. Kursu seçip kaydolmak ise seçim yapma adımıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.1-12",
+    "text": "Can, yüzmede arkadaşlarından geride kaldığını fark etti. Can bu alanda gelişmek için hangi kararı vermelidir?",
+    "options": [
+      "Yüzmeyi hemen tamamen bırakmak",
+      "Antrenörüne danışıp çalışma planı yapmak",
+      "Geride kaldığını kimseye söylememek",
+      "Arkadaşlarının yavaşlamasını beklemek"
+    ],
+    "answer": 1,
+    "explanation": "Gelişime açık bir alanda ilerlemek için yardım alıp plana göre çalışmak gerekir. Antrenörüne danışmak Can'ın gelişmesini sağlar.",
+    "difficulty": 2
+  }
+]

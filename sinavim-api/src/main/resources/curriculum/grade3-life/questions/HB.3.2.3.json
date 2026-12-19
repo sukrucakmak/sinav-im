@@ -1,0 +1,161 @@
+[
+  {
+    "id": "HB.3.2.3-01",
+    "text": "Yayalar karşıdan karşıya geçmek için nereyi kullanmalıdır?",
+    "options": [
+      "Park etmiş iki arabanın arasını",
+      "Yaya geçidini",
+      "Yolun en kısa yerini",
+      "Virajın hemen dönüşünü"
+    ],
+    "answer": 1,
+    "explanation": "Yaya geçidi, yayaların güvenle karşıya geçmesi için yapılmıştır. Sürücüler burada yayalara yol verir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.3-02",
+    "text": "Şekildeki sekiz kenarlı trafik işaretini gören bir sürücü ne yapmalıdır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 180\" width=\"160\" height=\"160\"><polygon points=\"163.9,120.6 120.6,163.9 59.4,163.9 16.1,120.6 16.1,59.4 59.4,16.1 120.6,16.1 163.9,59.4\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\"/><polygon points=\"154.7,116.8 116.8,154.7 63.2,154.7 25.3,116.8 25.3,63.2 63.2,25.3 116.8,25.3 154.7,63.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\"/><text x=\"90\" y=\"105\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"bold\" font-family=\"sans-serif\" fill=\"#333333\">DUR</text></svg>",
+    "options": [
+      "Hızını artırıp kavşaktan çabucak geçip gitmelidir",
+      "Korna çalarak hiç durmadan yoluna devam etmelidir",
+      "Yalnızca biraz yavaşlayıp geçmelidir",
+      "Aracını tamamen durdurup yolu kontrol etmelidir"
+    ],
+    "answer": 3,
+    "explanation": "Sekiz kenarlı \"DUR\" işaretinde sürücü aracını tamamen durdurur. Yolu kontrol edip güvenli olunca geçer.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.3-03",
+    "text": "Deniz yaya geçidinden geçmeden önce kaldırımın kenarında durdu. Şimdi ne yapmalıdır?",
+    "options": [
+      "Önce sola, sonra sağa, sonra yine sola bakmalıdır",
+      "Yalnızca sağa bakıp hemen koşarak karşıya geçmelidir",
+      "Telefonuna bakarak yürümeye başlamalıdır",
+      "Araçlar durmadan yola adım atmalıdır"
+    ],
+    "answer": 0,
+    "explanation": "Karşıya geçmeden önce sola, sağa ve yine sola bakarak araç gelmediğinden emin olunur. Böylece en yakın şeritten gelen araçlar iki kez kontrol edilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.3-04",
+    "text": "Kerem bisiklete binmeden önce kendini korumak için ne yapmalıdır?",
+    "options": [
+      "Kulaklık takıp müzik açmalıdır",
+      "Ayakkabı bağcıklarını açık bırakmalıdır",
+      "Kaskını takmalıdır",
+      "Bisikletin zilini sökmelidir"
+    ],
+    "answer": 2,
+    "explanation": "Kask, düşme anında başımızı korur. Bisiklete binerken kask takmak bizi güvende tutar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.3-05",
+    "text": "Ece'nin ailesi arabayla yolculuğa çıkıyor. Ece arabada nasıl oturmalıdır?",
+    "options": [
+      "Ön koltukta, kemeri takmadan",
+      "Arka koltukta, ayakta durarak",
+      "Arka koltukta, emniyet kemeri takılı olarak",
+      "Ön koltukta, annesinin kucağında ve kemersiz olarak"
+    ],
+    "answer": 2,
+    "explanation": "Çocuklar arabada arka koltukta oturur ve emniyet kemerini takar; boyu yeterince uzun olmayan çocuklar çocuk koltuğu kullanır. Bu, ani frende onları korur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.3-06",
+    "text": "Okul servisiyle ilgili hangi davranış yanlıştır?",
+    "options": [
+      "Servis giderken ayağa kalkıp gezmek",
+      "Servisi kaldırımda beklemek",
+      "Serviste emniyet kemerini takmak",
+      "Servis tamamen durunca inmek"
+    ],
+    "answer": 0,
+    "explanation": "Servis hareket hâlindeyken ayağa kalkmak, ani frende düşüp yaralanmamıza yol açabilir. Diğer davranışlar doğrudur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.3-07",
+    "text": "Can, \"Trafik kuralları yalnızca araç sürenler içindir.\" diyor. Hangisi Can'ın yanıldığını gösterir?",
+    "options": [
+      "Sürücülerin hız sınırına uyması bir kuraldır",
+      "Araçların kırmızı ışıkta durması bir kuraldır",
+      "Kamyonların yalnızca belli şeritlerde gitmesi bir kuraldır",
+      "Yayaların yaya geçidini kullanması bir kuraldır"
+    ],
+    "answer": 3,
+    "explanation": "Yaya geçidini kullanmak yayalar için bir trafik kuralıdır. Demek ki kurallar yalnızca sürücüler için değil, herkes içindir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.3-08",
+    "text": "Şekildeki üçgen trafik işareti sürücülere neyi haber verir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 150\" width=\"180\" height=\"169\"><polygon points=\"80,8 152,142 8,142\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"80,32 132,128 28,128\" fill=\"#ffffff\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"68\" cy=\"70\" r=\"6\" fill=\"#333333\"/><line x1=\"68\" y1=\"76\" x2=\"68\" y2=\"100\" stroke=\"#333333\" stroke-width=\"4\"/><rect x=\"56\" y=\"80\" width=\"8\" height=\"12\" fill=\"#333333\"/><line x1=\"68\" y1=\"82\" x2=\"80\" y2=\"92\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"68\" y1=\"100\" x2=\"62\" y2=\"118\" stroke=\"#333333\" stroke-width=\"4\"/><line x1=\"68\" y1=\"100\" x2=\"74\" y2=\"118\" stroke=\"#333333\" stroke-width=\"4\"/><circle cx=\"92\" cy=\"82\" r=\"5\" fill=\"#333333\"/><line x1=\"92\" y1=\"87\" x2=\"92\" y2=\"105\" stroke=\"#333333\" stroke-width=\"4\"/><line x1=\"92\" y1=\"91\" x2=\"80\" y2=\"92\" stroke=\"#333333\" stroke-width=\"3\"/><line x1=\"92\" y1=\"105\" x2=\"87\" y2=\"118\" stroke=\"#333333\" stroke-width=\"4\"/><line x1=\"92\" y1=\"105\" x2=\"97\" y2=\"118\" stroke=\"#333333\" stroke-width=\"4\"/></svg>",
+    "options": [
+      "Yakında hastane olduğunu",
+      "Yakında okul geçidi olduğunu",
+      "Bisiklet sürmenin yasak olduğunu",
+      "Yakında park yeri olduğunu"
+    ],
+    "answer": 1,
+    "explanation": "İçinde el ele iki çocuk bulunan üçgen işaret okul geçidi işaretidir. Sürücüler yavaşlayıp çocuklara dikkat eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.3-09",
+    "text": "Aşağıdakilerden hangisi trafik güvenliğiyle ilgili bir slogandır?",
+    "options": [
+      "Kemerini tak, hayatını koru!",
+      "Suyu boşa akıtma, geleceği koru!",
+      "Kitap oku, dünyayı tanı!",
+      "Fidan dik, doğayı yeşert!"
+    ],
+    "answer": 0,
+    "explanation": "Emniyet kemeri bir trafik güvenliği önlemidir. Diğer sloganlar su, kitap ve doğa ile ilgilidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.3-10",
+    "text": "Şekildeki yaya ışığına bakan Zeynep karşıya ne zaman geçmeye başlayabilir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"300\" height=\"180\"><rect x=\"110\" y=\"8\" width=\"80\" height=\"164\" rx=\"10\" fill=\"#eeeeee\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"50\" r=\"32\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"130\" r=\"32\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"29\" r=\"5\" fill=\"#333333\"/><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"56\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"144\" y2=\"54\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"156\" y2=\"54\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"56\" x2=\"147\" y2=\"73\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"56\" x2=\"153\" y2=\"73\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"153\" cy=\"108\" r=\"5\" fill=\"#333333\"/><line x1=\"152\" y1=\"114\" x2=\"148\" y2=\"134\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"151\" y1=\"119\" x2=\"140\" y2=\"128\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"151\" y1=\"119\" x2=\"161\" y2=\"125\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"134\" x2=\"138\" y2=\"150\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"134\" x2=\"159\" y2=\"150\" stroke=\"#333333\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"80\" y=\"57\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" font-family=\"sans-serif\" fill=\"#333333\">1</text><text x=\"80\" y=\"137\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" font-family=\"sans-serif\" fill=\"#333333\">2</text><text x=\"245\" y=\"57\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" fill=\"#333333\">duran</text><text x=\"245\" y=\"137\" text-anchor=\"middle\" font-size=\"14\" font-family=\"sans-serif\" fill=\"#333333\">yürüyen</text></svg>",
+    "options": [
+      "1. figür yanınca, yol boş görünüyorsa",
+      "İki figür de sönükken, koşarak",
+      "2. figür yanınca, araçların durduğunu görünce",
+      "1. figür yanarken, arkadaşları karşıya geçince"
+    ],
+    "answer": 2,
+    "explanation": "Yaya ışığında yürüyen insan figürü yanınca yayalar geçebilir; duran figür \"bekle\" demektir. Geçmeden önce araçların durduğunu da görmeliyiz.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.3-11",
+    "text": "Mert'in yürüdüğü yolda kaldırım yok. Mert güvenliği için nasıl yürümelidir?",
+    "options": [
+      "Yolun tam ortasından, arkadaşlarıyla yan yana yürüyerek",
+      "Yolun sol kenarından, gelen araçları görerek",
+      "Yolda zikzak çizerek, koşarak",
+      "Araç yolunda, telefonuna bakarak"
+    ],
+    "answer": 1,
+    "explanation": "Kaldırım yoksa yolun en sol kenarından, karşıdan gelen araçları görecek şekilde yürünür. Böylece araçları erkenden fark ederiz.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.3-12",
+    "text": "Ali trafik haftası için slogan yazacak. Hangisi doğru bir trafik kuralını anlatır?",
+    "options": [
+      "Yeşil yanınca bakmadan koş!",
+      "Kask yalnızca uzun yolda takılır!",
+      "Servis yavaşlayınca hemen in!",
+      "Kırmızıda dur, yeşilde bak ve geç!"
+    ],
+    "answer": 3,
+    "explanation": "Kırmızı ışıkta beklenir, yeşil yanınca da etrafa bakılarak geçilir. Diğer sloganlar yanlış ve tehlikeli davranışları anlatıyor.",
+    "difficulty": 3
+  }
+]

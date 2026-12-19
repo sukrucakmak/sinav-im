@@ -1,0 +1,98 @@
+[
+  {
+    "id": "HB.3.2.1-01",
+    "text": "Aşağıdakilerden hangisi ağız ve diş sağlığını korumaya yönelik bir davranıştır?",
+    "options": ["Dişlerini günde iki kez fırçalamak", "Yatmadan önce şeker yemek", "Dişleriyle şişe kapağı açmak", "Diş fırçasını kardeşiyle paylaşmak"],
+    "answer": 0,
+    "explanation": "Dişleri günde iki kez, sabah ve yatmadan önce fırçalamak diş sağlığını korur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.1-02",
+    "text": "Kar yağan bir kış gününde Can okula giderken hangisini giymelidir?",
+    "options": ["Şort ve tişört", "Sandalet ve ince gömlek", "Mont, bere ve eldiven", "Kolsuz tişört ve şapka"],
+    "answer": 2,
+    "explanation": "Kışın soğuktan korunmak için kalın giyinmek gerekir. Mont, bere ve eldiven Can'ı üşümekten korur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.1-03",
+    "text": "Elif yemek yemeden önce ne yapmalıdır?",
+    "options": ["Ellerini yalnızca suyla ıslatmalıdır", "Ellerini sabunla yıkamalıdır", "Ellerini pantolonuna silmelidir", "Hiçbir şey yapmadan yemeğe başlamalıdır"],
+    "answer": 1,
+    "explanation": "Ellerdeki mikroplar sabunla yıkanınca temizlenir. Bu yüzden yemekten önce eller sabunla yıkanmalıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.1-04",
+    "text": "Aşağıdakilerden hangisi dengeli bir kahvaltı örneğidir?",
+    "options": ["Cips, kraker ve gazlı içecek", "Kek, bisküvi ve hazır meyve suyu", "Çikolata, şeker ve kola", "Peynir, yumurta, domates ve ekmek"],
+    "answer": 3,
+    "explanation": "Dengeli kahvaltıda farklı besin gruplarından yiyecekler bulunur. Peynir, yumurta, domates ve ekmek vücudumuza gereken besinleri sağlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.1-05",
+    "text": "Mert sabahları zor uyanıyor ve derste uykusu geliyor. Mert her gece geç saatlere kadar tablette oyun oynuyor. Mert ne yapmalıdır?",
+    "options": ["Sabahları daha çok kahvaltı yapmalıdır", "Derste uyanık kalmak için şeker yemelidir", "Hafta sonu öğlene kadar uyumalıdır", "Her gece aynı saatte erkenden yatmalıdır"],
+    "answer": 3,
+    "explanation": "Mert'in sorunu geç yatmasıdır. Her gece aynı saatte erken yatmak düzenli ve yeterli uyumasını sağlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.1-06",
+    "text": "Diş çürümesini önlemek için hangisinin daha az tüketilmesi gerekir?",
+    "options": ["Şekerli yiyecek ve içecekler", "Süt ve süt ürünleri", "Taze sebze ve meyveler", "Su ve ayran"],
+    "answer": 0,
+    "explanation": "Şekerli yiyecek ve içecekler dişlerin çürümesine yol açar. Bu yüzden az tüketilmelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.1-07",
+    "text": "Aşağıdakilerden hangisi kişisel temizlik açısından yanlış bir davranıştır?",
+    "options": ["Tırnaklarını düzenli olarak kesmek", "Düzenli olarak banyo yapmak", "Havlusunu arkadaşlarıyla paylaşmak", "Tuvaletten sonra ellerini yıkamak"],
+    "answer": 2,
+    "explanation": "Havlu ve tarak gibi kişisel eşyalar paylaşılmaz, çünkü mikroplar bu yolla bulaşabilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.1-08",
+    "text": "Dengeli beslenme ne demektir?",
+    "options": ["Yalnızca en sevdiği yiyeceği yemek", "Her besin grubundan yeterince yemek", "Az yemek için öğünleri atlamak", "Sadece meyve ve sebze yemek"],
+    "answer": 1,
+    "explanation": "Dengeli beslenmek, her besin grubundan yeterli miktarda yemektir. Tek tür yiyecekle beslenmek dengeli değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.1-09",
+    "text": "Deniz, yazın çok sıcak bir günde dışarıda oyun oynayacak. Deniz için hangisi uygundur?",
+    "options": ["Kalın ve koyu renkli bir kazak giyip bere takmak", "Mont giyip boynuna atkı takmak", "İnce ve açık renkli giysiler giyip şapka takmak", "Yün çorap ve kışlık bot giymek"],
+    "answer": 2,
+    "explanation": "Sıcak havalarda ince ve açık renkli giysiler serin tutar. Şapka da başı güneşten korur.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.1-10",
+    "text": "Aşağıdakilerden hangisi ağız ve diş sağlığıyla ilgili doğru bir bilgidir?",
+    "options": ["Diş hekimine yalnızca diş ağrıyınca gidilir", "Diş hekimine yılda en az iki kez gidilmelidir", "Süt dişlerinin bakımına gerek yoktur", "Dişler yalnızca sabahları fırçalanır"],
+    "answer": 1,
+    "explanation": "Dişler ağrımasa da yılda en az iki kez diş hekimine kontrole gidilmelidir. Süt dişleri de bakım ister.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.1-11",
+    "text": "Kerem'in bir gününde yaptıkları:\nI. Kahvaltı etmeden okula gitti.\nII. Yemekten önce ellerini yıkadı.\nIII. Gece yarısına kadar televizyon izledi.\nIV. Yatmadan önce dişlerini fırçaladı.\nBunlardan hangileri sağlığı korumaya yönelik davranışlardır?",
+    "options": ["I ve III", "I ve II", "III ve IV", "II ve IV"],
+    "answer": 3,
+    "explanation": "El yıkamak ve dişleri fırçalamak sağlığı korur. Kahvaltıyı atlamak ve geç yatmak ise sağlığa zarar verir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.1-12",
+    "text": "Can pazardan alınan elmayı yemek istiyor. Can ne yapmalıdır?",
+    "options": ["Elmayı bol suyla yıkayıp yemelidir", "Elmayı yıkamadan hemen yemelidir", "Elmayı peçeteyle silip yemelidir", "Elmayı yere koyup sonra yemelidir"],
+    "answer": 0,
+    "explanation": "Meyvelerin üzerinde toz ve mikrop olabilir. Bu yüzden meyveler yenmeden önce bol suyla yıkanmalıdır.",
+    "difficulty": 1
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.5.3-01",
+    "text": "Deprem sırasında sınıfta bulunan bir öğrenci ne yapmalıdır?",
+    "options": [
+      "Merdivenlerden koşarak inmelidir",
+      "Pencerenin önüne gidip dışarıyı izlemelidir",
+      "Çök-kapan-tutun hareketini yapmalıdır",
+      "Asansöre binip hemen aşağı inmelidir"
+    ],
+    "answer": 2,
+    "explanation": "Deprem anında çök-kapan-tutun hareketi bizi düşen eşyalardan korur. Koşmak, pencere önünde durmak ve asansöre binmek tehlikelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.3-02",
+    "text": "Aşağıdakilerden hangisi afet öncesinde yapılması gereken bir hazırlıktır?",
+    "options": [
+      "Afet ve acil durum çantası hazırlamak",
+      "Deprem anında çök-kapan-tutun yapmak",
+      "Yangında eğilerek dışarı çıkmak",
+      "Hasarlı binalara girmemek"
+    ],
+    "answer": 0,
+    "explanation": "Afet çantası afet olmadan önce hazırlanır. Diğer davranışlar afet anında ya da sonrasında yapılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.3-03",
+    "text": "Yangın çıkan bir binada her yer dumanla dolmuşsa nasıl ilerlemek gerekir?",
+    "options": [
+      "Asansöre binerek aşağı inmek",
+      "Ayakta dimdik koşarak ilerlemek",
+      "Eşyaları almak için odaya dönmek",
+      "Eğilerek ya da emekleyerek ilerlemek"
+    ],
+    "answer": 3,
+    "explanation": "Duman yukarıda toplanır. Eğilerek ya da emekleyerek ilerlemek dumandan korunmamızı sağlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.3-04",
+    "text": "Sel sırasında güvende kalmak için ne yapılmalıdır?",
+    "options": [
+      "Evin bodrum katına inmek",
+      "Yüksek ve güvenli bir yere çıkmak",
+      "Dere yatağının yanında beklemek",
+      "Akan suyun içinden yürümek"
+    ],
+    "answer": 1,
+    "explanation": "Sel suları alçak yerlerde toplanır. Bu yüzden yüksek ve güvenli bir yere çıkmak gerekir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.3-05",
+    "text": "Deprem sona erdi. Ali ve ailesi binadan çıktı. Bundan sonra ne yapmalıdırlar?",
+    "options": [
+      "Eşyalarını almak için hemen eve girmeli",
+      "Toplanma alanına gidip orada beklemeli",
+      "Hasarlı binanın merdiveninde beklemeli",
+      "Duydukları söylentilere göre davranmalı"
+    ],
+    "answer": 1,
+    "explanation": "Deprem sonrasında hasarlı binalara girilmez. Aile toplanma alanına gidip resmî açıklamaları beklemelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.3-06",
+    "text": "Elif'in ailesi devrilebilecek dolapları ve kitaplıkları duvara sabitledi. Bu davranış hangisine örnektir?",
+    "options": [
+      "Deprem anında yapılanlara",
+      "Deprem sonrasında yapılanlara",
+      "Yangın anında yapılanlara",
+      "Deprem öncesinde yapılanlara"
+    ],
+    "answer": 3,
+    "explanation": "Eşyaları sabitlemek, deprem olmadan önce alınan bir önlemdir. Böylece deprem anında eşyalar devrilmez.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.3-07",
+    "text": "Aşağıdakilerden hangisi afet sonrasında yapılması gereken bir davranıştır?",
+    "options": [
+      "AFAD'ın resmî açıklamalarını takip etmek",
+      "Ailece toplanma alanının yerini öğrenmek",
+      "Eşyaları duvara sabitlemek",
+      "Afet çantasını hazırlamak"
+    ],
+    "answer": 0,
+    "explanation": "Afet sonrasında doğru bilgi resmî kurumlardan alınır. Diğer davranışlar afet öncesinde yapılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.3-08",
+    "text": "Mert'in ailesi kışın karlı ve dağlık bir yere tatile gidecek. Çığa karşı yola çıkmadan önce ne yapmalıdırlar?",
+    "options": [
+      "Uyarı yapılan dik yamaçlarda kayak yapmayı planlamalı",
+      "Kimseye haber vermeden yola çıkmalı",
+      "O bölge için yapılan çığ uyarılarını takip etmeli",
+      "Yanlarına hiç kalın giysi almamalı"
+    ],
+    "answer": 2,
+    "explanation": "Çığ tehlikesi olan yerlere gitmeden önce uyarıları takip etmek, afet öncesi alınan bir önlemdir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.3-09",
+    "text": "Ece'nin köyünde heyelan oldu ve toprak kaydı. Heyelandan sonra hangisi doğru bir davranıştır?",
+    "options": [
+      "Kayan toprağın üstünde oyun oynamak",
+      "Çatlayan duvarların yanında beklemek",
+      "İzin verilmeden evine geri dönmek",
+      "Toprak kayan bölgeden uzak durmak"
+    ],
+    "answer": 3,
+    "explanation": "Heyelandan sonra toprak yeniden kayabilir. Bu yüzden o bölgeden uzak durmak gerekir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.3-10",
+    "text": "Aşağıdaki davranışlardan hangisi yanlış sınıflandırılmıştır?",
+    "options": [
+      "Afet çantası hazırlamak – afet öncesi",
+      "Toplanma alanını öğrenmek – afet sonrası",
+      "Çök-kapan-tutun yapmak – afet anı",
+      "Hasarlı binaya girmemek – afet sonrası"
+    ],
+    "answer": 1,
+    "explanation": "Toplanma alanının yeri afet olmadan önce öğrenilir. Bu nedenle afet öncesi davranışıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.3-11",
+    "text": "Deniz'in okulunda yangın çıktı ve alarm çaldı. Deniz'in yapacağı davranışlardan hangisi yanlıştır?",
+    "options": [
+      "Öğretmeninin yönlendirmesine uymak",
+      "Merdivenleri kullanarak binadan çıkmak",
+      "Hızlıca asansöre binmek",
+      "Dumandan korunmak için eğilerek ilerlemek"
+    ],
+    "answer": 2,
+    "explanation": "Yangında elektrik kesilebilir ve asansör durabilir. Bu yüzden yangında asansör kullanılmaz.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.3-12",
+    "text": "Kerem önce ailesiyle toplanma alanını öğrendi. Deprem olunca çök-kapan-tutun yaptı. Deprem bitince toplanma alanına gitti. Bu davranışlar sırasıyla hangi aşamalara aittir?",
+    "options": [
+      "Afet öncesi – afet anı – afet sonrası",
+      "Afet anı – afet öncesi – afet sonrası",
+      "Afet öncesi – afet sonrası – afet anı",
+      "Afet sonrası – afet anı – afet öncesi"
+    ],
+    "answer": 0,
+    "explanation": "Toplanma alanını öğrenmek öncesine, çök-kapan-tutun anına, toplanma alanına gitmek sonrasına aittir.",
+    "difficulty": 3
+  }
+]

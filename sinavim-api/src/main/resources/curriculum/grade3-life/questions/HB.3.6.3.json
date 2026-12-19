@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.6.3-01",
+    "text": "\"Yıldızlı Gece\" ve \"Ayçiçekleri\" tablolarını yapan Hollandalı ressam kimdir?",
+    "options": [
+      "Leonardo da Vinci",
+      "Vincent van Gogh",
+      "Neşet Ertaş",
+      "Barış Manço"
+    ],
+    "answer": 1,
+    "explanation": "\"Yıldızlı Gece\" ve \"Ayçiçekleri\" Hollandalı ressam Vincent van Gogh'un ünlü tablolarıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.3-02",
+    "text": "\"Mona Lisa\" tablosunu yapan sanatçı kimdir?",
+    "options": [
+      "Leonardo da Vinci",
+      "Vincent van Gogh",
+      "Muzaffer Sarısözen",
+      "Afife Jale"
+    ],
+    "answer": 0,
+    "explanation": "\"Mona Lisa\" İtalyan ressam ve mucit Leonardo da Vinci'nin en ünlü tablosudur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.3-03",
+    "text": "\"Bozkırın Tezenesi\" olarak bilinen bağlama ustası halk ozanı kimdir?",
+    "options": [
+      "Barış Manço",
+      "Muzaffer Sarısözen",
+      "Neşet Ertaş",
+      "Leonardo da Vinci"
+    ],
+    "answer": 2,
+    "explanation": "Neşet Ertaş, bağlamasıyla ve türküleriyle \"Bozkırın Tezenesi\" olarak anılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.3-04",
+    "text": "Çocuklar için hazırladığı \"7'den 77'ye\" programıyla tanınan müzisyen kimdir?",
+    "options": [
+      "Neşet Ertaş",
+      "Muzaffer Sarısözen",
+      "Vincent van Gogh",
+      "Barış Manço"
+    ],
+    "answer": 3,
+    "explanation": "Barış Manço, çocuklar için hazırladığı \"7'den 77'ye\" programıyla tanınan bir müzisyendir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.3-05",
+    "text": "Afife Jale Türk sanatı için neden önemlidir?",
+    "options": [
+      "İlk Müslüman Türk kadın tiyatro sanatçısıdır",
+      "Anadolu'daki türküleri derleyip notaya almıştır",
+      "\"Ayçiçekleri\" tablosunu yapmıştır",
+      "\"7'den 77'ye\" programını hazırlamıştır"
+    ],
+    "answer": 0,
+    "explanation": "Afife Jale, sahneye çıkan ilk Müslüman Türk kadın tiyatro sanatçısı olarak bilinir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.3-06",
+    "text": "Anadolu'yu dolaşarak türküleri derleyen ve notaya alan sanatçı kimdir?",
+    "options": [
+      "Afife Jale",
+      "Barış Manço",
+      "Vincent van Gogh",
+      "Muzaffer Sarısözen"
+    ],
+    "answer": 3,
+    "explanation": "Muzaffer Sarısözen, Anadolu'yu dolaşıp türküleri derlemiş ve notaya almıştır. Böylece türküler unutulmaktan kurtulmuştur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.3-07",
+    "text": "Deniz, Neşet Ertaş hakkında bilgi toplayacak. Aşağıdakilerden hangisi güvenilir bir kaynaktır?",
+    "options": [
+      "Kimin yazdığı belli olmayan bir paylaşım",
+      "Resmî bir kurumun internet sitesi",
+      "Arkadaşından duyduğu bir söylenti",
+      "Doğruluğu bilinmeyen bir video yorumu"
+    ],
+    "answer": 1,
+    "explanation": "Resmî kurumların sitelerindeki bilgiler kontrol edilerek yayımlanır. Söylenti ve kimliği belli olmayan paylaşımlar güvenilir değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.3-08",
+    "text": "Ece, Van Gogh hakkında ansiklopediden bilgi buldu. Bilgiyi kaydederken ne yapmalıdır?",
+    "options": [
+      "Bilgiyi yazmadan yalnızca aklında tutmalı",
+      "Bilgiyi yazıp kaynağın adını atlamalı",
+      "Bilgiyi ve kaynağın adını not etmeli",
+      "Bilgiyi kendi tahminleriyle değiştirmeli"
+    ],
+    "answer": 2,
+    "explanation": "Bilgiyi kaynağıyla birlikte kaydetmek, unutmamayı ve gerektiğinde yeniden kontrol etmeyi sağlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.3-09",
+    "text": "Muzaffer Sarısözen'in kurduğu, radyoda türkülerin seslendirildiği topluluğun adı nedir?",
+    "options": [
+      "7'den 77'ye",
+      "Yıldızlı Gece",
+      "Yurttan Sesler",
+      "Bozkırın Tezenesi"
+    ],
+    "answer": 2,
+    "explanation": "Muzaffer Sarısözen, türkülerin radyoda seslendirildiği Yurttan Sesler topluluğunu kurmuştur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.3-10",
+    "text": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "options": [
+      "Barış Manço – Bozkırın Tezenesi",
+      "Leonardo da Vinci – Mona Lisa",
+      "Vincent van Gogh – Ayçiçekleri",
+      "Afife Jale – Tiyatro"
+    ],
+    "answer": 0,
+    "explanation": "\"Bozkırın Tezenesi\" Neşet Ertaş için kullanılır. Barış Manço \"7'den 77'ye\" programıyla tanınır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.6.3-11",
+    "text": "Can, Leonardo da Vinci hakkında bilgi topluyor. Aşağıdakilerden hangisi bulduğu bilginin uygunluğunu kontrol etmeye örnektir?",
+    "options": [
+      "Hangi kaynaklara bakacağını önceden listelemek",
+      "Bulduğu bilgileri kaynaklarıyla defterine yazmak",
+      "Kütüphaneye gidip ansiklopedide aramak",
+      "Bilgiyi başka güvenilir bir kaynakla karşılaştırmak"
+    ],
+    "answer": 3,
+    "explanation": "Bilgiyi başka güvenilir bir kaynakla karşılaştırmak, bilginin doğru ve uygun olup olmadığını gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.6.3-12",
+    "text": "Zeynep şu notu aldı: \"Bu sanatçı İtalyan'dır. Resim yapmanın yanında icatlar üzerinde de çalışmıştır.\" Zeynep hangi sanatçı hakkında bilgi toplamıştır?",
+    "options": [
+      "Vincent van Gogh",
+      "Leonardo da Vinci",
+      "Afife Jale",
+      "Muzaffer Sarısözen"
+    ],
+    "answer": 1,
+    "explanation": "Leonardo da Vinci, İtalyan bir ressam ve mucittir. \"Mona Lisa\" onun tablosudur.",
+    "difficulty": 3
+  }
+]

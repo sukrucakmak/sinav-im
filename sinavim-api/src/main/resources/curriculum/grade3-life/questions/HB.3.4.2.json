@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.4.2-01",
+    "text": "Ülkemizin yönetim şekli hangisidir?",
+    "options": [
+      "Krallık",
+      "Saltanat",
+      "Cumhuriyet",
+      "İmparatorluk"
+    ],
+    "answer": 2,
+    "explanation": "Ülkemiz cumhuriyetle yönetilir. Cumhuriyette halk, yöneticilerini kendisi seçer.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.2-02",
+    "text": "Cumhuriyet yönetiminde ülkeyi yönetecek kişileri kim belirler?",
+    "options": [
+      "Halk, seçimle belirler",
+      "Yöneticinin çocukları belirler",
+      "Tek bir kişi tek başına belirler",
+      "Yöneticiler kura ile belirlenir"
+    ],
+    "answer": 0,
+    "explanation": "Cumhuriyetin en önemli özelliği halkın kendi yöneticilerini seçimle belirlemesidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.2-03",
+    "text": "Ülkemizde yasalar nerede yapılır?",
+    "options": [
+      "Belediye binasında",
+      "Muhtarlıkta",
+      "Valilikte",
+      "Türkiye Büyük Millet Meclisinde"
+    ],
+    "answer": 3,
+    "explanation": "Yasalar, halkın seçtiği milletvekillerinin görev yaptığı Türkiye Büyük Millet Meclisinde (TBMM) yapılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.2-04",
+    "text": "Ülkemizde cumhurbaşkanı nasıl belirlenir?",
+    "options": [
+      "Bakanlar kendi aralarında seçer",
+      "Halk seçimle belirler",
+      "Milletvekilleri kura çeker",
+      "Görev babadan oğula geçer"
+    ],
+    "answer": 1,
+    "explanation": "Cumhurbaşkanını halk, seçimde oy kullanarak belirler.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.2-05",
+    "text": "Devletin başı olan kişi kimdir?",
+    "options": [
+      "Milletvekili",
+      "Cumhurbaşkanı",
+      "Vali",
+      "Muhtar"
+    ],
+    "answer": 1,
+    "explanation": "Cumhurbaşkanı devletin başıdır ve halk tarafından seçilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.2-06",
+    "text": "Okullar, öğretmenler ve ders kitaplarıyla ilgili işlerden hangi bakan sorumludur?",
+    "options": [
+      "Sağlık Bakanı",
+      "Tarım ve Orman Bakanı",
+      "Ulaştırma ve Altyapı Bakanı",
+      "Millî Eğitim Bakanı"
+    ],
+    "answer": 3,
+    "explanation": "Her bakan belirli bir alandan sorumludur. Eğitimle ilgili işlerden Millî Eğitim Bakanı sorumludur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.2-07",
+    "text": "Cumhuriyet hangi gün ilan edilmiştir?",
+    "options": [
+      "29 Ekim",
+      "23 Nisan",
+      "19 Mayıs",
+      "30 Ağustos"
+    ],
+    "answer": 0,
+    "explanation": "Cumhuriyet 29 Ekim 1923 tarihinde ilan edilmiştir. Bu yüzden her yıl 29 Ekim'de Cumhuriyet Bayramı'nı kutlarız.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.2-08",
+    "text": "Türkiye Büyük Millet Meclisinde görev yapan ve halk tarafından seçilen kişilere ne ad verilir?",
+    "options": [
+      "Bakan",
+      "Vali",
+      "Milletvekili",
+      "Muhtar"
+    ],
+    "answer": 2,
+    "explanation": "Milletvekilleri halk tarafından seçilir ve TBMM'de yasaları yapar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.2-09",
+    "text": "Zeynep, ülkemizin yönetim şekli hakkında ödev hazırlıyor. Hangisi güvenilir bir bilgi kaynağıdır?",
+    "options": [
+      "Tanımadığı birinin paylaşımı",
+      "Arkadaşından duyduğu söylenti",
+      "Kaynağı belli olmayan bir yorum",
+      "TBMM'nin resmî internet sitesi"
+    ],
+    "answer": 3,
+    "explanation": "Resmî kurumların internet siteleri doğru ve güvenilir bilgi verir. Söylentiler ve kaynağı belli olmayan paylaşımlar güvenilir değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.2-10",
+    "text": "Can, cumhuriyet hakkında bilgi topladı. Bu bilgiyi nasıl kaydetmelidir?",
+    "options": [
+      "Bilgiyi kaynağıyla birlikte defterine yazmalı",
+      "Bilgiyi hiçbir yere yazmadan aklında tutmalı",
+      "Yalnızca kaynağın adını yazıp bilgiyi atlamalı",
+      "Bilgiyi yazıp hangi kaynaktan aldığını silmeli"
+    ],
+    "answer": 0,
+    "explanation": "Topladığımız bilgiyi kaynağıyla birlikte not edersek unutmayız ve gerektiğinde kaynağa yeniden bakabiliriz.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.2-11",
+    "text": "Aşağıdakilerden hangisi cumhuriyet yönetiminin bir özelliği değildir?",
+    "options": [
+      "Halk seçimlerde oy kullanır",
+      "Milletvekillerini halk seçer",
+      "Yönetim babadan oğula geçer",
+      "Yasalar mecliste yapılır"
+    ],
+    "answer": 2,
+    "explanation": "Cumhuriyette yöneticileri halk seçer. Yönetimin babadan oğula geçmesi cumhuriyete uymaz.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.2-12",
+    "text": "Kerem, TBMM'nin açıldığı günü iki farklı internet sayfasında farklı buldu. Kerem ne yapmalıdır?",
+    "options": [
+      "İlk bulduğu bilgiyi kontrol etmeden doğru kabul etmeli",
+      "Bilgiyi güvenilir bir kaynaktan kontrol etmeli",
+      "İki bilgiden hangisi hoşuna giderse onu yazmalı",
+      "İki bilgiyi de kontrol etmeden ödevine yazmalı"
+    ],
+    "answer": 1,
+    "explanation": "Bilgiler birbirini tutmuyorsa ansiklopedi, resmî kurum sitesi ya da öğretmen gibi güvenilir bir kaynaktan kontrol edilmelidir.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "id": "HB.3.5.2-01",
+    "text": "Krokiye göre Elif'in evinin kuzeyinde hangi yer vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect x=\"5\" y=\"70\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"5\" y=\"150\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"100\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"200\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"13\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Fırın</text><rect x=\"113\" y=\"20\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"213\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><rect x=\"13\" y=\"100\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"113\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Elif'in evi</text><rect x=\"213\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"13\" y=\"180\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Postane</text><rect x=\"113\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Park</text><rect x=\"213\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Eczane</text><text x=\"335\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"327,78 343,78 335,64\" fill=\"#333333\"/><line x1=\"335\" y1=\"76\" x2=\"335\" y2=\"112\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Park",
+      "Okul",
+      "Market",
+      "Kütüphane"
+    ],
+    "answer": 1,
+    "explanation": "Kuzey yukarı tarafı gösterir. Elif'in evinin hemen yukarısında okul vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.2-02",
+    "text": "Krokiye göre Elif evden markete gitmek için hangi yöne yürümelidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect x=\"5\" y=\"70\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"5\" y=\"150\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"100\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"200\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"13\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Fırın</text><rect x=\"113\" y=\"20\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"213\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><rect x=\"13\" y=\"100\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"113\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Elif'in evi</text><rect x=\"213\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"13\" y=\"180\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Postane</text><rect x=\"113\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Park</text><rect x=\"213\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Eczane</text><text x=\"335\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"327,78 343,78 335,64\" fill=\"#333333\"/><line x1=\"335\" y1=\"76\" x2=\"335\" y2=\"112\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Doğu",
+      "Batı",
+      "Kuzey",
+      "Güney"
+    ],
+    "answer": 0,
+    "explanation": "Kuzey yukarıdaysa doğu sağ taraftır. Market, Elif'in evinin sağındadır; yani doğusundadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.2-03",
+    "text": "Krokiye göre hastane, Elif'in evinin hangi yönündedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect x=\"5\" y=\"70\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"5\" y=\"150\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"100\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"200\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"13\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Fırın</text><rect x=\"113\" y=\"20\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"213\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><rect x=\"13\" y=\"100\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"113\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Elif'in evi</text><rect x=\"213\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"13\" y=\"180\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Postane</text><rect x=\"113\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Park</text><rect x=\"213\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Eczane</text><text x=\"335\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"327,78 343,78 335,64\" fill=\"#333333\"/><line x1=\"335\" y1=\"76\" x2=\"335\" y2=\"112\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Kuzeybatı",
+      "Güneydoğu",
+      "Güneybatı",
+      "Kuzeydoğu"
+    ],
+    "answer": 3,
+    "explanation": "Hastane evin hem yukarısında (kuzey) hem sağındadır (doğu). Bu yüzden kuzeydoğusundadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.2-04",
+    "text": "Krokiye göre Elif'in evinin güneybatısında hangi yer vardır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect x=\"5\" y=\"70\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"5\" y=\"150\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"100\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"200\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"13\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Fırın</text><rect x=\"113\" y=\"20\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"213\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><rect x=\"13\" y=\"100\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"113\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Elif'in evi</text><rect x=\"213\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"13\" y=\"180\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Postane</text><rect x=\"113\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Park</text><rect x=\"213\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Eczane</text><text x=\"335\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"327,78 343,78 335,64\" fill=\"#333333\"/><line x1=\"335\" y1=\"76\" x2=\"335\" y2=\"112\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Eczane",
+      "Fırın",
+      "Postane",
+      "Hastane"
+    ],
+    "answer": 2,
+    "explanation": "Güneybatı, aşağı (güney) ve sol (batı) arasındaki yöndür. Evin sol altında postane vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.2-05",
+    "text": "Krokiye göre Elif parktan çıkıp kuzeye doğru yürüyor. Evinin önünden geçip aynı yönde devam ediyor. Hangi yere ulaşır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect x=\"5\" y=\"70\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"5\" y=\"150\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"100\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"200\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"13\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Fırın</text><rect x=\"113\" y=\"20\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"213\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><rect x=\"13\" y=\"100\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"113\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Elif'in evi</text><rect x=\"213\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"13\" y=\"180\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Postane</text><rect x=\"113\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Park</text><rect x=\"213\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Eczane</text><text x=\"335\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"327,78 343,78 335,64\" fill=\"#333333\"/><line x1=\"335\" y1=\"76\" x2=\"335\" y2=\"112\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Okul",
+      "Elif'in evi",
+      "Market",
+      "Hastane"
+    ],
+    "answer": 0,
+    "explanation": "Kuzey yukarı yöndür. Parktan yukarı çıkınca önce eve, sonra okula ulaşılır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.2-06",
+    "text": "Krokiye göre kütüphane, eczanenin hangi yönündedir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect x=\"5\" y=\"70\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"5\" y=\"150\" width=\"300\" height=\"20\" fill=\"#dddddd\"/><rect x=\"100\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"200\" y=\"8\" width=\"10\" height=\"224\" fill=\"#dddddd\"/><rect x=\"13\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Fırın</text><rect x=\"113\" y=\"20\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"213\" y=\"20\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><rect x=\"13\" y=\"100\" width=\"84\" height=\"40\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"113\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Elif'in evi</text><rect x=\"213\" y=\"100\" width=\"84\" height=\"40\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"124\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"13\" y=\"180\" width=\"84\" height=\"40\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Postane</text><rect x=\"113\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Park</text><rect x=\"213\" y=\"180\" width=\"84\" height=\"40\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"255\" y=\"204\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Eczane</text><text x=\"335\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"327,78 343,78 335,64\" fill=\"#333333\"/><line x1=\"335\" y1=\"76\" x2=\"335\" y2=\"112\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Güneydoğu",
+      "Kuzeydoğu",
+      "Güneybatı",
+      "Kuzeybatı"
+    ],
+    "answer": 3,
+    "explanation": "Kütüphane eczanenin yukarısında (kuzey) ve solunda (batı) kalır. Bu yüzden kuzeybatısındadır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.2-07",
+    "text": "Krokiye göre Can'ın evine en yakın yer hangisidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"360\" height=\"290\"><rect x=\"5\" y=\"90\" width=\"350\" height=\"16\" fill=\"#dddddd\"/><rect x=\"220\" y=\"5\" width=\"10\" height=\"280\" fill=\"#dddddd\"/><rect x=\"120\" y=\"205\" width=\"235\" height=\"14\" fill=\"#dddddd\"/><rect x=\"28\" y=\"12\" width=\"84\" height=\"36\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"70\" y=\"34\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"238\" y=\"12\" width=\"84\" height=\"36\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"280\" y=\"34\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"28\" y=\"142\" width=\"84\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"70\" y=\"164\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Can'ın evi</text><rect x=\"128\" y=\"142\" width=\"84\" height=\"36\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"170\" y=\"164\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"238\" y=\"242\" width=\"84\" height=\"36\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"280\" y=\"264\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><text x=\"50\" y=\"232\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"42,250 58,250 50,236\" fill=\"#333333\"/><line x1=\"50\" y1=\"248\" x2=\"50\" y2=\"284\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Kütüphane",
+      "Okul",
+      "Market",
+      "Hastane"
+    ],
+    "answer": 2,
+    "explanation": "Krokide market, Can'ın evinin hemen yanındadır. Diğer yerler daha uzaktadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.2-08",
+    "text": "Krokiye göre Can, evinden okula gitmek için hangi ara yöne doğru gitmelidir?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"360\" height=\"290\"><rect x=\"5\" y=\"90\" width=\"350\" height=\"16\" fill=\"#dddddd\"/><rect x=\"220\" y=\"5\" width=\"10\" height=\"280\" fill=\"#dddddd\"/><rect x=\"120\" y=\"205\" width=\"235\" height=\"14\" fill=\"#dddddd\"/><rect x=\"28\" y=\"12\" width=\"84\" height=\"36\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"70\" y=\"34\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Kütüphane</text><rect x=\"238\" y=\"12\" width=\"84\" height=\"36\" fill=\"#aed6f1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"280\" y=\"34\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Okul</text><rect x=\"28\" y=\"142\" width=\"84\" height=\"36\" fill=\"#f4a261\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"70\" y=\"164\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Can'ın evi</text><rect x=\"128\" y=\"142\" width=\"84\" height=\"36\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"170\" y=\"164\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Market</text><rect x=\"238\" y=\"242\" width=\"84\" height=\"36\" fill=\"#f5b7b1\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"280\" y=\"264\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333333\">Hastane</text><text x=\"50\" y=\"232\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#333333\">K</text><polygon points=\"42,250 58,250 50,236\" fill=\"#333333\"/><line x1=\"50\" y1=\"248\" x2=\"50\" y2=\"284\" stroke=\"#333333\" stroke-width=\"2\"/></svg>",
+    "options": [
+      "Kuzeybatı",
+      "Kuzeydoğu",
+      "Güneydoğu",
+      "Güneybatı"
+    ],
+    "answer": 1,
+    "explanation": "Okul, Can'ın evinin yukarısında (kuzey) ve sağında (doğu) kalır. Bu yüzden Can kuzeydoğuya gitmelidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.2-09",
+    "text": "Bir krokide yön okunun ucu kuzeyi gösteriyor. Kuzeyin tam karşısındaki yön hangisidir?",
+    "options": [
+      "Güney",
+      "Doğu",
+      "Batı",
+      "Kuzeybatı"
+    ],
+    "answer": 0,
+    "explanation": "Kuzeyin tam karşısında güney vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.2-10",
+    "text": "Kroki nedir?",
+    "options": [
+      "Bir yerin fotoğraf makinesiyle çekilmiş resmi",
+      "Bir yerin kartondan yapılmış küçük maketi",
+      "Bir yerin yukarıdan bakılarak çizilmiş taslağı",
+      "Bir yere nasıl gidileceğini anlatan yazı"
+    ],
+    "answer": 2,
+    "explanation": "Kroki, bir yerin yukarıdan bakılarak kabaca çizilmiş basit taslağıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.2-11",
+    "text": "Güney ile batı arasındaki ara yöne ne ad verilir?",
+    "options": [
+      "Güneydoğu",
+      "Kuzeybatı",
+      "Kuzeydoğu",
+      "Güneybatı"
+    ],
+    "answer": 3,
+    "explanation": "Ara yönlerin adı iki ana yönün adından oluşur. Güney ile batının arası güneybatıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.2-12",
+    "text": "Kuzeyin yukarıda olduğu bir krokide batı hangi taraftadır?",
+    "options": [
+      "Sağ tarafta",
+      "Sol tarafta",
+      "Üst tarafta",
+      "Alt tarafta"
+    ],
+    "answer": 1,
+    "explanation": "Kuzey yukarıdaysa güney aşağıda, doğu sağda, batı soldadır.",
+    "difficulty": 2
+  }
+]

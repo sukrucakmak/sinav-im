@@ -16,7 +16,17 @@ const SPACE_GROUPED = /(?<![\d.,\/])\d{1,3}(?: \d{3})+(?![\d\/])/
 const UNGROUPED = /(?<![\d.,\/])\d{4,}(?![\d\/])/
 const BAD_DOTS = /(?<![\d.,\/])\d{4,}\.\d{3}(?!\d)|(?<![\d.,\/])\d{1,3}\.\d{3}(?:\.\d{1,2}|\.\d{4,})(?!\d)/
 
+// Yıllar noktasız yazılır: ay adından sonra ("29 Ekim 1923") ya da "yıl" kelimesiyle ("1923 yılında") gelen
+// 1000–2099 arası sayılar bölük kuralının dışındadır.
+const MONTHS = 'Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık'
+const YEAR_AFTER_MONTH = new RegExp(`((?:${MONTHS}) )(1\\d{3}|20\\d{2})(?!\\d)`, 'g')
+const YEAR_BEFORE_WORD = /(?<![\d.,\/])(1\d{3}|20\d{2})(?= yıl)/g
+function stripYears(s) {
+  return s.replace(YEAR_AFTER_MONTH, '$1YIL').replace(YEAR_BEFORE_WORD, 'YIL')
+}
+
 function numberErrors(label, s) {
+  s = stripYears(s)
   const errs = []
   let m
   if ((m = s.match(SPACE_GROUPED))) errs.push(`${label}: boşlukla bölünmüş sayı "${m[0]}" (nokta kullan: ${m[0].replace(/ /g, '.')})`)

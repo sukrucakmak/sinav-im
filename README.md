@@ -1,7 +1,7 @@
 # sinav.im
 
 İlkokul öğrencileri için MEB müfredatına uygun, süreli online deneme sınavı platformu.
-İlk hedef: **3. ve 4. sınıflar** (3. ve 4. sınıf matematik ile 3. sınıf fen bilimleri içeriği hazır).
+İlk hedef: **3. ve 4. sınıflar** (3. ve 4. sınıf matematik, 3. sınıf fen bilimleri ve hayat bilgisi içeriği hazır).
 
 - Kullanıcı adı + e-posta + şifre ile üyelik, **Google ile giriş**
 - Öğrenci gördüğü **konu aralığını** (hangi öğrenme çıktısından hangisine kadar) seçer
@@ -19,13 +19,14 @@
 
 ### Soru bankası
 
-`sinavim-api/src/main/resources/curriculum/<sınıf>-<ders>/` (ders kodları: `MATEMATIK`, `FEN_BILIMLERI`; yeni ders klasörü eklendiğinde yeni sınav sayfasında kendiliğinden açılır)
+`sinavim-api/src/main/resources/curriculum/<sınıf>-<ders>/` (ders kodları: `MATEMATIK`, `FEN_BILIMLERI`, `HAYAT_BILGISI`; yeni ders klasörü eklendiğinde yeni sınav sayfasında kendiliğinden açılır)
 
 | Klasör | Program | Tema | Öğrenme çıktısı | Soru |
 | --- | --- | --- | --- | --- |
 | `grade3-math` | [MEB 3. sınıf matematik](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/4) | 6 | 33 | 396 |
 | `grade4-math` | [MEB 4. sınıf matematik](https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-matematik-dersi/5) | 7 | 34 | 408 |
 | `grade3-science` | [MEB 3. sınıf fen bilimleri](https://tymm.meb.gov.tr/ogretim-programlari/fen-bilimleri-dersi/4) | 8 | 20 | 240 |
+| `grade3-life` | [MEB 3. sınıf hayat bilgisi](https://tymm.meb.gov.tr/ogretim-programlari/hayat-bilgisi-dersi/4) | 6 | 20 | 240 |
 
 - `curriculum.json` — temalar ve öğrenme çıktıları
 - `questions/<KOD>.json` — her öğrenme çıktısı için 12 soru. Biçim:

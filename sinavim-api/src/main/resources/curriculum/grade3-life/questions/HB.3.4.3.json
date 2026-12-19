@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.4.3-01",
+    "text": "Mustafa Kemal Atatürk hangi şehirde doğmuştur?",
+    "options": [
+      "Ankara",
+      "Selanik",
+      "İstanbul",
+      "Samsun"
+    ],
+    "answer": 1,
+    "explanation": "Mustafa Kemal Atatürk 1881 yılında Selanik'te doğmuştur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.3-02",
+    "text": "Atatürk, 23 Nisan Ulusal Egemenlik Bayramı'nı kimlere armağan etmiştir?",
+    "options": [
+      "Gençlere",
+      "Öğretmenlere",
+      "Askerlere",
+      "Çocuklara"
+    ],
+    "answer": 3,
+    "explanation": "Atatürk 23 Nisan'ı çocuklara armağan etmiştir. Bu yüzden bayramın adı Ulusal Egemenlik ve Çocuk Bayramı'dır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.3-03",
+    "text": "Atatürk yeni Türk harflerini halka kendisi de öğretmiştir. Bu nedenle ona hangi unvan verilmiştir?",
+    "options": [
+      "Başöğretmen",
+      "Başkomutan",
+      "Mareşal",
+      "Gazi"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk, 1928 yılında kabul edilen yeni Türk harflerini halka öğretmek için yazı tahtasının başına geçmiştir. Bu yüzden ona Başöğretmen denmiştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.3-04",
+    "text": "Geleceği önceden düşünüp ona göre plan yapmak hangi kişilik özelliğidir?",
+    "options": [
+      "Dürüstlük",
+      "Adalet",
+      "İleri görüşlülük",
+      "Çalışkanlık"
+    ],
+    "answer": 2,
+    "explanation": "İleri görüşlü kişi geleceği önceden düşünür ve planlarını buna göre yapar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.3-05",
+    "text": "Atatürk'ün annesi ve babasının adları hangi seçenekte doğru verilmiştir?",
+    "options": [
+      "Zübeyde Hanım ve Ali Rıza Efendi",
+      "Zübeyde Hanım ve Ahmet Efendi",
+      "Ayşe Hanım ve Ali Rıza Efendi",
+      "Fatma Hanım ve Hasan Efendi"
+    ],
+    "answer": 0,
+    "explanation": "Atatürk'ün annesi Zübeyde Hanım, babası Ali Rıza Efendi'dir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.3-06",
+    "text": "Atatürk, Kurtuluş Savaşı'nda bütün zorluklara rağmen vazgeçmeden mücadele etmiştir. Bu durum hangi özelliğini gösterir?",
+    "options": [
+      "Adalet",
+      "Dürüstlük",
+      "Azim ve kararlılık",
+      "Cömertlik"
+    ],
+    "answer": 2,
+    "explanation": "Zorluklar karşısında vazgeçmeden hedefe doğru çalışmak azim ve kararlılıktır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.3-07",
+    "text": "Atatürk, kadınların da erkekler gibi seçme ve seçilme hakkına sahip olmasını sağlamıştır. Bu durum hangi özelliğini gösterir?",
+    "options": [
+      "Çalışkanlık",
+      "Analitik düşünme",
+      "Dürüstlük",
+      "Adalet"
+    ],
+    "answer": 3,
+    "explanation": "Kadın ve erkeğe eşit hak tanımak, herkese eşit davranmak yani adalettir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.3-08",
+    "text": "Her zaman doğruyu söyleyen ve sözünde duran kişi hangi özelliğe sahiptir?",
+    "options": [
+      "İleri görüşlülük",
+      "Dürüstlük",
+      "Analitik düşünme",
+      "Çözüm odaklılık"
+    ],
+    "answer": 1,
+    "explanation": "Doğruyu söylemek ve verdiği sözü tutmak dürüstlüktür.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.3-09",
+    "text": "Aşağıdakilerden hangisi Atatürk'ün önderliğinde gerçekleşmiştir?",
+    "options": [
+      "İstanbul'un fethedilmesi",
+      "Matbaanın icat edilmesi",
+      "Telefonun icat edilmesi",
+      "Cumhuriyet'in ilan edilmesi"
+    ],
+    "answer": 3,
+    "explanation": "Cumhuriyet, Atatürk'ün önderliğinde 29 Ekim 1923 tarihinde ilan edilmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.3-10",
+    "text": "Bir sorunu parçalarına ayırıp her parçayı dikkatle inceleyerek düşünmek hangi kişilik özelliğidir?",
+    "options": [
+      "Azim ve kararlılık",
+      "Analitik düşünme",
+      "Dürüstlük",
+      "Adalet"
+    ],
+    "answer": 1,
+    "explanation": "Bir sorunu parçalara ayırıp her birini inceleyerek düşünmek analitik düşünmedir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.3-11",
+    "text": "Can'ın sınıfında kitaplık için yer yoktu. Can şikâyet etmek yerine duvara küçük bir raf takılmasını önerdi. Can, Atatürk'ün hangi özelliğine benzer davranmıştır?",
+    "options": [
+      "Çözüm odaklılık",
+      "Dürüstlük",
+      "Adalet",
+      "İleri görüşlülük"
+    ],
+    "answer": 0,
+    "explanation": "Can sorundan yakınmak yerine bir çözüm yolu bulmuştur. Bu, çözüm odaklılıktır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.3-12",
+    "text": "Aşağıdaki özellik ve davranış eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+      "Dürüstlük: Her zaman doğruyu söylemek",
+      "Adalet: Herkese eşit davranmak",
+      "Azim ve kararlılık: Zorlukta hemen vazgeçmek",
+      "Çalışkanlık: İşini emek vererek yapmak"
+    ],
+    "answer": 2,
+    "explanation": "Azim ve kararlılık, zorluklara rağmen vazgeçmemektir. Hemen vazgeçmek bu özelliğin tam tersidir.",
+    "difficulty": 3
+  }
+]

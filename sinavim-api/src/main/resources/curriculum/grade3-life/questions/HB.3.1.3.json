@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.1.3-01",
+    "text": "Aşağıdakilerden hangisi bir çocuk hakkıdır?",
+    "options": [
+      "Araba kullanma",
+      "Okulu bırakıp çalışma",
+      "Gece geç saatlere kadar çalışma",
+      "Oyun oynama ve dinlenme"
+    ],
+    "answer": 3,
+    "explanation": "Oyun oynamak ve dinlenmek her çocuğun hakkıdır. Diğerleri çocuklar için uygun değildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.3-02",
+    "text": "Çocukların haklarını belirleyen uluslararası belgenin adı nedir?",
+    "options": [
+      "Sınıf Kuralları Sözleşmesi",
+      "Çocuk Haklarına Dair Sözleşme",
+      "Okul Kütüphanesi Kuralları",
+      "Okul Gezisi İzin Belgesi"
+    ],
+    "answer": 1,
+    "explanation": "Çocukların haklarını Çocuk Haklarına Dair Sözleşme belirler. Ülkemiz de bu sözleşmeyi kabul etmiştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.3-03",
+    "text": "Elif hastalandığında doktora götürüldü ve tedavi edildi. Bu durum Elif'in hangi hakkıyla ilgilidir?",
+    "options": [
+      "Oyun hakkı",
+      "Eğitim hakkı",
+      "Sağlık hakkı",
+      "İsim hakkı"
+    ],
+    "answer": 2,
+    "explanation": "Hastalanan çocuğun tedavi edilmesi sağlık hakkıyla ilgilidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.3-04",
+    "text": "Can, sınıf toplantısında okul bahçesiyle ilgili fikrini söyledi ve arkadaşları onu dinledi. Bu durum hangi hakla ilgilidir?",
+    "options": [
+      "Düşüncesini ifade etme hakkı",
+      "Sağlık hakkı",
+      "İsim ve vatandaşlık hakkı",
+      "Oyun ve dinlenme hakkı"
+    ],
+    "answer": 0,
+    "explanation": "Çocukların kendilerini ilgilendiren konularda düşüncelerini özgürce söyleme hakkı vardır. Bu, düşüncesini ifade etme hakkıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.3-05",
+    "text": "Aşağıdakilerden hangisi ayrımcılığa uğramama hakkına uygun bir davranıştır?",
+    "options": [
+      "Gözlük taktığı için bir arkadaşını oyuna almamak",
+      "Sınıfa yeni gelen öğrenciyle hiç konuşmamak",
+      "Farklı dil konuşan yeni arkadaşını oyuna almak",
+      "Yalnızca aynı sokakta oturanlarla oynamak"
+    ],
+    "answer": 2,
+    "explanation": "Hiçbir çocuk farklı olduğu için dışlanmamalıdır. Farklı dil konuşan arkadaşını oyuna almak bu hakka uygundur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.3-06",
+    "text": "Zeynep ve arkadaşları çocuk haklarını tanıtmak için okul panosu hazırlayacak. İlk olarak ne yapmalıdırlar?",
+    "options": [
+      "Panoyu asıp sonra ne yazacaklarını düşünmelidirler",
+      "Plan yapıp görevleri paylaşmalıdırlar",
+      "Çalışmayı bitmiş sayıp değerlendirmelidirler",
+      "Konuşmadan kâğıtları kesmeye başlamalıdırlar"
+    ],
+    "answer": 1,
+    "explanation": "Bir fikri eyleme dönüştürmenin ilk adımı plan yapmaktır. Plan yapılırken görevler de paylaşılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.3-07",
+    "text": "Mert, çocuk haklarını tanıtan bir afiş için plan yapıyor. Aşağıdakilerden hangisi planında yer almalıdır?",
+    "options": [
+      "Afişin ne kadar beğenildiği",
+      "Hangi arkadaşının afişini kopyalayacağı",
+      "Afişi kimseye göstermeyeceği",
+      "Afişte anlatacağı haklar ve malzemeler"
+    ],
+    "answer": 3,
+    "explanation": "Planda ne yapılacağı ve hangi malzemelerin gerektiği yazılır. Afişin beğenilip beğenilmediği ise sonra, değerlendirmede düşünülür.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.3-08",
+    "text": "Ali'nin grubu, hazırladığı çocuk hakları sunumunu şu anda sınıfa anlatıyor. Grup hangi aşamadadır?",
+    "options": [
+      "Planı uygulama",
+      "Plan yapma",
+      "Değerlendirme",
+      "Görev paylaşma"
+    ],
+    "answer": 0,
+    "explanation": "Grup planladığı sunumu yapıyor. Bu, planı uygulama aşamasıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.3-09",
+    "text": "Deniz'in grubu çocuk hakları panosunu astı. Grup şimdi değerlendirme yapacak. Grup hangi soruyu sormalıdır?",
+    "options": [
+      "Panoyu okulun hangi gününde asmalıyız?",
+      "Panomuz çocuk haklarını tanıtabildi mi?",
+      "Hangi renk kartonları almalıyız?",
+      "Görevleri nasıl paylaşmalıyız?"
+    ],
+    "answer": 1,
+    "explanation": "Değerlendirmede yapılan çalışmanın amacına ulaşıp ulaşmadığı sorgulanır. Diğer sorular plan yaparken sorulur.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.3-10",
+    "text": "Aşağıdakilerden hangisi çocuğun korunma hakkıyla ilgilidir?",
+    "options": [
+      "Çocuğun okula kaydının yapılması",
+      "Çocuğun parkta arkadaşlarıyla oynaması",
+      "Çocukların tehlikeli işlerde çalıştırılmaması",
+      "Çocuğun hastalanınca hastanede tedavi edilmesi"
+    ],
+    "answer": 2,
+    "explanation": "Çocukların ağır ve tehlikeli işlerden korunması korunma hakkıdır. Okula kayıt eğitim, oyun oyun hakkı, tedavi ise sağlık hakkıyla ilgilidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.3-11",
+    "text": "Ece afişi için çocuk hakları hakkında doğru bilgi toplamak istiyor. Aşağıdakilerden hangisi güvenilir bir kaynaktır?",
+    "options": [
+      "Okul kütüphanesindeki çocuk hakları kitabı",
+      "Kimin yazdığı belli olmayan bir paylaşım",
+      "Bir arkadaşından duyduğu söylenti",
+      "Bir çizgi filmdeki uydurma hikâye"
+    ],
+    "answer": 0,
+    "explanation": "Okul kütüphanesindeki kitaplar güvenilir kaynaklardır. Kimin yazdığı belli olmayan paylaşımlar ve söylentiler güvenilir değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.3-12",
+    "text": "Aşağıdakilerden hangisi Çocuk Haklarına Dair Sözleşme'de yer alan haklardan biri değildir?",
+    "options": [
+      "Eğitim ve öğrenim görme hakkı",
+      "Sağlıklı yaşama ve tedavi hakkı",
+      "Oyun oynama ve dinlenme hakkı",
+      "İstediği gün okula gitmeme hakkı"
+    ],
+    "answer": 3,
+    "explanation": "Sözleşmede eğitim, sağlık, oyun ve dinlenme hakları vardır. Okula gitmemek bir hak değildir; eğitim her çocuk için önemlidir.",
+    "difficulty": 3
+  }
+]
