@@ -60,8 +60,8 @@
             <tr v-for="e in data.exams" :key="e.id" class="border-t border-slate-100 hover:bg-slate-50 cursor-pointer"
               @click="navigateTo(`/admin/sinavlar/${e.id}`)">
               <td class="py-2.5 px-5 whitespace-nowrap text-slate-700">{{ formatDateTime(e.startedAt) }}</td>
-              <td class="py-2.5 px-4 whitespace-nowrap text-slate-700" :title="`${e.fromTopic.title} → ${e.toTopic.title}`">
-                {{ e.fromTopic.code }}<template v-if="e.fromTopic.id !== e.toTopic.id"> → {{ e.toTopic.code }}</template>
+              <td class="py-2.5 px-4 text-slate-700 min-w-56">
+                <TopicRange :from="e.fromTopic" :to="e.toTopic" layout="stacked" />
               </td>
               <td class="py-2.5 px-4 text-right tabular">{{ e.questionCount }}</td>
               <td class="py-2.5 px-4 whitespace-nowrap tabular">

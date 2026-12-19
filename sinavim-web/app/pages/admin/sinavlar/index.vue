@@ -33,8 +33,9 @@
               <td class="py-3 px-4">
                 <NuxtLink :to="`/admin/uyeler/${e.userId}`" class="font-semibold text-indigo-600 hover:underline" @click.stop>{{ e.username }}</NuxtLink>
               </td>
-              <td class="py-3 px-4 whitespace-nowrap text-slate-700">
-                {{ e.grade }}. sınıf · {{ e.fromTopicCode }}<template v-if="e.fromTopicCode !== e.toTopicCode"> → {{ e.toTopicCode }}</template>
+              <td class="py-3 px-4 text-slate-700 min-w-56">
+                <span class="block text-xs text-slate-500">{{ e.grade }}. sınıf</span>
+                <TopicRange :from="{ code: e.fromTopicCode, title: e.fromTopicTitle }" :to="{ code: e.toTopicCode, title: e.toTopicTitle }" layout="stacked" />
               </td>
               <td class="py-3 px-4 text-right tabular">{{ e.questionCount }}</td>
               <td class="py-3 px-4 whitespace-nowrap tabular">

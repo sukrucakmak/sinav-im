@@ -50,7 +50,7 @@
       <section v-if="question" class="rounded-3xl bg-white border border-slate-200 p-5 sm:p-8 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
           <span class="text-indigo-600 font-extrabold text-lg">Soru {{ question.position }} / {{ exam.questionCount }}</span>
-          <UBadge color="neutral" variant="subtle" :title="question.topicTitle">{{ question.topicCode }}</UBadge>
+          <TopicLabel :code="question.topicCode" :title="question.topicTitle" />
         </div>
         <QuestionText :text="question.text" class="text-lg sm:text-xl font-semibold leading-relaxed" />
         <!-- eslint-disable-next-line vue/no-v-html -->
