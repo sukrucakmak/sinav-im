@@ -1,0 +1,170 @@
+[
+  {
+    "id": "T.3.8.1-01",
+    "passage": "İzin İstemek\n\nDeniz odasına girdiğinde kardeşi Emir'i masasında buldu.\n— Emir, defterimi neden karıştırıyorsun?\n— Resimlerine bakmak istedim. Çok güzel çizmişsin!\n— Teşekkür ederim ama önce bana sormalıydın. Defterim benim özel eşyam.\nEmir bir an düşündü. Sonra defteri kapatıp ablasına uzattı.\n— Haklısın, özür dilerim. Bir dahaki sefere izin isteyeceğim.\n— Özrünü kabul ediyorum. Şimdi istersen resimlere birlikte bakalım.\nİki kardeş gülümseyerek resimleri incelemeye başladı.",
+    "text": "Metnin konusu nedir?",
+    "options": [
+      "Güzel resim yapmayı adım adım öğrenmek",
+      "Defterleri düzenli tutmanın farklı yolları",
+      "Kardeşlerin odada birlikte ders çalışması",
+      "Başkasının eşyası için izin istemek"
+    ],
+    "answer": 3,
+    "explanation": "Metinde Emir, ablasının defterine izinsiz baktığı için uyarılıyor ve bundan sonra izin isteyeceğini söylüyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.1-02",
+    "passage": "İzin İstemek\n\nDeniz odasına girdiğinde kardeşi Emir'i masasında buldu.\n— Emir, defterimi neden karıştırıyorsun?\n— Resimlerine bakmak istedim. Çok güzel çizmişsin!\n— Teşekkür ederim ama önce bana sormalıydın. Defterim benim özel eşyam.\nEmir bir an düşündü. Sonra defteri kapatıp ablasına uzattı.\n— Haklısın, özür dilerim. Bir dahaki sefere izin isteyeceğim.\n— Özrünü kabul ediyorum. Şimdi istersen resimlere birlikte bakalım.\nİki kardeş gülümseyerek resimleri incelemeye başladı.",
+    "text": "Emir'in \"Çok güzel çizmişsin!\" cümlesinin sonundaki ünlem işareti hangi duyguyu gösterir?",
+    "options": [
+      "Korku",
+      "Beğeni",
+      "Öfke",
+      "Üzüntü"
+    ],
+    "answer": 1,
+    "explanation": "Emir, ablasının resimlerini çok beğendiğini söylüyor. Ünlem işareti bu beğeni duygusunu güçlü bir şekilde gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.1-03",
+    "passage": "İzin İstemek\n\nDeniz odasına girdiğinde kardeşi Emir'i masasında buldu.\n— Emir, defterimi neden karıştırıyorsun?\n— Resimlerine bakmak istedim. Çok güzel çizmişsin!\n— Teşekkür ederim ama önce bana sormalıydın. Defterim benim özel eşyam.\nEmir bir an düşündü. Sonra defteri kapatıp ablasına uzattı.\n— Haklısın, özür dilerim. Bir dahaki sefere izin isteyeceğim.\n— Özrünü kabul ediyorum. Şimdi istersen resimlere birlikte bakalım.\nİki kardeş gülümseyerek resimleri incelemeye başladı.",
+    "text": "Metne göre Emir nasıl bir davranış göstermiştir?",
+    "options": [
+      "Hatasını anlayıp özür dilemiştir.",
+      "Ablasının defterini saklamıştır.",
+      "Ablasına kızıp odadan çıkmıştır.",
+      "Resimleri beğenmediğini söylemiştir."
+    ],
+    "answer": 0,
+    "explanation": "Emir, \"Haklısın, özür dilerim.\" diyerek hatasını kabul ediyor ve defteri ablasına geri veriyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.1-04",
+    "passage": "Sınıf Başkanı Seçimi\n\n12 Ekim Pazartesi\nBugün sınıfımızda başkanlık seçimi yaptık. Elif, Kerem ve ben aday olmuştuk. Arkadaşlarımıza neler yapmak istediğimizi anlattık. Sonra herkes oyunu gizlice bir kâğıda yazıp kutuya attı. Oylar sayıldığında Elif seçilmişti. Önce biraz üzüldüm ama sonra Elif'i tebrik ettim. Öğretmenimiz, herkesin oyunun eşit değerde olduğunu ve sonuca saygı duymanın önemli olduğunu söyledi. Ne güzel bir gündü! Yarın sınıf kitaplığını düzenlerken Elif'e yardım edeceğim.\nYusuf",
+    "text": "Yusuf seçim sonucunda nasıl davranmıştır?",
+    "options": [
+      "Öğretmeninden oyların bir kez daha sayılmasını istemiştir.",
+      "Elif'le artık hiç konuşmamaya karar vermiştir.",
+      "Elif'i tebrik edip ona yardım etmeye karar vermiştir.",
+      "Seçime aday olamadığı için çok üzülmüştür."
+    ],
+    "answer": 2,
+    "explanation": "Yusuf önce biraz üzülse de Elif'i tebrik ediyor ve sınıf kitaplığını düzenlerken ona yardım edeceğini yazıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.1-05",
+    "passage": "Sınıf Başkanı Seçimi\n\n12 Ekim Pazartesi\nBugün sınıfımızda başkanlık seçimi yaptık. Elif, Kerem ve ben aday olmuştuk. Arkadaşlarımıza neler yapmak istediğimizi anlattık. Sonra herkes oyunu gizlice bir kâğıda yazıp kutuya attı. Oylar sayıldığında Elif seçilmişti. Önce biraz üzüldüm ama sonra Elif'i tebrik ettim. Öğretmenimiz, herkesin oyunun eşit değerde olduğunu ve sonuca saygı duymanın önemli olduğunu söyledi. Ne güzel bir gündü! Yarın sınıf kitaplığını düzenlerken Elif'e yardım edeceğim.\nYusuf",
+    "text": "Metnin ana fikri nedir?",
+    "options": [
+      "Seçim sonuçlarına saygı göstermek gerekir.",
+      "Sınıf kitaplığı her gün düzenlenmelidir.",
+      "Oylar herkesin önünde söylenmelidir.",
+      "En çok konuşan kişi başkan olmalıdır."
+    ],
+    "answer": 0,
+    "explanation": "Yusuf seçilemese de sonuca saygı duyuyor; öğretmen de sonuca saygının önemini vurguluyor. Oyların gizli verildiği metinde açıkça yazıyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.1-06",
+    "passage": "Sınıf Başkanı Seçimi\n\n12 Ekim Pazartesi\nBugün sınıfımızda başkanlık seçimi yaptık. Elif, Kerem ve ben aday olmuştuk. Arkadaşlarımıza neler yapmak istediğimizi anlattık. Sonra herkes oyunu gizlice bir kâğıda yazıp kutuya attı. Oylar sayıldığında Elif seçilmişti. Önce biraz üzüldüm ama sonra Elif'i tebrik ettim. Öğretmenimiz, herkesin oyunun eşit değerde olduğunu ve sonuca saygı duymanın önemli olduğunu söyledi. Ne güzel bir gündü! Yarın sınıf kitaplığını düzenlerken Elif'e yardım edeceğim.\nYusuf",
+    "text": "Bu metinde anlatılan olay nedir?",
+    "options": [
+      "Okul kitaplığına yeni kitaplar gelmesi",
+      "Yusuf'un yeni bir sınıfa geçmesi",
+      "Öğretmenin sınıfa ödev vermesi",
+      "Sınıfta yapılan başkanlık seçimi"
+    ],
+    "answer": 3,
+    "explanation": "Yusuf günlüğünde sınıflarında yapılan başkanlık seçimini anlatıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.1-07",
+    "passage": "Ormanın Salıncağı\n\nOrmandaki tek salıncağa her gün Ayı biniyordu. Tavşan, Sincap ve Kirpi onu uzaktan izliyordu. Bir gün Sincap cesaretini topladı ve Ayı'ya sordu:\n— Salıncak hepimizin değil mi? Biz de binmek istiyoruz.\nAyı önce homurdandı. Sonra arkadaşlarının üzgün yüzlerini görünce düşündü: \"Ben her gün binerken onlar hep bekliyor.\" Ertesi gün hayvanlar bir sıra oluşturdu. Herkes sırayla salıncağa bindi. Ayı, arkadaşlarını sallarken en çok kendisinin eğlendiğini fark etti.",
+    "text": "Sincap'ın \"Salıncak hepimizin değil mi?\" cümlesinin sonundaki soru işareti neyi gösterir?",
+    "options": [
+      "Sincap'ın çok sevindiğini",
+      "Sincap'ın Ayı'ya bir soru sorduğunu",
+      "Sincap'ın sözünü yarıda bıraktığını",
+      "Sincap'ın Ayı'ya bağırdığını"
+    ],
+    "answer": 1,
+    "explanation": "Soru işareti, soru soran cümlelerin sonuna konur. Sincap burada Ayı'ya salıncağın herkesin olup olmadığını soruyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.1-08",
+    "passage": "Ormanın Salıncağı\n\nOrmandaki tek salıncağa her gün Ayı biniyordu. Tavşan, Sincap ve Kirpi onu uzaktan izliyordu. Bir gün Sincap cesaretini topladı ve Ayı'ya sordu:\n— Salıncak hepimizin değil mi? Biz de binmek istiyoruz.\nAyı önce homurdandı. Sonra arkadaşlarının üzgün yüzlerini görünce düşündü: \"Ben her gün binerken onlar hep bekliyor.\" Ertesi gün hayvanlar bir sıra oluşturdu. Herkes sırayla salıncağa bindi. Ayı, arkadaşlarını sallarken en çok kendisinin eğlendiğini fark etti.",
+    "text": "Metnin sonunda Ayı ile ilgili hangisi söylenebilir?",
+    "options": [
+      "Salıncağı ormanın başka bir yerine taşımıştır.",
+      "Arkadaşlarının salıncağa binmesini yasaklamıştır.",
+      "Paylaşmanın da eğlenceli olduğunu anlamıştır.",
+      "Salıncağa bir daha hiç binmemeye karar vermiştir."
+    ],
+    "answer": 2,
+    "explanation": "Ayı, arkadaşlarını sallarken en çok kendisinin eğlendiğini fark ediyor. Bu, paylaşmanın onu da mutlu ettiğini gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.1-09",
+    "passage": "Ormanın Salıncağı\n\nOrmandaki tek salıncağa her gün Ayı biniyordu. Tavşan, Sincap ve Kirpi onu uzaktan izliyordu. Bir gün Sincap cesaretini topladı ve Ayı'ya sordu:\n— Salıncak hepimizin değil mi? Biz de binmek istiyoruz.\nAyı önce homurdandı. Sonra arkadaşlarının üzgün yüzlerini görünce düşündü: \"Ben her gün binerken onlar hep bekliyor.\" Ertesi gün hayvanlar bir sıra oluşturdu. Herkes sırayla salıncağa bindi. Ayı, arkadaşlarını sallarken en çok kendisinin eğlendiğini fark etti.",
+    "text": "Metnin ana fikri nedir?",
+    "options": [
+      "Güçlü olan her zaman sıranın en başında olmalıdır.",
+      "Ortak kullanılan şeylerde herkesin eşit hakkı vardır.",
+      "Salıncaklar yalnızca küçük ve hızlı hayvanlar içindir.",
+      "Ormana her yıl yeni oyuncaklar yapılmalıdır."
+    ],
+    "answer": 1,
+    "explanation": "Hayvanlar ortak salıncağa sırayla binerek eşit şekilde yararlanıyor. Metin bu eşitliğin önemini anlatıyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.1-10",
+    "passage": "İnternette Kendimizi Koruyalım\n\nİnternet, bilgi edinmek ve eğlenmek için çok faydalıdır. Ancak internette dikkatli olmak da bizim sorumluluğumuzdur. Adımız, ev adresimiz, okulumuzun adı ve telefon numaramız kişisel bilgilerimizdir. Bu bilgileri tanımadığımız kişilerle asla paylaşmamalıyız. Şifrelerimizi de yalnızca ailemiz bilmelidir. Peki, bir oyunda yabancı biri bizden fotoğraf isterse ne yapmalıyız? Böyle bir durumda hemen ailemize ya da öğretmenimize haber vermeliyiz. Unutmayalım, kişisel bilgilerimizi korumak hem hakkımız hem de görevimizdir!",
+    "text": "Bu metin daha çok hangi konuda bilgi vermektedir?",
+    "options": [
+      "Bilgisayar oyunlarının nasıl yapıldığı",
+      "Telefon numarasının nasıl ezberleneceği",
+      "İnternette kişisel bilgilerin korunması",
+      "Okuldaki bilgisayar dersinin önemi"
+    ],
+    "answer": 2,
+    "explanation": "Metin, kişisel bilgilerimizi ve şifrelerimizi internette nasıl koruyacağımızı anlatıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.1-11",
+    "passage": "İnternette Kendimizi Koruyalım\n\nİnternet, bilgi edinmek ve eğlenmek için çok faydalıdır. Ancak internette dikkatli olmak da bizim sorumluluğumuzdur. Adımız, ev adresimiz, okulumuzun adı ve telefon numaramız kişisel bilgilerimizdir. Bu bilgileri tanımadığımız kişilerle asla paylaşmamalıyız. Şifrelerimizi de yalnızca ailemiz bilmelidir. Peki, bir oyunda yabancı biri bizden fotoğraf isterse ne yapmalıyız? Böyle bir durumda hemen ailemize ya da öğretmenimize haber vermeliyiz. Unutmayalım, kişisel bilgilerimizi korumak hem hakkımız hem de görevimizdir!",
+    "text": "Metnin son cümlesindeki ünlem işareti neyi gösterir?",
+    "options": [
+      "Önemli bir uyarının vurgulandığını",
+      "Cümlenin aslında bir soru olduğunu",
+      "Yazarın bir şeyden çok korktuğunu",
+      "Cümlenin yarıda kesilip kaldığını"
+    ],
+    "answer": 0,
+    "explanation": "\"Unutmayalım\" diye başlayan son cümle okura önemli bir uyarı yapıyor. Ünlem işareti bu uyarıyı güçlendirir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.1-12",
+    "passage": "İnternette Kendimizi Koruyalım\n\nİnternet, bilgi edinmek ve eğlenmek için çok faydalıdır. Ancak internette dikkatli olmak da bizim sorumluluğumuzdur. Adımız, ev adresimiz, okulumuzun adı ve telefon numaramız kişisel bilgilerimizdir. Bu bilgileri tanımadığımız kişilerle asla paylaşmamalıyız. Şifrelerimizi de yalnızca ailemiz bilmelidir. Peki, bir oyunda yabancı biri bizden fotoğraf isterse ne yapmalıyız? Böyle bir durumda hemen ailemize ya da öğretmenimize haber vermeliyiz. Unutmayalım, kişisel bilgilerimizi korumak hem hakkımız hem de görevimizdir!",
+    "text": "Metne göre internette yabancı biri bizden fotoğraf isterse ne yapmalıyız?",
+    "options": [
+      "Fotoğrafı hiç beklemeden o kişiye göndermeliyiz.",
+      "O kişiye oyundaki şifremizi söylemeliyiz.",
+      "O kişiye okulumuzun adını ve adresini yazmalıyız.",
+      "Hemen ailemize ya da öğretmenimize haber vermeliyiz."
+    ],
+    "answer": 3,
+    "explanation": "Metinde böyle bir durumda hemen ailemize ya da öğretmenimize haber vermemiz gerektiği yazıyor.",
+    "difficulty": 2
+  }
+]

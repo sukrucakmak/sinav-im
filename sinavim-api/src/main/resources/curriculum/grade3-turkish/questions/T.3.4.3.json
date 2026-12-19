@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.4.3-01",
+    "text": "“Çantama şunları koydum ( ) kitap, defter ve kalem.” cümlesinde ayraçla gösterilen yere hangi işaret gelmelidir?",
+    "options": [
+      "nokta (.)",
+      "virgül (,)",
+      "soru işareti (?)",
+      "iki nokta (:)"
+    ],
+    "answer": 3,
+    "explanation": "Kendisinden sonra örnek ya da açıklama verilecek sözlerin sonuna iki nokta konur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.3-02",
+    "text": "Hangi cümlede tırnak işareti doğru kullanılmıştır?",
+    "options": [
+      "Dün “Uçan Balon” adlı kitabı okudum.",
+      "Dün Uçan Balon adlı “kitabı” okudum.",
+      "“Dün Uçan Balon” adlı kitabı okudum.",
+      "Dün “Uçan Balon adlı kitabı” okudum."
+    ],
+    "answer": 0,
+    "explanation": "Kitap adları tırnak içinde yazılabilir; tırnak yalnızca kitabın adını içine alır: “Uçan Balon”.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.3-03",
+    "text": "Hangi cümlede ayraçla gösterilen yere iki nokta gelmelidir?",
+    "options": [
+      "Ders bitince ( ) arkadaşlarımla hemen eve gittim.",
+      "Bahçede üç renk çiçek vardı ( ) kırmızı, sarı ve mor.",
+      "Kitabı okudum ve onu çok beğendim ( )",
+      "Bu kitabı daha önce sen de okudun mu ( )"
+    ],
+    "answer": 1,
+    "explanation": "Bu cümlede ayraçtan sonra çiçeklerin renkleri açıklanıyor. Açıklama ya da örnekten önce iki nokta konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.3-04",
+    "text": "Hangi cümlede başkasının sözü doğru aktarılmıştır?",
+    "options": [
+      "“Öğretmenimiz her gün biraz kitap okuyun.” dedi.",
+      "Öğretmenimiz “her gün biraz kitap okuyun dedi.”",
+      "Öğretmenimiz “Her gün biraz kitap okuyun.” dedi.",
+      "Öğretmenimiz her gün “biraz kitap okuyun.” dedi."
+    ],
+    "answer": 2,
+    "explanation": "Başkasının sözü aynen aktarılırken yalnızca o söz tırnak içine alınır ve büyük harfle başlar.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.3-05",
+    "text": "Hangi cümlede iki nokta doğru kullanılmıştır?",
+    "options": [
+      "Kütüphanede üç tür kitap var: masal, şiir ve bilgi.",
+      "Kütüphanede: üç tür kitap var, masal ve şiir.",
+      "Ali bu kitabı: dün akşam yatmadan önce bitirdi.",
+      "Ben: her gün yatmadan önce kitap okurum."
+    ],
+    "answer": 0,
+    "explanation": "İki nokta, açıklama ya da örnek verilmeden önce konur. İlk cümlede iki noktadan sonra kitap türleri sıralanıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.3-06",
+    "text": "Hangi cümlede yazım ya da noktalama yanlışı vardır?",
+    "options": [
+      "Bu kitabı Zeynep'e hediye ettim.",
+      "Ece “bu kitabı çok sevdim.” dedi.",
+      "Kitap fuarı 15 Nisan'da başlayacak.",
+      "Kütüphaneden iki kitap aldım: bir masal ve bir şiir kitabı."
+    ],
+    "answer": 1,
+    "explanation": "Aynen aktarılan söz tırnak içine alınır ve büyük harfle başlar: Ece “Bu kitabı çok sevdim.” dedi.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.3-07",
+    "text": "Hangi cümlede noktalama yanlışı vardır?",
+    "options": [
+      "Bu kitabı çok beğendim!",
+      "Kitabını bana verir misin?",
+      "Kitabın adı “Kayıp Ayraç”.",
+      "Hangi kitabı okumak istersin."
+    ],
+    "answer": 3,
+    "explanation": "Soru soran cümlenin sonuna soru işareti konur: Hangi kitabı okumak istersin?",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.3-08",
+    "text": "Aşağıdaki cümledeki yanlış nasıl düzeltilmelidir?\nDeniz kütüphaneden “Yıldız Avcısı” adlı kitabı aldı",
+    "options": [
+      "Kitap adındaki tırnaklar kaldırılmalıdır.",
+      "“Deniz” küçük harfle yazılmalıdır.",
+      "Cümlenin sonuna nokta konmalıdır.",
+      "Cümlenin sonuna soru işareti konmalıdır."
+    ],
+    "answer": 2,
+    "explanation": "Tamamlanmış, bilgi veren bir cümlenin sonuna nokta konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.3-09",
+    "text": "“Nehir dün kütüphaneden üç kitap aldı ( ) masal ( ) şiir ve bilmece kitabı ( )” cümlesinde ayraçla gösterilen yerlere sırasıyla hangi işaretler gelmelidir?",
+    "options": [
+      "nokta, virgül, nokta",
+      "iki nokta, virgül, nokta",
+      "virgül, iki nokta, nokta",
+      "virgül, virgül, soru işareti"
+    ],
+    "answer": 1,
+    "explanation": "Örneklerden önce iki nokta, sıralanan sözcükler arasına virgül, cümle sonuna nokta konur.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.3-10",
+    "text": "Hangi cümlede tırnak işaretinin kullanılma nedeni diğerlerinden farklıdır?",
+    "options": [
+      "Annem “Kitabını çantana koymayı unutma.” dedi.",
+      "Ali “Ben de sizinle geliyorum.” dedi.",
+      "Öğretmen “Sessiz olalım.” dedi.",
+      "Dün “Deniz Feneri” adlı kitabı okudum."
+    ],
+    "answer": 3,
+    "explanation": "Son cümlede tırnak işareti bir kitap adını gösteriyor. Diğerlerinde ise birinin söylediği söz aynen aktarılıyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.3-11",
+    "text": "“Defne kütüphaneden iki kitap aldı masal ve şiir.” cümlesindeki yanlış nasıl düzeltilmelidir?",
+    "options": [
+      "“Defne” sözcüğü küçük harfle başlamalıdır.",
+      "Cümlenin sonuna soru işareti konmalıdır.",
+      "“aldı” sözcüğünden sonra iki nokta konmalıdır.",
+      "“masal” sözcüğünden sonra nokta konmalıdır."
+    ],
+    "answer": 2,
+    "explanation": "Kendisinden sonra açıklama yapılacak sözün sonuna iki nokta konur: Defne kütüphaneden iki kitap aldı: masal ve şiir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.3-12",
+    "text": "Hangi cümlede kitap adı doğru yazılmıştır?",
+    "options": [
+      "“Ormandaki Gizli Kapı” adlı kitabı aldım.",
+      "“ormandaki gizli kapı” adlı kitabı aldım.",
+      "“Ormandaki gizli kapı” adlı kitabı aldım.",
+      "“ormandaki Gizli Kapı” adlı kitabı aldım."
+    ],
+    "answer": 0,
+    "explanation": "Kitap adlarındaki her sözcük büyük harfle başlar: “Ormandaki Gizli Kapı”.",
+    "difficulty": 1
+  }
+]

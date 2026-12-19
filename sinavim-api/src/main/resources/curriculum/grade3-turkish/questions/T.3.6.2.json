@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.6.2-01",
+    "text": "Aşağıdaki cümlelerin hangisinde “soğuk” sözcüğü mecaz anlamda kullanılmıştır?",
+    "options": [
+      "Kışın deniz suyu çok soğuk olur.",
+      "Yeni komşumuz bize çok soğuk davrandı.",
+      "Soğuk süt içince boğazım ağrıdı.",
+      "Dışarısı çok soğuk, montunu giymelisin."
+    ],
+    "answer": 1,
+    "explanation": "Burada \"soğuk\" sıcaklık anlatmıyor; komşunun ilgisiz ve sevimsiz davrandığını anlatıyor. Bu, mecaz anlamdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.2-02",
+    "text": "Aşağıdaki cümlelerin hangisinde “tatlı” sözcüğü gerçek anlamında kullanılmıştır?",
+    "options": [
+      "Şekeri fazla koyunca çay çok tatlı oldu.",
+      "Bebeğin tatlı gülüşü herkesi mutlu etti.",
+      "Öğretmenimiz konuyu tatlı bir dille anlattı.",
+      "Ninemle bahçede tatlı tatlı sohbet ettik."
+    ],
+    "answer": 0,
+    "explanation": "Şeker katılan çayın tadı tatlıdır. \"Tatlı\" burada tat bildirdiği için gerçek anlamdadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.2-03",
+    "text": "“Bilim insanı, deney sonuçlarına kısaca göz attı.” cümlesindeki “göz atmak” deyiminin anlamı nedir?",
+    "options": [
+      "Uzun uzun incelemek",
+      "Gözünü kapatmak",
+      "Bir şeyi fırlatmak",
+      "Hızlıca bakmak"
+    ],
+    "answer": 3,
+    "explanation": "\"Göz atmak\", bir şeye kısaca ve hızlıca bakmak demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.2-04",
+    "text": "Aşağıdaki cümlelerin hangisinde “el ele vermek” deyimi anlamına uygun kullanılmıştır?",
+    "options": [
+      "Kavga eden iki takım el ele verip birbirine bağırdı.",
+      "Kerem robotu kimseden yardım almadan el ele vererek yaptı.",
+      "Sınıfça el ele verip bilim fuarını hazırladık.",
+      "Yorgun olduğum için el ele verip erkenden uyudum."
+    ],
+    "answer": 2,
+    "explanation": "\"El ele vermek\" birlikte çalışmak, yardımlaşmak demektir. Sınıfın fuarı birlikte hazırlaması bu anlama uygundur.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.6.2-05",
+    "text": "“Damlaya damlaya göl olur.” atasözünün anlamı nedir?",
+    "options": [
+      "Çok yağmur yağdığında göllerin hepsi hemen dolar.",
+      "Göllerdeki su asla boşa harcanmamalıdır.",
+      "Göller çok uzun yıllarda oluşur.",
+      "Küçük birikimler zamanla büyük bir şey oluşturur."
+    ],
+    "answer": 3,
+    "explanation": "Atasözü, küçük küçük biriktirilen şeylerin zamanla çoğalıp büyük bir şey olacağını anlatır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.2-06",
+    "text": "Mert ödevini ertesi güne bırakmak istedi ama annesi hemen yapmasını söyledi. Annesinin sözüne uygun atasözü hangisidir?",
+    "options": [
+      "Damlaya damlaya göl olur.",
+      "Bugünün işini yarına bırakma.",
+      "Bir elin nesi var, iki elin sesi var.",
+      "Sakla samanı, gelir zamanı."
+    ],
+    "answer": 1,
+    "explanation": "\"Bugünün işini yarına bırakma.\" atasözü, yapılması gereken işin ertelenmemesi gerektiğini anlatır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.2-07",
+    "text": "“İşleyen demir ışıldar.” atasözüyle anlatılmak istenen nedir?",
+    "options": [
+      "Sürekli çalışan kişi gelişir ve başarılı olur.",
+      "Demirden yapılan eşyalar sık sık parlatılmalıdır.",
+      "Çok çalışan kişi herkesten çabuk yorulur.",
+      "Paslanmış demir eşyalar hemen atılmalıdır."
+    ],
+    "answer": 0,
+    "explanation": "Kullanılan demir paslanmaz, parlar. Bunun gibi çalışmayı bırakmayan kişi de gelişir ve başarılı olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.2-08",
+    "text": "Ömer de Ela da robotu tek başına bitiremedi. İkisi birlikte çalışmaya başlayınca robotu kısa sürede tamamladılar. Bu durumu en iyi anlatan atasözü hangisidir?",
+    "options": [
+      "İşleyen demir ışıldar.",
+      "Sakla samanı, gelir zamanı.",
+      "Bir elin nesi var, iki elin sesi var.",
+      "Ağaç yaşken eğilir."
+    ],
+    "answer": 2,
+    "explanation": "Bu atasözü, birlikte çalışınca işlerin daha kolay başarıldığını anlatır. Ömer ile Ela da birlikte çalışınca robotu bitirmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.2-09",
+    "text": "“Etekleri zil çalmak” deyimi hangi duyguyu anlatır?",
+    "options": [
+      "Çok sevinmek",
+      "Çok korkmak",
+      "Çok yorulmak",
+      "Çok utanmak"
+    ],
+    "answer": 0,
+    "explanation": "\"Etekleri zil çalmak\", bir şeye çok sevinmek, çok neşelenmek demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.6.2-10",
+    "text": "Aşağıdaki cümlelerin hangisinde “kulak vermek” deyimi anlamına uygun kullanılmıştır?",
+    "options": [
+      "Kulağım ağrıdığı için doktora kulak verdim.",
+      "Müzik çok yüksek olunca kulak verip odadan çıktım.",
+      "Deneyi anlatan arkadaşımıza hepimiz kulak verdik.",
+      "Soğuk havada kulaklarımı korumak için kulak verdim."
+    ],
+    "answer": 2,
+    "explanation": "\"Kulak vermek\" dikkatle dinlemek demektir. Deneyi anlatan arkadaşı dikkatle dinlemek bu anlama uygundur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.6.2-11",
+    "text": "“Kardeşim için bu bilmece biraz ağır.” cümlesinde “ağır” sözcüğü hangi anlamda kullanılmıştır?",
+    "options": [
+      "Yavaş",
+      "Zor",
+      "Kilolu",
+      "Sessiz"
+    ],
+    "answer": 1,
+    "explanation": "Bilmecenin kilosu olmaz. Burada \"ağır\" mecaz anlamda \"zor, çözmesi güç\" demektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.6.2-12",
+    "text": "“Sakla samanı, gelir zamanı.” atasözü aşağıdaki durumların hangisine uygundur?",
+    "options": [
+      "Ela'nın derse geç kalmamak için her sabah erkenden kalkması",
+      "Ali'nin ödevini ertelemeden hemen yapması",
+      "İki arkadaşın birlikte çalışıp robotu bitirmesi",
+      "Deniz'in sakladığı eski kutuların maket yaparken işe yaraması"
+    ],
+    "answer": 3,
+    "explanation": "Bu atasözü, gereksiz görünen bir şeyin saklanırsa bir gün işe yarayacağını anlatır. Deniz'in sakladığı kutular da sonra işe yaramıştır.",
+    "difficulty": 3
+  }
+]

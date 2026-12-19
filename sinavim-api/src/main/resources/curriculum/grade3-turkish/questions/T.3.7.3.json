@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.7.3-01",
+    "text": "Hangi cümlede kesme işareti doğru kullanılmıştır?",
+    "options": [
+      "Halamlar Bursa'da oturuyor.",
+      "Yarın Erzurumda halk oyunları izleyeceğiz.",
+      "Bayramda Ali'nin dedesi'ne gittik.",
+      "Ankaradan gelen misafirlerimiz var."
+    ],
+    "answer": 0,
+    "explanation": "Özel adlara gelen ekler kesme işaretiyle ayrılır: Bursa'da. \"Erzurum'da\" ve \"Ankara'dan\" kesmeyle yazılmalıdır; \"dedesi\" özel ad olmadığı için kesme almaz.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.3-02",
+    "text": "Hangi cümlede yazım yanlışı vardır?",
+    "options": [
+      "Zeynep okulda her gün İngilizce öğreniyor.",
+      "Türkçemiz çok zengin ve güzel bir dildir.",
+      "Türkçe'yi doğru konuşmaya özen gösteririz.",
+      "Mert'in okulda en sevdiği ders Türkçedir."
+    ],
+    "answer": 2,
+    "explanation": "Dil adlarına gelen ekler kesme işaretiyle ayrılmaz. Doğrusu \"Türkçeyi\" biçimindedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.3-03",
+    "text": "Hangi cümlede kesme işareti yanlış kullanılmıştır?",
+    "options": [
+      "Bu yaz ailemle Antalya'ya tatile gittik.",
+      "Okulumuz'un bahçesinde bayrak dalgalanıyor.",
+      "Kerem'in dedesi köyde yaşıyor.",
+      "Kapadokya'daki peri bacaları çok ilginçti."
+    ],
+    "answer": 1,
+    "explanation": "Kesme işareti yalnızca özel adlara gelen ekleri ayırır. \"Okulumuz\" özel ad olmadığı için \"okulumuzun\" diye bitişik yazılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.3-04",
+    "text": "Hangi cümlede tırnak işareti doğru kullanılmıştır?",
+    "options": [
+      "Babaannem \"Bayramda bütün torunlarım bize gelsin dedi.\"",
+      "\"Babaannem\" bayramda bütün torunlarım bize gelsin dedi.",
+      "Babaannem bayramda \"bütün torunlarım\" bize gelsin dedi.",
+      "Babaannem \"Bayramda bütün torunlarım bize gelsin.\" dedi."
+    ],
+    "answer": 3,
+    "explanation": "Tırnak işareti, başkasının sözünü aynen aktarırken yalnızca o sözün başına ve sonuna konur. \"dedi\" sözcüğü tırnağın dışında kalır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.3-05",
+    "text": "Hangi cümlede tırnak işareti bir kitabın adını göstermek için kullanılmıştır?",
+    "options": [
+      "Öğretmen \"Yarın hep birlikte müzeye gideceğiz.\" dedi.",
+      "Ela dün \"Dedemin Sandığı\" adlı kitabı bitirdi.",
+      "Can sınıfta \"Lütfen sessiz olun!\" diye seslendi.",
+      "Annem \"Yemek hazır, sofraya gelin.\" dedi."
+    ],
+    "answer": 1,
+    "explanation": "Kitap adları tırnak içinde yazılabilir. Diğer cümlelerde tırnak işareti aynen aktarılan bir sözü göstermektedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.3-06",
+    "text": "Hangi cümlede virgül konması gereken yerlere virgül konmamıştır?",
+    "options": [
+      "Sofrada çorba, pilav ve ayran vardı.",
+      "Ayşe, Ömer ve Ela halay çekti.",
+      "Çinilerde mavi, yeşil ve beyaz renkler var.",
+      "Pazarda halı kilim heybe ve çorap satılıyordu."
+    ],
+    "answer": 3,
+    "explanation": "Sıralanan sözcükler virgülle ayrılır. Doğrusu \"halı, kilim, heybe ve çorap\" biçimindedir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.3-07",
+    "text": "Hangi cümlede virgül doğru yerde kullanılmıştır?",
+    "options": [
+      "Dede, bize bir masal anlatır mısın?",
+      "Dede bize, bir masal anlatır mısın?",
+      "Dede bize bir, masal anlatır mısın?",
+      "Dede bize bir masal, anlatır mısın?"
+    ],
+    "answer": 0,
+    "explanation": "Birine seslenirken kullanılan sözcükten sonra virgül konur. Burada seslenilen kişi \"Dede\" olduğu için virgül ondan sonra gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.3-08",
+    "text": "\"Selimiye Camisi ____ bulunur.\" cümlesindeki boşluğa hangisi yazılmalıdır?",
+    "options": [
+      "Edirnede",
+      "Edirne de",
+      "Edirne'de",
+      "Edirne'da"
+    ],
+    "answer": 2,
+    "explanation": "Şehir adları özel addır; aldıkları ek kesme işaretiyle ayrılır. \"Edirne\" sözcüğü \"e\" ile bittiği için ek \"-de\" olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.3-09",
+    "text": "Aşağıdaki cümlelerin hangisinde kesme işareti yanlış kullanılmıştır?",
+    "options": [
+      "Hepimiz Türk'üz ve dilimizi seviyoruz.",
+      "Bu yaz Trabzon'u gezdik.",
+      "Annem'in yaptığı mantı çok lezzetliydi.",
+      "Mimar Sinan'ın eserlerini inceledik."
+    ],
+    "answer": 2,
+    "explanation": "\"Annem\" bir özel ad değildir, bu yüzden ek kesme işaretiyle ayrılmaz. Doğrusu \"Annemin\" biçimindedir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.7.3-10",
+    "text": "Hangi cümle yazım ve noktalama bakımından doğrudur?",
+    "options": [
+      "Gezide Kapadokya'yı, Ürgüp'ü ve Avanos'u gördük.",
+      "Gezide Kapadokyayı, Ürgüp'ü ve Avanos'u gördük.",
+      "Gezide Kapadokya'yı Ürgüp'ü ve Avanos'u gördük.",
+      "Gezide Kapadokya'yı, Ürgüp'ü ve Avanos'u gördük"
+    ],
+    "answer": 0,
+    "explanation": "Yer adlarına gelen ekler kesmeyle ayrılır, sıralanan sözcükler arasına virgül, cümle sonuna nokta konur. Diğer cümlelerde bunlardan biri eksiktir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.7.3-11",
+    "text": "Hangi cümlede noktalama yanlışı vardır?",
+    "options": [
+      "Öğretmenimiz \"Halk oyunları kültürümüzü yaşatır.\" dedi.",
+      "Bayramda şeker, lokum ve baklava ikram ettik.",
+      "Nehir, yarın müzeye gelecek misin?",
+      "Halam bize kilim, heybe, ve yastık örtüsü gösterdi."
+    ],
+    "answer": 3,
+    "explanation": "Sıralanan sözcüklerde \"ve\" bağlacından önce virgül konmaz. Doğrusu \"kilim, heybe ve yastık örtüsü\" biçimindedir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.7.3-12",
+    "text": "Aşağıdaki sözcüklerden hangisinin yazımı yanlıştır?",
+    "options": [
+      "Anadolu'da",
+      "Türkiyede",
+      "Türkçede",
+      "İstanbul'un"
+    ],
+    "answer": 1,
+    "explanation": "\"Türkiye\" bir ülke adıdır; aldığı ek kesme işaretiyle ayrılır: Türkiye'de. \"Türkçede\" ise dil adı olduğu için kesme almaz.",
+    "difficulty": 2
+  }
+]

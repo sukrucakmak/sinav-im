@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.2.2-01",
+    "text": "\"Cesur\" sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "korkak",
+      "yorgun",
+      "yürekli",
+      "neşeli"
+    ],
+    "answer": 2,
+    "explanation": "\"Cesur\" ve \"yürekli\" aynı anlama gelir: korkmadan davranan. \"Korkak\" ise zıt anlamlısıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.2-02",
+    "text": "\"Bağımsız\" sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "tutsak",
+      "yalnız",
+      "güçlü",
+      "özgür"
+    ],
+    "answer": 3,
+    "explanation": "Bağımsız, başkasına bağlı olmayan, özgür olan demektir. \"Tutsak\" ise zıt anlamlısıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.2-03",
+    "text": "\"Zafer\" sözcüğünün zıt anlamlısı hangisidir?",
+    "options": [
+      "başarı",
+      "yenilgi",
+      "savaş",
+      "kahraman"
+    ],
+    "answer": 1,
+    "explanation": "Zafer kazanmak, yenilgi ise kaybetmek demektir. \"Başarı\" zaferle yakın anlamlıdır, zıt değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.2-04",
+    "text": "\"Millet\" sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "ulus",
+      "vatan",
+      "bayrak",
+      "şehir"
+    ],
+    "answer": 0,
+    "explanation": "\"Millet\" ve \"ulus\" aynı anlama gelir. Vatan ise milletin yaşadığı topraklardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.2-05",
+    "text": "Hangi cümlede zıt anlamlı sözcükler birlikte kullanılmıştır?",
+    "options": [
+      "Askerler yurdu cesurca korudu.",
+      "Bayramda bütün sokaklar süslendi.",
+      "Halk kahramanlarını sevgiyle karşıladı.",
+      "Askerler gece gündüz nöbet tuttu."
+    ],
+    "answer": 3,
+    "explanation": "\"Gece\" ve \"gündüz\" zıt anlamlı sözcüklerdir; ikisi bu cümlede birlikte kullanılmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.2-06",
+    "text": "Hangi cümlede eş anlamlı sözcükler birlikte kullanılmıştır?",
+    "options": [
+      "Askerler sabah erkenden yola çıktı.",
+      "Zor günler bitti, güzel günler geldi.",
+      "Yürekli ve cesur askerler vatanı korudu.",
+      "Bayram sabahı okula bayrakla geldik."
+    ],
+    "answer": 2,
+    "explanation": "\"Yürekli\" ve \"cesur\" eş anlamlı sözcüklerdir. \"Zor\" ve \"güzel\" ise eş anlamlı değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.2-07",
+    "text": "\"Dedemin babası Kurtuluş Savaşı'na katılmış ve yaralanarak geri dönmüş bir gaziydi.\" Bu cümlede \"gazi\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Savaşa katılıp sağ dönen kişi",
+      "Vatanı için canını veren kişi",
+      "Savaşa hiç katılmamış kişi",
+      "Askerlere yemek yapan kişi"
+    ],
+    "answer": 0,
+    "explanation": "Cümlede dedenin babasının savaşa katılıp yaralanarak geri döndüğü söyleniyor. Savaşa katılıp sağ dönen kişiye gazi denir; vatanı için canını veren kişi ise şehittir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.2.2-08",
+    "text": "\"Millî Mücadele yıllarında halk büyük bir fedakârlık yaptı; elindeki yiyeceği ve giysiyi askerlere gönderdi.\" Bu cümlede \"fedakârlık\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Her zaman yalnızca kendini düşünme",
+      "Başkaları için kendi isteğinden vazgeçme",
+      "Başkalarından sürekli yardım bekleme",
+      "Başladığı işi yarım bırakıp gitme"
+    ],
+    "answer": 1,
+    "explanation": "Halk, kendisine gerekli olan yiyeceği ve giysiyi askerlere göndermiştir. Başkaları için kendi isteğinden vazgeçmeye fedakârlık denir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.2.2-09",
+    "text": "\"Savaş yıllarında insanlar çok zorluk çekti. Savaş bitince ülkeye ........ geldi.\" Boş bırakılan yere \"savaş\" sözcüğünün zıt anlamlısı olan hangi sözcük gelmelidir?",
+    "options": [
+      "zafer",
+      "ordu",
+      "barış",
+      "kahraman"
+    ],
+    "answer": 2,
+    "explanation": "\"Savaş\" sözcüğünün zıt anlamlısı \"barış\"tır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.2-10",
+    "text": "Hangisinde zıt anlamlı sözcükler birlikte verilmiştir?",
+    "options": [
+      "geniş – dar",
+      "cesur – yiğit",
+      "hür – özgür",
+      "zafer – başarı"
+    ],
+    "answer": 0,
+    "explanation": "\"Geniş\" ve \"dar\" zıt anlamlıdır. Diğer seçeneklerdeki sözcükler ise eş ya da yakın anlamlıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.2-11",
+    "text": "\"Atatürk, 23 Nisan'ı çocuklara armağan etti.\" Bu cümledeki \"armağan\" sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "anı",
+      "görev",
+      "ödev",
+      "hediye"
+    ],
+    "answer": 3,
+    "explanation": "\"Armağan\" ve \"hediye\" aynı anlama gelir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.2-12",
+    "text": "\"Kahraman askerler zorluklar karşısında yılmadan savaştı.\" Bu cümlede \"yılmadan\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Hızlıca koşarak",
+      "Korkup vazgeçmeden",
+      "Yorulup durarak",
+      "Sessizce bekleyerek"
+    ],
+    "answer": 1,
+    "explanation": "\"Yılmak\", zorluk karşısında korkup vazgeçmek demektir. \"Yılmadan\" ise korkup vazgeçmeden anlamına gelir.",
+    "difficulty": 3
+  }
+]

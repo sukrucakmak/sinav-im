@@ -1,0 +1,81 @@
+{
+  "grade": 3,
+  "subject": "TURKCE",
+  "subjectTitle": "Türkçe",
+  "source": "https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-turkce-dersi/4",
+  "note": "Her tema sınavla ölçülebilen üç konuya ayrıldı: okuduğunu anlama, söz varlığı, yazım ve noktalama. Parantezdeki kodlar konunun kapsadığı MEB öğrenme çıktılarıdır. Kapsam dışı: konuşma çıktıları (T.K.3.1, T.K.3.3–T.K.3.5; söz varlığına giren alt maddeler hariç), dinleme ve okuma süreçlerini yöneten ve değerlendiren çıktılar (x.3.4–x.3.5) ve serbest yazma (T.Y.3.1); bunlar ses, sözlü ya da yazılı üretim gerektirdiği için çoktan seçmeli sınavla ölçülemez.",
+  "themes": [
+    {
+      "order": 1,
+      "title": "Değerlerimizle Yaşıyoruz",
+      "topics": [
+        { "code": "T.3.1.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3)" },
+        { "code": "T.3.1.2", "title": "Söz varlığı (T.Y.3.2, T.Y.3.3)" },
+        { "code": "T.3.1.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Atatürk ve Kahramanlarımız",
+      "topics": [
+        { "code": "T.3.2.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3, T.K.3.2)" },
+        { "code": "T.3.2.2", "title": "Söz varlığı (T.O.3.2, T.Y.3.2)" },
+        { "code": "T.3.2.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Doğayı Tanıyoruz",
+      "topics": [
+        { "code": "T.3.3.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3)" },
+        { "code": "T.3.3.2", "title": "Söz varlığı (T.K.3.2, T.Y.3.2)" },
+        { "code": "T.3.3.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Bilgi Hazinemiz",
+      "topics": [
+        { "code": "T.3.4.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3, T.Y.3.2)" },
+        { "code": "T.3.4.2", "title": "Söz varlığı (T.K.3.2, T.K.3.3)" },
+        { "code": "T.3.4.3", "title": "Yazım ve noktalama (T.Y.3.3, T.Y.3.5)" }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Yeteneklerimizi Kullanıyoruz",
+      "topics": [
+        { "code": "T.3.5.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3)" },
+        { "code": "T.3.5.2", "title": "Söz varlığı (T.K.3.2, T.Y.3.2)" },
+        { "code": "T.3.5.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Bilim Yolculuğu",
+      "topics": [
+        { "code": "T.3.6.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3)" },
+        { "code": "T.3.6.2", "title": "Söz varlığı (T.O.3.3, T.K.3.2, T.Y.3.3)" },
+        { "code": "T.3.6.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Millî Kültürümüz",
+      "topics": [
+        { "code": "T.3.7.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3)" },
+        { "code": "T.3.7.2", "title": "Söz varlığı (T.Y.3.3)" },
+        { "code": "T.3.7.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "Hak ve Sorumluluklarımız",
+      "topics": [
+        { "code": "T.3.8.1", "title": "Okuduğunu anlama (T.O.3.2, T.O.3.3)" },
+        { "code": "T.3.8.2", "title": "Söz varlığı (T.Y.3.2, T.Y.3.3)" },
+        { "code": "T.3.8.3", "title": "Yazım ve noktalama (T.Y.3.3)" }
+      ]
+    }
+  ]
+}

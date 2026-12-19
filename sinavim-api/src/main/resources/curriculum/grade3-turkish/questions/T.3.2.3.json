@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.2.3-01",
+    "text": "Hangisinde kısaltmaya gelen ek doğru yazılmıştır?",
+    "options": [
+      "TBMM'ya",
+      "TBMM'ye",
+      "TBMMye",
+      "TBMM'e"
+    ],
+    "answer": 1,
+    "explanation": "Kısaltmaya gelen ek kesme işaretiyle ayrılır ve kısaltmanın okunuşuna uyar. TBMM \"te-be-me-me\" diye okunduğu için ek \"-ye\" olur: TBMM'ye.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.3-02",
+    "text": "\"Bu sözcüğün anlamına ........ sözlüğünden baktık.\" Boş bırakılan yere hangisi yazılmalıdır?",
+    "options": [
+      "TDK'nin",
+      "TDK'nın",
+      "TDK'nun",
+      "TDKnin"
+    ],
+    "answer": 0,
+    "explanation": "TDK \"te-de-ke\" diye okunur ve son ses \"e\" olduğu için ek \"-nin\" olur. Ek kısaltmadan kesme işaretiyle ayrılır: TDK'nin.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.2.3-03",
+    "text": "Hangi cümlede özel adın yazımı doğrudur?",
+    "options": [
+      "Atatürk 1881 yılında Selanikte doğdu.",
+      "Atatürk 1881 yılında Selanik'de doğdu.",
+      "Atatürk 1881 yılında Selanik'te doğdu.",
+      "Atatürk 1881 yılında selanik'te doğdu."
+    ],
+    "answer": 2,
+    "explanation": "Şehir adları büyük harfle başlar ve onlara gelen ek kesme işaretiyle ayrılır. \"Selanik\" sözcüğü \"k\" ile bittiği için ek \"-te\" olur: Selanik'te.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.3-04",
+    "text": "Hangi cümlede kesme işareti yanlış kullanılmıştır?",
+    "options": [
+      "Atatürk, 19 Mayıs 1919 tarihinde Samsun'a çıktı.",
+      "Çanakkale'de büyük bir zafer kazanıldı.",
+      "Törende Elif'in okuduğu şiiri dinledik.",
+      "Askerler'in cesareti hiç unutulmadı."
+    ],
+    "answer": 3,
+    "explanation": "Kesme işareti özel adlara gelen ekleri ayırır. \"Askerler\" özel ad olmadığı için \"askerlerin\" şeklinde bitişik yazılmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.3-05",
+    "text": "\"Okulumuz evimize 5 km'den daha yakındır.\" Bu cümlede \"km\" kısaltmasına gelen ek neden \"-den\" biçiminde yazılmıştır?",
+    "options": [
+      "\"km\" kilometre diye okunduğu için",
+      "\"km\" ka-me diye okunduğu için",
+      "Kısaltmalar hep \"-den\" eki aldığı için",
+      "Sayılardan sonra hep \"-den\" geldiği için"
+    ],
+    "answer": 0,
+    "explanation": "Kısaltmaya gelen ek, kısaltmanın okunuşuna uyar. \"km\" kilometre diye okunduğu için ek \"-den\" olur: km'den (kilometreden).",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.3-06",
+    "text": "\"Okulumuz bu yıl ........ ait bir yarışmaya katıldı.\" Boş bırakılan yere hangisi yazılmalıdır?",
+    "options": [
+      "MEB'ye",
+      "MEB'a",
+      "MEB'e",
+      "MEBe"
+    ],
+    "answer": 2,
+    "explanation": "MEB kısaltması harfleri tek tek söylenmeden \"meb\" diye okunur. Ek bu okunuşa uyar ve kesme işaretiyle ayrılır: MEB'e.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.2.3-07",
+    "text": "Hangi cümlede virgül doğru kullanılmıştır?",
+    "options": [
+      "Samsun Amasya, Erzurum ve Sivas'ı haritada bulduk.",
+      "Samsun, Amasya, Erzurum, ve Sivas'ı haritada bulduk.",
+      "Samsun, Amasya Erzurum ve Sivas'ı haritada bulduk.",
+      "Samsun, Amasya, Erzurum ve Sivas'ı haritada bulduk."
+    ],
+    "answer": 3,
+    "explanation": "Sıralanan sözcüklerin arasına virgül konur; son iki sözcük arasında \"ve\" varsa oraya virgül konmaz.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.3-08",
+    "text": "Hangi cümlenin sonuna nokta konmalıdır?",
+    "options": [
+      "Meclis hangi tarihte açıldı",
+      "Meclis 23 Nisan 1920 tarihinde açıldı",
+      "Yaşasın, bayramımız yine geldi",
+      "Anıtkabir'i hiç ziyaret ettiniz mi"
+    ],
+    "answer": 1,
+    "explanation": "\"Meclis 23 Nisan 1920 tarihinde açıldı\" bilgi veren, tamamlanmış bir cümledir; sonuna nokta konur. Diğerleri soru ya da sevinç bildirir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.3-09",
+    "text": "\"Mustafa Kemal 19 Mayıs 1919 tarihinde ........ çıktı.\" Boş bırakılan yere hangisi yazılmalıdır?",
+    "options": [
+      "Samsuna",
+      "samsun'a",
+      "Samsun'e",
+      "Samsun'a"
+    ],
+    "answer": 3,
+    "explanation": "Şehir adı büyük harfle başlar ve ona gelen ek kesme işaretiyle ayrılır: Samsun'a.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.2.3-10",
+    "text": "Hangi cümlede kısaltmaya gelen ek doğru yazılmıştır?",
+    "options": [
+      "Bu karpuz tam 5 kg'tır.",
+      "Bu karpuz tam 5 kg'dır.",
+      "Bu karpuz tam 5 kgdır.",
+      "Bu karpuz tam 5 kg'dir."
+    ],
+    "answer": 1,
+    "explanation": "\"kg\" kısaltması \"kilogram\" diye okunur. Ek bu okunuşa uyar ve kesme işaretiyle ayrılır: kg'dır (kilogramdır).",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.2.3-11",
+    "text": "Hangi cümlede noktalama işaretleri doğru kullanılmıştır?",
+    "options": [
+      "Törende şiir okuduk şarkı söyledik, ve gösteri yaptık.",
+      "Törende şiir okuduk, şarkı söyledik ve gösteri yaptık?",
+      "Törende şiir okuduk, şarkı söyledik ve gösteri yaptık.",
+      "Törende, şiir okuduk, şarkı söyledik, ve gösteri yaptık."
+    ],
+    "answer": 2,
+    "explanation": "Sıralanan eylemlerin arasına virgül konur, \"ve\" bağlacından önce virgül konmaz. Bilgi veren cümlenin sonuna da nokta konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.2.3-12",
+    "text": "Hangi cümlede yazım yanlışı vardır?",
+    "options": [
+      "Bu yaz Ankarada güzel yerler gezdik.",
+      "Mehmet Âkif Ersoy, 1873 yılında İstanbul'da doğdu.",
+      "Babam her sabah TRT'yi izler.",
+      "Okulca Anıtkabir'i ziyaret ettik."
+    ],
+    "answer": 0,
+    "explanation": "Şehir adlarına gelen ekler kesme işaretiyle ayrılır. \"Ankarada\" yerine \"Ankara'da\" yazılmalıdır.",
+    "difficulty": 1
+  }
+]

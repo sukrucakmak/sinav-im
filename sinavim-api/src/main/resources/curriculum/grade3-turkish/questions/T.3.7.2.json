@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.7.2-01",
+    "text": "\"Nasreddin Hoca fıkraları insanları hem güldürür hem de ____.\" cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "uyutur",
+      "düşündürür",
+      "korkutur",
+      "acıktırır"
+    ],
+    "answer": 1,
+    "explanation": "Fıkralar hem eğlendirir hem de insanlara bir ders verir. Bu yüzden cümleyi \"düşündürür\" sözcüğü anlamca tamamlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.2-02",
+    "text": "\"Halı ustası Ayşe Hanım, tezgâhında renkli ipleri sabırla ____.\" cümlesini anlamca tamamlayan sözcük hangisidir?",
+    "options": [
+      "pişiriyordu",
+      "okuyordu",
+      "suluyordu",
+      "dokuyordu"
+    ],
+    "answer": 3,
+    "explanation": "Halı, ipler tezgâhta dokunarak yapılır. Bu yüzden boşluğa \"dokuyordu\" sözcüğü gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.2-03",
+    "text": "Aşağıdaki cümlelerin hangisinde anlamca uygun olmayan bir sözcük kullanılmıştır?",
+    "options": [
+      "Ninem kilimi kepçeyle dokudu.",
+      "Misafirlerimize sıcak çay ikram ettik.",
+      "Dedem bayram sabahı yeni gömleğini giydi.",
+      "Halam bize ev yapımı baklava getirdi."
+    ],
+    "answer": 0,
+    "explanation": "Kilim kepçeyle değil, tezgâhta elle dokunur. Kepçe yemek koymak için kullanılan bir araçtır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.2-04",
+    "text": "\"Ömer, halk oyunları gösterisini büyük bir ilgiyle ____.\" cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "tattı",
+      "okudu",
+      "izledi",
+      "kokladı"
+    ],
+    "answer": 2,
+    "explanation": "Gösteri gözle izlenir. Tatmak, okumak ve koklamak gösteri için kullanılmaz.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.2-05",
+    "text": "\"İkram etmek\" sözü hangi cümlede anlamına uygun kullanılmıştır?",
+    "options": [
+      "Ev sahibi misafirlere lokum ikram etti.",
+      "Kerem dün sabah okula ikram etti.",
+      "Ağaçtaki kuşlar ikram ederek uçtu.",
+      "Yağmur bütün gün durmadan ikram etti."
+    ],
+    "answer": 0,
+    "explanation": "İkram etmek, birine yiyecek ya da içecek sunmak demektir. Misafirlere lokum sunmak bu anlama uyar.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.2-06",
+    "text": "\"Gelenek\" sözcüğü hangi cümlede yerinde kullanılmıştır?",
+    "options": [
+      "Kahvaltıda iki gelenek yumurta yedim.",
+      "Bayramda el öpmek güzel bir gelenektir.",
+      "Kalemim kırılınca yeni bir gelenek aldım.",
+      "Bahçedeki gelenek çok hızlı büyüdü."
+    ],
+    "answer": 1,
+    "explanation": "Gelenek, bir toplumda eskiden beri sürdürülen alışkanlıktır. Bayramda büyüklerin elini öpmek böyle bir alışkanlıktır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.2-07",
+    "text": "Aşağıdaki cümlelerin hangisinde bir sözcük anlamına uygun kullanılmamıştır?",
+    "options": [
+      "Bakırcı usta, bakırı çekiçle döverek tencere yaptı.",
+      "Camideki çiniler mavi renkleriyle göz alıyordu.",
+      "Yaylada kurulan çadırın içi sıcacıktı.",
+      "Babam köpüklü Türk kahvesini tabakla içti."
+    ],
+    "answer": 3,
+    "explanation": "Türk kahvesi tabakla değil, fincanla içilir. Bu yüzden \"tabakla\" sözcüğü cümleye uymaz.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.2-08",
+    "text": "\"Usta, ebru sanatını çırağına yıllarca ____.\" cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "öğrendi",
+      "izledi",
+      "öğretti",
+      "sordu"
+    ],
+    "answer": 2,
+    "explanation": "Bilgisini başkasına aktaran kişi öğretir. Usta, sanatını çırağına öğretir; çırak da ustasından öğrenir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.7.2-09",
+    "text": "Aşağıdaki cümlelerin hangisinde boşluğa \"eski\" sözcüğü değil \"yaşlı\" sözcüğü gelmelidir?",
+    "options": [
+      "Müzede ____ bir kılıç gördük.",
+      "Sandıktan ____ bir halı çıktı.",
+      "Dedem ____ fotoğrafları bize gösterdi.",
+      "Köyde ____ bir nine bize masal anlattı."
+    ],
+    "answer": 3,
+    "explanation": "\"Yaşlı\" sözcüğü insanlar ve canlılar için, \"eski\" sözcüğü eşyalar için kullanılır. Nine bir insan olduğu için \"yaşlı bir nine\" denir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.7.2-10",
+    "text": "\"Dedem konuklarını her zaman güler yüzle karşılar.\" cümlesindeki \"konuk\" sözcüğünün eş anlamlısı hangisidir?",
+    "options": [
+      "misafir",
+      "komşu",
+      "akraba",
+      "yolcu"
+    ],
+    "answer": 0,
+    "explanation": "\"Konuk\" ve \"misafir\" aynı anlama gelir. Bu iki sözcük eş anlamlıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.7.2-11",
+    "text": "\"Kasabamızda çok eski bir cami var.\" cümlesindeki \"eski\" sözcüğünün zıt anlamlısı hangisidir?",
+    "options": [
+      "büyük",
+      "güzel",
+      "yeni",
+      "tarihî"
+    ],
+    "answer": 2,
+    "explanation": "\"Eski\" sözcüğünün zıt anlamlısı \"yeni\" sözcüğüdür. \"Tarihî\" ise zıt değil, yakın anlamlıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.7.2-12",
+    "text": "\"Halk oyunları ekibi sahnede ____ adımlarla oynadı ve seyircilerden büyük ____ aldı.\" cümlesindeki boşluklara sırasıyla hangi sözcükler gelmelidir?",
+    "options": [
+      "uyumlu / yorgunluk",
+      "uyumlu / alkış",
+      "sessiz / gürültü",
+      "karışık / ceza"
+    ],
+    "answer": 1,
+    "explanation": "Ekip uyum içinde oynadığı için seyirciler onu alkışlamıştır. Diğer sözcükler cümlenin anlamına uymaz.",
+    "difficulty": 3
+  }
+]

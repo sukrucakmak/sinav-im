@@ -1,0 +1,170 @@
+[
+  {
+    "id": "T.3.4.1-01",
+    "passage": "Kütüphane Kartı\n\nKerem, cumartesi sabahı babasıyla mahalledeki kütüphaneye gitti. Önce görevli, Kerem adına bir kütüphane kartı hazırladı. Sonra Kerem çocuk bölümündeki rafların arasında uzun süre dolaştı. Sonunda kapağında bir deniz feneri olan macera kitabını seçti. Görevli kitabı karta kaydetti ve “Bu kitabı iki hafta içinde getirmelisin.” dedi. Kerem eve dönünce hemen okumaya başladı. Kitap o kadar heyecanlıydı ki onu üç günde bitirdi. Kitabı zamanında geri götürdü ve yeni bir kitap aldı.",
+    "text": "Metne göre kütüphanede olanların doğru sırası hangisidir?",
+    "options": [
+      "Kart hazırlandı – Kerem rafları dolaştı – kitabı seçti",
+      "Kerem kitabı seçti – kart hazırlandı – rafları dolaştı",
+      "Kerem rafları dolaştı – kitabı seçti – kart hazırlandı",
+      "Kart hazırlandı – Kerem kitabı seçti – rafları dolaştı"
+    ],
+    "answer": 0,
+    "explanation": "Metinde önce kartın hazırlandığı, sonra Kerem'in rafları dolaştığı, sonunda kitabı seçtiği anlatılıyor. \"Önce, sonra, sonunda\" sözcükleri sırayı gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.1-02",
+    "passage": "Kütüphane Kartı\n\nKerem, cumartesi sabahı babasıyla mahalledeki kütüphaneye gitti. Önce görevli, Kerem adına bir kütüphane kartı hazırladı. Sonra Kerem çocuk bölümündeki rafların arasında uzun süre dolaştı. Sonunda kapağında bir deniz feneri olan macera kitabını seçti. Görevli kitabı karta kaydetti ve “Bu kitabı iki hafta içinde getirmelisin.” dedi. Kerem eve dönünce hemen okumaya başladı. Kitap o kadar heyecanlıydı ki onu üç günde bitirdi. Kitabı zamanında geri götürdü ve yeni bir kitap aldı.",
+    "text": "Kerem kitabı neden üç günde bitirdi?",
+    "options": [
+      "Görevli üç gün süre verdiği için",
+      "Babası ona okuduğu için",
+      "Kitap çok heyecanlı olduğu için",
+      "Kitap çok kısa olduğu için"
+    ],
+    "answer": 2,
+    "explanation": "Metinde \"Kitap o kadar heyecanlıydı ki onu üç günde bitirdi.\" deniyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.1-03",
+    "passage": "Kütüphane Kartı\n\nKerem, cumartesi sabahı babasıyla mahalledeki kütüphaneye gitti. Önce görevli, Kerem adına bir kütüphane kartı hazırladı. Sonra Kerem çocuk bölümündeki rafların arasında uzun süre dolaştı. Sonunda kapağında bir deniz feneri olan macera kitabını seçti. Görevli kitabı karta kaydetti ve “Bu kitabı iki hafta içinde getirmelisin.” dedi. Kerem eve dönünce hemen okumaya başladı. Kitap o kadar heyecanlıydı ki onu üç günde bitirdi. Kitabı zamanında geri götürdü ve yeni bir kitap aldı.",
+    "text": "Metnin konusu nedir?",
+    "options": [
+      "Kerem'in bir deniz fenerini gezmesi",
+      "Kerem'in kütüphaneden kitap alması",
+      "Kerem'in babasıyla denize gitmesi",
+      "Kerem'in kütüphanede görev alması"
+    ],
+    "answer": 1,
+    "explanation": "Metin, Kerem'in kütüphane kartı çıkarıp kitap seçmesini ve okumasını anlatıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.1-04",
+    "passage": "Hangi Kitap?\n\nElif: Ben en çok hayvanları anlatan bilgi kitaplarını seviyorum. Bu kitaplarda gerçek fotoğraflar oluyor. Okudukça yeni şeyler öğreniyorum. Geçen hafta yunusların birbirleriyle seslerle anlaştığını öğrendim.\n\nMert: Ben de kitap okumayı çok seviyorum ama masal kitaplarını tercih ediyorum. Masallarda konuşan hayvanlar, uçan halılar var. Okurken kendimi o dünyanın içinde hissediyorum. Bir masalı bitirince sonunu kendim değiştirip yeniden anlatıyorum.",
+    "text": "Elif ile Mert'in benzer yönü nedir?",
+    "options": [
+      "İkisi de masal kitaplarını tercih eder.",
+      "İkisi de fotoğraflı kitaplar okur.",
+      "İkisi de masalların sonunu değiştirir.",
+      "İkisi de kitap okumayı sever."
+    ],
+    "answer": 3,
+    "explanation": "Elif bilgi kitaplarını, Mert masal kitaplarını sevse de ikisi de kitap okumayı seviyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.1-05",
+    "passage": "Hangi Kitap?\n\nElif: Ben en çok hayvanları anlatan bilgi kitaplarını seviyorum. Bu kitaplarda gerçek fotoğraflar oluyor. Okudukça yeni şeyler öğreniyorum. Geçen hafta yunusların birbirleriyle seslerle anlaştığını öğrendim.\n\nMert: Ben de kitap okumayı çok seviyorum ama masal kitaplarını tercih ediyorum. Masallarda konuşan hayvanlar, uçan halılar var. Okurken kendimi o dünyanın içinde hissediyorum. Bir masalı bitirince sonunu kendim değiştirip yeniden anlatıyorum.",
+    "text": "Elif ile Mert arasındaki fark nedir?",
+    "options": [
+      "Elif kitap okumayı sevmez, Mert ise sever.",
+      "Elif masalları, Mert bilgi kitaplarını sever.",
+      "Elif hayvanları sevmez, Mert ise çok sever.",
+      "Elif bilgi kitaplarını, Mert masalları sever."
+    ],
+    "answer": 3,
+    "explanation": "Elif hayvanları anlatan bilgi kitaplarını, Mert ise masal kitaplarını tercih ediyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.4.1-06",
+    "passage": "Hangi Kitap?\n\nElif: Ben en çok hayvanları anlatan bilgi kitaplarını seviyorum. Bu kitaplarda gerçek fotoğraflar oluyor. Okudukça yeni şeyler öğreniyorum. Geçen hafta yunusların birbirleriyle seslerle anlaştığını öğrendim.\n\nMert: Ben de kitap okumayı çok seviyorum ama masal kitaplarını tercih ediyorum. Masallarda konuşan hayvanlar, uçan halılar var. Okurken kendimi o dünyanın içinde hissediyorum. Bir masalı bitirince sonunu kendim değiştirip yeniden anlatıyorum.",
+    "text": "Metne göre Elif bilgi kitaplarını neden seviyor?",
+    "options": [
+      "Kitapların sonunu değiştirebildiği için",
+      "Okudukça yeni şeyler öğrendiği için",
+      "Kitaplarda uçan halılar olduğu için",
+      "Kitaplar çok kısa olduğu için"
+    ],
+    "answer": 1,
+    "explanation": "Elif \"Okudukça yeni şeyler öğreniyorum.\" diyor. Sonu değiştirmek ve uçan halılar Mert'in anlattıklarıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.1-07",
+    "passage": "Kitaplar Nasıl Korunur?\n\nKitaplar, uzun yıllar okunabilmeleri için özenle kullanılmalıdır. Kitap okurken sayfaların köşesini kıvırmak yerine ayraç kullanmalıyız. Yemek yerken kitap okumamalıyız çünkü yiyecekler sayfaları lekeleyebilir. Kitapları güneş alan pencere önlerinde bırakmamalıyız, yoksa kapaklarının rengi solar. Islak ellerle tutulan sayfalar kolayca yırtılır. Okuduğumuz kitabı rafına dik olarak yerleştirirsek kapağı bükülmez. Özenle kullanılan bir kitap, bizden sonra başka okurlara da bilgi taşır.",
+    "text": "Metne göre kitapları güneş alan yerlerde bırakırsak ne olur?",
+    "options": [
+      "Sayfaları kolayca yırtılır.",
+      "Kapakları bükülür.",
+      "Kapaklarının rengi solar.",
+      "Sayfaları lekelenir."
+    ],
+    "answer": 2,
+    "explanation": "Metinde kitapları güneş alan pencere önlerinde bırakırsak kapaklarının renginin solacağı söyleniyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.1-08",
+    "passage": "Kitaplar Nasıl Korunur?\n\nKitaplar, uzun yıllar okunabilmeleri için özenle kullanılmalıdır. Kitap okurken sayfaların köşesini kıvırmak yerine ayraç kullanmalıyız. Yemek yerken kitap okumamalıyız çünkü yiyecekler sayfaları lekeleyebilir. Kitapları güneş alan pencere önlerinde bırakmamalıyız, yoksa kapaklarının rengi solar. Islak ellerle tutulan sayfalar kolayca yırtılır. Okuduğumuz kitabı rafına dik olarak yerleştirirsek kapağı bükülmez. Özenle kullanılan bir kitap, bizden sonra başka okurlara da bilgi taşır.",
+    "text": "Metnin ana fikri nedir?",
+    "options": [
+      "Kitapları özenle kullanmalıyız.",
+      "Kitaplar pencere önünde okunmalıdır.",
+      "Yemek yerken kitap okumak faydalıdır.",
+      "Ayraç, kitaptan daha değerlidir."
+    ],
+    "answer": 0,
+    "explanation": "Metin, kitapların uzun yıllar okunabilmesi için onları nasıl özenle kullanmamız gerektiğini anlatıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.1-09",
+    "passage": "Kitaplar Nasıl Korunur?\n\nKitaplar, uzun yıllar okunabilmeleri için özenle kullanılmalıdır. Kitap okurken sayfaların köşesini kıvırmak yerine ayraç kullanmalıyız. Yemek yerken kitap okumamalıyız çünkü yiyecekler sayfaları lekeleyebilir. Kitapları güneş alan pencere önlerinde bırakmamalıyız, yoksa kapaklarının rengi solar. Islak ellerle tutulan sayfalar kolayca yırtılır. Okuduğumuz kitabı rafına dik olarak yerleştirirsek kapağı bükülmez. Özenle kullanılan bir kitap, bizden sonra başka okurlara da bilgi taşır.",
+    "text": "Metne göre sayfaların köşesini kıvırmak yerine ne yapmalıyız?",
+    "options": [
+      "Kitabı rafa dik koymalıyız.",
+      "Sayfayı ezberlemeliyiz.",
+      "Ayraç kullanmalıyız.",
+      "Kitabı pencere önüne koymalıyız."
+    ],
+    "answer": 2,
+    "explanation": "Metinde \"sayfaların köşesini kıvırmak yerine ayraç kullanmalıyız\" deniyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.4.1-10",
+    "passage": "Ayşe'nin Günlüğü\n\n12 Kasım\nSevgili Günlük,\nBugün okulumuzda kitap fuarı vardı. Sabah sınıfça fuara gittik. Önce bir yazarın çocuklara okuduğu masalı dinledik. Sonra kitapların arasında dolaştık. Ben hem bir şiir kitabı hem de bir bilmece kitabı aldım. Öğle arasında arkadaşım Zeynep'le bilmeceleri birbirimize sorduk. Çok güldük! Akşam kardeşime şiir kitabından bir şiir okudum. O da şiirin ilk dizesini hemen ezberledi. Fuar her ay olsa ne güzel olur!\nAyşe",
+    "text": "Ayşe fuarda ilk olarak ne yapmıştır?",
+    "options": [
+      "Bir yazarın okuduğu masalı dinlemiştir.",
+      "Bir şiir ve bir bilmece kitabı almıştır.",
+      "Zeynep'le birbirlerine bilmece sormuştur.",
+      "Kardeşine bir şiir okumuştur."
+    ],
+    "answer": 0,
+    "explanation": "Günlükte \"Önce bir yazarın çocuklara okuduğu masalı dinledik.\" yazıyor. Diğerleri daha sonra olmuştur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.1-11",
+    "passage": "Ayşe'nin Günlüğü\n\n12 Kasım\nSevgili Günlük,\nBugün okulumuzda kitap fuarı vardı. Sabah sınıfça fuara gittik. Önce bir yazarın çocuklara okuduğu masalı dinledik. Sonra kitapların arasında dolaştık. Ben hem bir şiir kitabı hem de bir bilmece kitabı aldım. Öğle arasında arkadaşım Zeynep'le bilmeceleri birbirimize sorduk. Çok güldük! Akşam kardeşime şiir kitabından bir şiir okudum. O da şiirin ilk dizesini hemen ezberledi. Fuar her ay olsa ne güzel olur!\nAyşe",
+    "text": "Ayşe ile Zeynep öğle arasında neden çok gülmüşlerdir?",
+    "options": [
+      "Yazarın masalı çok komik olduğu için",
+      "Kardeşi şiiri ezberlediği için",
+      "Fuardaki kitaplar ucuz olduğu için",
+      "Bilmeceleri birbirlerine sordukları için"
+    ],
+    "answer": 3,
+    "explanation": "Ayşe, Zeynep'le bilmeceleri birbirlerine sorduklarını ve çok güldüklerini yazıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.4.1-12",
+    "passage": "Ayşe'nin Günlüğü\n\n12 Kasım\nSevgili Günlük,\nBugün okulumuzda kitap fuarı vardı. Sabah sınıfça fuara gittik. Önce bir yazarın çocuklara okuduğu masalı dinledik. Sonra kitapların arasında dolaştık. Ben hem bir şiir kitabı hem de bir bilmece kitabı aldım. Öğle arasında arkadaşım Zeynep'le bilmeceleri birbirimize sorduk. Çok güldük! Akşam kardeşime şiir kitabından bir şiir okudum. O da şiirin ilk dizesini hemen ezberledi. Fuar her ay olsa ne güzel olur!\nAyşe",
+    "text": "Günlüğün sonundaki “Fuar her ay olsa ne güzel olur!” cümlesinden ne anlaşılır?",
+    "options": [
+      "Fuar her ay yapılmaktadır.",
+      "Ayşe fuarı çok sevmiştir.",
+      "Ayşe fuarda kitap bulamamıştır.",
+      "Fuar çok kalabalık olmuştur."
+    ],
+    "answer": 1,
+    "explanation": "Ayşe fuarın daha sık yapılmasını istiyor. Bu, fuarı çok sevdiğini gösterir; fuarın her ay yapıldığı söylenmiyor.",
+    "difficulty": 3
+  }
+]

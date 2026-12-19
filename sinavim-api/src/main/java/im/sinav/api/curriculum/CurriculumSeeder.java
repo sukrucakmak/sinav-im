@@ -43,7 +43,7 @@ public class CurriculumSeeder implements ApplicationRunner {
     record TopicDef(String code, String title) {
     }
 
-    record QuestionDef(String id, String text, String svg, List<String> options, Integer answer,
+    record QuestionDef(String id, String passage, String text, String svg, List<String> options, Integer answer,
             String explanation, Integer difficulty) {
     }
 
@@ -123,6 +123,7 @@ public class CurriculumSeeder implements ApplicationRunner {
                         : questions.findByExternalId(d.id()).orElseGet(() -> new Question(d.id()));
                 q.setTopic(topic);
                 q.setText(d.text().strip());
+                q.setPassage(d.passage() == null || d.passage().isBlank() ? null : d.passage().strip());
                 q.setSvg(d.svg() == null || d.svg().isBlank() ? null : d.svg());
                 q.setOptions(d.options().stream().map(String::strip).toArray(String[]::new));
                 q.setAnswer(d.answer());

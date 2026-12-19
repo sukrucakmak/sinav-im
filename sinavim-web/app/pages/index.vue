@@ -60,7 +60,7 @@ const features = [
   {
     icon: 'i-lucide-book-open-check',
     title: 'Müfredata uygun',
-    text: 'MEB 3. ve 4. sınıf matematik ile 3. sınıf fen bilimleri ve hayat bilgisi programlarındaki tüm temalara ve öğrenme çıktılarına göre hazırlanmış sorular.',
+    text: 'MEB 3. ve 4. sınıf matematik ile 3. sınıf Türkçe, fen bilimleri ve hayat bilgisi programlarındaki tüm temalara ve öğrenme çıktılarına göre hazırlanmış sorular.',
   },
   {
     icon: 'i-lucide-list-checks',

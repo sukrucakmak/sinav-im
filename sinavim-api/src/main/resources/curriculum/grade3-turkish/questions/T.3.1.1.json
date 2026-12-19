@@ -1,0 +1,170 @@
+[
+  {
+    "id": "T.3.1.1-01",
+    "passage": "Kayıp Cüzdan\n\nEce, cumartesi sabahı annesiyle pazara gitti. Meyve tezgâhının önünde yerde kahverengi bir cüzdan gördü. Cüzdanı açınca içinde para ve bir kimlik kartı olduğunu fark etti. Ece hiç düşünmeden cüzdanı annesine gösterdi. Annesi kimlikteki fotoğrafa baktı. Sonra tezgâhın yanında telaşla bir şey arayan yaşlı bir adamı gördü. Ece adama yaklaşıp \"Amca, bu cüzdan sizin mi?\" diye sordu. Adam cüzdanını görünce çok sevindi. Ece'ye teşekkür etti ve ona bir elma uzattı. Ece eve dönerken içi rahattı. Doğru olanı yapmanın insanı mutlu ettiğini anlamıştı.",
+    "text": "Metnin konusu nedir?",
+    "options": [
+      "Ece'nin annesiyle pazardan meyve alması",
+      "Yaşlı bir adamın pazarda elma satması",
+      "Ece'nin bulduğu cüzdanı sahibine vermesi",
+      "Ece'nin kendine yeni bir cüzdan alması"
+    ],
+    "answer": 2,
+    "explanation": "Metin, Ece'nin pazarda bulduğu cüzdanı sahibi olan yaşlı adama geri vermesini anlatıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.1-02",
+    "passage": "Kayıp Cüzdan\n\nEce, cumartesi sabahı annesiyle pazara gitti. Meyve tezgâhının önünde yerde kahverengi bir cüzdan gördü. Cüzdanı açınca içinde para ve bir kimlik kartı olduğunu fark etti. Ece hiç düşünmeden cüzdanı annesine gösterdi. Annesi kimlikteki fotoğrafa baktı. Sonra tezgâhın yanında telaşla bir şey arayan yaşlı bir adamı gördü. Ece adama yaklaşıp \"Amca, bu cüzdan sizin mi?\" diye sordu. Adam cüzdanını görünce çok sevindi. Ece'ye teşekkür etti ve ona bir elma uzattı. Ece eve dönerken içi rahattı. Doğru olanı yapmanın insanı mutlu ettiğini anlamıştı.",
+    "text": "Ece cüzdanın içine baktıktan sonra ilk olarak ne yapmıştır?",
+    "options": [
+      "Cüzdanı annesine göstermiştir.",
+      "Adama cüzdanın onun olup olmadığını sormuştur.",
+      "Cüzdanı tezgâhtaki satıcıya vermiştir.",
+      "Kimlikteki fotoğrafa bakmıştır."
+    ],
+    "answer": 0,
+    "explanation": "Metinde Ece'nin cüzdanı açtıktan sonra hiç düşünmeden onu annesine gösterdiği anlatılıyor. Fotoğrafa bakan ise annesidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.1-03",
+    "passage": "Kayıp Cüzdan\n\nEce, cumartesi sabahı annesiyle pazara gitti. Meyve tezgâhının önünde yerde kahverengi bir cüzdan gördü. Cüzdanı açınca içinde para ve bir kimlik kartı olduğunu fark etti. Ece hiç düşünmeden cüzdanı annesine gösterdi. Annesi kimlikteki fotoğrafa baktı. Sonra tezgâhın yanında telaşla bir şey arayan yaşlı bir adamı gördü. Ece adama yaklaşıp \"Amca, bu cüzdan sizin mi?\" diye sordu. Adam cüzdanını görünce çok sevindi. Ece'ye teşekkür etti ve ona bir elma uzattı. Ece eve dönerken içi rahattı. Doğru olanı yapmanın insanı mutlu ettiğini anlamıştı.",
+    "text": "Bu metnin ana fikri nedir?",
+    "options": [
+      "Pazara erken saatte gitmek gerekir.",
+      "Meyve yemek sağlığa yararlıdır.",
+      "Kaybolan eşyalar asla bulunamaz.",
+      "Dürüst davranmak insanı mutlu eder."
+    ],
+    "answer": 3,
+    "explanation": "Ece cüzdanı sahibine verdikten sonra içi rahatlıyor ve doğru olanı yapmanın insanı mutlu ettiğini anlıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.1-04",
+    "passage": "Fırtınadan Sonra\n\nBütün gece şiddetli bir fırtına esti. Sabah olunca küçük tavşan Pamuk, yuvasının suyla dolduğunu gördü. Üşüyordu ve ne yapacağını bilmiyordu. O sırada yanından geçen kirpi Diken, Pamuk'un ağladığını duydu. \"Üzülme, benim yuvam kuru ve sıcak. Yuvan kuruyana kadar bende kalabilirsin.\" dedi. Pamuk, Diken'in yuvasında üç gün kaldı. Bu sürede birlikte yemek yediler, oyunlar oynadılar. Dördüncü gün güneş açtı ve Pamuk'un yuvası kurudu. Pamuk evine dönerken Diken'e sarıldı. \"Bir gün senin de yardıma ihtiyacın olursa ilk ben koşacağım.\" dedi.",
+    "text": "Metne göre Diken nasıl bir karakterdir?",
+    "options": [
+      "Kıskanç",
+      "Yardımsever",
+      "Korkak",
+      "Tembel"
+    ],
+    "answer": 1,
+    "explanation": "Diken, yuvası suyla dolan Pamuk'u kendi yuvasında ağırlıyor; bu, onun yardımsever olduğunu gösterir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.1-05",
+    "passage": "Fırtınadan Sonra\n\nBütün gece şiddetli bir fırtına esti. Sabah olunca küçük tavşan Pamuk, yuvasının suyla dolduğunu gördü. Üşüyordu ve ne yapacağını bilmiyordu. O sırada yanından geçen kirpi Diken, Pamuk'un ağladığını duydu. \"Üzülme, benim yuvam kuru ve sıcak. Yuvan kuruyana kadar bende kalabilirsin.\" dedi. Pamuk, Diken'in yuvasında üç gün kaldı. Bu sürede birlikte yemek yediler, oyunlar oynadılar. Dördüncü gün güneş açtı ve Pamuk'un yuvası kurudu. Pamuk evine dönerken Diken'e sarıldı. \"Bir gün senin de yardıma ihtiyacın olursa ilk ben koşacağım.\" dedi.",
+    "text": "Pamuk neden Diken'in yuvasında kalmıştır?",
+    "options": [
+      "Diken'le oyun oynamak istediği için",
+      "Kendi yuvası suyla dolduğu için",
+      "Ormanda yolunu kaybettiği için",
+      "Diken onu yemeğe çağırdığı için"
+    ],
+    "answer": 1,
+    "explanation": "Fırtına yüzünden Pamuk'un yuvası suyla dolmuştu. Bu yüzden yuvası kuruyana kadar Diken'in yanında kaldı.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.1-06",
+    "passage": "Fırtınadan Sonra\n\nBütün gece şiddetli bir fırtına esti. Sabah olunca küçük tavşan Pamuk, yuvasının suyla dolduğunu gördü. Üşüyordu ve ne yapacağını bilmiyordu. O sırada yanından geçen kirpi Diken, Pamuk'un ağladığını duydu. \"Üzülme, benim yuvam kuru ve sıcak. Yuvan kuruyana kadar bende kalabilirsin.\" dedi. Pamuk, Diken'in yuvasında üç gün kaldı. Bu sürede birlikte yemek yediler, oyunlar oynadılar. Dördüncü gün güneş açtı ve Pamuk'un yuvası kurudu. Pamuk evine dönerken Diken'e sarıldı. \"Bir gün senin de yardıma ihtiyacın olursa ilk ben koşacağım.\" dedi.",
+    "text": "Metne göre bir gün Diken zor durumda kalırsa ne olması beklenir?",
+    "options": [
+      "Pamuk, Diken'i yuvasına almaz.",
+      "Diken başka bir ormana taşınır.",
+      "Pamuk yeniden fırtınada kalır.",
+      "Pamuk, Diken'e yardım etmeye koşar."
+    ],
+    "answer": 3,
+    "explanation": "Pamuk metnin sonunda \"Bir gün senin de yardıma ihtiyacın olursa ilk ben koşacağım.\" diyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.1-07",
+    "passage": "Babaanneme Mektup\n\nSevgili babaanneciğim,\nNasılsın? Ben çok iyiyim. Geçen ay bana hediye ettiğin kumbarayı hatırlıyor musun? Her gün harçlığımın bir kısmını içine atıyorum. Önceden param olunca hemen şeker ve cips alırdım. Şimdi gereksiz şeyler almamaya çalışıyorum. Dün kumbaramı açtım ve biriktirdiğim parayla kendime bir boya kalemi seti aldım. Kalan parayı da yeniden kumbaraya koydum. Annem, biriktirmeyi öğrendiğim için benimle gurur duyduğunu söyledi. Yaz tatilinde yanına geldiğimde sana yaptığım resimleri göstereceğim.\nSeni çok seven torunun\nMert",
+    "text": "Bu metne göre Mert'in önceki hangi alışkanlığı değişmiştir?",
+    "options": [
+      "Parasını hemen şeker ve cipse harcaması",
+      "Harçlığının bir kısmını kumbaraya atması",
+      "Boş zamanlarında resim yapması",
+      "Babaannesine sık sık mektup yazması"
+    ],
+    "answer": 0,
+    "explanation": "Mert önceden parası olunca hemen şeker ve cips aldığını, şimdi ise gereksiz şeyler almamaya çalıştığını yazıyor.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.1-08",
+    "passage": "Babaanneme Mektup\n\nSevgili babaanneciğim,\nNasılsın? Ben çok iyiyim. Geçen ay bana hediye ettiğin kumbarayı hatırlıyor musun? Her gün harçlığımın bir kısmını içine atıyorum. Önceden param olunca hemen şeker ve cips alırdım. Şimdi gereksiz şeyler almamaya çalışıyorum. Dün kumbaramı açtım ve biriktirdiğim parayla kendime bir boya kalemi seti aldım. Kalan parayı da yeniden kumbaraya koydum. Annem, biriktirmeyi öğrendiğim için benimle gurur duyduğunu söyledi. Yaz tatilinde yanına geldiğimde sana yaptığım resimleri göstereceğim.\nSeni çok seven torunun\nMert",
+    "text": "Mert kumbarasını açınca biriktirdiği parayla ne yapmıştır?",
+    "options": [
+      "Babaannesine hediye almıştır.",
+      "Şeker ve cips almıştır.",
+      "Boya kalemi seti almıştır.",
+      "Parayı annesine vermiştir."
+    ],
+    "answer": 2,
+    "explanation": "Mert, biriktirdiği parayla kendine bir boya kalemi seti aldığını ve kalan parayı kumbaraya koyduğunu yazıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.1-09",
+    "passage": "Babaanneme Mektup\n\nSevgili babaanneciğim,\nNasılsın? Ben çok iyiyim. Geçen ay bana hediye ettiğin kumbarayı hatırlıyor musun? Her gün harçlığımın bir kısmını içine atıyorum. Önceden param olunca hemen şeker ve cips alırdım. Şimdi gereksiz şeyler almamaya çalışıyorum. Dün kumbaramı açtım ve biriktirdiğim parayla kendime bir boya kalemi seti aldım. Kalan parayı da yeniden kumbaraya koydum. Annem, biriktirmeyi öğrendiğim için benimle gurur duyduğunu söyledi. Yaz tatilinde yanına geldiğimde sana yaptığım resimleri göstereceğim.\nSeni çok seven torunun\nMert",
+    "text": "Bu metnin ana fikri nedir?",
+    "options": [
+      "Yaz tatilinde büyükler ziyaret edilmelidir.",
+      "Resim yapmak çocukların en sevdiği iştir.",
+      "Kumbara en güzel doğum günü hediyesidir.",
+      "Biriktirme alışkanlığı insana yarar sağlar."
+    ],
+    "answer": 3,
+    "explanation": "Mert, para biriktirmeyi öğrenince istediği boya kalemlerini alabilmiş ve annesi onunla gurur duymuştur. Metin biriktirmenin yararını anlatıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.1-10",
+    "passage": "Sihirli Sözcükler\n\nSabah kalkınca \"Günaydın!\" derim,\nAnnemle babama gülümserim.\nBir şey isterken \"Lütfen\" eklerim,\nYardım görünce teşekkür ederim.\nBirini kırınca \"Özür dilerim\",\nKüsüp durmam, hemen barışırım.\nBüyüklerime saygı gösteririm,\nKüçükleri sever, korurum.\nMisafir gelince \"Hoş geldiniz!\" derim,\nOturması için yer gösteririm.\nArkadaşım düşünce koşar gelirim,\nElinden tutup onu kaldırırım.\nBu sözler küçük ama sihirlidir,\nHerkesi mutlu eden bir sevgidir.",
+    "text": "Şiirin konusu nedir?",
+    "options": [
+      "Nazik sözler kullanmanın önemi",
+      "Sabah erken kalkmanın yararları",
+      "Arkadaşlarla oyun oynamanın güzelliği",
+      "Sihirbazların yaptığı gösteriler"
+    ],
+    "answer": 0,
+    "explanation": "Şiirde \"Günaydın\", \"Lütfen\", \"Teşekkür ederim\", \"Özür dilerim\" gibi nazik sözlerin insanları mutlu ettiği anlatılıyor.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.1-11",
+    "passage": "Sihirli Sözcükler\n\nSabah kalkınca \"Günaydın!\" derim,\nAnnemle babama gülümserim.\nBir şey isterken \"Lütfen\" eklerim,\nYardım görünce teşekkür ederim.\nBirini kırınca \"Özür dilerim\",\nKüsüp durmam, hemen barışırım.\nBüyüklerime saygı gösteririm,\nKüçükleri sever, korurum.\nMisafir gelince \"Hoş geldiniz!\" derim,\nOturması için yer gösteririm.\nArkadaşım düşünce koşar gelirim,\nElinden tutup onu kaldırırım.\nBu sözler küçük ama sihirlidir,\nHerkesi mutlu eden bir sevgidir.",
+    "text": "Şiire göre şair hangi durumda \"Özür dilerim\" der?",
+    "options": [
+      "Yardım gördüğünde",
+      "Bir şey istediğinde",
+      "Birini kırdığında",
+      "Sabah kalktığında"
+    ],
+    "answer": 2,
+    "explanation": "Şiirde \"Birini kırınca 'Özür dilerim'\" dizesi yer alıyor.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.1-12",
+    "passage": "Sihirli Sözcükler\n\nSabah kalkınca \"Günaydın!\" derim,\nAnnemle babama gülümserim.\nBir şey isterken \"Lütfen\" eklerim,\nYardım görünce teşekkür ederim.\nBirini kırınca \"Özür dilerim\",\nKüsüp durmam, hemen barışırım.\nBüyüklerime saygı gösteririm,\nKüçükleri sever, korurum.\nMisafir gelince \"Hoş geldiniz!\" derim,\nOturması için yer gösteririm.\nArkadaşım düşünce koşar gelirim,\nElinden tutup onu kaldırırım.\nBu sözler küçük ama sihirlidir,\nHerkesi mutlu eden bir sevgidir.",
+    "text": "Şiirde bu sözlerin \"sihirli\" olduğu söylenerek ne anlatılmak istenmiştir?",
+    "options": [
+      "Bu sözlerin çok uzun ve zor olduğu",
+      "Bu sözlerin insanları mutlu ettiği",
+      "Bu sözlerin yalnızca sabah söylendiği",
+      "Bu sözleri sihirbazların bulduğu"
+    ],
+    "answer": 1,
+    "explanation": "Şiirin son dizelerinde bu küçük sözlerin \"herkesi mutlu eden bir sevgi\" olduğu söyleniyor; sihirli sözcüğü bu etkiyi anlatır.",
+    "difficulty": 3
+  }
+]

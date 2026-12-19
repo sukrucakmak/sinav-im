@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.1.3-01",
+    "text": "Hangi cümlede büyük harfler doğru kullanılmıştır?",
+    "options": [
+      "Kedimizin adı minnoş'tur.",
+      "kedimizin adı Minnoş'tur.",
+      "Kedimizin Adı Minnoş'tur.",
+      "Kedimizin adı Minnoş'tur."
+    ],
+    "answer": 3,
+    "explanation": "Cümle büyük harfle başlar. Hayvanlara verilen özel adlar da büyük harfle başlar: Minnoş. \"adı\" ise özel ad olmadığı için küçük yazılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.3-02",
+    "text": "Hangi cümlede yazım yanlışı vardır?",
+    "options": [
+      "Ali bu yazı İzmir'de geçirdi.",
+      "Halam geçen yıl ankara'ya taşındı.",
+      "Dedem yıllardır Erzurum'da yaşıyor.",
+      "Teyzem dün akşam Bursa'dan geldi."
+    ],
+    "answer": 1,
+    "explanation": "Şehir adları özel ad olduğu için büyük harfle başlar. \"ankara'ya\" yerine \"Ankara'ya\" yazılmalıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.3-03",
+    "text": "Hangi cümlede ay adının yazımı doğrudur?",
+    "options": [
+      "Okullar bu yıl 9 Eylül'de açıldı.",
+      "Okullar bu yıl 9 eylül'de açıldı.",
+      "Okullar her yıl Eylül ayında açılır.",
+      "En sevdiğim ay Eylül'dür."
+    ],
+    "answer": 0,
+    "explanation": "Ay ve gün adları belli bir tarih bildirdiğinde büyük harfle başlar: 9 Eylül'de. Tarih bildirmediğinde küçük yazılır: eylül ayında, en sevdiğim ay eylüldür.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.3-04",
+    "text": "Hangi cümlenin sonuna soru işareti konmalıdır?",
+    "options": [
+      "Yarın parka gideceğim",
+      "Lütfen kapıyı kapat",
+      "Yarın parka gelecek misin",
+      "Ne kadar güzel bir gün"
+    ],
+    "answer": 2,
+    "explanation": "\"Gelecek misin\" bir soru sorduğu için cümlenin sonuna soru işareti konur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.3-05",
+    "text": "Hangi cümlenin sonuna ünlem işareti konmalıdır?",
+    "options": [
+      "Eyvah, süt taştı",
+      "Süt ocakta ısınıyor",
+      "Sütü kim içti",
+      "Annem marketten süt aldı"
+    ],
+    "answer": 0,
+    "explanation": "\"Eyvah\" sözü korku ve şaşkınlık bildirir. Böyle duyguları anlatan cümlelerin sonuna ünlem işareti konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.3-06",
+    "text": "Hangi cümlede noktalama işareti yanlış kullanılmıştır?",
+    "options": [
+      "Bugün hava gerçekten çok güzel.",
+      "Ödevini akşam bitirdin mi?",
+      "Aman, merdivende dikkat et!",
+      "Kitabını bana verir misin."
+    ],
+    "answer": 3,
+    "explanation": "\"Verir misin\" bir soru bildirir. Bu cümlenin sonuna nokta değil, soru işareti konmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.3-07",
+    "text": "Hangi cümlede büyük harf yanlış kullanılmıştır?",
+    "options": [
+      "Komşumuz Ayşe Hanım çok naziktir.",
+      "Bugün Pazartesi, okula gidiyoruz.",
+      "Kuşumuz Limon her sabah öter.",
+      "Kuzenim Almanya'dan geldi."
+    ],
+    "answer": 1,
+    "explanation": "Gün adları belli bir tarih bildirmediğinde küçük harfle yazılır. \"Bugün pazartesi\" şeklinde yazılmalıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.3-08",
+    "text": "\"deniz ile defne hafta sonu sinemaya gitti.\" Bu cümlede hangi sözcükler büyük harfle başlamalıdır?",
+    "options": [
+      "\"deniz\" ve \"sinemaya\"",
+      "\"defne\" ve \"hafta\"",
+      "\"deniz\" ve \"defne\"",
+      "\"hafta\" ve \"sonu\""
+    ],
+    "answer": 2,
+    "explanation": "\"deniz\" hem cümlenin ilk sözcüğü hem de bir kişi adıdır; \"defne\" de kişi adıdır. İkisi de büyük harfle başlar: Deniz ile Defne.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.3-09",
+    "text": "\"Elif her gün kitap okur\" cümlesinin sonuna hangi noktalama işareti konmalıdır?",
+    "options": [
+      "Soru işareti",
+      "Nokta",
+      "Ünlem işareti",
+      "Virgül"
+    ],
+    "answer": 1,
+    "explanation": "\"Elif her gün kitap okur\" bir bilgi veren, tamamlanmış bir cümledir. Böyle cümlelerin sonuna nokta konur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.3-10",
+    "text": "Hangi cümlede özel adın yazımı doğrudur?",
+    "options": [
+      "Yazın trabzon'a gideceğiz.",
+      "Yazın Trabzona gideceğiz.",
+      "Yazın trabzona gideceğiz.",
+      "Yazın Trabzon'a gideceğiz."
+    ],
+    "answer": 3,
+    "explanation": "Şehir adları büyük harfle başlar ve onlara gelen ekler kesme işaretiyle ayrılır: Trabzon'a.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.3-11",
+    "text": "\"Yaşasın, takımımız kazandı\" cümlesinin sonuna hangi noktalama işareti konmalıdır?",
+    "options": [
+      "Ünlem işareti",
+      "Soru işareti",
+      "Nokta",
+      "Virgül"
+    ],
+    "answer": 0,
+    "explanation": "Cümle \"Yaşasın\" sözüyle büyük bir sevinç bildiriyor. Sevinç gibi duyguları anlatan cümlelerin sonuna ünlem işareti konur.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.3-12",
+    "text": "Hangi cümlenin yazımı tamamen doğrudur?",
+    "options": [
+      "mert 23 Nisan'da Ankara'ya gitti.",
+      "Mert 23 nisan'da Ankara'ya gitti.",
+      "Mert 23 Nisan'da Ankara'ya gitti.",
+      "Mert 23 Nisan'da ankara'ya gitti."
+    ],
+    "answer": 2,
+    "explanation": "Cümle ve kişi adı büyük harfle başlar (Mert), belli bir tarih bildiren ay adı büyük harfle başlar (23 Nisan), şehir adı da büyük harfle başlar (Ankara).",
+    "difficulty": 3
+  }
+]

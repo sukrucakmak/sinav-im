@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.8.2-01",
+    "text": "\"Sınıfta herkes fikrini özgürce söyleyebilir.\" cümlesindeki \"özgürce\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Çok yavaş ve sessiz bir şekilde",
+      "Kimse engellemeden, serbestçe",
+      "Yalnızca kâğıda yazarak",
+      "Başkasının yerine geçerek"
+    ],
+    "answer": 1,
+    "explanation": "\"Özgürce\" sözcüğü, kimse engel olmadan, serbest bir şekilde anlamına gelir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.2-02",
+    "text": "\"Kardeşimden odama girmeden önce kapıyı çalmasını rica ettim.\" cümlesinde \"rica etmek\" ne anlamda kullanılmıştır?",
+    "options": [
+      "Sert bir şekilde emretmek",
+      "Bir şeyi unutmak",
+      "Kibarca istemek",
+      "Bir yerden kaçmak"
+    ],
+    "answer": 2,
+    "explanation": "Rica etmek, bir isteği nazik ve kibar bir şekilde söylemektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.2-03",
+    "text": "\"Herkes oyuna eşit şekilde katıldı, kimseye ayrıcalık tanınmadı.\" cümlesindeki \"ayrıcalık\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Oyunun kurallarını tahtaya yazmak",
+      "Herkesin aynı anda yüksek sesle konuşması",
+      "Oyunda sabırla sırasını beklemek",
+      "Birine diğerlerinden üstün davranılması"
+    ],
+    "answer": 3,
+    "explanation": "Cümlede herkesin eşit katıldığı söyleniyor. Ayrıcalık, birine diğerlerinden farklı ve üstün davranılmasıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.2-04",
+    "text": "\"Her çocuğun eğitim alma ____ vardır.\" cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "hakkı",
+      "suçu",
+      "cezası",
+      "korkusu"
+    ],
+    "answer": 0,
+    "explanation": "Eğitim almak her çocuğun hakkıdır. Bu yüzden cümleyi \"hakkı\" sözcüğü anlamca tamamlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.2-05",
+    "text": "\"Odamı toplamak ve oyuncaklarımı yerleştirmek benim ____.\" cümlesini anlamca tamamlayan sözcük hangisidir?",
+    "options": [
+      "yasağım",
+      "hastalığım",
+      "sorumluluğum",
+      "misafirim"
+    ],
+    "answer": 2,
+    "explanation": "Odamızı toplamak bizim yapmamız gereken bir iştir. Bu da sorumluluğumuzdur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.8.2-06",
+    "text": "\"Hak\" sözcüğü hangi cümlede anlamına uygun kullanılmamıştır?",
+    "options": [
+      "Ders zili hakkı için koridorda koştuk.",
+      "Her çocuğun oyun oynama hakkı vardır.",
+      "Sağlıklı beslenmek hepimizin hakkıdır.",
+      "Düşüncemizi söylemek bizim hakkımızdır."
+    ],
+    "answer": 0,
+    "explanation": "Hak, bir kişiye tanınması gereken şeydir; örneğin oyun oynamak ve düşünceni söylemek birer haktır. \"Ders zili hakkı için koşmak\" anlamsız bir sözdür.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.2-07",
+    "text": "\"Ela, arkadaşının sırrını kimseye anlatmadı.\" cümlesindeki \"sır\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Herkesin bildiği önemli bir haber",
+      "Okulda yüksek sesle okunan hikâye",
+      "Bir oyunun bilinen kuralları",
+      "Başkalarından gizli tutulan bilgi"
+    ],
+    "answer": 3,
+    "explanation": "Sır, kimseye söylenmeden saklanan, gizli tutulan bilgidir. Ela da bu yüzden onu kimseye anlatmamıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.2-08",
+    "text": "\"Sınıf gezisinin yeri çoğunluğun isteğine göre seçildi.\" cümlesindeki \"çoğunluk\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Topluluktaki en yaşlı ve bilgili kişi",
+      "Bir topluluğun yarısından fazlası",
+      "Topluluğu yöneten ve düzenleyen öğretmen",
+      "Fikrini hiç söylemeyen sessiz kişiler"
+    ],
+    "answer": 1,
+    "explanation": "Çoğunluk, bir topluluğun yarısından fazlası demektir. Gezi yeri, öğrencilerin çoğu ne istediyse ona göre seçilmiştir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.2-09",
+    "text": "\"Paylaşmak\" sözcüğü hangi cümlede anlamına uygun kullanılmıştır?",
+    "options": [
+      "Ece, öğle yemeğini arkadaşıyla paylaştı.",
+      "Ece, merdivenden inerken paylaştı.",
+      "Kuşlar ağaca paylaşarak kondu.",
+      "Hava çok paylaştığı için şemsiye aldık."
+    ],
+    "answer": 0,
+    "explanation": "Paylaşmak, sahip olduğu bir şeyi başkasına da vermek demektir. Ece yemeğini arkadaşına da vermiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.8.2-10",
+    "text": "\"Sınıfımızda kurallara herkes uyar, kimse ____ davranmaz.\" cümlesindeki boşluğa hangi sözcük gelmelidir?",
+    "options": [
+      "nazik",
+      "dikkatli",
+      "dürüst",
+      "saygısız"
+    ],
+    "answer": 3,
+    "explanation": "Herkes kurallara uyduğu için kimse kötü davranmaz. Cümle \"kimse ... davranmaz\" diye bittiği için boşluğa olumsuz bir sözcük olan \"saygısız\" gelir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.2-11",
+    "text": "\"Mert, kararını vermeden önce iki seçeneği de dikkatle tarttı.\" cümlesinde \"tartmak\" sözcüğü hangi anlamda kullanılmıştır?",
+    "options": [
+      "Teraziyle ağırlığını ölçmek",
+      "Düşünüp karşılaştırmak",
+      "Bir şeyi yere bırakmak",
+      "Hiç düşünmeden seçmek"
+    ],
+    "answer": 1,
+    "explanation": "Mert seçenekleri teraziyle değil, aklıyla tartmıştır. Burada \"tartmak\", iyice düşünüp karşılaştırmak anlamındadır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.8.2-12",
+    "text": "\"Okula zamanında gitmek, her öğrencinin ____ bir sorumluluktur.\" cümlesindeki boşluğa hangisi gelmelidir?",
+    "options": [
+      "hiç yapmaması gereken",
+      "hemen unutması gereken",
+      "yerine getirmesi gereken",
+      "başkasına bırakması gereken"
+    ],
+    "answer": 2,
+    "explanation": "Sorumluluk, yapmamız gereken iştir. Bu yüzden okula zamanında gitmek, yerine getirmemiz gereken bir sorumluluktur.",
+    "difficulty": 2
+  }
+]

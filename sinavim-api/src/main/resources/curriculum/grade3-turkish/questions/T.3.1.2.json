@@ -1,0 +1,158 @@
+[
+  {
+    "id": "T.3.1.2-01",
+    "text": "\"Zeynep, arkadaşının kalemini kırdığını hemen itiraf etti ve özür diledi.\" cümlesinde \"itiraf etti\" sözünün anlamı nedir?",
+    "options": [
+      "Yaptığı hatayı saklamaya çalıştı.",
+      "Yaptığı hatayı açıkça söyledi.",
+      "Hatayı başka birinin üstüne attı.",
+      "Olanları unutmuş gibi davrandı."
+    ],
+    "answer": 1,
+    "explanation": "Zeynep kalemi kırdığını hemen söyleyip özür diliyor. \"İtiraf etmek\", yapılan bir hatayı açıkça söylemek demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.2-02",
+    "text": "\"Kerem, kardeşinin bozulan oyuncağını tamir etmek için sabırla uğraştı.\" cümlesinde \"sabırla\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Çok hızlı ve dikkatsizce",
+      "Kızarak ve bağırarak",
+      "İsteksizce ve yarım yamalak",
+      "Acele etmeden ve vazgeçmeden"
+    ],
+    "answer": 3,
+    "explanation": "Sabırla uğraşan kişi acele etmez, iş zor olsa da vazgeçmez.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.2-03",
+    "text": "\"Yaşlı komşumuzun ağır çantalarını taşıyan Ali, çok ........ bir çocuktur.\" Bu cümlede boş bırakılan yere hangi sözcük gelmelidir?",
+    "options": [
+      "yardımsever",
+      "umursamaz",
+      "kıskanç",
+      "bencil"
+    ],
+    "answer": 0,
+    "explanation": "Yaşlı komşusunun çantalarını taşımak bir yardımdır; bu yüzden Ali yardımsever bir çocuktur.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.2-04",
+    "text": "\"Ela, suyu boşa akıtmamak için dişlerini fırçalarken musluğu kapatır. Bu, ........ yapmanın güzel bir örneğidir.\" Boş bırakılan yere hangi sözcük gelmelidir?",
+    "options": [
+      "israf",
+      "şaka",
+      "tasarruf",
+      "acele"
+    ],
+    "answer": 2,
+    "explanation": "Suyu boşa harcamamak tasarruf yapmaktır. \"İsraf\" ise tam tersi, boşa harcamak demektir.",
+    "difficulty": 1
+  },
+  {
+    "id": "T.3.1.2-05",
+    "text": "\"Ömer, oyunda kaybedince rakibinin yanına gidip onu tebrik etti.\" cümlesinde \"tebrik etti\" sözünün anlamı nedir?",
+    "options": [
+      "Azarladı",
+      "Taklit etti",
+      "Kutladı",
+      "Uyardı"
+    ],
+    "answer": 2,
+    "explanation": "Ömer, oyunu kazanan rakibinin başarısını kutladı. \"Tebrik etmek\", kutlamak demektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.2-06",
+    "text": "\"Cömert\" sözcüğü hangi cümlede anlamına uygun kullanılmıştır?",
+    "options": [
+      "Cömert olan Defne, yiyeceğini arkadaşlarıyla paylaştı.",
+      "Cömert olan Defne, oyuncaklarını kimseye vermedi.",
+      "Cömert olan Defne, sırasını beklemeden öne geçti.",
+      "Cömert olan Defne, arkadaşına kaba sözler söyledi."
+    ],
+    "answer": 0,
+    "explanation": "Cömert kişi elindekini başkalarıyla seve seve paylaşır. Bu yüzden yiyeceğini paylaşan Defne cömert davranmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.2-07",
+    "text": "\"Can, sınıf başkanı olarak üstlendiği görevleri her zaman zamanında yapar.\" Buna göre Can için hangisi söylenebilir?",
+    "options": [
+      "Dalgın ve unutkan bir öğrencidir.",
+      "İşlerini erteleyen bir öğrencidir.",
+      "Görevlerini umursamayan bir öğrencidir.",
+      "Sorumluluk sahibi bir öğrencidir."
+    ],
+    "answer": 3,
+    "explanation": "Üstlendiği görevleri zamanında yapan kişi sorumluluk sahibidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.2-08",
+    "text": "\"Defne, kedinin soğuktan titrediğini görünce merhamete geldi ve ona bir battaniye getirdi.\" cümlesinde \"merhamete geldi\" sözünün anlamı nedir?",
+    "options": [
+      "Ondan korkup hemen uzaklaştı.",
+      "Ona acıyıp iyilik yapmak istedi.",
+      "Ona öfkelenip yüksek sesle bağırdı.",
+      "Şaşırıp olduğu yerde kalakaldı."
+    ],
+    "answer": 1,
+    "explanation": "Defne üşüyen kediye acıdı ve ona battaniye getirdi. \"Merhamete gelmek\", birine acıyıp iyilik yapmak istemektir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.2-09",
+    "text": "Hangi cümlede kişiyi anlatan sözcük, cümlede anlatılan davranışa uymamaktadır?",
+    "options": [
+      "Saygılı olan Emir, büyükleri konuşurken sözlerini kesti.",
+      "Dürüst olan Mert, bulduğu parayı öğretmenine verdi.",
+      "Nazik olan Ayşe, kapıyı açan arkadaşına teşekkür etti.",
+      "Sabırlı olan Nehir, sırası gelene kadar bekledi."
+    ],
+    "answer": 0,
+    "explanation": "Saygılı kişi büyükleri konuşurken sözlerini kesmez. Bu yüzden \"saygılı\" sözcüğü bu cümlede anlamına uygun kullanılmamıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "T.3.1.2-10",
+    "text": "\"Arkadaşının sırrını kimseye söylemeyen Yusuf, ........ bir arkadaştır.\" Boş bırakılan yere hangi sözcük gelmelidir?",
+    "options": [
+      "meraklı",
+      "alıngan",
+      "telaşlı",
+      "güvenilir"
+    ],
+    "answer": 3,
+    "explanation": "Sırrı saklayan, kimseye söylemeyen kişiye güvenilir. Bu yüzden Yusuf güvenilir bir arkadaştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.2-11",
+    "text": "\"Nehir, arkadaşı Ela'nın resim yarışmasını kazanmasına çok sevindi; onu hiç kıskanmadı.\" Bu cümlede \"kıskanmak\" sözcüğünün anlamı nedir?",
+    "options": [
+      "Başkasının başarısına içtenlikle sevinmek",
+      "Başkasının sahip olduğu şeyi çekememek",
+      "Başkasına zor bir işte yardım etmek",
+      "Başkasından yaptığı hata için özür dilemek"
+    ],
+    "answer": 1,
+    "explanation": "Kıskanan kişi başkasının sahip olduğu şeyi ya da başarısını çekemez. Nehir ise arkadaşının başarısına sevinmiştir.",
+    "difficulty": 3
+  },
+  {
+    "id": "T.3.1.2-12",
+    "text": "\"Zeynep tabağına yiyebileceği kadar yemek aldı. Yemeği israf etmek istemiyordu.\" Bu cümlelerde \"israf etmek\" sözünün anlamı nedir?",
+    "options": [
+      "Paylaşmak",
+      "Saklamak",
+      "Boşa harcamak",
+      "Isıtmak"
+    ],
+    "answer": 2,
+    "explanation": "Zeynep yiyemeyeceği yemeği almayarak onu boşa harcamamış oldu. \"İsraf etmek\", boşa harcamak demektir.",
+    "difficulty": 1
+  }
+]
