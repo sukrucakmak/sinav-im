@@ -75,6 +75,8 @@ public final class AdminDtos {
             int grade,
             String subject,
             String subjectTitle,
+            boolean mixed,
+            List<String> partSubjectTitles,
             String fromTopicCode,
             String fromTopicTitle,
             String toTopicCode,

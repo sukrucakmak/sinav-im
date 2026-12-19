@@ -30,6 +30,12 @@ public class CurriculumController {
             3, List.of("TURKCE", "MATEMATIK", "FEN_BILIMLERI", "HAYAT_BILGISI", "INGILIZCE"),
             4, List.of("TURKCE", "MATEMATIK", "FEN_BILIMLERI", "SOSYAL_BILGILER", "INGILIZCE"));
 
+    /** Dersin sınıftaki gösterim sırası; karışık sınavda sorular bu sırayla gruplanır. */
+    public static int subjectOrder(int grade, String subject) {
+        int i = CATALOG.getOrDefault(grade, List.of()).indexOf(subject);
+        return i < 0 ? Integer.MAX_VALUE : i;
+    }
+
     public record CourseView(int grade, String subject, String subjectTitle, List<ThemeView> themes) {
     }
 
@@ -90,6 +96,7 @@ public class CurriculumController {
             case "FEN_BILIMLERI" -> "Fen Bilimleri";
             case "SOSYAL_BILGILER" -> "Sosyal Bilgiler";
             case "INGILIZCE" -> "İngilizce";
+            case "KARMA" -> "Karışık";
             default -> subject;
         };
     }

@@ -22,11 +22,12 @@
           </div>
           <div class="min-w-0 flex-1">
             <p class="font-bold">
-              {{ e.grade }}. sınıf {{ e.subjectTitle }} · {{ e.questionCount }} soru
+              {{ e.grade }}. sınıf {{ examSubjectLabel(e) }} · {{ e.questionCount }} soru
               <UBadge v-if="e.status === 'IN_PROGRESS'" color="warning" variant="subtle" class="ml-1">Devam ediyor</UBadge>
             </p>
             <p class="text-sm text-slate-600 mt-0.5">
-              <TopicRange :from="e.fromTopic" :to="e.toTopic" />
+              <TopicRange v-if="e.fromTopic && e.toTopic" :from="e.fromTopic" :to="e.toTopic" />
+              <span v-else>{{ e.parts.map(p => `${p.subjectTitle} ${p.questionCount}`).join(' · ') }}</span>
             </p>
             <p class="text-xs text-slate-500 mt-0.5">{{ formatDateTime(e.startedAt) }}</p>
             <p v-if="e.result" class="text-sm mt-0.5">

@@ -12,12 +12,33 @@ public final class ExamDtos {
     private ExamDtos() {
     }
 
+    /**
+     * Tek ders sınavı: fromTopicId ve toTopicId. Karışık sınav: grade ve en az iki ders içeren parts;
+     * her parçada konu aralığı verilmezse dersin tüm konuları alınır.
+     */
     public record CreateExamRequest(
             Integer grade,
             String subject,
-            @NotNull(message = "Başlangıç konusunu seçin.") Long fromTopicId,
-            @NotNull(message = "Bitiş konusunu seçin.") Long toTopicId,
-            @NotNull(message = "Soru sayısını seçin.") Integer questionCount) {
+            Long fromTopicId,
+            Long toTopicId,
+            @NotNull(message = "Soru sayısını seçin.") Integer questionCount,
+            List<PartRequest> parts) {
+    }
+
+    public record PartRequest(String subject, Long fromTopicId, Long toTopicId) {
+    }
+
+    /** Karışık sınav önizlemesi: dersin alacağı soru sayısı; min ve max farklıysa ders dönüşümlüdür. */
+    public record DistributionView(String subject, String subjectTitle, int weight, int min, int max) {
+    }
+
+    public record PartView(
+            String subject,
+            String subjectTitle,
+            TopicRef fromTopic,
+            TopicRef toTopic,
+            int questionCount,
+            ResultView result) {
     }
 
     public record AnswerRequest(
@@ -34,6 +55,8 @@ public final class ExamDtos {
 
     public record QuestionView(
             int position,
+            String subject,
+            String subjectTitle,
             String topicCode,
             String topicTitle,
             String passage,
@@ -55,8 +78,10 @@ public final class ExamDtos {
             int grade,
             String subject,
             String subjectTitle,
+            boolean mixed,
             TopicRef fromTopic,
             TopicRef toTopic,
+            List<PartView> parts,
             int questionCount,
             int durationSeconds,
             Instant startedAt,
@@ -73,8 +98,10 @@ public final class ExamDtos {
             int grade,
             String subject,
             String subjectTitle,
+            boolean mixed,
             TopicRef fromTopic,
             TopicRef toTopic,
+            List<PartView> parts,
             int questionCount,
             Instant startedAt,
             Instant finishedAt,

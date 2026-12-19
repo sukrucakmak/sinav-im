@@ -49,6 +49,8 @@ export interface TopicRef {
 
 export interface QuestionView {
   position: number
+  subject: string
+  subjectTitle: string
   topicCode: string
   topicTitle: string
   passage: string | null
@@ -70,14 +72,35 @@ export interface ResultView {
 
 export type ExamStatus = 'IN_PROGRESS' | 'FINISHED'
 
+export interface ExamPartView {
+  subject: string
+  subjectTitle: string
+  fromTopic: TopicRef
+  toTopic: TopicRef
+  questionCount: number
+  result: ResultView | null
+}
+
+/** Karışık sınav önizlemesi: min ve max farklıysa ders dönüşümlü */
+export interface DistributionView {
+  subject: string
+  subjectTitle: string
+  weight: number
+  min: number
+  max: number
+}
+
 export interface ExamView {
   id: number
   status: ExamStatus
   grade: number
   subject: string
   subjectTitle: string
-  fromTopic: TopicRef
-  toTopic: TopicRef
+  mixed: boolean
+  /** Karışık sınavda null; konu aralıkları parts içinde */
+  fromTopic: TopicRef | null
+  toTopic: TopicRef | null
+  parts: ExamPartView[]
   questionCount: number
   durationSeconds: number
   startedAt: string
@@ -94,8 +117,11 @@ export interface ExamSummary {
   grade: number
   subject: string
   subjectTitle: string
-  fromTopic: TopicRef
-  toTopic: TopicRef
+  mixed: boolean
+  /** Karışık sınavda null; konu aralıkları parts içinde */
+  fromTopic: TopicRef | null
+  toTopic: TopicRef | null
+  parts: ExamPartView[]
   questionCount: number
   startedAt: string
   finishedAt: string | null
@@ -191,10 +217,12 @@ export interface AdminExamRow {
   grade: number
   subject: string
   subjectTitle: string
-  fromTopicCode: string
-  fromTopicTitle: string
-  toTopicCode: string
-  toTopicTitle: string
+  mixed: boolean
+  partSubjectTitles: string[]
+  fromTopicCode: string | null
+  fromTopicTitle: string | null
+  toTopicCode: string | null
+  toTopicTitle: string | null
   questionCount: number
   startedAt: string
   finishedAt: string | null

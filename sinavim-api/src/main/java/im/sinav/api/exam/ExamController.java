@@ -13,12 +13,14 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
 import im.sinav.api.auth.TokenService;
 import im.sinav.api.exam.ExamDtos.AnswerRequest;
 import im.sinav.api.exam.ExamDtos.CreateExamRequest;
+import im.sinav.api.exam.ExamDtos.DistributionView;
 import im.sinav.api.exam.ExamDtos.ExamSummary;
 import im.sinav.api.exam.ExamDtos.ExamView;
 import im.sinav.api.exam.ExamDtos.TimeRequest;
@@ -37,6 +39,13 @@ public class ExamController {
     @ResponseStatus(HttpStatus.CREATED)
     public ExamView create(@AuthenticationPrincipal Jwt jwt, @Valid @RequestBody CreateExamRequest req) {
         return service.create(TokenService.userId(jwt), req);
+    }
+
+    /** Karışık sınavda soruların derslere dağılımı (önizleme). */
+    @GetMapping("/distribution")
+    public List<DistributionView> distribution(@RequestParam Integer grade, @RequestParam List<String> subjects,
+            @RequestParam Integer questionCount) {
+        return service.distribution(grade, subjects, questionCount);
     }
 
     @GetMapping

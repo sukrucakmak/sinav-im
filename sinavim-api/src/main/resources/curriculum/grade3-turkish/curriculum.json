@@ -2,6 +2,7 @@
   "grade": 3,
   "subject": "TURKCE",
   "subjectTitle": "Türkçe",
+  "weight": 3,
   "source": "https://tymm.meb.gov.tr/ogretim-programlari/ilkokul-turkce-dersi/4",
   "note": "Her tema sınavla ölçülebilen üç konuya ayrıldı: okuduğunu anlama, söz varlığı, yazım ve noktalama. Parantezdeki kodlar konunun kapsadığı MEB öğrenme çıktılarıdır. Kapsam dışı: konuşma çıktıları (T.K.3.1, T.K.3.3–T.K.3.5; söz varlığına giren alt maddeler hariç), dinleme ve okuma süreçlerini yöneten ve değerlendiren çıktılar (x.3.4–x.3.5) ve serbest yazma (T.Y.3.1); bunlar ses, sözlü ya da yazılı üretim gerektirdiği için çoktan seçmeli sınavla ölçülemez.",
   "themes": [

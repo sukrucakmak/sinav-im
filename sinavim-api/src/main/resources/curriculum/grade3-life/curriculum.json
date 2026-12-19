@@ -2,6 +2,7 @@
   "grade": 3,
   "subject": "HAYAT_BILGISI",
   "subjectTitle": "Hayat Bilgisi",
+  "weight": 2,
   "source": "https://tymm.meb.gov.tr/ogretim-programlari/hayat-bilgisi-dersi/4",
   "themes": [
     {
