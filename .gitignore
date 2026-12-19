@@ -3,4 +3,5 @@ certs/
 .idea
 .vscode
 .DS_Store
-.claude/
+.claude/*
+!.claude/skills/
