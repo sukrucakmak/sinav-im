@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.6.2-01",
+    "text": "Aşağıdakilerden hangisi teknolojinin iletişime etkisine örnektir?",
+    "options": [
+      "Uzaktaki dedesiyle görüntülü konuşmak",
+      "Bahçedeki çiçekleri tek başına sulamak",
+      "Parkta arkadaşlarıyla ip atlamak",
+      "Hafta sonu odasını toplamak"
+    ],
+    "answer": 0,
+    "explanation": "Görüntülü konuşma teknoloji sayesinde uzaktaki biriyle görerek iletişim kurmamızı sağlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.2-02",
+    "text": "Aşağıdakilerden hangisi teknolojinin ulaşıma etkisine örnektir?",
+    "options": [
+      "Okulda arkadaşlarıyla resim yapmak",
+      "Akşam yatmadan önce kitap okumak",
+      "Hızlı trenle uzak bir şehre kısa sürede gitmek",
+      "Kahvaltıda ailesiyle süt içmek"
+    ],
+    "answer": 2,
+    "explanation": "Hızlı tren gibi teknolojik araçlar uzak yerlere daha kısa sürede gitmemizi sağlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.2-03",
+    "text": "İnternette paylaştığımız fotoğraf, yorum ve yazıların bıraktığı izlere ne ad verilir?",
+    "options": [
+      "Parmak izi",
+      "Dijital ayak izi",
+      "Ekran süresi",
+      "Kullanıcı adı"
+    ],
+    "answer": 1,
+    "explanation": "İnternette yaptığımız paylaşımlar iz bırakır. Bu izlere dijital ayak izi denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.2-04",
+    "text": "Kerem her gün saatlerce tablette oyun oynuyor. Kerem ne yapmalıdır?",
+    "options": [
+      "Uykusundan kısarak daha çok oynamalı",
+      "Yemek yerken de tablette oyun oynamalı",
+      "Dışarıda oynamayı tamamen bırakmalı",
+      "Tablet süresini ailesiyle belirleyip sınırlamalı"
+    ],
+    "answer": 3,
+    "explanation": "Ekranı uzun süre kullanmak gözleri ve vücudu yorar. Süreyi ailesiyle sınırlamak dengeli bir kullanım sağlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.2-05",
+    "text": "Ece hasta olduğu için okula gidemedi. Derslerini internetteki eğitim videolarıyla takip etti. Bu durum teknolojinin hangi alandaki etkisine örnektir?",
+    "options": [
+      "Ulaşım",
+      "Tarım",
+      "Spor",
+      "Eğitim"
+    ],
+    "answer": 3,
+    "explanation": "Ece teknoloji sayesinde evden ders çalışabildi. Bu, teknolojinin eğitime etkisidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.2-06",
+    "text": "Mert internette bir fotoğraf paylaşmak istiyor. Dijital ayak izini düşünerek ne yapmalıdır?",
+    "options": [
+      "Fotoğrafa ev adresini de yazmalı",
+      "Paylaşmadan önce ailesine danışmalı",
+      "Fotoğrafı herkesin görmesine açmalı",
+      "Okulunun ve sınıfının adını eklemeli"
+    ],
+    "answer": 1,
+    "explanation": "Paylaşılan her şey iz bırakır. Paylaşmadan önce ailesine danışmak, kişisel bilgilerini korumasına yardım eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.2-07",
+    "text": "İnternette paylaştığımız bir şeyle ilgili hangisi doğrudur?",
+    "options": [
+      "Sildiğimiz anda her yerden tamamen kaybolur",
+      "Hiç kimse tarafından görülemez",
+      "Silsek bile başkaları onu kaydetmiş olabilir",
+      "Bir gün sonra kendiliğinden silinir"
+    ],
+    "answer": 2,
+    "explanation": "Paylaşılan bir fotoğraf ya da yazı başkaları tarafından kaydedilebilir. Bu yüzden paylaşmadan önce iyi düşünmeliyiz.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.2-08",
+    "text": "Aşağıdakilerden hangisi yapay zekânın günlük yaşamda kullanımına örnektir?",
+    "options": [
+      "Sesli soruları yanıtlayan akıllı asistan",
+      "Kurşun kalemle yazılmış bir mektup",
+      "Elle çevrilerek kullanılan bir kalemtıraş",
+      "Kâğıttan yapılmış bir şehir haritası"
+    ],
+    "answer": 0,
+    "explanation": "Akıllı asistanlar yapay zekâ sayesinde sesimizi anlar ve sorularımızı yanıtlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.2-09",
+    "text": "Zeynep ödevi için bir yapay zekâ uygulamasından bilgi aldı. Zeynep ne yapmalıdır?",
+    "options": [
+      "Bilgiyi hiç kontrol etmeden ödevine yazmalı",
+      "Bilgiyi güvenilir başka kaynaklardan da kontrol etmeli",
+      "Uygulamanın her söylediğini kesin doğru saymalı",
+      "Ödevin tamamını uygulamaya yazdırmalı"
+    ],
+    "answer": 1,
+    "explanation": "Yapay zekâ uygulamaları da hata yapabilir. Bu yüzden bilgiyi güvenilir kaynaklardan kontrol etmek gerekir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.2-10",
+    "text": "Aşağıdakilerden hangisi dijital ayak izi bırakmaz?",
+    "options": [
+      "Bir videoya yorum yazmak",
+      "İnternete fotoğraf yüklemek",
+      "Defterine elle resim çizmek",
+      "Bir çevrim içi oyuna kullanıcı adıyla girmek"
+    ],
+    "answer": 2,
+    "explanation": "Deftere elle resim çizmek internette iz bırakmaz. Diğerleri internette yapıldığı için dijital ayak izi bırakır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.6.2-11",
+    "text": "Aşağıdakilerden hangisi teknolojinin aşırı kullanılmasının olumsuz bir sonucudur?",
+    "options": [
+      "Uzun süre ekrana bakınca gözlerin yorulması",
+      "Uzaktaki akrabalarla görüntülü konuşmak",
+      "Hızlı trenle kısa sürede yolculuk etmek",
+      "Eğitim videolarıyla ders tekrarı yapmak"
+    ],
+    "answer": 0,
+    "explanation": "Ekrana uzun süre bakmak gözleri yorar. Diğerleri teknolojinin yararlı etkileridir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.6.2-12",
+    "text": "Geçmişte bir mektubun ulaşması günler sürüyordu. Bugün bir mesaj saniyeler içinde ulaşıyor. Bu değişim teknolojinin hangi alandaki etkisini gösterir?",
+    "options": [
+      "Eğitim",
+      "Sağlık",
+      "Tarım",
+      "İletişim"
+    ],
+    "answer": 3,
+    "explanation": "Mektup ve mesaj, insanların haberleşmesini sağlar. Mesajların hızla ulaşması teknolojinin iletişime etkisidir.",
+    "difficulty": 3
+  }
+]

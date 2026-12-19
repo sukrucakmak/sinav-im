@@ -1,0 +1,98 @@
+[
+  {
+    "id": "HB.3.2.2-01",
+    "text": "Parkta tanımadığı biri Ece'ye şeker uzatıp kendisiyle gelmesini istedi. Ece ne yapmalıdır?",
+    "options": ["Şekeri alıp onunla gitmelidir", "Hayır deyip ailesinin yanına gitmelidir", "Ona adını ve adresini söylemelidir", "Kimseye söylemeden onu takip etmelidir"],
+    "answer": 1,
+    "explanation": "Tanımadığımız kişilerle bir yere gitmeyiz. Ece hayır demeli ve hemen ailesinin yanına gitmelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.2-02",
+    "text": "İnternette oyun oynarken tanımadığı biri Can'dan ev adresini istedi. Can ne yapmalıdır?",
+    "options": ["Adresini vermeyip durumu ailesine anlatmalıdır", "Adresini hemen yazıp göndermelidir", "Adres yerine okulunun adını yazmalıdır", "Adresini verip ona fotoğrafını da göndermelidir"],
+    "answer": 0,
+    "explanation": "Kişisel bilgiler internette tanımadığımız kişilerle paylaşılmaz. Can durumu ailesine anlatmalıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.2-03",
+    "text": "Aşağıdakilerden hangisi internette kimseyle paylaşılmaması gereken bir bilgidir?",
+    "options": ["En sevdiği renk", "Okuduğu kitabın adı", "Şifre", "En sevdiği hayvan"],
+    "answer": 2,
+    "explanation": "Şifre kişiye özeldir ve kimseyle paylaşılmaz. Şifresini bilen biri hesabımızı kullanabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.2-04",
+    "text": "Arkadaşları Mert'ten, öğretmenden izin almadan okul bahçesinden dışarı çıkmasını istiyor ve ısrar ediyor. Mert ne yapmalıdır?",
+    "options": ["Arkadaşları kızmasın diye onlarla gitmelidir", "Kimseye söylemeden tek başına çıkmalıdır", "Sessizce onların arkasından yürümelidir", "Hayır deyip öğretmenine haber vermelidir"],
+    "answer": 3,
+    "explanation": "Akran baskısına karşı hayır demek gerekir. Mert güvenliği için okulda kalmalı ve öğretmenine haber vermelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.2-05",
+    "text": "Kalabalık bir yerde biri Zeynep'e çok yaklaşıyor ve bu Zeynep'i rahatsız ediyor. Zeynep ne yapmalıdır?",
+    "options": ["Uzaklaşıp güvendiği bir yetişkine söylemelidir", "Rahatsız olsa da hiç sesini çıkarmamalıdır", "Olduğu yerde kımıldamadan beklemelidir", "Durumu hiç kimseye anlatmamalıdır"],
+    "answer": 0,
+    "explanation": "Kişisel alanımıza izinsiz girilmesi bizi rahatsız ediyorsa oradan uzaklaşır ve güvendiğimiz bir yetişkine söyleriz.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.2-06",
+    "text": "Bir oyun sitesinde tanımadığı biri Deniz'den fotoğrafını istedi ve bunu kimseye söylememesini istedi. Deniz ne yapmalıdır?",
+    "options": ["Bunu bir sır olarak saklamalıdır", "Bir arkadaşının fotoğrafını göndermelidir", "Fotoğrafını gönderip mesajları silmelidir", "Fotoğraf göndermeyip ailesine anlatmalıdır"],
+    "answer": 3,
+    "explanation": "Fotoğraf kişisel bir bilgidir ve tanımadığımız kişilere gönderilmez. Bizi rahatsız eden sırlar ailemize anlatılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.2-07",
+    "text": "Ali alışveriş merkezinde ailesini kaybetti. Ali ne yapmalıdır?",
+    "options": ["Tanımadığı birinin arabasına binmelidir", "Bir güvenlik görevlisinden yardım istemelidir", "Dışarı çıkıp tek başına eve yürümelidir", "Kimseye görünmeden bir köşeye saklanmalıdır"],
+    "answer": 1,
+    "explanation": "Kaybolan bir çocuk, orada çalışan güvenlik görevlisi gibi görevlilerden yardım istemelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.2.2-08",
+    "text": "Acil bir durumda aranacak Acil Çağrı Merkezi'nin numarası hangisidir?",
+    "options": ["121", "211", "112", "221"],
+    "answer": 2,
+    "explanation": "Ülkemizde acil durumlarda 112 Acil Çağrı Merkezi aranır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.2-09",
+    "text": "Kerem'e internette şöyle bir mesaj geldi: \"Bu bağlantıya tıkla, şifreni yaz, ücretsiz oyun kazan!\" Kerem ne yapmalıdır?",
+    "options": ["Hemen bağlantıya tıklayıp şifresini yazmalıdır", "Mesajı tüm arkadaşlarına göndermelidir", "Ödülü kaçırmamak için hızlıca tıklamalıdır", "Mesaja güvenmeyip ailesine göstermelidir"],
+    "answer": 3,
+    "explanation": "Şifre isteyen ve ödül vaat eden mesajlar doğru olmayabilir. Kerem mesaja güvenmemeli ve ailesine göstermelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.2.2-10",
+    "text": "Aşağıdakilerden hangisi çevrim içi ortamda kişisel alanın ihlal edilmesidir?",
+    "options": ["Öğretmenin ödevleri okul sitesinde duyurması", "Birinin, Ece'nin fotoğrafını izinsiz paylaşması", "Ece'nin teyzesiyle görüntülü konuşması", "Ece'nin ailesiyle çizgi film izlemesi"],
+    "answer": 1,
+    "explanation": "Birinin fotoğrafını izni olmadan internette paylaşmak kişisel alanın ihlal edilmesidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.2-11",
+    "text": "Güvenliği tehdit eden bir durumda aşağıdakilerden hangisi yapılmamalıdır?",
+    "options": ["Yaşananı bir sır olarak saklamak", "Yüksek sesle yardım istemek", "Ailesine ya da öğretmenine haber vermek", "Oradan hızla uzaklaşmak"],
+    "answer": 0,
+    "explanation": "Güvenliğimizi tehdit eden durumlar saklanmaz. Yardım istenir, oradan uzaklaşılır ve büyüklere haber verilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.2.2-12",
+    "text": "Okul çıkışında tanımadığı biri Can'a \"Annen beni gönderdi, seni eve götüreceğim.\" dedi. Can ne yapmalıdır?",
+    "options": ["Annesini tanıdığı için onunla gitmelidir", "Arabaya binip yolda annesini aramalıdır", "Onunla gitmeyip öğretmenine haber vermelidir", "Ona yolu tarif edip onunla gitmelidir"],
+    "answer": 2,
+    "explanation": "Tanımadığımız biri ailemizin adını verse de onunla gitmeyiz. Can öğretmenine haber vermeli, öğretmeni de ailesiyle konuşur.",
+    "difficulty": 3
+  }
+]

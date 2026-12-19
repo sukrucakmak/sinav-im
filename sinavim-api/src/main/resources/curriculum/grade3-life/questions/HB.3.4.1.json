@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.4.1-01",
+    "text": "Aşağıdakilerden hangisi tarihî bir mekândır?",
+    "options": [
+      "Alışveriş merkezi",
+      "Kale",
+      "Otopark",
+      "Yeni yapılmış bir apartman"
+    ],
+    "answer": 1,
+    "explanation": "Kaleler çok eski zamanlarda yapılmış tarihî mekânlardır. Geçmişimizi bize anlatırlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.1-02",
+    "text": "Aşağıdakilerden hangisi doğal bir güzelliktir?",
+    "options": [
+      "Orman",
+      "Müze",
+      "Stadyum",
+      "Kale"
+    ],
+    "answer": 0,
+    "explanation": "Orman insan eliyle yapılmamış, doğada kendiliğinden oluşmuş bir güzelliktir. Müze, stadyum ve kale insanlar tarafından yapılmıştır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.1-03",
+    "text": "Müzeyi gezen Can'ın hangi davranışı doğrudur?",
+    "options": [
+      "Eserlerin üzerine adını yazmak",
+      "Vitrinlere yaslanıp koşturmak",
+      "Eserlere dokunmadan dikkatle gezmek",
+      "Küçük bir parçayı hatıra olarak almak"
+    ],
+    "answer": 2,
+    "explanation": "Müzedeki eserler çok eskidir ve kolayca zarar görebilir. Bu yüzden eserlere dokunmaz, kurallara uyarız.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.1-04",
+    "text": "Ormanda piknik yapan bir aile pikniğin sonunda ne yapmalıdır?",
+    "options": [
+      "Çöplerini ağaçların altına saklayıp gitmelidir",
+      "Ateşi yanar hâlde bırakmalıdır",
+      "Çöplerini dereye atmalıdır",
+      "Çöplerini toplayıp çöp kutusuna atmalıdır"
+    ],
+    "answer": 3,
+    "explanation": "Çöpler doğayı kirletir, yanan ateş orman yangınına yol açabilir. Çöpleri toplayıp çöp kutusuna atmak ormanı korur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.1-05",
+    "text": "Tarihî bir kaleyi gezerken hangisi yapılmamalıdır?",
+    "options": [
+      "Kale hakkındaki tabelaları okumak",
+      "Belirlenmiş yollardan yürümek",
+      "Kalenin duvarlarına yazı yazmak",
+      "Çöpleri çöp kutusuna atmak"
+    ],
+    "answer": 2,
+    "explanation": "Duvarlara yazı yazmak tarihî eserlere zarar verir. Diğer davranışlar kaleyi korumaya yardımcı olur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.1-06",
+    "text": "Tarihî mekânları neden korumalıyız?",
+    "options": [
+      "Yerlerine yeni binalar yapabilmek için",
+      "Yalnızca turistler gezmeye geldiği için",
+      "İçlerinde rahatça oyun oynanabildiği için",
+      "Geçmişimizi tanımamıza yardım ettikleri için"
+    ],
+    "answer": 3,
+    "explanation": "Tarihî mekânlar, geçmişte yaşayan insanları ve kültürümüzü tanımamızı sağlar. Korursak gelecek nesiller de görebilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.1-07",
+    "text": "Kerem'in sınıfı tarihî bir camiyi gezdi. Bazı ziyaretçilerin duvardaki çinilere dokunduğunu gördüler. Sınıfın hangi davranışı eseri korumaya yardım eder?",
+    "options": [
+      "Çinilerden bir parçayı okula götürmek",
+      "\"Tarihî eserlere dokunmayalım\" afişi hazırlamak",
+      "Ziyaretçilere dokunmanın zararsız olduğunu söylemek",
+      "Onlar gibi çinilere dokunmak"
+    ],
+    "answer": 1,
+    "explanation": "Afiş, ziyaretçilere eserlere dokunmamaları gerektiğini hatırlatır. Böylece çiniler zarar görmez.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.1-08",
+    "text": "Kumsala bırakılan plastik şişeler denize karışırsa ne olur?",
+    "options": [
+      "Denizdeki canlılar zarar görebilir",
+      "Deniz suyu daha temiz hâle gelir",
+      "Denizdeki balıkların sayısı artar",
+      "Kumsal eskisinden daha güzel görünür"
+    ],
+    "answer": 0,
+    "explanation": "Plastikler denizde uzun süre kalır ve canlılara zarar verir. Bu yüzden çöplerimizi denize ve kumsala bırakmamalıyız.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.1-09",
+    "text": "Tarihî bir camiyi ziyaret eden Deniz'in hangi davranışı doğrudur?",
+    "options": [
+      "İçeride arkadaşlarıyla yüksek sesle şarkı söylemek",
+      "Halıların üzerinde koşturmak",
+      "Duvardaki eski süslemelerin üzerini çizmek",
+      "Sessiz olup içeridekileri rahatsız etmemek"
+    ],
+    "answer": 3,
+    "explanation": "Camiler ibadet yeridir ve tarihî camiler korunması gereken eserlerdir. Sessiz olmak hem saygıyı hem korumayı gösterir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.1-10",
+    "text": "Ormanda yere atılan cam şişe neden tehlikelidir?",
+    "options": [
+      "Güneş ışığını toplayıp yangın çıkarabilir",
+      "Ağaçların hızlı büyümesini sağlar",
+      "Toprağı daha verimli yapar",
+      "Kuşların ağaçlara yuva yapmasını kolaylaştırır"
+    ],
+    "answer": 0,
+    "explanation": "Cam şişe güneş ışığını bir noktada toplayıp kuru otları tutuşturabilir. Bu da orman yangınına yol açabilir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.1-11",
+    "text": "Hangisinde yalnızca doğal güzellikler verilmiştir?",
+    "options": [
+      "Müze, kale, göl",
+      "Cami, deniz, köprü",
+      "Göl, şelale, orman",
+      "Kale, orman, müze"
+    ],
+    "answer": 2,
+    "explanation": "Göl, şelale ve orman doğada kendiliğinden oluşmuştur. Müze, kale, cami ve köprü ise insanlar tarafından yapılmıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.1-12",
+    "text": "Ali, \"Tarihî yerleri ve doğayı korumak yalnızca görevlilerin işidir.\" diyor. Ali'ye verilecek doğru cevap hangisidir?",
+    "options": [
+      "Haklısın, istediğimiz gibi davranabiliriz",
+      "Hepimiz bu yerleri korumakla sorumluyuz",
+      "Bu yerleri yalnızca turistler korumalıdır",
+      "Bu yerler bozulmaz, korumaya gerek yok"
+    ],
+    "answer": 1,
+    "explanation": "Tarihî yerler ve doğal güzellikler hepimizindir. Onları korumak herkesin görevidir.",
+    "difficulty": 3
+  }
+]

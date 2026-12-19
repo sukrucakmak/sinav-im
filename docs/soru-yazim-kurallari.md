@@ -42,6 +42,8 @@ Betik hata verirse çıkış kodu 1 olur. "uyarı" satırları işi durdurmaz am
   Boşluk (`3 000`) ya da ayırıcısız yazım (`3000`) kullanma. Bu kural soru metni, seçenekler, çözüm ve görseldeki
   yazılar için geçerlidir.
 - 1–3 basamaklı sayılarda ayırıcı yok: `250`, `999`.
+- **Yıllar noktasız yazılır:** `29 Ekim 1923`, `1923 yılında`. Denetleyici yalnızca ay adından sonra ya da "yıl"
+  kelimesiyle birlikte gelen yılları tanır; yılı bu iki biçimden biriyle yaz (`1923'te` değil, `1923 yılında`).
 - Saatler `14.30`, `3.00` biçiminde yazılır (noktadan sonra iki rakam olduğu için bölükle karışmaz).
 - Kesirler `3/4`, tam sayılı kesirler `2 1/3` biçiminde yazılır.
 - Basamak tabloları ve abaküslerde rakamlar tek tek yazılır; bunlar bölük kuralının dışındadır.
@@ -176,3 +178,22 @@ Klasör `grade3-science`, ders kodu `FEN_BILIMLERI`, konu kodları `FB.3.<tema>.
   fotosentez ve besin zinciri terimleri kullanılmaz.
 - **Süreç becerileri** (sorgulama, çıkarım, genelleme, deney): ezber tanım yerine çocuk adlı kısa senaryolarla sorulur
   ("Ece … gözlemledi. Buna göre hangisi söylenebilir?").
+
+## 3. sınıf hayat bilgisi kapsam notları (MEB 2026 programı)
+
+Klasör `grade3-life`, ders kodu `HAYAT_BILGISI`, konu kodları `HB.3.<alan>.<çıktı>`.
+
+- **Tek doğru cevap:** değer ve davranış kazanımları günlük yaşamdan senaryolara çevrilir; doğru şık açıkça doğru,
+  diğerleri açıkça yanlış ya da belirtilen bir nedenle uygunsuz olur. Zevk veya görüş soran soru yazılmaz.
+- **Süreç becerileri** (karar verme, plan yapma/uygulama/değerlendirme, kaynaklardan bilgi toplama ve kaynağın
+  uygunluğu, sınıflandırma) senaryoyla sorulur: "Elif plan yaparken önce ne yapmalıdır?", "Hangisi güvenilir bir
+  kaynaktır?", "Bu davranış afet öncesine mi, anına mı, sonrasına mı aittir?".
+- **Hassas konular** (Atatürk, cumhuriyet, TBMM, seçim, millî birlik, şehit ve gaziler, afetler, trafik, kişisel
+  güvenlik): yalnızca ders kitabı düzeyinde yerleşik bilgiler; bugünün siyaseti, yaşayan siyasetçi ve parti adı yok.
+  Emin olunmayan tarih ya da bilgi kullanılmaz.
+- **Kişisel güvenlik:** korkutmadan, yapılması gerekene odaklanır (hayır demek, uzaklaşmak, yardım istemek, güvenilen bir
+  yetişkine haber vermek, kişisel bilgileri internette paylaşmamak).
+- **Kroki:** kuzey yukarıdadır ve "K" okuyla gösterilir; doğu sağ, batı sol. Ana yönler ve ara yönler (KD, KB, GD,
+  GB) sorulur; her cevap çizimdeki konumlarla denetlenir.
+- **Sanatçılar:** programdakiler: Muzaffer Sarısözen, Afife Jale, Neşet Ertaş, Barış Manço, Vincent van Gogh,
+  Leonardo da Vinci.

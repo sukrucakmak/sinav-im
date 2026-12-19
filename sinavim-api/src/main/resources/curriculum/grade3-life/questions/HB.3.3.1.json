@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.3.1-01",
+    "text": "Toplumun temeli olan en küçük birim hangisidir?",
+    "options": [
+      "Okul",
+      "Mahalle",
+      "Aile",
+      "Şehir"
+    ],
+    "answer": 2,
+    "explanation": "Toplum, ailelerin bir araya gelmesiyle oluşur. Bu yüzden aile toplumun temelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.1-02",
+    "text": "Ece'nin evinde yemekten sonra herkes kendi tabağını mutfağa götürür. Bu durum hangisine örnektir?",
+    "options": [
+      "Aile kuralına",
+      "Trafik kuralına",
+      "Oyun kuralına",
+      "Okul kuralına"
+    ],
+    "answer": 0,
+    "explanation": "Evde aile üyelerinin uyduğu kurallar aile kurallarıdır. Tabağını mutfağa götürmek de bir aile kuralıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.1-03",
+    "text": "Elif'in ailesi bir sorunla karşılaştı. Hangisini yaparlarsa aile içi iletişimleri güçlenir?",
+    "options": [
+      "Sorun hakkında hiç konuşmamak",
+      "Herkesi dinleyip birlikte karar vermek",
+      "Herkesin sessizce kendi odasına çekilmesi",
+      "Birbirine bağırarak tartışmak"
+    ],
+    "answer": 1,
+    "explanation": "Aile üyeleri birbirini dinleyip konuşursa sorunlar daha kolay çözülür. Bu, aile içi iletişimi güçlendirir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.1-04",
+    "text": "Çocukların eğitim aldığı toplumsal kurum hangisidir?",
+    "options": [
+      "Hastane",
+      "Banka",
+      "Postane",
+      "Okul"
+    ],
+    "answer": 3,
+    "explanation": "Okul, çocukların eğitim aldığı kurumdur. Hastane sağlık, banka para, postane posta işleriyle ilgilidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.1-05",
+    "text": "Hangisi bir toplumu oluşturan insanların ortak değerlerinden biridir?",
+    "options": [
+      "Büyüklere saygı göstermek",
+      "Aynı rengi en çok sevmek",
+      "Aynı takımı tutmak",
+      "Aynı yemeği sevmek"
+    ],
+    "answer": 0,
+    "explanation": "Saygı, toplumdaki insanları birbirine bağlayan ortak bir değerdir. Renk, takım ve yemek ise kişisel tercihlerdir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.1-06",
+    "text": "Hangisi ailede çocukların üstlenebileceği bir görevdir?",
+    "options": [
+      "Evin faturalarını ödemek",
+      "Arabayı kullanıp markete alışverişe gitmek",
+      "Ocağı yakıp yemek pişirmek",
+      "Oyuncaklarını toplayıp odasını düzenlemek"
+    ],
+    "answer": 3,
+    "explanation": "Çocuklar yaşlarına uygun görevler üstlenir; odasını düzenlemek bunlardan biridir. Diğerleri yetişkinlerin işidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.1-07",
+    "text": "Can ailesinden yardımlaşmayı, dürüstlüğü ve saygıyı öğrendi. Bu değerleri okulda ve mahallesinde de gösteriyor. Bu durum neyi gösterir?",
+    "options": [
+      "Aile değerleri yalnızca ev içinde geçerlidir",
+      "Okul kuralları aileden önce öğrenilir",
+      "Ailede öğrenilen değerler topluma yansır",
+      "Mahalle kuralları aileyi hiç etkilemez"
+    ],
+    "answer": 2,
+    "explanation": "Can ailede öğrendiği değerleri okulda ve mahallede de yaşıyor. Bu, ailenin topluma etki ettiğini gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.3.1-08",
+    "text": "Hangisi bütün toplumun değil, yalnızca bir ailenin kendi kuralı olabilir?",
+    "options": [
+      "Kırmızı ışıkta durup beklemek",
+      "Cumartesi akşamları birlikte film izlemek",
+      "Sırada beklerken araya girmemek",
+      "Toplu taşımada yaşlılara ve hastalara yer vermek"
+    ],
+    "answer": 1,
+    "explanation": "Birlikte film izleme günü bir ailenin kendi belirlediği kuraldır. Diğerleri herkesin uyduğu toplumsal kurallardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.1-09",
+    "text": "Zeynep'in ninesi hasta. Zeynep'in hangi davranışı ailesine karşı sorumlu bir davranıştır?",
+    "options": [
+      "Ninesinin yanında yüksek sesle müzik açmak",
+      "Ninesinin odasında top oynamak",
+      "Ninesinin yanına hiç uğramamak",
+      "Ninesine ilaç saatini hatırlatmak"
+    ],
+    "answer": 3,
+    "explanation": "Aile üyeleri birbirine destek olur. İlaç saatini hatırlatmak ninesine yardımcı olan sorumlu bir davranıştır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.1-10",
+    "text": "Aile, okul ve devlet toplum için önemli kurumlardır. Hangisi devletin topluma sağladığı hizmetlerden biridir?",
+    "options": [
+      "Evde akşam sofrasını kurmak",
+      "Yol, okul ve hastane yapmak",
+      "Öğrencilere ders ödevi vermek",
+      "Çocukların uyku saatini belirlemek"
+    ],
+    "answer": 1,
+    "explanation": "Yol, okul ve hastane gibi herkesin kullandığı yerleri devlet yapar. Sofra kurmak ve uyku saati ailenin, ödev vermek okulun işidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.3.1-11",
+    "text": "Neden \"Aile toplumun temelidir.\" denir?",
+    "options": [
+      "Toplum ailelerin bir araya gelmesiyle oluşur",
+      "Toplumda yalnızca tek bir aile yaşar",
+      "Aileler toplumdan ayrı yaşar",
+      "Toplum yalnızca okulların bir araya gelmesiyle oluşur"
+    ],
+    "answer": 0,
+    "explanation": "Bir toplum, birçok ailenin bir araya gelmesiyle oluşur. Bu yüzden aile toplumun temelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.1-12",
+    "text": "Mert'in ailesinde tablet süresi günde bir saattir. Arkadaşı Kerem'in ailesinde bu süre farklıdır. Buna göre hangisi doğrudur?",
+    "options": [
+      "Bütün ailelerin kuralları aynı olmalıdır",
+      "Kerem'in ailesinin kuralı yanlıştır",
+      "Her ailenin kuralları farklı olabilir",
+      "Mert kendi aile kuralına uymayabilir"
+    ],
+    "answer": 2,
+    "explanation": "Her aile kendi ihtiyaçlarına göre kurallar koyar, bu yüzden kurallar farklı olabilir. Herkes kendi ailesinin kurallarına uyar.",
+    "difficulty": 3
+  }
+]

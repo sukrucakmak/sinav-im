@@ -1,0 +1,98 @@
+[
+  {
+    "id": "HB.3.1.2-01",
+    "text": "Aşağıdakilerden hangisi öğrencinin okuldaki haklarından biridir?",
+    "options": ["Sınıfı temiz tutmak", "Eğitim almak", "Okul kurallarına uymak", "Ödevlerini zamanında yapmak"],
+    "answer": 1,
+    "explanation": "Eğitim almak her öğrencinin hakkıdır. Diğerleri öğrencinin yerine getirmesi gereken sorumluluklardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.2-02",
+    "text": "Aşağıdakilerden hangisi öğrencinin okuldaki sorumluluklarından biridir?",
+    "options": ["Eğitim almak", "Teneffüste oyun oynamak", "Kütüphaneden yararlanmak", "Okul eşyalarını korumak"],
+    "answer": 3,
+    "explanation": "Okul eşyalarını korumak öğrencinin sorumluluğudur. Eğitim almak, oyun oynamak ve kütüphaneden yararlanmak ise haklardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.2-03",
+    "text": "Zeynep, sıra arkadaşının sıranın üzerine kalemle yazı yazdığını gördü. Zeynep ne yapmalıdır?",
+    "options": ["Arkadaşını nazikçe uyarmalıdır", "Kendi sırasına da yazı yazmalıdır", "Görmemiş gibi davranmalıdır", "Sıranın üzerine resim çizmelidir"],
+    "answer": 0,
+    "explanation": "Okul eşyalarını korumak hepimizin sorumluluğudur. Zeynep arkadaşını nazikçe uyarmalıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.2-04",
+    "text": "Bu hafta sınıftaki çiçekleri sulama görevi Mert'te. Mert sorumluluğunu yerine getirmek için ne yapmalıdır?",
+    "options": ["Görevi kimseye söylemeden bırakmalıdır", "Çiçekleri yalnızca hafta sonu sulamalıdır", "Çiçekleri düzenli olarak sulamalıdır", "Çiçekleri hafta boyunca bir kez sulamalıdır"],
+    "answer": 2,
+    "explanation": "Sınıf görevini üstlenen öğrenci onu düzenli yapmalıdır. Mert çiçekleri hafta boyunca düzenli sulamalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.2-05",
+    "text": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "options": ["Okul kurallarına uymak – Sorumluluk", "Okulda eğitim almak – Sorumluluk", "Sınıfı temiz tutmak – Hak", "Ödevini zamanında yapmak – Hak"],
+    "answer": 0,
+    "explanation": "Okul kurallarına uymak bir sorumluluktur. Eğitim almak haktır; sınıfı temiz tutmak ve ödev yapmak ise sorumluluktur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.2-06",
+    "text": "Ali okul kütüphanesinden bir kitap ödünç aldı. Ali'nin bu konudaki sorumluluğu hangisidir?",
+    "options": ["Sayfaları katlayarak yerini işaretlemek", "Kitabı istediği kadar evde tutmak", "Kitabı yıpratmadan zamanında geri getirmek", "Kitabı başkasına verip unutmak"],
+    "answer": 2,
+    "explanation": "Kütüphaneden yararlanmak bir haktır. Bu hakkı kullanan öğrenci kitabı korumalı ve zamanında geri getirmelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.2-07",
+    "text": "Öğretmen sınıfı gruplara ayırıp her gruptan bir pano hazırlamasını istedi. Grup çalışmasında hangisi doğru bir davranıştır?",
+    "options": ["Bütün işi tek başına yapmak", "Arkadaşlarının fikirlerini dinlememek", "Hiç görev almadan beklemek", "Görevleri paylaşıp birbirine yardım etmek"],
+    "answer": 3,
+    "explanation": "Grup çalışmasında iş birliği yapılır. Görevleri paylaşmak ve yardımlaşmak işin iyi yapılmasını sağlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.1.2-08",
+    "text": "Teneffüste oyun oynamak Elif'in hakkıdır. Elif bu hakkını kullanırken neye dikkat etmelidir?",
+    "options": ["Zil çaldıktan sonra da oynamaya devam etmeye", "Başkalarını rahatsız etmeden kurallara uymaya", "Koridorlarda koşarak oyun oynamaya", "Oyunu ders sırasında da sürdürmeye"],
+    "answer": 1,
+    "explanation": "Hakkımızı kullanırken başkalarının haklarına saygı gösterir ve kurallara uyarız.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.2-09",
+    "text": "Aşağıdakilerden hangisi öğrencinin okuldaki sorumluluklarından biri değildir?",
+    "options": ["Eğitim ve öğretimden yararlanmak", "Okul eşyalarını korumak", "Sınıf görevlerini yapmak", "Arkadaşlarıyla iş birliği yapmak"],
+    "answer": 0,
+    "explanation": "Eğitim ve öğretimden yararlanmak bir haktır, sorumluluk değildir. Diğer üçü öğrencinin sorumluluklarıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.2-10",
+    "text": "Deniz'in eğitim alma hakkı vardır. Deniz'in bu hakla ilgili sorumluluğu hangisidir?",
+    "options": ["Okula istediği saatte gelmek", "Derste arkadaşlarıyla konuşmak", "Kitaplarını evde bırakmak", "Dersleri dinleyip ödevlerini yapmak"],
+    "answer": 3,
+    "explanation": "Her hakkın yanında bir sorumluluk vardır. Eğitim hakkını kullanan öğrenci dersleri dinlemeli ve ödevlerini yapmalıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.1.2-11",
+    "text": "Okul kurallarına uymak neden önemlidir?",
+    "options": ["Yalnızca öğretmenler bunu istediği için", "Herkesin güvenle öğrenmesini sağladığı için", "Kurallar sadece sınav günü geçerli olduğu için", "Okulda hiç oyun oynanmaması gerektiği için"],
+    "answer": 1,
+    "explanation": "Okul kuralları herkesin güvenli ve düzenli bir ortamda öğrenmesini sağlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.1.2-12",
+    "text": "Ece şunları yazdı:\nI. Okulda eğitim almak\nII. Sınıf panosunu düzenlemek\nIII. Teneffüste bahçede oynamak\nIV. Kırık sırayı öğretmene haber vermek\nBunlardan hangileri sorumluluktur?",
+    "options": ["I ve III", "I ve II", "II ve IV", "III ve IV"],
+    "answer": 2,
+    "explanation": "Panoyu düzenlemek ve kırık sırayı haber vermek sorumluluktur. Eğitim almak ve teneffüste oynamak ise haktır.",
+    "difficulty": 3
+  }
+]

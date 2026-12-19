@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.3.2-01",
+    "text": "Tekerlekli sandalye kullanan birinin binaya kolayca girmesini ne sağlar?",
+    "options": [
+      "Yüksek basamak",
+      "Dik merdiven",
+      "Dar kapı",
+      "Rampa"
+    ],
+    "answer": 3,
+    "explanation": "Rampa, basamak yerine yapılan eğimli yoldur. Tekerlekli sandalye kullananlar binaya rampadan kolayca girer.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.2-02",
+    "text": "Ali otobüste oturuyor. Otobüse yaşlı bir teyze bindi ama boş yer yok. Ali ne yapmalıdır?",
+    "options": [
+      "Görmemiş gibi pencereden bakmalıdır",
+      "Kalkıp teyzeye yerini vermelidir",
+      "Teyzeye ayakta durmasını söylemelidir",
+      "Başkasının yer vermesini beklemelidir"
+    ],
+    "answer": 1,
+    "explanation": "Yaşlılar ayakta durmakta zorlanabilir. Toplu taşımada onlara yer vermek yaşamlarını kolaylaştırır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.2-03",
+    "text": "Görme engelli bir kişi yaya ışığının yandığını nasıl anlayabilir?",
+    "options": [
+      "Işığın rengine bakarak",
+      "Karşıdaki araçların plakalarını okuyarak",
+      "Sesli trafik ışığının çıkardığı sesten",
+      "Yerdeki beyaz çizgileri görerek"
+    ],
+    "answer": 2,
+    "explanation": "Görme engelli bireyler ışığı göremez. Sesli trafik ışığı, geçme zamanını sesle haber verir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.2-04",
+    "text": "Kaldırımlardaki kabartmalı, hissedilebilir yüzeyler en çok kimin güvenle yürümesine yardım eder?",
+    "options": [
+      "Görme engelli bireylerin",
+      "Bisiklet süren çocukların",
+      "Araba kullanan sürücülerin",
+      "Paten kayanların"
+    ],
+    "answer": 0,
+    "explanation": "Görme engelli bireyler bu kabartmaları ayakları ve bastonlarıyla hisseder. Böylece yolu güvenle takip ederler.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.2-05",
+    "text": "Ece, yaşlı komşusuna yardım etmek istiyor. Ece plan yaparken ilk olarak ne yapmalıdır?",
+    "options": [
+      "Yaptığı yardımın işe yarayıp yaramadığına bakmalı",
+      "Komşusunun neye ihtiyacı olduğunu öğrenmeli",
+      "Plan yapmadan hemen alışverişe gitmeli",
+      "Yardımı bitirip arkadaşlarına anlatmalı"
+    ],
+    "answer": 1,
+    "explanation": "İyi bir plan, ihtiyacı öğrenmekle başlar. Ne gerektiğini bilmeden yapılan yardım işe yaramayabilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.2-06",
+    "text": "Can ve arkadaşları okul girişine rampa yapılmasını istedi ve rampa yapıldı. Planın değerlendirme adımında ne yapmaları uygundur?",
+    "options": [
+      "Hangi sorunu çözeceklerine karar vermek",
+      "Müdüre bir mektup yazmaya başlamak",
+      "Rampanın işe yarayıp yaramadığına bakmak",
+      "Rampa için ilk fikri ortaya atmak"
+    ],
+    "answer": 2,
+    "explanation": "Değerlendirme, iş bittikten sonra sonucun işe yarayıp yaramadığına bakmaktır. Diğerleri planlama adımında yapılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.2-07",
+    "text": "Zeynep'in yaptıkları karışık verilmiştir: 1) Ninesiyle markete gitti. 2) Ninesiyle alışveriş listesini hazırladı. 3) Ninesine yardımın işine yarayıp yaramadığını sordu. Doğru sıra hangisidir?",
+    "options": [
+      "2 - 1 - 3",
+      "1 - 2 - 3",
+      "3 - 1 - 2",
+      "1 - 3 - 2"
+    ],
+    "answer": 0,
+    "explanation": "Önce plan yapılır (liste hazırlamak), sonra uygulanır (markete gitmek), en son değerlendirilir (sormak). Sıra 2 - 1 - 3 olur.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.3.2-08",
+    "text": "Özel gereksinimli bireylere yönelik hangi davranış yanlıştır?",
+    "options": [
+      "Kabartmalı yüzeylerin üstünü boş bırakmak",
+      "Yardım etmeden önce izin istemek",
+      "Asansörde tekerlekli sandalyeye yer açmak",
+      "Rampanın önüne bisikletini bırakmak"
+    ],
+    "answer": 3,
+    "explanation": "Rampanın önüne bırakılan bisiklet, tekerlekli sandalye kullananların yolunu kapatır. Diğer davranışlar onların işini kolaylaştırır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.2-09",
+    "text": "Ayşe Teyze'nin market poşetleri çok ağır. Mert ona nasıl yardım edebilir?",
+    "options": [
+      "Poşetlerin ağır olduğunu söyleyip geçebilir",
+      "Teyzenin yavaş yürümesine gülebilir",
+      "Poşetleri evine kadar taşıyabilir",
+      "Poşetlerden birini parka bırakabilir"
+    ],
+    "answer": 2,
+    "explanation": "Ağır poşetleri taşımak yaşlı bir kişinin işini kolaylaştırır. Bu, yardıma ihtiyacı olana destek olmaktır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.3.2-10",
+    "text": "Deniz, okuldaki görme engelli öğrencilerin sınıf kapılarını bulmakta zorlandığını fark etti. Hangisi bu soruna uygun bir çözüm fikridir?",
+    "options": [
+      "Kapılara kabartma yazılı tabela konulmasını önermek",
+      "Bütün kapıları aynı renge boyamayı önermek",
+      "Sınıf numaralarını tahtaya yazmayı önermek",
+      "Kapıların önüne halı sermeyi önermek"
+    ],
+    "answer": 0,
+    "explanation": "Görme engelli öğrenciler kabartma yazıyı parmaklarıyla okuyabilir. Boya ve tahtadaki yazı görmeye dayandığı için bu soruna çözüm olmaz.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.3.2-11",
+    "text": "Kerem, karşıya geçmek isteyen görme engelli bir kişiye yardım etmek istiyor. Kerem önce ne yapmalıdır?",
+    "options": [
+      "Hiçbir şey söylemeden kolundan çekmeli",
+      "Hiç sormadan bastonunu elinden alıp yol göstermeli",
+      "Arkasından seslenip hemen uzaklaşmalı",
+      "Kendini tanıtıp yardım isteyip istemediğini sormalı"
+    ],
+    "answer": 3,
+    "explanation": "Yardım etmeden önce kişiye kendimizi tanıtıp yardım isteyip istemediğini sorarız. Böylece ona saygı göstermiş oluruz.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.3.2-12",
+    "text": "Elif'in sınıfı, yaşlıların parktaki merdivenlerde zorlandığını gördü ve tutunma korkuluğu yapılmasını istedi. Korkuluk yapıldıktan sonra yaşlılara işlerine yarayıp yaramadığını sordular. Bu son iş hangi adımdır?",
+    "options": [
+      "Planlama",
+      "Değerlendirme",
+      "Uygulama",
+      "Sorunu fark etme"
+    ],
+    "answer": 1,
+    "explanation": "Yapılan işin sonucunu ve işe yarayıp yaramadığını sormak değerlendirme adımıdır.",
+    "difficulty": 3
+  }
+]

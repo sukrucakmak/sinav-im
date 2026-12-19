@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.4.4-01",
+    "text": "Aşağıdakilerden hangisi millî bayramlarımızdan biridir?",
+    "options": [
+      "Anneler Günü",
+      "Yılbaşı",
+      "Öğretmenler Günü",
+      "29 Ekim Cumhuriyet Bayramı"
+    ],
+    "answer": 3,
+    "explanation": "29 Ekim Cumhuriyet Bayramı millî bayramlarımızdandır. Diğerleri bayram değil, özel günlerdir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.4-02",
+    "text": "19 Mayıs'ta hangi bayramı kutlarız?",
+    "options": [
+      "Ulusal Egemenlik ve Çocuk Bayramı",
+      "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+      "Zafer Bayramı",
+      "Cumhuriyet Bayramı"
+    ],
+    "answer": 1,
+    "explanation": "19 Mayıs'ta Atatürk'ü Anma, Gençlik ve Spor Bayramı'nı kutlarız.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.4-03",
+    "text": "Zafer Bayramı hangi gün kutlanır?",
+    "options": [
+      "23 Nisan",
+      "19 Mayıs",
+      "30 Ağustos",
+      "29 Ekim"
+    ],
+    "answer": 2,
+    "explanation": "Zafer Bayramı her yıl 30 Ağustos'ta kutlanır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.4-04",
+    "text": "Millî takımımızın maçında farklı şehirlerden insanların aynı takımı desteklemesi neyi gösterir?",
+    "options": [
+      "Millî birlik ve beraberliğimizi",
+      "Şehirler arasındaki rekabeti",
+      "Herkesin farklı takımı tuttuğunu",
+      "Sporun önemsiz olduğunu"
+    ],
+    "answer": 0,
+    "explanation": "Ülkenin her yerinden insanların aynı takımı desteklemesi millî birlik ve beraberliğimizi gösterir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.4.4-05",
+    "text": "Depremden etkilenen bir şehre ülkenin her yerinden yardım gönderilmesi neyin örneğidir?",
+    "options": [
+      "Rekabetin",
+      "Bencilliğin",
+      "Dayanışmanın",
+      "İsrafın"
+    ],
+    "answer": 2,
+    "explanation": "Zor zamanlarda birbirimize yardım etmek dayanışmadır ve millî birliğimizi güçlendirir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.4-06",
+    "text": "Yerli ve millî teknoloji ürünleri ülkemize nasıl katkı sağlar?",
+    "options": [
+      "Başka ülkelere bağımlılığımızı azaltır",
+      "Dışarıdan daha çok ürün almamıza yol açar",
+      "Ülkemizdeki iş imkânlarını azaltır",
+      "Bilim insanlarımızın çalışmasını engeller"
+    ],
+    "answer": 0,
+    "explanation": "Kendi teknolojimizi üretirsek ihtiyaçlarımızı kendimiz karşılarız ve başka ülkelere daha az bağımlı oluruz.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.4-07",
+    "text": "Şehit ve gazilerimize saygı göstermek için hangisini yapmalıyız?",
+    "options": [
+      "Saygı duruşunda konuşup gülmek",
+      "Anma törenlerine saygıyla katılmak",
+      "Anma günlerini önemsememek",
+      "Tören sırasında oyun oynamak"
+    ],
+    "answer": 1,
+    "explanation": "Anma törenlerine saygıyla katılmak, şehit ve gazilerimize olan saygımızı gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.4-08",
+    "text": "15 Temmuz hangi adla anılan bir gündür?",
+    "options": [
+      "Zafer Bayramı",
+      "Cumhuriyet Bayramı",
+      "Ulusal Egemenlik ve Çocuk Bayramı",
+      "Demokrasi ve Millî Birlik Günü"
+    ],
+    "answer": 3,
+    "explanation": "15 Temmuz, Demokrasi ve Millî Birlik Günü olarak anılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.4-09",
+    "text": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nda hangi olayın yıl dönümünü kutlarız?",
+    "options": [
+      "TBMM'nin açılışının",
+      "Cumhuriyet'in ilanının",
+      "Büyük Zafer'in kazanılmasının",
+      "Yeni harflerin kabulünün"
+    ],
+    "answer": 0,
+    "explanation": "23 Nisan'da, Türkiye Büyük Millet Meclisinin 23 Nisan 1920 tarihinde açılışının yıl dönümünü kutlarız.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.4.4-10",
+    "text": "Aşağıdakilerden hangisi millî birlik ve beraberliğe katkı sağlayan bir davranış değildir?",
+    "options": [
+      "Afetzedeler için yardım toplamaya katılmak",
+      "Millî bayram kutlamalarına katılmak",
+      "Millî sporcularımızı desteklemek",
+      "Farklı bölgelerden gelen insanları dışlamak"
+    ],
+    "answer": 3,
+    "explanation": "İnsanları geldikleri yere göre dışlamak birliğimizi zayıflatır. Diğer davranışlar birlik ve beraberliği güçlendirir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.4-11",
+    "text": "Mert'in sınıfı, selden etkilenen başka bir şehirdeki çocuklar için kışlık giysi topladı. Hangisi bu davranış için doğrudur?",
+    "options": [
+      "Yardım yalnızca aynı şehirde yaşayanlara yapılmalıdır",
+      "Selden etkilenenlerin ihtiyaçlarını karşılamaya yardım eder",
+      "Afetlerde yardım etmek yalnızca büyüklerin işidir",
+      "Yardımlaşmanın afetzedelere hiçbir katkısı yoktur"
+    ],
+    "answer": 1,
+    "explanation": "Afetlerde yapılan yardımlar, ihtiyacı olan insanlara destek olur ve millî birliğimizi güçlendirir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.4.4-12",
+    "text": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "options": [
+      "23 Nisan: Ulusal Egemenlik ve Çocuk Bayramı",
+      "19 Mayıs: Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+      "30 Ağustos: Cumhuriyet Bayramı",
+      "15 Temmuz: Demokrasi ve Millî Birlik Günü"
+    ],
+    "answer": 2,
+    "explanation": "30 Ağustos Zafer Bayramı'dır. Cumhuriyet Bayramı 29 Ekim'de kutlanır.",
+    "difficulty": 3
+  }
+]

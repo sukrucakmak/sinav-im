@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.5.4-01",
+    "text": "Aşağıdakilerden hangisi güneşten gelen enerjiyle elektrik üretir?",
+    "options": [
+      "Su sayacı",
+      "Güneş paneli",
+      "Elektrik süpürgesi",
+      "Buzdolabı"
+    ],
+    "answer": 1,
+    "explanation": "Güneş panelleri güneş ışığını kullanarak elektrik üretir. Bu enerji tükenmez ve çevreyi kirletmez.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.4-02",
+    "text": "Aşağıdakilerden hangisi su tasarrufu sağlayan bir davranıştır?",
+    "options": [
+      "Diş fırçalarken musluğu açık bırakmak",
+      "Bulaşıkları akan suyun altında uzun süre yıkamak",
+      "Damlatan musluğu tamir ettirmemek",
+      "Diş fırçalarken musluğu kapatmak"
+    ],
+    "answer": 3,
+    "explanation": "Diş fırçalarken musluğu kapatırsak su boşa akmaz. Böylece su tasarrufu yapmış oluruz.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.4-03",
+    "text": "Can'ın elinde boş bir plastik şişe var. Çevreyi korumak için şişeyi ne yapmalıdır?",
+    "options": [
+      "Geri dönüşüm kutusuna atmalıdır",
+      "Parktaki çimlere bırakmalıdır",
+      "Dereye atmalıdır",
+      "Toprağa gömmelidir"
+    ],
+    "answer": 0,
+    "explanation": "Plastik şişe geri dönüşüm kutusuna atılırsa yeniden kullanılabilir. Böylece doğa kirlenmez.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.4-04",
+    "text": "Zeynep yeşil çatılar hakkında bilgi toplayacak. Aşağıdakilerden hangisi güvenilir bir kaynaktır?",
+    "options": [
+      "Kimin yazdığı belli olmayan bir paylaşım",
+      "Bir ürünün reklam broşürü",
+      "Bir ansiklopedi",
+      "Arkadaşından duyduğu bir söylenti"
+    ],
+    "answer": 2,
+    "explanation": "Ansiklopedideki bilgiler uzmanlarca hazırlanır ve kontrol edilir. Söylenti, reklam ve kimliği belli olmayan paylaşımlar güvenilir değildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.4-05",
+    "text": "Üzerinde çim ve bitkiler yetiştirilen çatılara ne ad verilir?",
+    "options": [
+      "Yeşil çatı",
+      "Güneş paneli",
+      "Rüzgâr türbini",
+      "Su deposu"
+    ],
+    "answer": 0,
+    "explanation": "Üzerinde bitki yetiştirilen çatılara yeşil çatı denir. Yeşil çatılar havayı temizlemeye ve binayı serin tutmaya yardım eder.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.4-06",
+    "text": "Aşağıdakilerden hangisi çevre dostu bir ulaşım seçeneğidir?",
+    "options": [
+      "Yakındaki markete arabayla gitmek",
+      "Arabayı çalışır hâlde bekletmek",
+      "Yakın yerlere bisikletle gitmek",
+      "Her yere ayrı ayrı arabayla gitmek"
+    ],
+    "answer": 2,
+    "explanation": "Bisiklet yakıt kullanmaz ve havayı kirletmez. Bu yüzden çevre dostu bir ulaşım seçeneğidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.4-07",
+    "text": "Rüzgârın gücüyle elektrik üreten yapılara ne ad verilir?",
+    "options": [
+      "Güneş paneli",
+      "Yeşil çatı",
+      "Su deposu",
+      "Rüzgâr türbini"
+    ],
+    "answer": 3,
+    "explanation": "Rüzgâr türbinlerinin kanatları rüzgârla döner ve elektrik üretir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.4-08",
+    "text": "Ali güneş panelleri hakkında güvenilir bir kaynaktan bilgi buldu. Bu bilgileri unutmamak için ne yapmalıdır?",
+    "options": [
+      "Bilgileri hiçbir yere yazmadan aklında tutmalı",
+      "Bilgileri ve kaynağın adını defterine yazmalı",
+      "Bulduğu sayfayı hiç not almadan kapatmalı",
+      "Sadece resimlere bakıp geçmeli"
+    ],
+    "answer": 1,
+    "explanation": "Bulunan bilgiler kaynağıyla birlikte kaydedilirse unutulmaz ve sonra yeniden kontrol edilebilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.4-09",
+    "text": "Elif okulundaki geri dönüşüm hakkında bilgi toplamaya başlayacak. İlk olarak ne yapmalıdır?",
+    "options": [
+      "Bulduğu bilgileri sınıf panosunda sunmalı",
+      "Bulduğu bilgileri ve kaynakları kaydetmeli",
+      "Hangi kaynaklardan bilgi alacağını belirlemeli",
+      "Bilgileri kullanarak bir afiş hazırlamalı"
+    ],
+    "answer": 2,
+    "explanation": "Bilgi toplarken önce kaynak belirlenir. Bilgileri bulmak, kaydetmek ve sunmak daha sonra yapılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.4-10",
+    "text": "Mert internette \"Bu ampul hiç elektrik harcamaz!\" yazan bir reklam gördü. Mert bu bilgi için ne yapmalıdır?",
+    "options": [
+      "Bilgiyi güvenilir bir kaynaktan kontrol etmeli",
+      "Reklamdaki bilgiyi hemen doğru kabul etmeli",
+      "Bilgiyi hiç kontrol etmeden ödevine yazmalı",
+      "Bilgiyi hemen bütün arkadaşlarına göndermeli"
+    ],
+    "answer": 0,
+    "explanation": "Reklamlar ürünü satmak için hazırlanır. Bu yüzden reklamdaki bilgi güvenilir bir kaynaktan kontrol edilmelidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.4-11",
+    "text": "Deniz enerji tasarrufu hakkında bilgi topluyor. Aşağıdaki kaynaklardan hangisi uygun değildir?",
+    "options": [
+      "Resmî bir kurumun internet sitesi",
+      "Kimliği belli olmayan birinin paylaşımı",
+      "Çocuklar için hazırlanmış bir bilim dergisi",
+      "Konuyu bilen bir uzman"
+    ],
+    "answer": 1,
+    "explanation": "Kimin yazdığı belli olmayan paylaşımların doğruluğu kontrol edilemez. Bu yüzden uygun bir kaynak değildir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.4-12",
+    "text": "Aşağıdakilerden hangisi çevresel sürdürülebilirliğe katkı sağlamaz?",
+    "options": [
+      "Binaların çatısına güneş paneli kurmak",
+      "Atık kâğıtları geri dönüşüme vermek",
+      "Binaların çatısında bitki yetiştirmek",
+      "Kullanılabilir eşyaları hemen çöpe atmak"
+    ],
+    "answer": 3,
+    "explanation": "Kullanılabilir eşyaları atmak kaynakların boşa harcanmasına neden olur. Diğerleri doğayı ve kaynakları korur.",
+    "difficulty": 3
+  }
+]

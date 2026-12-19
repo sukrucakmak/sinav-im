@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.5.1-01",
+    "text": "İnsanların ve hayvanların soluk alıp vermek için ihtiyaç duyduğu doğal varlık hangisidir?",
+    "options": [
+      "Hava",
+      "Taş",
+      "Kum",
+      "Kaya"
+    ],
+    "answer": 0,
+    "explanation": "İnsanlar ve hayvanlar yaşamak için soluk alıp verir. Bunun için havaya ihtiyaç duyarlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.1-02",
+    "text": "Sebze ve meyvelerin yetiştiği doğal varlık hangisidir?",
+    "options": [
+      "Asfalt",
+      "Beton",
+      "Toprak",
+      "Plastik"
+    ],
+    "answer": 2,
+    "explanation": "Sebze ve meyveler toprakta yetişir. Asfalt, beton ve plastik insan yapımıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.1-03",
+    "text": "Ağaçların insanlar için önemi hangisidir?",
+    "options": [
+      "Havayı kirletirler",
+      "Havayı temizlerler",
+      "Suyu kirletirler",
+      "Toprağı kurutup çoraklaştırırlar"
+    ],
+    "answer": 1,
+    "explanation": "Ağaçlar havayı temizler, gölge verir ve birçok canlıya yuva olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.1-04",
+    "text": "İçmek, yemek yapmak ve temizlenmek için kullandığımız doğal varlık hangisidir?",
+    "options": [
+      "Toprak",
+      "Taş",
+      "Odun",
+      "Su"
+    ],
+    "answer": 3,
+    "explanation": "Su içmek, yemek pişirmek ve temizlik için gereklidir; su olmadan yaşayamayız.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.5.1-05",
+    "text": "Toprağa düşen bir meşe palamudundan zamanla ne oluşabilir?",
+    "options": [
+      "Bir çam ağacı",
+      "Bir kozalak",
+      "Bir elma ağacı",
+      "Yeni bir meşe ağacı"
+    ],
+    "answer": 3,
+    "explanation": "Meşe palamudu meşe ağacının tohumudur. Uygun koşullarda ondan yeni bir meşe ağacı büyür.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.1-06",
+    "text": "Kozalak hangi ağaçta bulunur?",
+    "options": [
+      "Elma ağacında",
+      "Çam ağacında",
+      "Meşe ağacında",
+      "Kiraz ağacında"
+    ],
+    "answer": 1,
+    "explanation": "Kozalak çam ağacında bulunur ve içinde çam tohumları vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.1-07",
+    "text": "Sonbaharda dökülen yapraklar zamanla toprağa karışır. Bunun doğaya yararı nedir?",
+    "options": [
+      "Toprağı kirletir",
+      "Havayı kirletir",
+      "Toprağı verimli hâle getirir",
+      "Suyu tamamen kurutur"
+    ],
+    "answer": 2,
+    "explanation": "Dökülen yapraklar çürüyüp toprağa karışır ve toprağı daha verimli yapar.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.1-08",
+    "text": "Hayvan ve bize sağladığı ürün eşleştirmelerinden hangisi doğrudur?",
+    "options": [
+      "Koyun: Yün",
+      "Arı: Süt",
+      "Tavuk: Bal",
+      "İnek: Yumurta"
+    ],
+    "answer": 0,
+    "explanation": "Koyundan yün elde ederiz. Arı bal, tavuk yumurta, inek süt verir.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.1-09",
+    "text": "Ağaçların kökleri toprağı tutar. Bir yamaçtaki ağaçlar kesilirse ne olabilir?",
+    "options": [
+      "Toprak daha sağlam hâle gelir",
+      "Yamaçta daha çok ağaç yetişir",
+      "Toprak yağmurla daha kolay taşınır",
+      "Yağmur suyu toprağa hiç ulaşmaz"
+    ],
+    "answer": 2,
+    "explanation": "Kökler toprağı bir arada tutar. Ağaçlar kesilince yağmur suyu toprağı kolayca sürükler.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.1-10",
+    "text": "Aşağıdakilerden hangisi doğal varlıkları korumaya yönelik bir davranış değildir?",
+    "options": [
+      "Piknikten sonra çöpleri doğada bırakmak",
+      "Dişlerini fırçalarken musluğu kapatmak",
+      "Okul bahçesine fidan dikmek",
+      "Kışın kuşlar için yem bırakmak"
+    ],
+    "answer": 0,
+    "explanation": "Doğada bırakılan çöpler toprağı, suyu ve canlıları zarara uğratır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.5.1-11",
+    "text": "Bir dere kirlenirse aşağıdakilerden hangisi olur?",
+    "options": [
+      "Dereye daha çok balık gelir",
+      "Derenin suyu içmek için uygun olur",
+      "Çevredeki hava daha temiz olur",
+      "Canlılar temiz su bulmakta zorlanır"
+    ],
+    "answer": 3,
+    "explanation": "Kirlenen su, insanlar ve hayvanlar için zararlı olur; canlılar temiz su bulmakta zorlanır.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.5.1-12",
+    "text": "Ali: \"Doğadaki varlıklar birbirine bağlıdır.\" dedi. Hangisi Ali'nin sözünü destekler?",
+    "options": [
+      "Hayvanların yaşamak için bitkilere hiç ihtiyacı yoktur",
+      "Arılar çiçeklerden besin alırken bitkilere de yardım eder",
+      "İnsanlar su olmadan da uzun süre yaşayabilir",
+      "Bitkilerin büyümesi için havaya ve suya gerek yoktur"
+    ],
+    "answer": 1,
+    "explanation": "Arılar çiçeklerden beslenirken bitkilerin çoğalmasına yardım eder; bu, varlıkların birbirine bağlı olduğunu gösterir.",
+    "difficulty": 3
+  }
+]

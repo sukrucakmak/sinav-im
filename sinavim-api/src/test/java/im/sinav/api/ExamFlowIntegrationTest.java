@@ -77,12 +77,13 @@ class ExamFlowIntegrationTest {
     @Test
     void coursesListAndScienceExam() throws Exception {
         JsonNode courses = call(get("/api/curriculum/courses"), null, null, status().isOk());
-        JsonNode math3 = null, science3 = null, english3 = null;
+        JsonNode math3 = null, science3 = null, life3 = null, english3 = null;
         for (JsonNode c : courses) {
             if (c.get("grade").asInt() != 3) continue;
             switch (c.get("subject").asString()) {
                 case "MATEMATIK" -> math3 = c;
                 case "FEN_BILIMLERI" -> science3 = c;
+                case "HAYAT_BILGISI" -> life3 = c;
                 case "INGILIZCE" -> english3 = c;
                 default -> { }
             }
@@ -94,6 +95,19 @@ class ExamFlowIntegrationTest {
         assertThat(science3.get("topicCount").asLong()).isEqualTo(20);
         assertThat(science3.get("questionCount").asLong()).isEqualTo(240);
         assertThat(science3.get("available").asBoolean()).isTrue();
+        assertThat(life3).isNotNull();
+        assertThat(life3.get("subjectTitle").asString()).isEqualTo("Hayat Bilgisi");
+        assertThat(life3.get("topicCount").asLong()).isEqualTo(20);
+        assertThat(life3.get("questionCount").asLong()).isEqualTo(240);
+        assertThat(life3.get("available").asBoolean()).isTrue();
+        JsonNode life = call(get("/api/curriculum?grade=3&subject=HAYAT_BILGISI"), null, null, status().isOk());
+        assertThat(life.get("themes").size()).isEqualTo(6);
+        for (JsonNode th : life.get("themes")) {
+            for (JsonNode t : th.get("topics")) {
+                assertThat(t.get("code").asString()).startsWith("HB.3.");
+                assertThat(t.get("questionCount").asLong()).as(t.get("code").asString()).isEqualTo(12);
+            }
+        }
         assertThat(english3).isNotNull();
         assertThat(english3.get("available").asBoolean()).isFalse();
 

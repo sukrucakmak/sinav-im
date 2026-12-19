@@ -1,0 +1,158 @@
+[
+  {
+    "id": "HB.3.6.1-01",
+    "text": "Aşılar ne işe yarar?",
+    "options": [
+      "Boyumuzun hızla uzamasını sağlar",
+      "Gözlerimizin daha iyi görmesini sağlar",
+      "Dişlerimizin beyazlamasını sağlar",
+      "Bazı hastalıklardan korunmamızı sağlar"
+    ],
+    "answer": 3,
+    "explanation": "Aşılar vücudumuzu bazı hastalıklara karşı hazırlar. Böylece bu hastalıklardan korunuruz.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.1-02",
+    "text": "Hava durumu tahminleri günlük yaşamımızı nasıl kolaylaştırır?",
+    "options": [
+      "Yağmurun yağmasını tamamen engeller",
+      "Havaya göre önceden hazırlık yapmamızı sağlar",
+      "Havanın sıcaklığını istediğimiz gibi değiştirir",
+      "Rüzgârın esmesini durdurur"
+    ],
+    "answer": 1,
+    "explanation": "Hava durumunu önceden öğrenince giysimizi ve planlarımızı ona göre hazırlarız. Tahminler havayı değiştirmez.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.1-03",
+    "text": "Elif sabah hava durumunu dinledi. Öğleden sonra yağmur yağacakmış. Elif ne yapmalıdır?",
+    "options": [
+      "Şemsiyesini evde bırakmalıdır",
+      "Yağmurluğunu dolaba kaldırmalıdır",
+      "Yanına şemsiyesini almalıdır",
+      "Hava durumunu dikkate almamalıdır"
+    ],
+    "answer": 2,
+    "explanation": "Yağmur yağacağını önceden öğrenen Elif, şemsiyesini alarak ıslanmaktan korunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.1-04",
+    "text": "Uzaya gönderilen uydular hangi işte kullanılır?",
+    "options": [
+      "Hava durumunu izlemek ve iletişimi sağlamak",
+      "Tarlalarda toprağı sürmek ve tohum ekmek",
+      "Evlerdeki odaları ısıtmak ve aydınlatmak",
+      "Şehirdeki yolları temizlemek ve onarmak"
+    ],
+    "answer": 0,
+    "explanation": "Uydular uzaydan bulutları izler ve telefon, televizyon gibi iletişim araçlarının çalışmasına yardım eder.",
+    "difficulty": 1
+  },
+  {
+    "id": "HB.3.6.1-05",
+    "text": "Geçmişte çiçek hastalığı yüzünden çok sayıda insan hayatını kaybediyordu. Bugün bu hastalık görülmüyor. Bunu sağlayan bilimsel gelişme hangisidir?",
+    "options": [
+      "Televizyonun icadı",
+      "Uçakların yaygınlaşması",
+      "Aşının geliştirilmesi",
+      "Telefonun icadı"
+    ],
+    "answer": 2,
+    "explanation": "Çiçek hastalığına karşı aşı geliştirildi ve aşılama sayesinde bu hastalık ortadan kalktı.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.1-06",
+    "text": "Meteoroloji kuvvetli bir fırtına olacağını önceden duyurdu. Bu uyarı insanlara nasıl yarar sağlar?",
+    "options": [
+      "Önlem alıp zarardan korunmalarını sağlar",
+      "Fırtınanın hiç çıkmamasını sağlar",
+      "Fırtınanın daha güçlü olmasını sağlar",
+      "Fırtınanın başka güne kaymasını sağlar"
+    ],
+    "answer": 0,
+    "explanation": "Erken uyarı fırtınayı durduramaz ama insanların önceden önlem almasını sağlar. Böylece zarar azalır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.1-07",
+    "text": "Can'ın ailesi uzun bir yolculukta yolu bulmak için telefondaki harita uygulamasını kullandı. Bu uygulama hangisi sayesinde konumu bulur?",
+    "options": [
+      "Hastalıklara karşı aşılar",
+      "Uzaya gönderilen uydular",
+      "Tarladaki sulama kanalları",
+      "Evlerdeki buzdolapları"
+    ],
+    "answer": 1,
+    "explanation": "Telefondaki harita uygulamaları konumumuzu uzaydaki uydulardan gelen sinyallerle bulur.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.1-08",
+    "text": "Zeynep'in doktoru aşı zamanının geldiğini söyledi. Zeynep ve ailesi ne yapmalıdır?",
+    "options": [
+      "Aşıyı hiç yaptırmamalıdır",
+      "Doktorun sözünü dikkate almamalıdır",
+      "Aşı tarihini unutup geçmelidir",
+      "Aşıyı zamanında yaptırmalıdır"
+    ],
+    "answer": 3,
+    "explanation": "Aşıların zamanında yapılması bizi hastalıklardan korur. Bu yüzden doktorun önerisine uyulmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.1-09",
+    "text": "Uzaya gönderilen teleskoplar ve uzay araçları bilim insanlarına nasıl yardım eder?",
+    "options": [
+      "Gezegenler ve yıldızlar hakkında bilgi verir",
+      "Denizlerdeki balıkları saymalarını sağlar",
+      "Toprağın daha verimli olmasını sağlar",
+      "Hastaları doğrudan iyileştirir"
+    ],
+    "answer": 0,
+    "explanation": "Uzay araçları ve teleskoplar sayesinde gezegenler ve yıldızlar hakkında yeni bilgiler öğreniyoruz.",
+    "difficulty": 2
+  },
+  {
+    "id": "HB.3.6.1-10",
+    "text": "Aşağıdakilerden hangisi bilimsel gelişmelerin günlük yaşama etkisine örnek değildir?",
+    "options": [
+      "Aşı sayesinde bazı hastalıklardan korunmak",
+      "Uydular sayesinde hava durumunu öğrenmek",
+      "Erken uyarı sayesinde fırtınaya hazırlanmak",
+      "Akşam ailece sohbet etmek"
+    ],
+    "answer": 3,
+    "explanation": "Ailece sohbet etmek bilimsel bir gelişmeye bağlı değildir. Diğerleri bilimin günlük yaşamımıza etkisini gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.6.1-11",
+    "text": "Geçmişte insanlar fırtınanın geleceğini önceden bilemiyordu. Bugün bu durumu değiştiren gelişme hangisidir?",
+    "options": [
+      "Hastalıklara karşı geliştirilen aşılar",
+      "Hava durumu erken uyarı sistemleri",
+      "Bilgisayar oyunları",
+      "Elektrikli süpürgeler"
+    ],
+    "answer": 1,
+    "explanation": "Erken uyarı sistemleri fırtına gibi tehlikeli hava olaylarını önceden haber verir.",
+    "difficulty": 3
+  },
+  {
+    "id": "HB.3.6.1-12",
+    "text": "Deniz bir haberde şunu okudu: \"Uydu görüntüleri sayesinde kuvvetli yağış önceden fark edildi ve halk uyarıldı.\" Bu haberde hangi iki gelişme birlikte kullanılmıştır?",
+    "options": [
+      "Aşılar ve erken uyarı sistemleri",
+      "Aşılar ve uydular",
+      "Uydular ve erken uyarı sistemleri",
+      "Aşılar ve ilaçlar"
+    ],
+    "answer": 2,
+    "explanation": "Yağışı uydular fark etmiş, halkı da erken uyarı sistemi bilgilendirmiştir. Haberde aşıdan söz edilmez.",
+    "difficulty": 3
+  }
+]
