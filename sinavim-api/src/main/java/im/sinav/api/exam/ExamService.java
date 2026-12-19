@@ -381,7 +381,7 @@ public class ExamService {
     }
 
     /** Ders parçaları; withResults ise bitmiş sınavda her dersin doğru, yanlış, boş ve başarı yüzdesi. */
-    private static List<PartView> parts(Exam e, boolean withResults) {
+    static List<PartView> parts(Exam e, boolean withResults) {
         return e.getParts().stream().map(p -> {
             ResultView r = null;
             if (withResults && e.isFinished()) {
@@ -406,7 +406,7 @@ public class ExamService {
         }).toList();
     }
 
-    private static ResultView result(Exam e) {
+    static ResultView result(Exam e) {
         if (!e.isFinished()) {
             return null;
         }

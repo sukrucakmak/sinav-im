@@ -34,6 +34,13 @@ services:
       JWT_SECRET: ${JWT_SECRET:-dev-only-secret-change-me-please-0123456789}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
       ADMIN_USERS: ${ADMIN_USERS:-}
+      # Mail (Brevo SMTP). MAIL_HOST boşsa mail gönderilmez, yalnızca loglanır.
+      MAIL_HOST: ${MAIL_HOST:-}
+      MAIL_PORT: ${MAIL_PORT:-587}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      MAIL_FROM: ${MAIL_FROM:-sinav.im <bildirim@sinav.im>}
+      APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
     ports:
       - "127.0.0.1:8080:8080"
 

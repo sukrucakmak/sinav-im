@@ -4,6 +4,9 @@ export interface User {
   email: string
   displayName: string | null
   role: 'USER' | 'ADMIN'
+  emailVerified: boolean
+  /** Sınav sonuçları e-postayla gönderilsin mi */
+  resultEmails: boolean
 }
 
 export interface AuthResponse {

@@ -23,7 +23,7 @@ import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
 
 @SpringBootTest(properties = "sinavim.admin.users=Yonetici, someone@example.com")
-@Import(EmbeddedPostgresConfig.class)
+@Import({ EmbeddedPostgresConfig.class, RecordingMailGateway.Config.class })
 class ExamFlowIntegrationTest {
 
     @Autowired

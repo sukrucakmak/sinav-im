@@ -44,6 +44,12 @@ public class User {
     @Column(name = "last_login_at")
     private Instant lastLoginAt;
 
+    @Column(name = "email_verified_at")
+    private Instant emailVerifiedAt;
+
+    @Column(name = "result_emails", nullable = false)
+    private boolean resultEmails = true;
+
     protected User() {
     }
 
@@ -110,5 +116,28 @@ public class User {
 
     public void setLastLoginAt(Instant lastLoginAt) {
         this.lastLoginAt = lastLoginAt;
+    }
+
+    public Instant getEmailVerifiedAt() {
+        return emailVerifiedAt;
+    }
+
+    public boolean isEmailVerified() {
+        return emailVerifiedAt != null;
+    }
+
+    /** Adresi doğrulanmış sayar; zaten doğrulanmışsa ilk doğrulama zamanı korunur. */
+    public void markEmailVerified(Instant at) {
+        if (emailVerifiedAt == null) {
+            emailVerifiedAt = at;
+        }
+    }
+
+    public boolean isResultEmails() {
+        return resultEmails;
+    }
+
+    public void setResultEmails(boolean resultEmails) {
+        this.resultEmails = resultEmails;
     }
 }
