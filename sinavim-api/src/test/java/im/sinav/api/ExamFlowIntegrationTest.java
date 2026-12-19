@@ -75,6 +75,66 @@ class ExamFlowIntegrationTest {
     }
 
     @Test
+    void coursesListAndScienceExam() throws Exception {
+        JsonNode courses = call(get("/api/curriculum/courses"), null, null, status().isOk());
+        JsonNode math3 = null, science3 = null, english3 = null;
+        for (JsonNode c : courses) {
+            if (c.get("grade").asInt() != 3) continue;
+            switch (c.get("subject").asString()) {
+                case "MATEMATIK" -> math3 = c;
+                case "FEN_BILIMLERI" -> science3 = c;
+                case "INGILIZCE" -> english3 = c;
+                default -> { }
+            }
+        }
+        assertThat(math3).isNotNull();
+        assertThat(math3.get("available").asBoolean()).isTrue();
+        assertThat(science3).isNotNull();
+        assertThat(science3.get("subjectTitle").asString()).isEqualTo("Fen Bilimleri");
+        assertThat(science3.get("topicCount").asLong()).isEqualTo(20);
+        assertThat(science3.get("questionCount").asLong()).isEqualTo(240);
+        assertThat(science3.get("available").asBoolean()).isTrue();
+        assertThat(english3).isNotNull();
+        assertThat(english3.get("available").asBoolean()).isFalse();
+
+        JsonNode course = call(get("/api/curriculum?grade=3&subject=FEN_BILIMLERI"), null, null, status().isOk());
+        assertThat(course.get("subjectTitle").asString()).isEqualTo("Fen Bilimleri");
+        assertThat(course.get("themes").size()).isEqualTo(8);
+        int topics = 0;
+        for (JsonNode th : course.get("themes")) {
+            topics += th.get("topics").size();
+            for (JsonNode t : th.get("topics")) {
+                assertThat(t.get("code").asString()).startsWith("FB.3.");
+                assertThat(t.get("questionCount").asLong()).as(t.get("code").asString()).isEqualTo(12);
+            }
+        }
+        assertThat(topics).isEqualTo(20);
+
+        String token = call(post("/api/auth/register"), null,
+                java.util.Map.of("username", "deniz_fen", "email", "deniz.fen@example.com", "password", "gizli123"),
+                status().isOk()).get("token").asString();
+        long from = course.get("themes").get(0).get("topics").get(0).get("id").asLong();
+        long to = course.get("themes").get(7).get("topics").get(2).get("id").asLong();
+        JsonNode exam = call(post("/api/exams"), token,
+                java.util.Map.of("fromTopicId", from, "toTopicId", to, "questionCount", 20), status().isCreated());
+        assertThat(exam.get("subject").asString()).isEqualTo("FEN_BILIMLERI");
+        assertThat(exam.get("subjectTitle").asString()).isEqualTo("Fen Bilimleri");
+        assertThat(exam.get("questions").size()).isEqualTo(20);
+        for (JsonNode q : exam.get("questions")) {
+            assertThat(q.get("topicCode").asString()).startsWith("FB.3.");
+        }
+
+        // Fen ile matematik konusu tek sınavda karışamaz
+        JsonNode math = call(get("/api/curriculum?grade=3"), null, null, status().isOk());
+        long mathTopic = math.get("themes").get(0).get("topics").get(0).get("id").asLong();
+        call(post("/api/exams"), token,
+                java.util.Map.of("fromTopicId", from, "toTopicId", mathTopic, "questionCount", 10),
+                status().isBadRequest());
+        assertThat(call(get("/api/exams"), token, null, status().isOk()).get(0).get("subjectTitle").asString())
+                .isEqualTo("Fen Bilimleri");
+    }
+
+    @Test
     void registerLoginAndTakeExam() throws Exception {
         call(post("/api/exams"), null, java.util.Map.of(), status().isUnauthorized());
 

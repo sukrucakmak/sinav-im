@@ -1,0 +1,159 @@
+[
+  {
+    "id": "FB.3.7.1-01",
+    "text": "Toprak nasıl oluşur?",
+    "options": [
+      "Kum tanelerinin birbirine yapışıp taş gibi sertleşmesiyle",
+      "Kayaçların parçalanıp canlı kalıntılarıyla karışmasıyla",
+      "Yağmur suyunun yerde birikip zamanla katılaşmasıyla",
+      "Bitki köklerinin toprağın altında hızla çoğalmasıyla"
+    ],
+    "answer": 1,
+    "explanation": "Kayaçlar su, rüzgâr ve sıcaklık değişimiyle çok uzun sürede küçük parçalara ayrılır. Bu parçalar çürümüş bitki ve hayvan kalıntılarıyla karışınca toprak oluşur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.1-02",
+    "text": "Toprağın içinde bulunanlar hangi seçenekte doğru verilmiştir?",
+    "options": [
+      "Yalnızca kum ve küçük taşlar",
+      "Yalnızca su, kil ve çakıl",
+      "Yalnızca çürümüş yapraklar ve hava",
+      "Küçük taşlar, kum, kil, su ve hava"
+    ],
+    "answer": 3,
+    "explanation": "Toprak tek bir maddeden oluşmaz. İçinde küçük taşlar, kum, kil, çürümüş canlı kalıntıları, su ve hava bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.1-03",
+    "text": "Gündüz güneşte ısınıp gece soğuyan bir kayada zamanla çatlaklar oluşur ve kaya parçalanır. Bu kayanın parçalanmasına neden olan etken hangisidir?",
+    "options": [
+      "Sıcaklık değişimi",
+      "Solucanlar",
+      "Bitki kalıntıları",
+      "Hava kirliliği"
+    ],
+    "answer": 0,
+    "explanation": "Kaya gündüz ısınıp gece soğudukça çatlar. Bu, sıcaklık değişiminin kayaları parçalamasına bir örnektir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.1-04",
+    "text": "Toprağın içindeki hava ve su en çok nerede bulunur?",
+    "options": [
+      "Yalnızca büyük taşların içinde",
+      "Yalnızca toprağın en üst yüzeyinde",
+      "Toprak tanelerinin arasındaki boşluklarda",
+      "Yalnızca bitkilerin yapraklarında"
+    ],
+    "answer": 2,
+    "explanation": "Toprak taneleri arasında küçük boşluklar vardır. Toprağın içindeki hava ve su bu boşluklarda bulunur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.1-05",
+    "text": "Elif bir kavanoza biraz toprak ve su koyup kapağını kapattı. Kavanozu iyice çalkalayıp bir gün bekletti. Kavanozun en altında hangisinin birikmesi beklenir?",
+    "options": [
+      "Küçük taşlar",
+      "Kil",
+      "Çürümüş yapraklar",
+      "Hava kabarcıkları"
+    ],
+    "answer": 0,
+    "explanation": "Çalkalanan toprak dinlenince ağır olan küçük taşlar en alta çöker. Kum onların üstüne, ince kil daha üste yerleşir; çürümüş yapraklar ise suyun üstünde yüzer.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.1-06",
+    "text": "Can, toprak ve su dolu bir kavanozu çalkalayıp bekletti. Bir süre sonra kavanozda farklı katmanlar oluştuğunu ve suyun üstünde küçük yaprak parçalarının yüzdüğünü gördü. Bu gözlemden hangi sonuç çıkarılır?",
+    "options": [
+      "Toprak yalnızca kumdan oluşur",
+      "Toprak suda tamamen erir",
+      "Toprağın içinde hiç kalıntı yoktur",
+      "Toprak, farklı maddelerin karışımıdır"
+    ],
+    "answer": 3,
+    "explanation": "Kavanozda taş, kum ve kil ayrı katmanlar oluşturdu, yaprak parçaları da yüzdü. Bu, toprağın farklı maddelerin karışımı olduğunu gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.1-07",
+    "text": "Solucanlar toprakta tüneller açar. Bu tünellerin toprağa faydası hangisidir?",
+    "options": [
+      "Toprağın taş gibi sert olmasını sağlar",
+      "Toprağa hava ve suyun girmesini kolaylaştırır",
+      "Topraktaki suyun hemen kurumasını sağlar",
+      "Topraktaki taşların büyümesini sağlar"
+    ],
+    "answer": 1,
+    "explanation": "Solucanların açtığı tüneller toprağı gevşetir. Böylece hava ve su toprağın derinlerine daha kolay ulaşır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.7.1-08",
+    "text": "Toprağı korumamız gerekir. Bunun en önemli nedeni hangisidir?",
+    "options": [
+      "Toprak her gün kendiliğinden yeniden oluşur",
+      "Toprak yalnızca kum ve taştan oluşur",
+      "Toprağın yeniden oluşması çok uzun zaman alır",
+      "Toprakta hiçbir canlı yaşamaz"
+    ],
+    "answer": 2,
+    "explanation": "Kayaların parçalanıp toprağa dönüşmesi çok uzun yıllar sürer. Kaybolan toprak kısa sürede yerine gelmez, bu yüzden toprağı korumalıyız.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.1-09",
+    "text": "Zeynep, bahçe toprağında koyu renkli, çürümüş yaprak parçaları gördü. Deniz kenarından aldığı kumda ise bunları görmedi. Bu gözleme göre hangisi söylenebilir?",
+    "options": [
+      "Deniz kumunda hiç taş parçası yoktur",
+      "Bahçe toprağında hiç kum bulunmaz",
+      "Deniz kumu bahçe toprağından oluşur",
+      "Bahçe toprağında canlı kalıntıları vardır"
+    ],
+    "answer": 3,
+    "explanation": "Çürümüş yaprak parçaları canlı kalıntısıdır. Zeynep bunları bahçe toprağında gördüğüne göre bahçe toprağında canlı kalıntıları vardır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.7.1-10",
+    "text": "Toprağın oluşumuyla ilgili olaylar karışık olarak verilmiştir:\n1. Küçük parçalar canlı kalıntılarıyla karışır.\n2. Büyük bir kaya zamanla çatlar.\n3. Çatlayan kaya küçük parçalara ayrılır.\nBu olayların doğru sıralaması hangisidir?",
+    "options": [
+      "2, 3, 1",
+      "1, 2, 3",
+      "3, 1, 2",
+      "2, 1, 3"
+    ],
+    "answer": 0,
+    "explanation": "Önce kaya çatlar (2), sonra küçük parçalara ayrılır (3), en sonunda bu parçalar canlı kalıntılarıyla karışarak toprağı oluşturur (1).",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.7.1-11",
+    "text": "Ali, toprak ve su dolu bir kavanozu çalkalayıp bir gün bekletti. Kavanozda şekildeki gibi yukarıdan aşağıya 1, 2, 3 ve 4 numaralı katmanlar oluştu. Kum hangi katmanda bulunur?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 220\" width=\"220\" height=\"220\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"220\" fill=\"#ffffff\"/><rect x=\"50\" y=\"40\" width=\"100\" height=\"60\" fill=\"#aed6f1\"/><path d=\"M55 60 q10 -5 20 0 t20 0 t20 0 t20 0\" fill=\"none\" stroke=\"#333333\" stroke-width=\"1\"/><path d=\"M55 80 q10 -5 20 0 t20 0 t20 0 t20 0\" fill=\"none\" stroke=\"#333333\" stroke-width=\"1\"/><polygon points=\"62,42 72,40 70,46\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"0.8\"/><polygon points=\"112,43 124,41 120,47\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"0.8\"/><rect x=\"50\" y=\"100\" width=\"100\" height=\"25\" fill=\"#f5b7b1\"/><rect x=\"50\" y=\"125\" width=\"100\" height=\"35\" fill=\"#f9e79f\"/><circle cx=\"60\" cy=\"132\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"65\" cy=\"142\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"60\" cy=\"152\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"75\" cy=\"132\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"80\" cy=\"142\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"75\" cy=\"152\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"90\" cy=\"132\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"95\" cy=\"142\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"90\" cy=\"152\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"105\" cy=\"132\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"110\" cy=\"142\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"105\" cy=\"152\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"120\" cy=\"132\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"125\" cy=\"142\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"120\" cy=\"152\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"135\" cy=\"132\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"140\" cy=\"142\" r=\"1.5\" fill=\"#333333\"/><circle cx=\"135\" cy=\"152\" r=\"1.5\" fill=\"#333333\"/><rect x=\"50\" y=\"160\" width=\"100\" height=\"40\" fill=\"#ffffff\"/><circle cx=\"68\" cy=\"172\" r=\"9\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"186\" r=\"9\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"112\" cy=\"172\" r=\"9\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"134\" cy=\"186\" r=\"9\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"73\" cy=\"186\" r=\"8\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"95\" cy=\"172\" r=\"8\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"117\" cy=\"186\" r=\"8\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><circle cx=\"139\" cy=\"172\" r=\"8\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1\"/><rect x=\"50\" y=\"20\" width=\"100\" height=\"180\" fill=\"none\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"45\" y=\"12\" width=\"110\" height=\"10\" fill=\"#d5d8dc\" stroke=\"#333333\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"70\" x2=\"172\" y2=\"70\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"180\" y=\"75\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\">1</text><line x1=\"150\" y1=\"112\" x2=\"172\" y2=\"112\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"180\" y=\"117\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\">2</text><line x1=\"150\" y1=\"142\" x2=\"172\" y2=\"142\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"180\" y=\"147\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\">3</text><line x1=\"150\" y1=\"180\" x2=\"172\" y2=\"180\" stroke=\"#333333\" stroke-width=\"1\"/><text x=\"180\" y=\"185\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#333333\">4</text></svg>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "En altta en ağır olan küçük taşlar (4), onların üstünde kum (3), kumun üstünde ince kil (2) ve en üstte su (1) bulunur.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.7.1-12",
+    "text": "Ece, \"Bir kayanın toprağa dönüşmesini bu yaz tatilinde gözlemleyebilirim.\" dedi. Ece'nin düşüncesi için hangisi doğrudur?",
+    "options": [
+      "Doğrudur, çünkü güneş bir kayayı birkaç haftada eritir",
+      "Yanlıştır, çünkü kayanın toprağa dönüşmesi çok uzun yıllar sürer",
+      "Doğrudur, çünkü rüzgâr bir kayayı bir günde toza çevirir",
+      "Yanlıştır, çünkü kayalar hiçbir etkiyle parçalanmaz"
+    ],
+    "answer": 1,
+    "explanation": "Kayalar su, rüzgâr ve sıcaklık değişimiyle parçalanır ama bu çok yavaş olur. Bir kayanın toprağa dönüşmesi bir yaz tatilinde değil, çok uzun yıllarda gerçekleşir.",
+    "difficulty": 3
+  }
+]

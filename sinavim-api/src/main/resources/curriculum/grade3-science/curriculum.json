@@ -1,0 +1,76 @@
+{
+  "grade": 3,
+  "subject": "FEN_BILIMLERI",
+  "subjectTitle": "Fen Bilimleri",
+  "source": "https://tymm.meb.gov.tr/ogretim-programlari/fen-bilimleri-dersi/4",
+  "themes": [
+    {
+      "order": 1,
+      "title": "Bilimsel Keşif Yolculuğu",
+      "topics": [
+        { "code": "FB.3.1.1", "title": "Bilimsel bilgiye ulaşma yolları" },
+        { "code": "FB.3.1.2", "title": "Bilim insanlarının özellikleri" }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Canlılar Dünyasına Yolculuk",
+      "topics": [
+        { "code": "FB.3.2.1", "title": "Canlıları sınıflandırma: mikroskopla görülen canlılar, mantarlar, bitkiler ve hayvanlar" },
+        { "code": "FB.3.2.2", "title": "Canlıların çevrelerini algılama yolları" },
+        { "code": "FB.3.2.3", "title": "Canlıların yaşam döngüleri" }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Yer Bilimciler İş Başında",
+      "topics": [
+        { "code": "FB.3.3.1", "title": "Kayaçlar, madenler ve mineraller" },
+        { "code": "FB.3.3.2", "title": "Fosil oluşumu" }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Maddeyi Tanıyalım, Karıştırıp Ayıralım",
+      "topics": [
+        { "code": "FB.3.4.1", "title": "Maddeleri hâllerine göre sınıflandırma" },
+        { "code": "FB.3.4.2", "title": "Karışımları ayırma yöntemleri" },
+        { "code": "FB.3.4.3", "title": "Atıkların ayrıştırılması" }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Hareketi Keşfediyorum",
+      "topics": [
+        { "code": "FB.3.5.1", "title": "Varlıkların hareket durumları" },
+        { "code": "FB.3.5.2", "title": "Kuvvetin varlıklar üzerindeki etkileri" }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Yaşamımızı Kolaylaştıran Elektrik",
+      "topics": [
+        { "code": "FB.3.6.1", "title": "Elektrikli araç gereçler" },
+        { "code": "FB.3.6.2", "title": "Elektrikli araç gereçlerin güvenli kullanımı" },
+        { "code": "FB.3.6.3", "title": "Elektriği tasarruflu kullanma" }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Toprağı Tanıyorum, Tarımı Keşfediyorum",
+      "topics": [
+        { "code": "FB.3.7.1", "title": "Toprağın oluşumu ve yapısı" },
+        { "code": "FB.3.7.2", "title": "Bir bitkinin yetişmesi için gerekenler" }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "Canlıların Yaşam Alanlarına Yolculuk",
+      "topics": [
+        { "code": "FB.3.8.1", "title": "Canlıların yaşam alanlarının özellikleri" },
+        { "code": "FB.3.8.2", "title": "Yaşam alanındaki canlı çeşitliliği" },
+        { "code": "FB.3.8.3", "title": "Yaşam alanlarını koruma" }
+      ]
+    }
+  ]
+}

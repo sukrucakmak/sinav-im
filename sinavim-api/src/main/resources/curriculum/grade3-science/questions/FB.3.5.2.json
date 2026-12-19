@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FB.3.5.2-01",
+    "text": "Varlıklara uygulanan itme ya da çekmeye ne ad verilir?",
+    "options": ["Hız", "Işık", "Kuvvet", "Ses"],
+    "answer": 2,
+    "explanation": "Bir varlığı itmek ya da çekmek ona kuvvet uygulamaktır. Kuvvet, itme ya da çekmedir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.2-02",
+    "text": "Aşağıdakilerin hangisinde çekme kuvveti uygulanır?",
+    "options": ["Çekmeceyi açmak", "Bebek arabasını önüne doğru sürmek", "Zilin düğmesine basmak", "Topa ayakla vurmak"],
+    "answer": 0,
+    "explanation": "Çekmeceyi açarken onu kendimize doğru çekeriz. Diğerlerinde ise varlığı kendimizden uzağa iteriz.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.2-03",
+    "text": "Ece yuvarlak oyun hamuruna avucuyla bastırdı ve hamur yassılaştı. Bu durum kuvvetin hangi etkisini gösterir?",
+    "options": ["Duran varlığı harekete geçirme", "Hareket eden varlığı durdurma", "Hareketin yönünü değiştirme", "Varlığın şeklini değiştirme"],
+    "answer": 3,
+    "explanation": "Ece'nin uyguladığı itme kuvveti yuvarlak hamuru yassı hâle getirmiştir. Kuvvet hamurun şeklini değiştirmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.2-04",
+    "text": "Kaleci, kendisine doğru gelen topu elleriyle tutarak durdurdu. Kaleci topa ne yapmıştır?",
+    "options": ["Topu daha da hızlandırmıştır", "Topa kuvvet uygulayarak onu durdurmuştur", "Topa kuvvet uygulamadan onu durdurmuştur", "Topun şeklini kalıcı olarak değiştirmiştir"],
+    "answer": 1,
+    "explanation": "Hareket eden bir varlığı durdurmak için ona kuvvet uygulamak gerekir. Kaleci elleriyle topa kuvvet uygulayıp onu durdurmuştur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.2-05",
+    "text": "Mert, kendisine gelen tenis topuna raketle vurdu ve top geldiği yöne geri gitti. Raketin uyguladığı kuvvet topun neyini değiştirmiştir?",
+    "options": ["Hareket yönünü", "Rengini", "Büyüklüğünü", "Ağırlığını"],
+    "answer": 0,
+    "explanation": "Top Mert'e doğru gelirken vuruştan sonra ters yöne gitmiştir. Kuvvet topun hareket yönünü değiştirmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.2-06",
+    "text": "Zeynep aynı topa önce hafifçe, sonra çok daha güçlü vurdu. İkinci vuruşta topun ne olması beklenir?",
+    "options": ["Daha yakına gitmesi", "Hiç hareket etmemesi", "İlk vuruştaki kadar gitmesi", "Daha uzağa gitmesi"],
+    "answer": 3,
+    "explanation": "Bir varlığa daha büyük kuvvet uygulanırsa etkisi de daha büyük olur. Güçlü vuruşta top daha uzağa gider.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.2-07",
+    "text": "Aşağıdakilerin hangisinde kuvvet, duran bir varlığı harekete geçirmiştir?",
+    "options": ["Ali'nin yuvarlanan topu ayağıyla durdurması", "Elif'in elindeki süngeri sıkması", "Can'ın yerdeki kutuyu iterek kaydırması", "Ece'nin hamuru elinde ezmesi"],
+    "answer": 2,
+    "explanation": "Yerdeki kutu duruyordu; Can itince kaymaya başladı. Kuvvet duran kutuyu harekete geçirmiştir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.5.2-08",
+    "text": "Mert masaya bir ataş koydu ve mıknatısı yavaşça ataşa yaklaştırdı. Ataş masada kayarak mıknatısa yapıştı. Buna göre hangisi söylenebilir?",
+    "options": ["Ataş mıknatısı itmiştir", "Mıknatıs ataşa çekme kuvveti uygulamıştır", "Ataşa hiç kuvvet uygulanmamıştır", "Mıknatıs ataşın şeklini değiştirmiştir"],
+    "answer": 1,
+    "explanation": "Ataş mıknatısa doğru hareket ettiğine göre mıknatıs onu kendine çekmiştir. Mıknatısın ataşı çekmesi bir kuvvettir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.2-09",
+    "text": "Can bir süngeri elleriyle sıktığında sünger küçüldü. Elini açtığında sünger eski hâline döndü. Buna göre hangisi doğrudur?",
+    "options": ["Süngere hiç kuvvet uygulanmamıştır", "Kuvvet süngerin yalnızca yerini değiştirmiştir", "Sünger kendi kendine küçülmüştür", "Can'ın kuvveti süngerin şeklini değiştirmiştir"],
+    "answer": 3,
+    "explanation": "Can süngeri sıkarak ona kuvvet uygulamış ve süngerin şekli değişmiştir. Kuvvet kalkınca sünger eski şekline dönmüştür.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.5.2-10",
+    "text": "Aşağıdakilerin hangisinde kuvvet, bir varlığın hızını artırmıştır?",
+    "options": ["Ali'nin bisikletinin pedallarına daha güçlü basması", "Ece'nin ayaklarını yere basıp durması", "Mert'in düz kâğıdı elinde buruşturması", "Zeynep'in yuvarlanan topu tutması"],
+    "answer": 0,
+    "explanation": "Ali pedallara daha güçlü kuvvet uygulayınca bisikleti hızlanmıştır. Ece ve Zeynep'te hareket durmuş, Mert'te ise kâğıdın şekli değişmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.5.2-11",
+    "text": "Ece aynı oyuncak arabayı farklı güçte itti ve arabanın gittiği yolu adımlarıyla ölçtü:\nHafif itiş: 3 adım\nOrta itiş: 6 adım\nGüçlü itiş: ?\nBuna göre güçlü itişte araba kaç adım gitmiş olabilir?",
+    "options": ["2 adım", "9 adım", "4 adım", "5 adım"],
+    "answer": 1,
+    "explanation": "İtiş güçlendikçe araba daha uzağa gitmiştir. Güçlü itişte araba 6 adımdan fazla gitmelidir; seçeneklerde bu yalnızca 9 adımdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.5.2-12",
+    "text": "Aşağıdakilerden hangisi kuvvetin bir varlık üzerindeki etkilerinden biri değildir?",
+    "options": ["Varlığın hareket yönünü değiştirmek", "Duran varlığı hareket ettirmek", "Varlığın rengini değiştirmek", "Varlığın şeklini değiştirmek"],
+    "answer": 2,
+    "explanation": "Kuvvet bir varlığı hareket ettirebilir, durdurabilir, yönünü ve şeklini değiştirebilir. İtmek ya da çekmek bir varlığın rengini değiştirmez.",
+    "difficulty": 3
+  }
+]

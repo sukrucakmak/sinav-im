@@ -61,6 +61,7 @@
               @click="navigateTo(`/admin/sinavlar/${e.id}`)">
               <td class="py-2.5 px-5 whitespace-nowrap text-slate-700">{{ formatDateTime(e.startedAt) }}</td>
               <td class="py-2.5 px-4 text-slate-700 min-w-56">
+                <span class="block text-xs text-slate-500">{{ e.grade }}. sınıf {{ e.subjectTitle }}</span>
                 <TopicRange :from="e.fromTopic" :to="e.toTopic" layout="stacked" />
               </td>
               <td class="py-2.5 px-4 text-right tabular">{{ e.questionCount }}</td>

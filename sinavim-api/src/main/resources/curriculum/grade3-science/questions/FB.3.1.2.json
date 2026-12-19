@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.1.2-01",
+    "text": "Aşağıdakilerden hangisi bir bilim insanında bulunması gereken bir özelliktir?",
+    "options": [
+      "Sabırsız olmak",
+      "Meraklı olmak",
+      "Kanıt aramadan karar vermek",
+      "Hiç soru sormamak"
+    ],
+    "answer": 1,
+    "explanation": "Bilim insanları meraklıdır; merak ettikleri konularda soru sorar ve cevap ararlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.2-02",
+    "text": "Bilim insanları deneylerinde gördüklerini neden not eder?",
+    "options": [
+      "Defterlerini süslemek için",
+      "Deneyi daha çabuk bitirmek için",
+      "Sonuçları başkalarından saklamak için",
+      "Sonuçları unutmamak ve karşılaştırmak için"
+    ],
+    "answer": 3,
+    "explanation": "Kayıt tutmak, sonuçları unutmamayı, daha sonra karşılaştırmayı ve başkalarıyla paylaşmayı sağlar.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.2-03",
+    "text": "Bir bilim insanı deneyinde beklediği sonucu alamadı. Bu bilim insanının yapması gereken en doğru davranış hangisidir?",
+    "options": [
+      "Hatasını bulup deneyi yeniden yapmak",
+      "Deneyden hemen vazgeçmek",
+      "Sonucu beklediği gibi değiştirmek",
+      "Deneyi hiç yapmamış gibi davranmak"
+    ],
+    "answer": 0,
+    "explanation": "Bilim insanları hatalarından öğrenir; nerede yanlış yaptıklarını bulur ve deneyi yeniden yaparlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.2-04",
+    "text": "Ece, bir karıncanın yuvasına yiyecek taşımasını yarım saat boyunca hiç sıkılmadan izledi. Ece bu davranışıyla bilim insanlarının hangi özelliğini göstermiştir?",
+    "options": [
+      "Aceleci olmak",
+      "Kanıtsız karar vermek",
+      "Sabırlı olmak",
+      "Yalnız çalışmak"
+    ],
+    "answer": 2,
+    "explanation": "Uzun süre sıkılmadan gözlem yapmak sabır ister; bilim insanları da sabırlıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.2-05",
+    "text": "Bilim insanları ile ilgili hangisi doğrudur?",
+    "options": [
+      "Kadın ya da erkek, her ülkeden olabilirler.",
+      "Yalnızca erkekler bilim insanı olabilir.",
+      "Hepsi aynı ülkede yaşayıp çalışır.",
+      "Hepsi yalnızca laboratuvarda çalışır."
+    ],
+    "answer": 0,
+    "explanation": "Bilim insanı olmak için cinsiyet ya da ülke önemli değildir; dünyanın her yerinde kadın ve erkek bilim insanları vardır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.2-06",
+    "text": "Can, bitkilerin suyla nasıl büyüdüğünü incelerken deneyini üç kez tekrarladı ve her seferinde aynı sonucu buldu. Can deneyini neden tekrarlamış olabilir?",
+    "options": [
+      "Deney daha uzun sürsün diye",
+      "Farklı bir sonuç uydurmak için",
+      "Sonucun doğru olduğundan emin olmak için",
+      "Defterini doldurmak için"
+    ],
+    "answer": 2,
+    "explanation": "Deney tekrarlandığında hep aynı sonuç çıkıyorsa sonucun doğru olduğundan daha çok emin olunur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.2-07",
+    "text": "Bir grup bilim insanı denizdeki çöplerin balıklara etkisini birlikte araştırıyor. Biri örnek topluyor, biri ölçüm yapıyor, biri de sonuçları yazıyor. Bu durum bilim insanlarının hangi özelliğini gösterir?",
+    "options": [
+      "Sabırsız olmalarını",
+      "Yalnız çalışmayı sevmelerini",
+      "Tahminle sonuca ulaşmalarını",
+      "İş birliği yapmalarını"
+    ],
+    "answer": 3,
+    "explanation": "Bilim insanları görevleri paylaşıp birlikte çalışır; buna iş birliği denir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.2-08",
+    "text": "Zeynep, \"Bence sarı çiçeklere daha çok arı konar.\" dedi. Bir bilim insanı gibi davranmak için Zeynep'in ne yapması gerekir?",
+    "options": [
+      "Fikrini herkese tekrar tekrar söylemek",
+      "Çiçeklere konan arıları gözleyip saymak",
+      "Arkadaşlarının da aynı şeyi düşünmesini istemek",
+      "Fikrinin doğru olduğuna hemen karar vermek"
+    ],
+    "answer": 1,
+    "explanation": "Bilim insanları fikirlerini kanıtla sınar; Zeynep farklı renkteki çiçeklere konan arıları sayarak kanıt toplamalıdır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.1.2-09",
+    "text": "Bilim insanları farklı alanlarda çalışır. Yıldızları ve gezegenleri inceleyen bir bilim insanı çalışırken en çok hangi aracı kullanır?",
+    "options": [
+      "Teleskop",
+      "Mikroskop",
+      "Pusula",
+      "Cetvel"
+    ],
+    "answer": 0,
+    "explanation": "Teleskop çok uzaktaki gök cisimlerini yakınmış gibi gösterir; mikroskop ise çok küçük şeyleri büyütür.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.1.2-10",
+    "text": "Ali ve Mert aynı deneyi yaptılar ama farklı sonuçlar buldular. Bilim insanı gibi davranırlarsa hangisini yaparlar?",
+    "options": [
+      "Sonuçlarını saklayıp konuyu kapatırlar.",
+      "Kimin haklı olduğunu kurayla seçerler.",
+      "Büyük olanın sonucunu doğru sayarlar.",
+      "Deneyi birlikte tekrarlayıp karşılaştırırlar."
+    ],
+    "answer": 3,
+    "explanation": "Bilim insanları farklı sonuçlarda deneyi dikkatle tekrarlar ve sonuçları karşılaştırarak kanıta göre karar verir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.1.2-11",
+    "text": "Aşağıdakilerden hangisi bir bilim insanına uygun bir davranış değildir?",
+    "options": [
+      "Dikkatli gözlem yapmak",
+      "Kanıt olmadan sonuca varmak",
+      "Merak ettiklerini sormak",
+      "Sonuçlarını kaydetmek"
+    ],
+    "answer": 1,
+    "explanation": "Bilim insanları sonuca kanıta dayanarak varır; kanıtsız karar vermek bilim insanına uygun değildir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.1.2-12",
+    "text": "Elif üç bilim insanının hayatını okudu. Biri bitkileri, biri yıldızları, biri de hastalıkları inceliyordu. Üçü de çok soru soruyor, dikkatle gözlem yapıyor ve sonuçlarını kaydediyordu. Elif bu bilgilerden hangi genellemeyi yapabilir?",
+    "options": [
+      "Bilim insanları yalnızca bitkileri inceler.",
+      "Bilim insanları hiçbir zaman hata yapmaz.",
+      "Bilim insanları meraklı ve dikkatlidir.",
+      "Bilim insanları hep aynı konuda çalışır."
+    ],
+    "answer": 2,
+    "explanation": "Farklı alanlarda çalışan üç bilim insanının ortak özelliği merak ve dikkattir; Elif bu ortak özelliklerden genelleme yapar.",
+    "difficulty": 3
+  }
+]

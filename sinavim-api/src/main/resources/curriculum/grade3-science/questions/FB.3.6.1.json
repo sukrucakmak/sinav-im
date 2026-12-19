@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FB.3.6.1-01",
+    "text": "Aşağıdakilerden hangisi elektrikle çalışır?",
+    "options": ["Makas", "Tencere", "Cetvel", "Buzdolabı"],
+    "answer": 3,
+    "explanation": "Buzdolabı fişi prize takılınca çalışır, yani elektrikle çalışır. Makas, tencere ve cetvel elektrik kullanmaz.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.1-02",
+    "text": "Aşağıdakilerden hangisi pille çalışan bir araçtır?",
+    "options": ["Çamaşır makinesi", "Televizyon kumandası", "Bulaşık makinesi", "Saç kurutma makinesi"],
+    "answer": 1,
+    "explanation": "Televizyon kumandasının içinde pil vardır. Diğer araçlar fişleri prize takılarak şehir elektriğiyle çalışır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.1-03",
+    "text": "Aşağıdakilerden hangisi elektrikle çalışan bir araç değildir?",
+    "options": ["Çırpma teli", "Mikser", "Tost makinesi", "Su ısıtıcısı"],
+    "answer": 0,
+    "explanation": "Çırpma teli elimizle hareket ettirilerek kullanılır, elektrik gerektirmez. Mikser, tost makinesi ve su ısıtıcısı prize takılarak çalışır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.1-04",
+    "text": "Akşam olunca Elif odasının lambasını yaktı. Lamba, elektriği hangi amaçla kullanmamızı sağlar?",
+    "options": ["Ses elde etmek", "Hareket elde etmek", "Işık elde etmek", "Soğutma yapmak"],
+    "answer": 2,
+    "explanation": "Lamba elektrikle çalışır ve çevresini aydınlatır. Lambada elektrik ışık elde etmek için kullanılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.1-05",
+    "text": "Aşağıdaki araçlardan hangisinde elektrik daha çok ısı elde etmek için kullanılır?",
+    "options": ["Vantilatör", "Ütü", "Radyo", "El feneri"],
+    "answer": 1,
+    "explanation": "Ütü elektrikle ısınır ve kıyafetleri düzeltir. Vantilatörde hareket, radyoda ses, el fenerinde ışık elde edilir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.1-06",
+    "text": "Elektrikli araçlar ile elektriğin bu araçlarda ne için kullanıldığı eşleştirilmiştir. Hangi eşleştirme yanlıştır?",
+    "options": ["Vantilatör – hareket", "Radyo – ses", "Tost makinesi – ısı", "Masa lambası – ses"],
+    "answer": 3,
+    "explanation": "Masa lambasında elektrik ses için değil, ışık için kullanılır. Diğer eşleştirmeler doğrudur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.1-07",
+    "text": "Evimizdeki buzdolabı ve çamaşır makinesi, fişleri prize takılarak çalışır. Bu araçlar nasıl çalışır?",
+    "options": ["Şehir elektriğiyle", "Kalem pille", "Kurmalı yayla", "Pedal çevirerek"],
+    "answer": 0,
+    "explanation": "Prize takılarak çalışan araçlar şehir elektriğini kullanır. Buzdolabı ve çamaşır makinesi şehir elektriğiyle çalışır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.1-08",
+    "text": "Can'ın oyuncak arabası çalışmayı bıraktı. Babası arabanın altındaki kapağı açıp yeni pil taktı ve araba yeniden çalıştı. Buna göre hangisi söylenebilir?",
+    "options": ["Araba şehir elektriğiyle çalışır", "Araba hiç elektrik kullanmadan çalışır", "Araba pilin elektriğiyle çalışır", "Arabanın tekerlekleri bozulmuştur"],
+    "answer": 2,
+    "explanation": "Yeni pil takılınca araba yeniden çalıştığına göre araba elektriğini pilden alır. Eski pilin elektriği bitmiştir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.1-09",
+    "text": "Zeynep'in annesinin cep telefonunun şarjı bitince telefon kapandı. Annesi telefonu şarj aletiyle prize taktı ve bir süre sonra telefonu açabildi. Buna göre hangisi söylenebilir?",
+    "options": ["Telefonun bataryası prizden gelen elektrikle dolmuştur", "Telefon hiç elektrik olmadan da çalışabilir", "Telefon yalnızca kalem pil takılınca çalışır", "Şarj aleti telefonu yalnızca soğutmuştur"],
+    "answer": 0,
+    "explanation": "Telefon bataryasındaki elektrikle çalışır. Batarya bitince telefon kapanmış, prize takılınca batarya dolmuş ve telefon yeniden çalışmıştır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.6.1-10",
+    "text": "Aşağıdaki araç gereç çiftlerinden hangisinde ikisi de elektrikle çalışmaz?",
+    "options": ["Makas – el feneri", "Top – cetvel", "Kumanda – kalem", "Silgi – tablet"],
+    "answer": 1,
+    "explanation": "Top da cetvel de elle kullanılır; ikisi de elektrik gerektirmez. Diğer çiftlerde el feneri, kumanda ve tablet elektrikle çalışır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.1-11",
+    "text": "Mert evdeki bir araç için şunları söyledi: \"Fişi prize takılı duruyor. İçini soğuk tutuyor ve kapağını açınca içinde bir ışık yanıyor.\" Mert hangi aracı anlatmaktadır?",
+    "options": ["El feneri", "Ütü", "Saç kurutma makinesi", "Buzdolabı"],
+    "answer": 3,
+    "explanation": "İçini soğuk tutan, kapağı açılınca ışığı yanan ve prize takılı duran araç buzdolabıdır. Buzdolabı şehir elektriğiyle çalışır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.6.1-12",
+    "text": "Ece bir oyuncağın elektrikle çalıştığını anlamak istiyor. Aşağıdaki gözlemlerden hangisi bunu anlamasını sağlar?",
+    "options": ["Oyuncağın metalden yapılmış olması", "Oyuncağın çok ağır olması", "Oyuncağın pil yuvası ya da fişi olması", "Oyuncağın renkli olması"],
+    "answer": 2,
+    "explanation": "Pil yuvası ya da fişi olan bir araç elektriği pilden ya da prizden alır. Metal, ağır ya da renkli olmak elektrikle çalıştığını göstermez.",
+    "difficulty": 3
+  }
+]

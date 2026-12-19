@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.2.1-01",
+    "text": "Aşağıdakilerden hangisi bir hayvandır?",
+    "options": [
+      "Papatya",
+      "Mantar",
+      "Elma ağacı",
+      "Kelebek"
+    ],
+    "answer": 3,
+    "explanation": "Kelebek beslenmek için yer değiştiren bir hayvandır; papatya ve elma ağacı bitki, mantar ise mantarlar grubundadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.1-02",
+    "text": "Ormanda yürüyüş yapan Can, bir ağacın dibinde şemsiyeye benzeyen bir mantar gördü. Bu mantar hangi canlı grubundadır?",
+    "options": [
+      "Bitkiler",
+      "Mantarlar",
+      "Hayvanlar",
+      "Mikroskopla görülebilen canlılar"
+    ],
+    "answer": 1,
+    "explanation": "Mantarlar bitkilere benzese de bitki değildir; kendi gruplarında, yani mantarlar grubunda yer alırlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.1-03",
+    "text": "Annesi Elif'e yemekten önce ellerini sabunla yıkamasını söyledi. Bunun en önemli sebebi hangisidir?",
+    "options": [
+      "Ellerin daha soğuk olması",
+      "Ellerin daha çabuk kuruması",
+      "Hastalık yapan mikropların temizlenmesi",
+      "Ellerin renginin açılması"
+    ],
+    "answer": 2,
+    "explanation": "Ellerimizde gözle göremediğimiz, hastalık yapan mikroplar olabilir; sabunla yıkamak onları temizler.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.1-04",
+    "text": "Sütün yoğurda dönüşmesini sağlayan canlılar hangi gruptadır?",
+    "options": [
+      "Mikroskopla görülebilen canlılar",
+      "Bitkiler",
+      "Hayvanlar",
+      "Mantarlar"
+    ],
+    "answer": 0,
+    "explanation": "Sütü yoğurda dönüştüren canlılar çok küçüktür; gözle görülmez, ancak mikroskopla görülebilir. Bu canlılar mantar, bitki ya da hayvan değildir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.1-05",
+    "text": "Mantarlarla ilgili hangisi doğrudur?",
+    "options": [
+      "Mantarlar bir bitki çeşididir.",
+      "Mantarlar yer değiştirip dolaşır.",
+      "Mantarlar yalnızca mikroskopla görülür.",
+      "Mantarlar ne bitki ne de hayvandır."
+    ],
+    "answer": 3,
+    "explanation": "Mantarlar bitki ya da hayvan değildir, ayrı bir canlı grubudur; çoğu gözle de görülebilir ve yer değiştirmez.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.1-06",
+    "text": "Bayatlamış bir ekmeğin üzerinde yeşilimsi, pamuk gibi tüylü lekeler oluştu. Bu lekeler hangi canlı grubuna aittir?",
+    "options": [
+      "Mantarlar",
+      "Bitkiler",
+      "Hayvanlar",
+      "Canlı değil, kir lekesi"
+    ],
+    "answer": 0,
+    "explanation": "Bayat ekmekte oluşan küf bir mantardır; nemli ve sıcak yerlerde yiyeceklerin üzerinde çoğalır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.1-07",
+    "text": "Aşağıdakilerden hangisi bir bitkidir?",
+    "options": [
+      "Salyangoz",
+      "Gül",
+      "Mantar",
+      "Arı"
+    ],
+    "answer": 1,
+    "explanation": "Gül toprağa kökleriyle bağlı yaşayan, yeşil yaprakları olan bir bitkidir; salyangoz ve arı hayvandır, mantar ise mantarlar grubundadır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.1-08",
+    "text": "Zeynep bahçede gördüğü bir canlıyı şöyle anlattı: \"Bulunduğu yerden kendisi ayrılıp başka yere gidemez. Yaprakları yeşildir ve güneş ışığına ihtiyaç duyar.\" Bu canlı hangi gruptadır?",
+    "options": [
+      "Hayvanlar",
+      "Mantarlar",
+      "Bitkiler",
+      "Mikroskopla görülebilen canlılar"
+    ],
+    "answer": 2,
+    "explanation": "Yeşil yaprakları olan, güneş ışığına ihtiyaç duyan ve yer değiştiremeyen canlılar bitkilerdir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.1-09",
+    "text": "Mert, canlıları gruplarına göre eşleştirdi. Hangi eşleştirme doğrudur?",
+    "options": [
+      "Mantar – Bitkiler",
+      "Kurbağa – Hayvanlar",
+      "Çam ağacı – Mantarlar",
+      "Hastalık yapan mikrop – Bitkiler"
+    ],
+    "answer": 1,
+    "explanation": "Kurbağa bir hayvandır. Mantar mantarlar grubunda, çam ağacı bitkilerde, mikrop ise mikroskopla görülebilen canlılardadır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.1-10",
+    "text": "Ece canlıları iki gruba ayırdı. 1. grup: kedi, balık, kartal. 2. grup: buğday, lale, çınar. Ece canlıları gruplarken neye dikkat etmiştir?",
+    "options": [
+      "Canlıların renklerine",
+      "Canlıların büyüklüklerine",
+      "Canlıların yaşadığı yere",
+      "Canlıların hayvan ya da bitki olmasına"
+    ],
+    "answer": 3,
+    "explanation": "1. gruptakilerin hepsi hayvan, 2. gruptakilerin hepsi bitkidir. Balık suda, kedi karada yaşadığı için yaşadığı yer ölçüt olamaz.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.1-11",
+    "text": "Papatya, buğday, mantar ve çam ağacından biri diğerlerinden farklı bir canlı grubundadır. Bu canlı hangisidir?",
+    "options": [
+      "Mantar",
+      "Papatya",
+      "Buğday",
+      "Çam ağacı"
+    ],
+    "answer": 0,
+    "explanation": "Papatya, buğday ve çam ağacı bitkidir. Mantar ise bitki değildir, mantarlar grubundadır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.1-12",
+    "text": "Can hastalandı. Doktor, hastalığa gözle görülemeyecek kadar küçük mikropların yol açtığını söyledi. Bu mikropları görmek için hangi araç kullanılır?",
+    "options": [
+      "Dürbün",
+      "Büyüteç",
+      "Mikroskop",
+      "Teleskop"
+    ],
+    "answer": 2,
+    "explanation": "Mikroplar çok küçüktür; büyüteç yetmez, ancak mikroskopla görülebilirler.",
+    "difficulty": 1
+  }
+]

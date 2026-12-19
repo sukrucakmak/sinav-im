@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.2.2-01",
+    "text": "Fırından gelen kurabiye kokusunu hangi duyu organımızla algılarız?",
+    "options": [
+      "Burun",
+      "Kulak",
+      "Göz",
+      "Dil"
+    ],
+    "answer": 0,
+    "explanation": "Kokuları koku alma duyu organımız olan burnumuzla algılarız.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.2-02",
+    "text": "Ece, gözleri kapalıyken eline verilen bir nesnenin yumuşak ve tüylü olduğunu anladı. Ece bunu hangi duyu organıyla algılamıştır?",
+    "options": [
+      "Göz",
+      "Kulak",
+      "Deri",
+      "Dil"
+    ],
+    "answer": 2,
+    "explanation": "Yumuşaklık, sertlik ve tüylülük gibi özellikleri dokunma duyu organımız olan derimizle algılarız.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.2-03",
+    "text": "Yarasalar karanlık mağaralarda uçarken engellere çarpmadan yollarını nasıl bulur?",
+    "options": [
+      "Yalnızca gözleriyle bakarak",
+      "Çıkardıkları seslerin yankısını duyarak",
+      "Kanatlarıyla duvarlara dokunarak",
+      "Mağaradaki kokuları takip ederek"
+    ],
+    "answer": 1,
+    "explanation": "Yarasalar ses çıkarır ve bu sesin engellere çarpıp geri dönen yankısını duyarak karanlıkta yön bulur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.2-04",
+    "text": "Köpekler kaybolan insanları bulmak için sıkça görev alır. Bunun sebebi köpeklerin hangi duyusunun çok güçlü olmasıdır?",
+    "options": [
+      "Görme",
+      "Tatma",
+      "Dokunma",
+      "Koku alma"
+    ],
+    "answer": 3,
+    "explanation": "Köpeklerin koku alma duyusu insanlarınkinden çok daha güçlüdür; kişinin kokusunu takip ederek onu bulabilirler.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.2-05",
+    "text": "Bir kartal çok yüksekte uçarken yerdeki küçük bir fareyi fark edebilir. Buna göre hangisi söylenebilir?",
+    "options": [
+      "Kartal yiyeceğini koklayarak bulur.",
+      "Kartal yönünü sesle bulur.",
+      "Kartalın görme duyusu çok gelişmiştir.",
+      "Kartal yalnızca yakını görebilir."
+    ],
+    "answer": 2,
+    "explanation": "Çok uzaktaki küçük bir fareyi fark edebilmesi, kartalın görme duyusunun çok güçlü olduğunu gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.2-06",
+    "text": "Can, pencerenin önündeki saksı bitkisinin birkaç gün sonra pencereye doğru eğildiğini gördü. Buna göre hangi çıkarım yapılabilir?",
+    "options": [
+      "Bitki rüzgârdan kaçmaktadır.",
+      "Bitki ışığı algılayıp ona yönelmektedir.",
+      "Bitki dışarıdaki sesleri duymaktadır.",
+      "Bitkinin suyu fazla gelmektedir."
+    ],
+    "answer": 1,
+    "explanation": "Işık pencereden geldiği için bitki o yöne eğilmiştir; bu, bitkilerin ışığı algılayıp ona yöneldiğini gösterir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.2-07",
+    "text": "Zeynep, küstüm otu adlı bitkinin yapraklarına dokununca yaprakların hemen kapandığını gördü. Bu gözlemden hangi sonuç çıkarılabilir?",
+    "options": [
+      "Bitkiler de çevrelerindeki değişiklikleri algılar.",
+      "Bitkilerin de bizim gibi kulakları vardır.",
+      "Küstüm otu dokunulunca hemen kurur.",
+      "Bitkiler yalnızca ışığı algılayabilir."
+    ],
+    "answer": 0,
+    "explanation": "Küstüm otunun dokunulunca yapraklarını kapatması, bitkilerin de çevrelerindeki değişiklikleri algılayıp tepki verdiğini gösterir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.2-08",
+    "text": "Kediler karanlıkta dar bir yerden geçerken çevrelerini en çok hangi yapılarıyla yoklar?",
+    "options": [
+      "Kuyruklarıyla",
+      "Kulaklarıyla",
+      "Dişleriyle",
+      "Bıyıklarıyla"
+    ],
+    "answer": 3,
+    "explanation": "Kedilerin bıyıkları dokunmaya çok duyarlıdır; karanlıkta bir yerden geçip geçemeyeceklerini bıyıklarıyla anlarlar.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.2-09",
+    "text": "Mert gözleri kapalıyken önüne konan meyvenin limon olduğunu önce kokusundan anladı. Sonra bir parça tadınca ekşi olduğunu söyledi. Mert hangi duyu organlarını kullanmıştır?",
+    "options": [
+      "Göz ve kulak",
+      "Kulak ve deri",
+      "Burun ve dil",
+      "Göz ve dil"
+    ],
+    "answer": 2,
+    "explanation": "Kokuyu burnuyla, ekşi tadı diliyle algılamıştır; gözleri kapalı olduğu için gözünü kullanmamıştır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.2-10",
+    "text": "Canlıların çevrelerini algılamasıyla ilgili hangisi doğru bir genellemedir?",
+    "options": [
+      "Canlılar çevrelerini farklı yollarla algılar.",
+      "Yalnızca insanlar çevresini algılayabilir.",
+      "Bütün hayvanların görme duyusu aynıdır.",
+      "Bitkiler çevrelerindeki hiçbir şeyi algılamaz."
+    ],
+    "answer": 0,
+    "explanation": "İnsanlar duyu organlarıyla, yarasa sesle, köpek kokuyla, bitkiler ışığa yönelerek çevrelerini algılar; yani canlılar farklı yollar kullanır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.2-11",
+    "text": "Köstebekler toprağın altında, karanlık tünellerde yaşar ve gözleri çok küçüktür. Köstebeklerin yiyecek bulurken en çok hangi duyularına güvendiği söylenebilir?",
+    "options": [
+      "Görme",
+      "Tatma",
+      "Uzaktaki renkleri ayırt etme",
+      "Koku alma ve dokunma"
+    ],
+    "answer": 3,
+    "explanation": "Karanlık tünellerde görme işe yaramaz; köstebekler yiyeceklerini koku alarak ve dokunarak bulur.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.2-12",
+    "text": "Hangisinde duyu organı ile o organla algılanan özellik doğru eşleştirilmiştir?",
+    "options": [
+      "Kulak – renk",
+      "Göz – renk",
+      "Dil – ses",
+      "Burun – sertlik"
+    ],
+    "answer": 1,
+    "explanation": "Renkleri gözümüzle görürüz. Sesi kulakla, sertliği deriyle algılarız.",
+    "difficulty": 1
+  }
+]

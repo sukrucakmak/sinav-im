@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.4.2-01",
+    "text": "Unun içindeki kepeği ayırmak için hangi yöntem kullanılır?",
+    "options": [
+      "Mıknatısla ayırma",
+      "Dinlendirme",
+      "Yüzdürme",
+      "Eleme"
+    ],
+    "answer": 3,
+    "explanation": "İnce un taneleri elekten geçer, daha büyük olan kepek elekte kalır. Bu yönteme eleme denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.2-02",
+    "text": "Can makarnayı haşladıktan sonra makarnayı suyundan ayırmak istiyor. Can hangisini kullanmalıdır?",
+    "options": [
+      "Mıknatıs",
+      "Süzgeç",
+      "Termometre",
+      "Büyüteç"
+    ],
+    "answer": 1,
+    "explanation": "Süzgeçten su geçer, makarna süzgeçte kalır. Bu yönteme süzme denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.2-03",
+    "text": "Ece kum ile toplu iğneleri karıştırdı. Ece toplu iğneleri en kolay hangi yöntemle ayırabilir?",
+    "options": [
+      "Mıknatısla ayırma",
+      "Süzme",
+      "Dinlendirme",
+      "Yüzdürme"
+    ],
+    "answer": 0,
+    "explanation": "Mıknatıs toplu iğneleri çeker, kumu çekmez. Mıknatısı karışımda gezdiren Ece iğneleri kolayca ayırır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.2-04",
+    "text": "Ali bir bardakta zeytinyağı ile suyu karıştırdı ve bir süre bekledi. Ali ne gözlemler?",
+    "options": [
+      "Zeytinyağı bardağın dibine çöker.",
+      "Zeytinyağı suyun içinde kaybolur.",
+      "Zeytinyağı suyun üstünde toplanır.",
+      "Su zeytinyağının üstüne çıkar."
+    ],
+    "answer": 2,
+    "explanation": "Bekletilen karışımda zeytinyağı suyun üstünde ayrı bir katman oluşturur. Bu yönteme dinlendirme denir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.2-05",
+    "text": "Zeynep kum ile talaş karışımını su dolu bir kaba koydu. Talaşlar suyun üstüne çıktı, kum ise dibe çöktü. Zeynep hangi yöntemi kullandı?",
+    "options": [
+      "Eleme",
+      "Yüzdürme",
+      "Mıknatısla ayırma",
+      "Süzme"
+    ],
+    "answer": 1,
+    "explanation": "Talaş suda yüzer, kum batar. Suyun üstündeki talaş alınarak karışım ayrılır; bu yöntem yüzdürmedir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.2-06",
+    "text": "Mert bahçede kum ve çakıl taşlarından oluşan bir karışım buldu. Mert bu karışımı ayırmak için hangi yöntemi kullanmalıdır?",
+    "options": [
+      "Mıknatısla ayırma",
+      "Yüzdürme",
+      "Dinlendirme",
+      "Eleme"
+    ],
+    "answer": 3,
+    "explanation": "Küçük kum taneleri elekten geçer, büyük çakıl taşları elekte kalır. Bu karışım eleme ile ayrılır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.2-07",
+    "text": "Çay bardağa doldurulurken demliğin ağzına tutulan çay süzgeci neyi ayırır?",
+    "options": [
+      "Çay yapraklarını",
+      "Şekeri",
+      "Suyu",
+      "Limon suyunu"
+    ],
+    "answer": 0,
+    "explanation": "Çay süzgecinden sıvı çay geçer, çay yaprakları süzgeçte kalır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.4.2-08",
+    "text": "Elif bir kavanoz çamurlu suyu bir gün boyunca bekletti. Ertesi gün toprağın dibe çöktüğünü, üstteki suyun durulduğunu gördü. Elif hangi yöntemi kullandı?",
+    "options": [
+      "Eleme",
+      "Mıknatısla ayırma",
+      "Dinlendirme",
+      "Yüzdürme"
+    ],
+    "answer": 2,
+    "explanation": "Karışım bekletildiğinde toprak dibe çöker ve su durulur. Bu yönteme dinlendirme denir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.2-09",
+    "text": "Aşağıdaki karışımlardan hangisi mıknatısla ayrılabilir?",
+    "options": [
+      "Kum ve talaş",
+      "Un ve kepek",
+      "Su ve zeytinyağı",
+      "Demir tozu ve kum"
+    ],
+    "answer": 3,
+    "explanation": "Mıknatıs demir tozunu çeker ama kumu çekmez. Diğer karışımlarda mıknatısın çektiği bir madde yoktur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.4.2-10",
+    "text": "Can'ın elinde kum, demir tozu ve talaştan oluşan bir karışım var. Can önce mıknatısla demir tozunu ayırdı. Kalan kum ile talaşı ayırmak için ne yapmalıdır?",
+    "options": [
+      "Karışımı suya koyup yüzen talaşı almalı",
+      "Karışıma yeniden mıknatıs tutmalı",
+      "Kuru karışımı süzgeç kâğıdına dökmeli",
+      "Karışımı biraz zeytinyağıyla karıştırmalı"
+    ],
+    "answer": 0,
+    "explanation": "Talaş suda yüzer, kum dibe çöker. Mıknatıs ikisini de çekmediği için bu adımda yüzdürme kullanılır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.4.2-11",
+    "text": "Ali bir bardaktaki kumlu sudan kumu ayırmak istiyor. Ali hangi yöntemleri kullanabilir?",
+    "options": [
+      "Yalnızca mıknatısla ayırma",
+      "Eleme ve mıknatısla ayırma",
+      "Süzme ve dinlendirme",
+      "Yüzdürme ve mıknatısla ayırma"
+    ],
+    "answer": 2,
+    "explanation": "Kumlu su süzgeç kâğıdından süzülürse kum kâğıtta kalır. Bekletilirse de kum dibe çöker ve su üstte kalır.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.4.2-12",
+    "text": "Zeynep bir karışımı süzgeç kâğıdı yerleştirilmiş bir huniden geçirdi. Süzgeç kâğıdının üstünde kum kaldı, alttaki kaba ise su geçti. Zeynep'in karışımı ve kullandığı yöntem hangisidir?",
+    "options": [
+      "Kum ve talaş – yüzdürme",
+      "Kum ve su – süzme",
+      "Su ve zeytinyağı – dinlendirme",
+      "Kum ve çakıl – eleme"
+    ],
+    "answer": 1,
+    "explanation": "Süzgeç kâğıdından su geçmiş, kum kâğıtta kalmıştır. Karışım kum ve sudur, yöntem ise süzmedir.",
+    "difficulty": 3
+  }
+]

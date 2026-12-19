@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FB.3.2.3-01",
+    "text": "Kelebeğin yumurtasından hangisi çıkar?",
+    "options": [
+      "Küçük bir kelebek",
+      "Tırtıl",
+      "Pupa",
+      "İribaş"
+    ],
+    "answer": 1,
+    "explanation": "Kelebek yumurtasından tırtıl çıkar; tırtıl daha sonra pupa olur ve pupadan kelebek çıkar.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.3-02",
+    "text": "Kurbağanın yaşam döngüsünde yumurtadan çıkan, suda yaşayan ve kuyruğu olan yavruya ne ad verilir?",
+    "options": [
+      "İribaş",
+      "Tırtıl",
+      "Pupa",
+      "Civciv"
+    ],
+    "answer": 0,
+    "explanation": "Kurbağa yumurtasından suda yaşayan, kuyruklu iribaşlar çıkar.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.3-03",
+    "text": "Kelebeğin yaşam döngüsündeki aşamaların doğru sıralanışı hangisidir?",
+    "options": [
+      "Tırtıl → yumurta → pupa → kelebek",
+      "Yumurta → pupa → tırtıl → kelebek",
+      "Pupa → tırtıl → yumurta → kelebek",
+      "Yumurta → tırtıl → pupa → kelebek"
+    ],
+    "answer": 3,
+    "explanation": "Yumurtadan tırtıl çıkar, tırtıl beslenip büyüyünce pupa olur, pupadan da kelebek çıkar.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.3-04",
+    "text": "Aşağıdakilerden hangisi tavuğun yaşam döngüsündeki aşamalardan biridir?",
+    "options": [
+      "İribaş",
+      "Tırtıl",
+      "Civciv",
+      "Pupa"
+    ],
+    "answer": 2,
+    "explanation": "Tavuk yumurtasından civciv çıkar, civciv büyüyerek tavuk ya da horoz olur.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.3-05",
+    "text": "Bir bitkinin yaşam döngüsündeki aşamaların doğru sıralanışı hangisidir?",
+    "options": [
+      "Çiçek → tohum → filiz → meyve",
+      "Filiz → tohum → meyve → çiçek",
+      "Meyve → filiz → çiçek → tohum",
+      "Tohum → filiz → çiçek → meyve"
+    ],
+    "answer": 3,
+    "explanation": "Tohum çimlenip filiz olur, bitki büyüyüp çiçek açar, çiçekten meyve oluşur; meyvenin içinde yeni tohumlar vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.3-06",
+    "text": "Ece, okulda beslediği tırtılın birkaç hafta sonra kelebeğe dönüştüğünü gördü. Buna göre hangisi doğrudur?",
+    "options": [
+      "Tırtıl ile kelebek farklı canlılardır.",
+      "Tırtıl ile kelebek aynı canlının farklı aşamalarıdır.",
+      "Tırtıl, kelebeğin yaşam döngüsünde yer almaz.",
+      "Kelebek, tırtılı yiyerek büyümüştür."
+    ],
+    "answer": 1,
+    "explanation": "Tırtıl ve kelebek aynı canlıdır; tırtıl büyüyüp değişerek kelebeğe dönüşür.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.3-07",
+    "text": "İnsanın yaşam döngüsünde çocukluk ile yetişkinlik arasında hangi dönem vardır?",
+    "options": [
+      "Bebeklik",
+      "Yaşlılık",
+      "Gençlik",
+      "Doğum"
+    ],
+    "answer": 2,
+    "explanation": "İnsanın yaşam döngüsü bebeklik, çocukluk, gençlik, yetişkinlik ve yaşlılık diye sıralanır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.2.3-08",
+    "text": "Can, fasulye tohumunu nemli pamuğa koydu. Birkaç gün sonra tohumdan küçük bir filiz çıktı. Fasulyenin yaşam döngüsünde bundan sonra ne olur?",
+    "options": [
+      "Bitki büyür ve çiçek açar.",
+      "Filiz yeniden tohuma dönüşür.",
+      "Filiz hemen meyve verip kurur.",
+      "Filiz küçülerek yok olur."
+    ],
+    "answer": 0,
+    "explanation": "Filiz gerekli koşullarda büyüyerek bitki olur, sonra çiçek açar; çiçekten de meyve ve tohum oluşur.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.3-09",
+    "text": "İribaş büyüyüp kurbağaya dönüşürken hangi değişiklik olur?",
+    "options": [
+      "Kanatları çıkar.",
+      "Bacakları çıkar ve kuyruğu kaybolur.",
+      "Pupaya dönüşür.",
+      "Vücudunu tüyler kaplar."
+    ],
+    "answer": 1,
+    "explanation": "İribaşın önce bacakları çıkar, kuyruğu yavaş yavaş kaybolur ve kurbağaya dönüşür.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.2.3-10",
+    "text": "Zeynep kelebek, kurbağa, tavuk ve fasulyenin yaşam döngülerini inceledi. Bu canlıların hepsinde ortak olan özellik hangisidir?",
+    "options": [
+      "Hepsi yumurtadan çıkar.",
+      "Hepsi pupa aşamasından geçer.",
+      "Hepsi yaşamaya suda başlar.",
+      "Hepsi büyür, çoğalır ve ölür."
+    ],
+    "answer": 3,
+    "explanation": "Fasulye yumurtadan çıkmaz, yalnızca kelebek pupa olur, yalnızca kurbağa suda başlar; ama hepsi büyür, çoğalır ve ölür.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.3-11",
+    "text": "Ali, \"Hayvanların yavruları dünyaya geldiklerinde anne ve babalarına benzer.\" dedi. Elif buna uymayan bir örnek verdi. Elif hangi örneği vermiş olabilir?",
+    "options": [
+      "Kedi yavrusu",
+      "Kuzu",
+      "İribaş",
+      "Köpek yavrusu"
+    ],
+    "answer": 2,
+    "explanation": "İribaş kuyruklu ve bacaksızdır, kurbağaya benzemez; kedi yavrusu, kuzu ve köpek yavrusu ise anne ve babalarına benzer.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.2.3-12",
+    "text": "Bir elmanın içindeki çekirdekler (tohumlar) uygun bir toprağa düşerse ne olabilir?",
+    "options": [
+      "Yeni bir elma ağacı oluşabilir.",
+      "Bir armut ağacı oluşur.",
+      "Çekirdekler hemen meyve verir.",
+      "Çekirdekler hiçbir zaman filizlenmez."
+    ],
+    "answer": 0,
+    "explanation": "Elma çekirdeği bir tohumdur; uygun koşullarda filizlenir ve büyüyerek yeni bir elma ağacı olabilir. Böylece döngü yeniden başlar.",
+    "difficulty": 2
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FB.3.6.2-01",
+    "text": "Bir elektrikli aracın fişi prizden nasıl çıkarılmalıdır?",
+    "options": ["Fişten tutarak çekilmelidir", "Kablosundan tutup çekilmelidir", "Islak elle hızlıca çekilmelidir", "Kablosu ayakla çekilmelidir"],
+    "answer": 0,
+    "explanation": "Kablodan çekmek kabloyu ve fişi bozar, elektrik çarpmasına yol açabilir. Fiş kuru elle, fişten tutularak çıkarılmalıdır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.2-02",
+    "text": "Aşağıdakilerden hangisi elektrikle ilgili güvenli bir davranıştır?",
+    "options": ["Prizin deliklerine çatal sokmak", "Islak elle saç kurutma makinesine dokunmak", "Prizlere priz koruyucu takmak", "Kablosu soyulmuş ütüyü kullanmak"],
+    "answer": 2,
+    "explanation": "Priz koruyucu, küçük çocukların prizin deliklerine bir şey sokmasını engeller. Diğer davranışlar elektrik çarpmasına yol açabilir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.2-03",
+    "text": "Can ve Ali uçurtma uçurmak istiyor. Hangi yeri seçmeleri en güvenlidir?",
+    "options": ["Elektrik direklerinin yanındaki yol", "Elektrik teli olmayan açık bir alan", "Trafo binasının hemen yanı", "Çatıdaki elektrik tellerinin yanı"],
+    "answer": 1,
+    "explanation": "Uçurtma elektrik tellerine takılırsa elektrik çarpabilir. Uçurtma, elektrik tellerinden ve trafolardan uzak, açık bir alanda uçurulmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.2-04",
+    "text": "Elif'in küçük kardeşi, oyuncağından çıkan pili ağzına almak istiyor. Elif ne yapmalıdır?",
+    "options": ["Pili kardeşine oyuncak olarak vermelidir", "Pili yere atıp oyununa devam etmelidir", "Pili bir bardak suyun içine atmalıdır", "Pili alıp bir büyüğüne haber vermelidir"],
+    "answer": 3,
+    "explanation": "Pil ağza alınırsa ya da yutulursa çok zararlıdır. Elif pili kardeşinden uzaklaştırıp bir büyüğüne haber vermelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.2-05",
+    "text": "Bir çoklu prize aynı anda ısıtıcı, ütü, saç kurutma makinesi ve su ısıtıcısı takılmış. Bu durumla ilgili hangisi doğrudur?",
+    "options": ["Bu durum elektrik tasarrufu sağlar", "Araçlar daha hızlı ve güvenli çalışır", "Çoklu priz bu kadar aracı rahatça taşır", "Çoklu priz aşırı ısınabilir, yangın çıkabilir"],
+    "answer": 3,
+    "explanation": "Çok fazla araç aynı çoklu prize takılırsa priz aşırı ısınabilir ve yangın çıkabilir. Çoklu priz aşırı yüklenmemelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.2-06",
+    "text": "Ece banyodan çıktıktan sonra saçını saç kurutma makinesiyle kurutmak istiyor. Hangi davranış en doğrudur?",
+    "options": ["Suyla dolu küvetin içindeyken makineyi kullanmak", "Ellerini kurulayıp makineyi sudan uzakta kullanmak", "Makineyi su dolu lavabonun kenarına koymak", "Ellerini kurulamadan fişi prize takmak"],
+    "answer": 1,
+    "explanation": "Su ile elektrik bir araya gelince elektrik çarpması tehlikesi artar. Eller kurulanmalı ve makine sudan uzakta kullanılmalıdır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.2-07",
+    "text": "Kablosu yıpranmış, içindeki teller görünen bir ütü için ne yapılmalıdır?",
+    "options": ["Kablo bantlanıp hemen kullanılmaya devam edilmelidir", "Ütü ıslak bir bezle silinip kullanılmalıdır", "Ütü kullanılmamalı, bir büyüğe haber verilmelidir", "Teller elle düzeltilip ütü çalıştırılmalıdır"],
+    "answer": 2,
+    "explanation": "Hasarlı kablo elektrik çarpmasına ve yangına yol açabilir. Böyle bir araç kullanılmamalı ve durum bir büyüğe bildirilmelidir.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.6.2-08",
+    "text": "Pil ile prizdeki şehir elektriği hakkında hangisi doğrudur?",
+    "options": ["Prizdeki şehir elektriği pilden çok daha tehlikelidir", "Pilin elektriği prizdeki elektrikten daha tehlikelidir", "Prizdeki şehir elektriği hiç tehlikeli değildir", "Pil ile priz elektriği aynı derecede tehlikelidir"],
+    "answer": 0,
+    "explanation": "Prizdeki şehir elektriği çok güçlüdür ve ciddi elektrik çarpmalarına yol açabilir. Bu yüzden pilden çok daha tehlikelidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.2-09",
+    "text": "Mert'in topu, trafo binasının tel örgüsünün içine düştü. Mert'in yapması gereken en doğru davranış hangisidir?",
+    "options": ["Tel örgüye tırmanıp topu almak", "İçeri girmeden bir büyüğe haber vermek", "Uzun bir sopayla topu dışarı çekmek", "Bir arkadaşını içeri gönderip topu aldırmak"],
+    "answer": 1,
+    "explanation": "Trafolarda çok güçlü elektrik vardır; yaklaşmak bile tehlikelidir. Mert içeri girmemeli, bir büyüğüne haber vermelidir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.6.2-10",
+    "text": "Aşağıdaki çocuklardan hangisi elektrikle ilgili tehlikeli bir davranışta bulunmuştur?",
+    "options": ["Ali, odadan çıkarken lambayı kapattı.", "Elif, ellerini kuruladıktan sonra lambayı yaktı.", "Can, kablosu sağlam olan lambayı kullandı.", "Ece, prizin deliğine saç tokasını soktu."],
+    "answer": 3,
+    "explanation": "Prizin deliğine metal bir toka sokmak elektrik çarpmasına yol açar. Diğer çocukların davranışları güvenlidir.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.6.2-11",
+    "text": "Can: \"Ellerim biraz ıslak ama lambanın düğmesine hızlıca basarsam bir şey olmaz.\" diyor. Can'ın düşüncesi için hangisi doğrudur?",
+    "options": ["Yanlıştır; ıslak el elektrik çarpması tehlikesini artırır", "Doğrudur; hızlı basınca elektrik çarpmaz", "Doğrudur; lamba düğmesi hiçbir zaman tehlikeli değildir", "Yanlıştır; ıslak elle basınca lamba daha az ışık verir"],
+    "answer": 0,
+    "explanation": "Islak elle elektrikli araçlara ve düğmelere dokunmak elektrik çarpması tehlikesini artırır. Hızlı basmak bu tehlikeyi ortadan kaldırmaz.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.6.2-12",
+    "text": "Fırtınadan sonra Ali, yolda yere kopmuş bir elektrik teli gördü. Ali ne yapmalıdır?",
+    "options": ["Teli kenara çekmek için bir dal kullanmalıdır", "Telin üzerinden atlayarak yoluna devam etmelidir", "Tele yaklaşmadan bir büyüğe haber vermelidir", "Telde elektrik olup olmadığına dokunarak bakmalıdır"],
+    "answer": 2,
+    "explanation": "Kopmuş elektrik telinde hâlâ elektrik olabilir ve çok tehlikelidir. Ali tele yaklaşmamalı, hemen bir büyüğüne haber vermelidir.",
+    "difficulty": 3
+  }
+]

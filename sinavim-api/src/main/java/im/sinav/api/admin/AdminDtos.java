@@ -32,7 +32,7 @@ public final class AdminDtos {
     public record ScoreBucket(String label, int from, int to, long count) {
     }
 
-    public record TopicStat(String code, String title, int theme, long asked, long correct, long empty, long avgMs) {
+    public record TopicStat(String code, String title, int grade, String subject, String subjectTitle, int theme, long asked, long correct, long empty, long avgMs) {
     }
 
     public record UserRow(
@@ -74,6 +74,7 @@ public final class AdminDtos {
             String username,
             int grade,
             String subject,
+            String subjectTitle,
             String fromTopicCode,
             String fromTopicTitle,
             String toTopicCode,

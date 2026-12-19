@@ -22,7 +22,7 @@
           </div>
           <div class="min-w-0 flex-1">
             <p class="font-bold">
-              {{ e.grade }}. sınıf Matematik · {{ e.questionCount }} soru
+              {{ e.grade }}. sınıf {{ e.subjectTitle }} · {{ e.questionCount }} soru
               <UBadge v-if="e.status === 'IN_PROGRESS'" color="warning" variant="subtle" class="ml-1">Devam ediyor</UBadge>
             </p>
             <p class="text-sm text-slate-600 mt-0.5">

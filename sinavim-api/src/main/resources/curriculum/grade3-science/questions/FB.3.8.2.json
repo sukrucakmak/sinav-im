@@ -1,0 +1,159 @@
+[
+  {
+    "id": "FB.3.8.2-01",
+    "text": "Bir yaşam alanındaki canlı çeşitliliği neye denir?",
+    "options": [
+      "O yaşam alanındaki bütün canlıların toplam sayısına",
+      "O yaşam alanında yaşayan en büyük canlıya",
+      "O yaşam alanındaki cansız varlıkların sayısına",
+      "O yaşam alanındaki farklı canlıların sayısına"
+    ],
+    "answer": 3,
+    "explanation": "Canlı çeşitliliği, bir yaşam alanında kaç farklı canlı bulunduğudur. Aynı canlıdan çok sayıda olması çeşitliliği artırmaz.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.2-02",
+    "text": "Bir bahçede 5 kelebek, 3 karınca, 5 kelebek daha ve 2 serçe gözlendi. Bu bahçedeki canlı çeşitliliği kaçtır?",
+    "options": [
+      "15",
+      "3",
+      "4",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Bahçede kelebek, karınca ve serçe olmak üzere 3 farklı canlı vardır. Kelebeklerin iki kez sayılması çeşitliliği değiştirmez.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.2-03",
+    "text": "Can okul bahçesinde 2 taş, 4 karınca, 1 kedi, 3 karınca daha ve bir su birikintisi gördü. Can'ın gözlemine göre bahçedeki canlı çeşitliliği kaçtır?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "Taş ve su canlı değildir, sayılmaz. Bahçede karınca ve kedi olmak üzere 2 farklı canlı vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.2-04",
+    "text": "Bir parkta 10 güvercin vardı. Parka 10 güvercin daha geldi. Parktaki canlı çeşitliliği nasıl değişir?",
+    "options": [
+      "İki katına çıkar",
+      "Azalır",
+      "Değişmez",
+      "10 artar"
+    ],
+    "answer": 2,
+    "explanation": "Gelen canlılar parkta zaten bulunan güvercinlerdir. Farklı bir canlı gelmediği için canlı çeşitliliği değişmez.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.2-05",
+    "text": "Elif iki alanda gözlem yaptı:\nÇayır: 6 arı, 4 kelebek, 2 uğur böceği, 3 papatya\nBahçe: 20 karınca, 10 sinek\nHangi alanda canlı çeşitliliği daha fazladır?",
+    "options": [
+      "Çayırda, çünkü orada daha çok farklı canlı vardır",
+      "Bahçede, çünkü orada toplam canlı sayısı fazladır",
+      "İkisinde eşittir, çünkü ikisinde de böcekler vardır",
+      "Bahçede, çünkü orada en çok karınca bulunur"
+    ],
+    "answer": 0,
+    "explanation": "Çayırda arı, kelebek, uğur böceği ve papatya olmak üzere 4 farklı canlı vardır. Bahçede ise karınca ve sinek olmak üzere yalnızca 2 farklı canlı vardır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.2-06",
+    "text": "Aşağıdakilerden hangisi bir yaşam alanındaki canlı çeşitliliğini azaltır?",
+    "options": [
+      "Bahçeye farklı çiçekler dikilmesi",
+      "Parktaki ağaçlara kuş yuvası asılması",
+      "Göl kenarına farklı fidanlar dikilmesi",
+      "Ormandaki ağaçların kesilmesi"
+    ],
+    "answer": 3,
+    "explanation": "Ağaçlar kesilince orada barınan ve beslenen canlılar yaşam alanını kaybeder. Bu canlılar oradan ayrılınca canlı çeşitliliği azalır.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.2-07",
+    "text": "Ali, \"Bir ormanda 100 çam ağacı var, bu yüzden canlı çeşitliliği 100'dür.\" dedi. Ali'nin düşüncesi için hangisi doğrudur?",
+    "options": [
+      "Doğrudur, çünkü her çam ağacı ayrı ayrı sayılır",
+      "Yanlıştır, çünkü çam ağaçlarının hepsi aynı canlıdır",
+      "Yanlıştır, çünkü ağaçlar canlı varlık değildir",
+      "Doğrudur, çünkü ormandaki ağaç sayısı çok fazladır"
+    ],
+    "answer": 1,
+    "explanation": "Canlı çeşitliliği farklı canlıların sayısıdır. 100 çam ağacı aynı canlı olduğu için yalnızca 1 farklı canlı sayılır.",
+    "difficulty": 1
+  },
+  {
+    "id": "FB.3.8.2-08",
+    "text": "Şekilde iki alanda gözlenen canlılar gösterilmiştir. A alanındaki canlı çeşitliliği B alanındakinden kaç fazladır?",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 140\" width=\"340\" height=\"140\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"140\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#a9dfbf\" stroke=\"#333333\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"10\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#f9e79f\" stroke=\"#333333\" stroke-width=\"1.5\"/><text x=\"85\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#333333\">A alanı</text><text x=\"255\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#333333\">B alanı</text><text x=\"25\" y=\"56\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\">3 serçe</text><text x=\"25\" y=\"77\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\">2 kirpi</text><text x=\"25\" y=\"98\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\">5 meşe ağacı</text><text x=\"25\" y=\"119\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\">4 karınca</text><text x=\"195\" y=\"56\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\">9 karınca</text><text x=\"195\" y=\"77\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#333333\">6 serçe</text></svg>",
+    "options": [
+      "1",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "A alanında serçe, kirpi, meşe ağacı ve karınca olmak üzere 4 farklı canlı var. B alanında karınca ve serçe olmak üzere 2 farklı canlı var. 4 − 2 = 2.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.2-09",
+    "text": "Aşağıdakilerden hangisi bir bahçedeki canlı çeşitliliğini artırır?",
+    "options": [
+      "Bahçeye farklı çiçek ve ağaçlar dikmek",
+      "Bahçedeki bütün çiçekleri koparmak",
+      "Bahçenin her yerini betonla kaplamak",
+      "Bahçedeki ağaçların hepsini kesmek"
+    ],
+    "answer": 0,
+    "explanation": "Farklı çiçek ve ağaçlar dikilince bahçede daha çok farklı canlı olur. Bu bitkiler arı, kelebek ve kuş gibi farklı canlıları da bahçeye çeker.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.8.2-10",
+    "text": "Zeynep bir göldeki canlı çeşitliliğini bulmak istiyor. Zeynep ne yapmalıdır?",
+    "options": [
+      "Göldeki bütün balıkları tek tek saymalıdır",
+      "Göldeki taşları ve canlıları birlikte saymalıdır",
+      "Yalnızca göldeki en büyük canlıyı bulmalıdır",
+      "Gölde kaç farklı canlı olduğunu belirleyip saymalıdır"
+    ],
+    "answer": 3,
+    "explanation": "Canlı çeşitliliğini bulmak için yalnızca farklı canlılar sayılır. Aynı canlıdan kaç tane olduğu ve cansız varlıklar sayılmaz.",
+    "difficulty": 2
+  },
+  {
+    "id": "FB.3.8.2-11",
+    "text": "Dört öğrenci farklı bahçelerde gözlem yaptı. Hangi öğrencinin gözlem yaptığı bahçede canlı çeşitliliği en fazladır?",
+    "options": [
+      "Elif: 8 karınca, 6 karınca daha, 2 serçe",
+      "Mert: 2 kedi, 1 köpek, 3 serçe, 1 elma ağacı",
+      "Can: 10 serçe, 10 serçe daha, 5 kedi",
+      "Ece: 3 arı, 3 arı daha, 4 kelebek, 1 taş"
+    ],
+    "answer": 1,
+    "explanation": "Mert'in bahçesinde kedi, köpek, serçe ve elma ağacı olmak üzere 4 farklı canlı vardır. Diğer bahçelerde 2 farklı canlı vardır; taş canlı değildir.",
+    "difficulty": 3
+  },
+  {
+    "id": "FB.3.8.2-12",
+    "text": "Bir parktaki canlı çeşitliliği 5'tir. Parka 3 kedi daha geldi. Parkta önceden de kediler yaşıyordu. Parktaki canlı çeşitliliği kaç olur?",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Parka gelen kediler parkta zaten bulunan bir canlıdır. Yeni ve farklı bir canlı gelmediği için canlı çeşitliliği yine 5 olur.",
+    "difficulty": 3
+  }
+]

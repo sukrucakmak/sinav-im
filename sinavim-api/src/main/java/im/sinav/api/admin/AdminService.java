@@ -24,6 +24,7 @@ import im.sinav.api.admin.AdminDtos.UserDetail;
 import im.sinav.api.admin.AdminDtos.UserRef;
 import im.sinav.api.admin.AdminDtos.UserRow;
 import im.sinav.api.common.ApiException;
+import im.sinav.api.curriculum.CurriculumController;
 import im.sinav.api.exam.ExamExpiryJob;
 import im.sinav.api.exam.ExamService;
 import im.sinav.api.user.UserRepository;
@@ -74,7 +75,7 @@ public class AdminService {
             """;
 
     private static final String TOPIC_STATS = """
-            SELECT t.code, t.title, th.sort_order AS theme,
+            SELECT t.code, t.title, th.grade, th.subject, th.sort_order AS theme,
                    count(*)                                              AS asked,
                    count(*) FILTER (WHERE eq.selected_index = q.answer) AS correct,
                    count(*) FILTER (WHERE eq.selected_index IS NULL)    AS empty,
@@ -85,8 +86,8 @@ public class AdminService {
               JOIN topic t     ON t.id = q.topic_id
               JOIN theme th    ON th.id = t.theme_id
              WHERE (:userId = 0 OR e.user_id = :userId)
-             GROUP BY t.id, t.code, t.title, th.sort_order, t.sort_order
-             ORDER BY th.sort_order, t.sort_order
+             GROUP BY t.id, t.code, t.title, th.grade, th.subject, th.sort_order, t.sort_order
+             ORDER BY th.grade, th.subject, th.sort_order, t.sort_order
             """;
 
     private final JdbcClient jdbc;
@@ -211,7 +212,8 @@ public class AdminService {
                     Integer correct = intOrNull(rs, "correct_count");
                     int count = rs.getInt("question_count");
                     return new ExamRow(rs.getLong("id"), rs.getLong("user_id"), rs.getString("username"),
-                            rs.getInt("grade"), rs.getString("subject"), rs.getString("from_code"),
+                            rs.getInt("grade"), rs.getString("subject"),
+                            CurriculumController.subjectTitle(rs.getString("subject")), rs.getString("from_code"),
                             rs.getString("from_title"), rs.getString("to_code"), rs.getString("to_title"), count, instant(rs, "started_at"), instant(rs, "finished_at"),
                             correct, intOrNull(rs, "wrong_count"), intOrNull(rs, "empty_count"),
                             correct == null ? null : Math.round(correct * 100f / count), rs.getLong("total_ms"));
@@ -244,7 +246,8 @@ public class AdminService {
     private List<TopicStat> topicStats(long userId) {
         return jdbc.sql(TOPIC_STATS)
                 .param("userId", userId)
-                .query((rs, i) -> new TopicStat(rs.getString("code"), rs.getString("title"), rs.getInt("theme"),
+                .query((rs, i) -> new TopicStat(rs.getString("code"), rs.getString("title"), rs.getInt("grade"),
+                        rs.getString("subject"), CurriculumController.subjectTitle(rs.getString("subject")), rs.getInt("theme"),
                         rs.getLong("asked"), rs.getLong("correct"), rs.getLong("empty"), rs.getLong("avg_ms")))
                 .list();
     }
