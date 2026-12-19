@@ -44,7 +44,7 @@
     "options": [
       "460",
       "46",
-      "4006",
+      "4.006",
       "406"
     ],
     "answer": 3,
@@ -58,7 +58,7 @@
       "729",
       "792",
       "927",
-      "7209"
+      "7.209"
     ],
     "answer": 0,
     "explanation": "7 yüzlük, 2 onluk ve 9 birlik 729 sayısını oluşturur.",
@@ -121,7 +121,7 @@
     "text": "200 + 140 + 5 işleminin sonucu hangi sayıdır?",
     "options": [
       "245",
-      "2145",
+      "2.145",
       "355",
       "345"
     ],

@@ -6,7 +6,7 @@
       "10 santimetre",
       "50 santimetre",
       "100 santimetre",
-      "1000 santimetre"
+      "1.000 santimetre"
     ],
     "answer": 2,
     "explanation": "1 metre 100 santimetredir.",
@@ -16,13 +16,13 @@
     "id": "MAT.3.1.15-02",
     "text": "1 kilogram kaç gramdır?",
     "options": [
-      "1000 gram",
+      "1.000 gram",
       "10 gram",
       "100 gram",
       "500 gram"
     ],
     "answer": 0,
-    "explanation": "1 kilogram 1000 gramdır.",
+    "explanation": "1 kilogram 1.000 gramdır.",
     "difficulty": 1
   },
   {
@@ -83,7 +83,7 @@
     "options": [
       "30 santimetre",
       "300 santimetre",
-      "3000 santimetre",
+      "3.000 santimetre",
       "103 santimetre"
     ],
     "answer": 1,
@@ -96,11 +96,11 @@
     "options": [
       "200 gram",
       "20 gram",
-      "1002 gram",
-      "2000 gram"
+      "1.002 gram",
+      "2.000 gram"
     ],
     "answer": 3,
-    "explanation": "1 kilogram 1000 gramdır. 2 kilogram 1000 + 1000 = 2000 gramdır.",
+    "explanation": "1 kilogram 1.000 gramdır. 2 kilogram 1.000 + 1.000 = 2.000 gramdır.",
     "difficulty": 2
   },
   {
@@ -121,7 +121,7 @@
     "text": "Ali'nin boyu 1 metre 25 santimetredir. Ali'nin boyu kaç santimetredir?",
     "options": [
       "26 santimetre",
-      "1025 santimetre",
+      "1.025 santimetre",
       "125 santimetre",
       "115 santimetre"
     ],
@@ -136,10 +136,10 @@
       "10 kilogram",
       "1 kilogram",
       "2 kilogram",
-      "1000 kilogram"
+      "1.000 kilogram"
     ],
     "answer": 1,
-    "explanation": "500 + 500 = 1000 gram eder. 1000 gram 1 kilogramdır.",
+    "explanation": "500 + 500 = 1.000 gram eder. 1.000 gram 1 kilogramdır.",
     "difficulty": 3
   },
   {
@@ -147,12 +147,12 @@
     "text": "Aşağıdakilerden hangisi yanlıştır?",
     "options": [
       "1 metre = 100 santimetre",
-      "1 kilogram = 1000 gram",
+      "1 kilogram = 1.000 gram",
       "200 santimetre = 2 metre",
       "1 kilogram = 100 gram"
     ],
     "answer": 3,
-    "explanation": "1 kilogram 100 gram değil, 1000 gramdır. Diğer eşitlikler doğrudur.",
+    "explanation": "1 kilogram 100 gram değil, 1.000 gramdır. Diğer eşitlikler doğrudur.",
     "difficulty": 3
   }
 ]

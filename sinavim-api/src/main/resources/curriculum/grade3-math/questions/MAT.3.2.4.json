@@ -18,7 +18,7 @@
   {
     "id": "MAT.3.2.4-03",
     "text": "Aşağıdaki çarpma işleminin sonucu kaçtır?\n  214\n×   4\n-----",
-    "options": ["856", "846", "218", "8416"],
+    "options": ["856", "846", "218", "8.416"],
     "answer": 0,
     "explanation": "Birler: 4 × 4 = 16, 6 yazılır 1 elde. Onluklar: 1 × 4 = 4, 4 + 1 = 5. Yüzlükler: 2 × 4 = 8. Sonuç 856'dır.",
     "difficulty": 1
@@ -34,7 +34,7 @@
   {
     "id": "MAT.3.2.4-05",
     "text": "Aşağıdaki çarpma işleminin sonucu kaçtır?\n  157\n×   6\n-----",
-    "options": ["642", "942", "932", "1042"],
+    "options": ["642", "942", "932", "1.042"],
     "answer": 1,
     "explanation": "7 × 6 = 42, 2 yazılır 4 elde. 5 × 6 = 30, 30 + 4 = 34, 4 yazılır 3 elde. 1 × 6 = 6, 6 + 3 = 9. Sonuç 942'dir.",
     "difficulty": 2

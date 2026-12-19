@@ -8,8 +8,8 @@
       "order": 1,
       "title": "Sayılar ve Nicelikler (1)",
       "topics": [
-        { "code": "MAT.3.1.1", "title": "1000'e kadar olan sayıların temsilleri, okunuşu ve yazılışı" },
-        { "code": "MAT.3.1.2", "title": "1000'e kadar olan sayıları çözümleme (basamak ve basamak değeri)" },
+        { "code": "MAT.3.1.1", "title": "1.000'e kadar olan sayıların temsilleri, okunuşu ve yazılışı" },
+        { "code": "MAT.3.1.2", "title": "1.000'e kadar olan sayıları çözümleme (basamak ve basamak değeri)" },
         { "code": "MAT.3.1.3", "title": "Sayıları sıralama ve en yakın onluğa/yüzlüğe yuvarlama" },
         { "code": "MAT.3.1.4", "title": "İleriye ve geriye doğru ritmik sayma" },
         { "code": "MAT.3.1.5", "title": "Tek ve çift sayılar" },

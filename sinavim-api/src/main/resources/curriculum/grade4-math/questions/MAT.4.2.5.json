@@ -3,26 +3,26 @@
     "id": "MAT.4.2.5-01",
     "text": "234 × 6 işleminin sonucu kaçtır?",
     "options": [
-      "1384",
-      "1244",
-      "1404",
-      "1424"
+      "1.384",
+      "1.244",
+      "1.404",
+      "1.424"
     ],
     "answer": 2,
-    "explanation": "234 × 6 işleminde 4 × 6 = 24, 3 × 6 = 18, 2 × 6 = 12 eldelerle birlikte yazılır ve 1404 bulunur.",
+    "explanation": "234 × 6 işleminde 4 × 6 = 24, 3 × 6 = 18, 2 × 6 = 12 eldelerle birlikte yazılır ve 1.404 bulunur.",
     "difficulty": 1
   },
   {
     "id": "MAT.4.2.5-02",
     "text": "156 × 24 işleminin sonucu kaçtır?",
     "options": [
-      "3844",
+      "3.844",
       "936",
-      "3644",
-      "3744"
+      "3.644",
+      "3.744"
     ],
     "answer": 3,
-    "explanation": "156 × 4 = 624 ve 156 × 20 = 3120 olur. 624 + 3120 = 3744 bulunur.",
+    "explanation": "156 × 4 = 624 ve 156 × 20 = 3.120 olur. 624 + 3.120 = 3.744 bulunur.",
     "difficulty": 2
   },
   {

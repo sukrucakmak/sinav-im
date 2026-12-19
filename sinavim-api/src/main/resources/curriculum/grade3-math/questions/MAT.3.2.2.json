@@ -2,7 +2,7 @@
   {
     "id": "MAT.3.2.2-01",
     "text": "Aşağıdaki toplama işleminin sonucu kaçtır?\n  256\n+ 137\n-----",
-    "options": ["393", "383", "3813", "293"],
+    "options": ["393", "383", "3.813", "293"],
     "answer": 0,
     "explanation": "Birler: 6 + 7 = 13, 3 yazılır 1 elde onluklara aktarılır. Onluklar: 5 + 3 + 1 = 9. Yüzlükler: 2 + 1 = 3. Sonuç 393'tür.",
     "difficulty": 1
@@ -34,7 +34,7 @@
   {
     "id": "MAT.3.2.2-05",
     "text": "726 − ? = 358 işleminde ? yerine hangi sayı gelmelidir?",
-    "options": ["368", "1084", "378", "432"],
+    "options": ["368", "1.084", "378", "432"],
     "answer": 0,
     "explanation": "Verilmeyen çıkanı bulmak için eksilenden fark çıkarılır: 726 − 358 = 368.",
     "difficulty": 2
@@ -74,7 +74,7 @@
   {
     "id": "MAT.3.2.2-10",
     "text": "Bir çıkarma işleminde eksilen 900, fark 467'dir. Çıkan kaçtır?",
-    "options": ["1367", "433", "533", "443"],
+    "options": ["1.367", "433", "533", "443"],
     "answer": 1,
     "explanation": "Çıkan, eksilenden fark çıkarılarak bulunur: 900 − 467 = 433. Sağlama: 467 + 433 = 900.",
     "difficulty": 3
