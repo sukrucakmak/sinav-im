@@ -28,6 +28,7 @@
         </nav>
       </div>
     </header>
+    <EmailVerifyBanner />
     <main class="flex-1">
       <slot />
     </main>
@@ -45,6 +46,7 @@ const menu = computed(() => [
   [
     { label: 'Yeni sınav', icon: 'i-lucide-play', to: '/sinav/yeni' },
     { label: 'Sınavlarım', icon: 'i-lucide-history', to: '/sinavlarim' },
+    { label: 'Hesabım', icon: 'i-lucide-user-cog', to: '/hesabim' },
     ...(user.value?.role === 'ADMIN' ? [{ label: 'Yönetim paneli', icon: 'i-lucide-shield-check', to: '/admin' }] : []),
   ],
   [{ label: 'Çıkış yap', icon: 'i-lucide-log-out', onSelect: () => logout() }],

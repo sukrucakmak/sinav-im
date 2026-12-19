@@ -7,11 +7,27 @@ import java.util.Locale;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
 @ConfigurationProperties(prefix = "sinavim")
-public record AppProperties(Jwt jwt, Google google, Exam exam, Admin admin) {
+public record AppProperties(Jwt jwt, Google google, Exam exam, Mail mail, Admin admin) {
 
     public AppProperties {
         if (admin == null) {
             admin = new Admin(List.of());
+        }
+        if (mail == null) {
+            mail = new Mail(null, null);
+        }
+    }
+
+    /** Gönderen adres ve maillerdeki bağlantıların kök adresi (APP_BASE_URL). */
+    public record Mail(String from, String baseUrl) {
+        public Mail {
+            from = from == null || from.isBlank() ? "sinav.im <bildirim@sinav.im>" : from.trim();
+            baseUrl = baseUrl == null || baseUrl.isBlank() ? "http://localhost:3000"
+                    : baseUrl.trim().replaceAll("/+$", "");
+        }
+
+        public String link(String path) {
+            return baseUrl + path;
         }
     }
 

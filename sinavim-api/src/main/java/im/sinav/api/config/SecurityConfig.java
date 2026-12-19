@@ -37,7 +37,8 @@ public class SecurityConfig {
                 .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/actuator/health/**", "/actuator/info").permitAll()
-                        .requestMatchers(HttpMethod.POST, "/api/auth/register", "/api/auth/login", "/api/auth/google").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/api/auth/register", "/api/auth/login", "/api/auth/google",
+                                "/api/auth/verify-email", "/api/auth/unsubscribe").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/auth/config", "/api/curriculum/**").permitAll()
                         .requestMatchers("/error").permitAll()
                         // Yönetici yetkisi her istekte veritabanından okunur: rol değişikliği anında geçerli olur.

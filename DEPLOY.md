@@ -202,6 +202,24 @@ nano .env   # GOOGLE_CLIENT_ID varsa buraya yazın
 Google ile giriş için Google Cloud Console'da OAuth istemcisinin **Authorized JavaScript origins** listesine
 `https://sinav.im` ekli olmalı.
 
+### Mail (e-posta doğrulama ve sınav sonuçları)
+
+Mailler Brevo SMTP üzerinden `bildirim@sinav.im` adresinden gider. sinav.im alan adı Brevo'da doğrulanmış olmalı
+(Cloudflare DNS'te `brevo-code` TXT, `brevo1/brevo2._domainkey` CNAME, SPF'te `include:spf.brevo.com`, `_dmarc` TXT).
+`.env` dosyasına şunları ekleyin (anahtar Brevo > SMTP & API > SMTP sekmesinde):
+
+```bash
+MAIL_HOST=smtp-relay.brevo.com
+MAIL_PORT=587
+MAIL_USERNAME=<Brevo SMTP login, ör. xxxx@smtp-brevo.com>
+MAIL_PASSWORD=<Brevo SMTP anahtarı>
+MAIL_FROM=sinav.im <bildirim@sinav.im>
+APP_BASE_URL=https://sinav.im
+```
+
+`MAIL_HOST` boşsa uygulama çalışmaya devam eder, mailler yalnızca loglanır. Gönderimi API loglarından izleyin:
+`docker compose logs api | grep -i mail`. Brevo'nun ücretsiz planı günde 300 maille sınırlıdır.
+
 ## 8. Yayına alma
 
 Önce Cloudflare Origin sertifikasını sunucuya koyun (Windows'tan; dosya adlarını kendi kaydettiğiniz adlarla değiştirin):

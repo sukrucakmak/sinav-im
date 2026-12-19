@@ -11,6 +11,20 @@ spring:
       ddl-auto: validate
   flyway:
     enabled: true
+  mail:
+    # Brevo SMTP: smtp-relay.brevo.com, 587. MAIL_HOST boşsa mail gönderilmez, yalnızca loglanır.
+    host: ${MAIL_HOST:}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    default-encoding: UTF-8
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+      mail.smtp.starttls.required: true
+      mail.smtp.connectiontimeout: 10000
+      mail.smtp.timeout: 10000
+      mail.smtp.writetimeout: 10000
 
 server:
   port: ${PORT:8080}
@@ -25,6 +39,10 @@ management:
     health:
       probes:
         enabled: true
+  health:
+    # SMTP'ye erişilemediğinde uygulama sağlıksız görünmesin.
+    mail:
+      enabled: false
 
 sinavim:
   jwt:
@@ -36,6 +54,11 @@ sinavim:
     client-id: ${GOOGLE_CLIENT_ID:}
   exam:
     seconds-per-question: ${EXAM_SECONDS_PER_QUESTION:90}
+  mail:
+    # Gönderen adres; alan adı Brevo'da doğrulanmış olmalı.
+    from: ${MAIL_FROM:sinav.im <bildirim@sinav.im>}
+    # Maillerdeki bağlantıların kök adresi.
+    base-url: ${APP_BASE_URL:http://localhost:3000}
   admin:
     # Virgülle ayrılmış kullanıcı adı / e-posta listesi. Bu hesaplar açılışta ve girişte yönetici yapılır.
     users: ${ADMIN_USERS:}

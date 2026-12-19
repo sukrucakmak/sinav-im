@@ -24,10 +24,15 @@ public class AuthService {
     private final TokenService tokens;
     private final GoogleTokenVerifier google;
     private final AppProperties props;
+    private final EmailVerificationService verification;
+    private final UnsubscribeLinks unsubscribeLinks;
 
     public AuthService(UserRepository users, PasswordEncoder passwordEncoder, TokenService tokens,
-            GoogleTokenVerifier google, AppProperties props) {
+            GoogleTokenVerifier google, AppProperties props, EmailVerificationService verification,
+            UnsubscribeLinks unsubscribeLinks) {
         this.props = props;
+        this.verification = verification;
+        this.unsubscribeLinks = unsubscribeLinks;
         this.users = users;
         this.passwordEncoder = passwordEncoder;
         this.tokens = tokens;
@@ -48,6 +53,7 @@ public class AuthService {
         user.setPasswordHash(passwordEncoder.encode(req.password()));
         user.setDisplayName(username);
         users.save(user);
+        verification.send(user);
         return respond(user);
     }
 
@@ -77,6 +83,10 @@ public class AuthService {
         if (user.getGoogleSub() == null) {
             user.setGoogleSub(g.sub());
         }
+        // Google adresin sahibini doğruladı (email_verified). Hesap başka bir adrese bağlıysa dokunma.
+        if (email.equalsIgnoreCase(user.getEmail())) {
+            user.markEmailVerified(Instant.now());
+        }
         users.save(user);
         return respond(user);
     }
@@ -85,6 +95,26 @@ public class AuthService {
     public UserView me(Long userId) {
         return users.findById(userId).map(UserView::of)
                 .orElseThrow(() -> ApiException.unauthorized("Kullanıcı bulunamadı."));
+    }
+
+    @Transactional
+    public UserView updatePreferences(Long userId, boolean resultEmails) {
+        User user = users.findById(userId).orElseThrow(() -> ApiException.unauthorized("Kullanıcı bulunamadı."));
+        user.setResultEmails(resultEmails);
+        users.save(user);
+        return UserView.of(user);
+    }
+
+    /** Sonuç mailindeki imzalı bağlantıyla, oturum açmadan sonuç maillerini kapatır. */
+    @Transactional
+    public void unsubscribe(Long userId, String signature) {
+        if (!unsubscribeLinks.valid(userId, signature)) {
+            throw ApiException.badRequest("Bağlantı geçersiz. Giriş yapıp Hesabım sayfasından da kapatabilirsin.");
+        }
+        users.findById(userId).ifPresent(u -> {
+            u.setResultEmails(false);
+            users.save(u);
+        });
     }
 
     private AuthResponse respond(User user) {
